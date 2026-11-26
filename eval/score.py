@@ -139,15 +139,20 @@ def same(field: str, a, b) -> bool:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--labels", default=str(ROOT / "eval" / "labels.csv"))
-    ap.add_argument("--runs", default=str(ROOT / "eval" / "runs"))
-    ap.add_argument("--out", default=str(ROOT / "results" / "eval_scores"))
+    versions = sorted(p.name for p in (ROOT / "eval" / "runs").iterdir() if p.is_dir())
+    ap.add_argument("--pipeline", default=versions[-1] if versions else "1.1", help=f"frozen pipeline version ({', '.join(versions)})")
+    ap.add_argument("--runs", default=None)
+    ap.add_argument("--out", default=None)
     a = ap.parse_args()
+    a.runs = a.runs or str(ROOT / "eval" / "runs" / a.pipeline)
+    default_out = str(ROOT / "results" / f"eval_scores_{a.pipeline}")
+    a.out = a.out or default_out
     deals = {r["deal_id"]: r for r in csv.DictReader(open(ROOT / "eval" / "deals.csv"))}
     label_free = not Path(a.labels).exists()
     if label_free:                       # before the hand labels exist: only the metrics that need no label
         labels = {d: {} for d in deals}
-        if a.out == str(ROOT / "results" / "eval_scores"):
-            a.out = str(ROOT / "results" / "eval_label_free")
+        if a.out == default_out:
+            a.out = str(ROOT / "results" / f"eval_label_free_{a.pipeline}")
     else:
         labels = {r["deal_id"]: r for r in csv.DictReader(open(a.labels))}
     runs = Path(a.runs)
@@ -211,11 +216,11 @@ def main() -> None:
     timing = {"stated_date_mae_days": (sum(stated_err) / len(stated_err)) if stated_err else None, "stated_deals": len(stated_err),
               "median_by_type_mae_days": (sum(median_err) / len(median_err)) if median_err else None, "median_deals": len(median_err)}
     f = lambda x, p=True: "n/a" if x is None else (f"{x:.0%}" if p else f"{x:.1f}")  # noqa: E731
-    L = ["# Evaluation: extraction versions against blind hand labels", "",
+    L = [f"# Evaluation of frozen pipeline {a.pipeline}: extraction versions against blind hand labels", "",
          (f"Labels: `{Path(a.labels).name}` ({len(labels)} deals). " if not label_free else
           f"**No hand labels yet** (`eval/labels.csv` missing): only the metrics that need no label are filled in "
           f"({len(labels)} deals); accuracy, abstention precision and hallucination rate wait for the labels. ") +
-         "Agent runs: `eval/runs/`. Script: `eval/score.py`.", "",
+         f"Agent runs: `eval/runs/{a.pipeline}/`. Script: `eval/score.py --pipeline {a.pipeline}`.", "",
          "| Version | Deals | Values given / not stated per deal | Field accuracy | Accuracy of verified values | Citation validity | "
          "Abstention precision | Hallucination rate | Cost per deal | LLM seconds per deal | Timing MAE, days (closed deals) |",
          "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]

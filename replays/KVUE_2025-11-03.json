@@ -1,6 +1,7 @@
 {
  "schema": 1,
- "created": "2026-11-25T20:20:51",
+ "pipeline_version": "1.1",
+ "created": "2026-11-25T20:34:53",
  "as_of": "2025-11-04",
  "deal": {
   "cik": "0001944048",
@@ -395,8 +396,8 @@
     "cache_read_tokens": 1308,
     "cost_usd": 0.000757,
     "llm_seconds": 8.47,
-    "cached_calls": 0,
-    "wall_seconds": 9.4
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "calls": [
     {
@@ -408,7 +409,7 @@
      "cache_creation_input_tokens": 50,
      "cost_usd": 0.000757,
      "seconds": 8.47,
-     "cached": false,
+     "cached": true,
      "stop_reason": "end_turn"
     }
    ]
@@ -786,7 +787,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Kimberly-Clark Corporation",
-      "section": "PRE",
+      "section": "S13",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "Kimberly-Clark Corporation, a Delaware corporation"
@@ -796,7 +797,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2025-11-02",
-      "section": "PRE",
+      "section": "S13",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "dated as of November  2, 2025"
@@ -806,7 +807,7 @@
       "status": "pass",
       "reasons": [],
       "value": 21.01,
-      "section": "PR-4",
+      "section": "S4",
       "section_id": "PR-4",
       "section_label": "Press release",
       "quote": "for a total consideration to Kenvue shareholders of $21.01 per share"
@@ -816,7 +817,7 @@
       "status": "pass",
       "reasons": [],
       "value": 3.5,
-      "section": "PR-4",
+      "section": "S4",
       "section_id": "PR-4",
       "section_label": "Press release",
       "quote": "Kenvue shareholders will receive $3.50 per share in cash"
@@ -826,7 +827,7 @@
       "status": "pass",
       "reasons": [],
       "value": 0.14625,
-      "section": "3.01",
+      "section": "S39",
       "section_id": "3.01",
       "section_label": "Section 3.01 Effect on Capital Stock of the Mergers",
       "quote": "0.14625 validly issued, fully paid and non-assessable shares"
@@ -836,7 +837,7 @@
       "status": "pass",
       "reasons": [],
       "value": "mixed",
-      "section": "PR-4",
+      "section": "S4",
       "section_id": "PR-4",
       "section_label": "Press release",
       "quote": "Kenvue shareholders will receive $3.50 per share in cash as well as 0.14625 Kimberly-Clark shares"
@@ -876,7 +877,7 @@
       "status": "pass",
       "reasons": [],
       "value": "one_step_merger",
-      "section": "PRE",
+      "section": "S13",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "directed that this Agreement and the First Merger be submitted to Kenvue\u2019s stockholders for adoption"
@@ -886,7 +887,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "4.04",
+      "section": "S52",
       "section_id": "4.04",
       "section_label": "Section 4.04 Authority; Execution and Delivery; Enforceability",
       "quote": "the affirmative vote of the holders of a majority of the shares outstanding of Kenvue Common Stock"
@@ -896,7 +897,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "5.04",
+      "section": "S94",
       "section_id": "5.04",
       "section_label": "Section 5.04 Authority; Execution and Delivery; Enforceability",
       "quote": "the approval of the Share Issuance by a majority of votes cast in person or by proxy at the Kimberly-Clark Stockholders Meeting"
@@ -906,7 +907,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "1.01-p13",
+      "section": "S27",
       "section_id": "1.01-p13",
       "section_label": "Section 1.01 Definitions (definition of \u201cRegulatory Approvals\u201d)",
       "quote": "and the expiration or termination of all waiting periods (including any extension thereof"
@@ -926,7 +927,7 @@
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "8.01",
+      "section": "S194",
       "section_id": "8.01",
       "section_label": "Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers",
       "quote": "The Required Regulatory Approvals shall have been obtained."
@@ -946,7 +947,7 @@
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "7.07-p6",
+      "section": "S180",
       "section_id": "7.07-p6",
       "section_label": "Section 7.07 Financing",
       "quote": "obtaining the Financing is not a condition to the Closing"
@@ -956,7 +957,7 @@
       "status": "pass",
       "reasons": [],
       "value": 1136000000.0,
-      "section": "1.01-p8",
+      "section": "S22",
       "section_id": "1.01-p8",
       "section_label": "Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d)",
       "quote": "Kenvue Termination Fee\u201d means $1,136,000,000."
@@ -966,7 +967,7 @@
       "status": "pass",
       "reasons": [],
       "value": 1136000000.0,
-      "section": "1.01-p9",
+      "section": "S23",
       "section_id": "1.01-p9",
       "section_label": "Section 1.01 Definitions (definition of \u201cKimberly-Clark Termination Fee\u201d)",
       "quote": "Kimberly-Clark Termination Fee\u201d means $1,136,000,000."
@@ -976,7 +977,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Payable on a Kimberly-Clark adverse recommendation change terminated by Kenvue, or on an outside date or failed Kimberly-Clark stockholder vote termination followed by a takeover proposal and deal within twelve months; no regulatory or financing failure fee",
-      "section": "9.03",
+      "section": "S200",
       "section_id": "9.03",
       "section_label": "Section 9.03 Fees and Expenses",
       "quote": "Kimberly-Clark shall pay to Kenvue the Kimberly-Clark Termination Fee if:"
@@ -986,7 +987,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2026-11-02",
-      "section": "9.01",
+      "section": "S197",
       "section_id": "9.01",
       "section_label": "Section 9.01 Termination",
       "quote": "on or before November 2, 2026 (the \u201cOutside Date\u201d)"
@@ -996,7 +997,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Automatically extended to May 3, 2027 if on the Outside Date only the antitrust, foreign investment or legal restraint conditions (Sections 8.01(c) or 8.01(d)) remain unsatisfied",
-      "section": "9.01",
+      "section": "S197",
       "section_id": "9.01",
       "section_label": "Section 9.01 Termination",
       "quote": "the Outside Date shall automatically, without any action on the part of the parties, be extended to May 3, 2027"
@@ -1026,7 +1027,7 @@
       "status": "pass",
       "reasons": [],
       "value": "in the second half of 2026",
-      "section": "PR-4",
+      "section": "S4",
       "section_id": "PR-4",
       "section_label": "Press release",
       "quote": "The transaction is expected to close in the second half of 2026"
@@ -1036,7 +1037,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "10.08",
+      "section": "S213",
       "section_id": "10.08",
       "section_label": "Section 10.08 Specific Performance",
       "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically"
@@ -1058,8 +1059,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.129671,
     "llm_seconds": 45.98,
-    "cached_calls": 0,
-    "wall_seconds": 45.99
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "calls": [
     {
@@ -1071,7 +1072,7 @@
      "cache_creation_input_tokens": 187313,
      "cost_usd": 0.129671,
      "seconds": 45.98,
-     "cached": false,
+     "cached": true,
      "stop_reason": "end_turn"
     }
    ]
@@ -2413,7 +2414,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Kimberly-Clark Corporation",
-      "section": "PRE",
+      "section": "S3",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "Kimberly-Clark Corporation, a Delaware corporation (\u201cKimberly-Clark\u201d)"
@@ -2423,7 +2424,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2025-11-02",
-      "section": "PRE",
+      "section": "S3",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "dated as of November  2, 2025"
@@ -2433,7 +2434,7 @@
       "status": "pass",
       "reasons": [],
       "value": 21.01,
-      "section": "PR-4",
+      "section": "S13",
       "section_id": "PR-4",
       "section_label": "Press release",
       "quote": "for a total consideration to Kenvue shareholders of $21.01 per share"
@@ -2443,7 +2444,7 @@
       "status": "pass",
       "reasons": [],
       "value": 3.5,
-      "section": "3.01",
+      "section": "S4",
       "section_id": "3.01",
       "section_label": "Section 3.01 Effect on Capital Stock of the Mergers",
       "quote": "plus $3.50 in cash"
@@ -2453,7 +2454,7 @@
       "status": "pass",
       "reasons": [],
       "value": 0.14625,
-      "section": "3.01",
+      "section": "S4",
       "section_id": "3.01",
       "section_label": "Section 3.01 Effect on Capital Stock of the Mergers",
       "quote": "converted into the right to receive, and become exchangeable for, 0.14625 validly issued, fully paid and non-assessable shares"
@@ -2463,7 +2464,7 @@
       "status": "pass",
       "reasons": [],
       "value": "mixed",
-      "section": "PR-4",
+      "section": "S13",
       "section_id": "PR-4",
       "section_label": "Press release",
       "quote": "Kenvue shareholders will receive $3.50 per share in cash as well as 0.14625 Kimberly-Clark shares for each Kenvue share held at closing"
@@ -2503,7 +2504,7 @@
       "status": "pass",
       "reasons": [],
       "value": "one_step_merger",
-      "section": "PRE",
+      "section": "S3",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "First Merger Sub will be merged with and into Kenvue (the \u201cFirst Merger\u201d)"
@@ -2513,7 +2514,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "4.04",
+      "section": "S20",
       "section_id": "4.04",
       "section_label": "Section 4.04 Authority; Execution and Delivery; Enforceability",
       "quote": "Except for the adoption of this Agreement by the affirmative vote of the holders of a majority of the shares outstanding of Kenvue Common Stock"
@@ -2523,7 +2524,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "5.04",
+      "section": "S21",
       "section_id": "5.04",
       "section_label": "Section 5.04 Authority; Execution and Delivery; Enforceability",
       "quote": "the approval of the Share Issuance by a majority of votes cast in person or by proxy at the Kimberly-Clark Stockholders Meeting"
@@ -2573,7 +2574,7 @@
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "7.07-p6",
+      "section": "S18",
       "section_id": "7.07-p6",
       "section_label": "Section 7.07 Financing",
       "quote": "obtaining the Financing is not a condition to the Closing"
@@ -2613,7 +2614,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2026-11-02",
-      "section": "9.01",
+      "section": "S38",
       "section_id": "9.01",
       "section_label": "Section 9.01 Termination",
       "quote": "if the First Merger is not consummated on or before November 2, 2026 (the \u201cOutside Date\u201d)"
@@ -2625,7 +2626,7 @@
        "value has 5 but the quote does not"
       ],
       "value": "Automatically extended to 2027-05-03 if on the Outside Date only the antitrust, foreign investment or legal restraint conditions (Sections 8.01(c) or 8.01(d)) remain unsatisfied and all other conditions are satisfied or waived",
-      "section": "9.01",
+      "section": "S38",
       "section_id": "9.01",
       "section_label": "Section 9.01 Termination",
       "quote": "then the Outside Date shall automatically, without any action on the part of the parties, be extended to May 3, 2027"
@@ -2655,7 +2656,7 @@
       "status": "pass",
       "reasons": [],
       "value": "in the second half of 2026",
-      "section": "PR-4",
+      "section": "S13",
       "section_id": "PR-4",
       "section_label": "Press release",
       "quote": "The transaction is expected to close in the second half of 2026, subject"
@@ -2665,7 +2666,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "9.03-p2",
+      "section": "S34",
       "section_id": "9.03-p2",
       "section_label": "Section 9.03 Fees and Expenses",
       "quote": "While a party may pursue both a grant of specific performance in accordance with Section 10.08"
@@ -2687,8 +2688,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.007212,
     "llm_seconds": 23.48,
-    "cached_calls": 0,
-    "wall_seconds": 23.62
+    "cached_calls": 1,
+    "wall_seconds": 0.17
    },
    "calls": [
     {
@@ -2700,7 +2701,7 @@
      "cache_creation_input_tokens": 39273,
      "cost_usd": 0.007212,
      "seconds": 23.48,
-     "cached": false,
+     "cached": true,
      "stop_reason": "end_turn"
     }
    ]
@@ -2712,74 +2713,74 @@
    "effort": "low",
    "fields": {
     "acquirer": {
-     "value": "Kimberly-Clark Corporation",
+     "quote": "Kimberly-Clark Corporation, a Delaware corporation (\u201cKimberly-Clark\u201d)",
      "section": "PRE",
-     "quote": "Kimberly-Clark Corporation, a Delaware"
+     "value": "Kimberly-Clark Corporation"
     },
     "agreement_date": {
-     "value": "2025-11-02",
+     "quote": "dated as of November  2, 2025, is entered into by and among Kenvue Inc.",
      "section": "PRE",
-     "quote": "dated as of November  2, 2025, is entered into by and among Kenvue Inc."
+     "value": "2025-11-02"
     },
     "offer_price_per_share": {
-     "value": 21.01,
+     "quote": "for a total consideration to Kenvue shareholders of $21.01 per share, based on the closing price",
      "section": "PR-4",
-     "quote": "for a total consideration to Kenvue shareholders of $21.01 per share, based on the closing price"
+     "value": 21.01
     },
     "cash_per_share": {
-     "value": 3.5,
+     "quote": "plus $3.50 in cash (the \u201cCash Consideration\u201d",
      "section": "3.01",
-     "quote": "plus $3.50 in cash (the \u201cCash Consideration\u201d"
+     "value": 3.5
     },
     "exchange_ratio": {
-     "value": 0.14625,
+     "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d)",
      "section": "3.01",
-     "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d) of Kimberly-Clark Common Stock"
+     "value": 0.14625
     },
     "consideration_type": {
-     "value": "mixed",
+     "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d) of Kimberly-Clark Common Stock",
      "section": "3.01",
-     "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d) of Kimberly-Clark Common Stock"
+     "value": "mixed"
     },
     "collar": {
-     "value": null,
+     "quote": null,
      "section": null,
-     "quote": null
+     "value": null
     },
     "cvr": {
-     "value": null,
+     "quote": null,
      "section": null,
-     "quote": null
+     "value": null
     },
     "unaffected_price": {
-     "value": null,
+     "quote": null,
      "section": null,
-     "quote": null
+     "value": null
     },
     "structure": {
-     "value": "one_step_merger",
+     "quote": "The Kenvue Stockholder Approval and the Kimberly-Clark Stockholder Approval shall have been obtained.",
      "section": "8.01",
-     "quote": "The Kenvue Stockholder Approval and the Kimberly-Clark Stockholder Approval shall have been obtained."
+     "value": "one_step_merger"
     },
     "target_shareholder_vote": {
-     "value": true,
+     "quote": "The Kenvue Stockholder Approval and the Kimberly-Clark Stockholder Approval shall have been obtained.",
      "section": "8.01",
-     "quote": "The Kenvue Stockholder Approval and the Kimberly-Clark Stockholder Approval shall have been obtained."
+     "value": true
     },
     "acquirer_shareholder_vote": {
-     "value": true,
+     "quote": "The Kenvue Stockholder Approval and the Kimberly-Clark Stockholder Approval shall have been obtained.",
      "section": "8.01",
-     "quote": "The Kenvue Stockholder Approval and the Kimberly-Clark Stockholder Approval shall have been obtained."
+     "value": true
     },
     "hsr_required": {
-     "value": true,
+     "quote": "the expiration or termination of all waiting periods (including any extension thereof",
      "section": "1.01-p13",
-     "quote": "the expiration or termination of all waiting periods (including any extension thereof"
+     "value": true
     },
     "other_antitrust_or_foreign_approvals": {
-     "value": null,
+     "quote": null,
      "section": null,
-     "quote": null
+     "value": null
     },
     "cfius_required": {
      "value": false,
@@ -2787,59 +2788,59 @@
      "quote": "The Required Regulatory Approvals shall have been obtained."
     },
     "sector_regulators": {
-     "value": null,
+     "quote": null,
      "section": null,
-     "quote": null
+     "value": null
     },
     "financing_condition": {
-     "value": false,
+     "quote": "(i) obtaining the Financing is not a condition to the Closing, (ii) notwithstanding anything contained in this Agreement to the contrary",
      "section": "7.07-p6",
-     "quote": "obtaining the Financing is not a condition to the Closing"
+     "value": false
     },
     "target_termination_fee_usd": {
-     "value": 1136000000,
+     "quote": "\u201cKenvue Termination Fee\u201d means $1,136,000,000.",
      "section": "1.01-p8",
-     "quote": "Fee\u201d means $1,136,000,000."
+     "value": 1136000000
     },
     "reverse_termination_fee_usd": {
-     "value": 1136000000,
+     "quote": "\u201cKimberly-Clark Termination Fee\u201d means $1,136,000,000.",
      "section": "1.01-p9",
-     "quote": "Fee\u201d means $1,136,000,000."
+     "value": 1136000000
     },
     "reverse_fee_trigger": {
-     "value": "Payable by Kimberly-Clark if Kenvue terminates after a Kimberly-Clark adverse recommendation change, or after an outside date, stockholder-vote failure or terminable breach followed by a Kimberly-Clark takeover proposal and deal within twelve months",
+     "quote": "Kenvue terminates this Agreement pursuant to Section 9.01(f) (Kimberly-Clark Adverse Recommendation Change)",
      "section": "9.03",
-     "quote": "shall pay to Kenvue the Kimberly-Clark Termination Fee if:"
+     "value": "Kimberly-Clark adverse recommendation change, or outside date, stockholder vote failure or terminable breach followed by a takeover proposal and deal within the tail period"
     },
     "outside_date": {
-     "value": "2026-11-02",
+     "quote": "if the First Merger is not consummated on or before November 2, 2026 (the \u201cOutside Date\u201d)",
      "section": "9.01",
-     "quote": "if the First Merger is not consummated on or before November 2, 2026 (the \u201cOutside Date\u201d)"
+     "value": "2026-11-02"
     },
     "outside_date_extension": {
-     "value": "Automatic extension to May 3, 2027 if, on the Outside Date, antitrust, foreign investment or legal restraint conditions are unsatisfied but all other conditions are satisfied or waived",
+     "quote": "then the Outside Date shall automatically, without any action on the part of the parties, be extended to May 3, 2027",
      "section": "9.01",
-     "quote": "then the Outside Date shall automatically, without any action on the part of the parties, be extended to May 3, 2027"
+     "value": "Automatically extended to May 3, 2027 if on the Outside Date only antitrust, foreign investment or legal restraint conditions remain unsatisfied"
     },
     "go_shop_days": {
-     "value": null,
+     "quote": null,
      "section": null,
-     "quote": null
+     "value": null
     },
     "go_shop_reduced_fee_usd": {
-     "value": null,
+     "quote": null,
      "section": null,
-     "quote": null
+     "value": null
     },
     "expected_closing": {
-     "value": "in the second half of 2026",
+     "quote": "The transaction is expected to close in the second half of 2026",
      "section": "PR-4",
-     "quote": "The transaction is expected to close in the second half of 2026"
+     "value": "in the second half of 2026"
     },
     "specific_performance": {
-     "value": true,
+     "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the performance",
      "section": "10.08",
-     "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically"
+     "value": true
     }
    },
    "error": null,
@@ -3883,15 +3884,15 @@
     {
      "step": "verifier_feedback",
      "turn": 18,
-     "text": "The verifier rejected these fields:\n- reverse_fee_trigger: value has 12 but the quote does not\n- outside_date_extension: value has 5, 8.01, 8.01 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+     "text": "The verifier rejected these fields:\n- reverse_fee_trigger: value has 12 but the quote does not\n- outside_date_extension: value has 5 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
     },
     {
      "step": "submit",
      "turn": 19,
      "n": 2,
-     "pass": 19,
+     "pass": 18,
      "fail": [],
-     "not_stated": 7
+     "not_stated": 8
     }
    ],
    "submissions": 2,
@@ -3910,7 +3911,7 @@
     "acquirer_shareholder_vote": "submission 2",
     "hsr_required": "submission 2",
     "other_antitrust_or_foreign_approvals": "submission 2",
-    "cfius_required": "submission 2",
+    "cfius_required": "submission 1 (kept: passed)",
     "sector_regulators": "submission 2",
     "financing_condition": "submission 2",
     "target_termination_fee_usd": "submission 2",
@@ -3926,6 +3927,7 @@
    "first_submission_summary": {
     "pass": 17,
     "fail": 2,
+    "missing": 0,
     "not_stated": 7,
     "given": 19,
     "pass_rate": 0.895
@@ -3941,7 +3943,7 @@
       "section": "PRE",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
-      "quote": "Kimberly-Clark Corporation, a Delaware"
+      "quote": "Kimberly-Clark Corporation, a Delaware corporation (\u201cKimberly-Clark\u201d)"
      },
      "agreement_date": {
       "field": "agreement_date",
@@ -3981,7 +3983,7 @@
       "section": "3.01",
       "section_id": "3.01",
       "section_label": "Section 3.01 Effect on Capital Stock of the Mergers",
-      "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d) of Kimberly-Clark Common Stock"
+      "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d)"
      },
      "consideration_type": {
       "field": "consideration_type",
@@ -4101,7 +4103,7 @@
       "section": "7.07-p6",
       "section_id": "7.07-p6",
       "section_label": "Section 7.07 Financing",
-      "quote": "obtaining the Financing is not a condition to the Closing"
+      "quote": "(i) obtaining the Financing is not a condition to the Closing, (ii) notwithstanding anything contained in this Agreement to the contrary"
      },
      "target_termination_fee_usd": {
       "field": "target_termination_fee_usd",
@@ -4111,27 +4113,27 @@
       "section": "1.01-p8",
       "section_id": "1.01-p8",
       "section_label": "Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d)",
-      "quote": "Fee\u201d means $1,136,000,000."
+      "quote": "\u201cKenvue Termination Fee\u201d means $1,136,000,000."
      },
      "reverse_termination_fee_usd": {
       "field": "reverse_termination_fee_usd",
       "status": "pass",
       "reasons": [],
       "value": 1136000000.0,
-      "section": "1.01-p8",
-      "section_id": "1.01-p8",
-      "section_label": "Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d)",
-      "quote": "Fee\u201d means $1,136,000,000."
+      "section": "1.01-p9",
+      "section_id": "1.01-p9",
+      "section_label": "Section 1.01 Definitions (definition of \u201cKimberly-Clark Termination Fee\u201d)",
+      "quote": "\u201cKimberly-Clark Termination Fee\u201d means $1,136,000,000."
      },
      "reverse_fee_trigger": {
       "field": "reverse_fee_trigger",
       "status": "pass",
       "reasons": [],
-      "value": "Payable by Kimberly-Clark if Kenvue terminates after a Kimberly-Clark adverse recommendation change, or after an outside date, stockholder-vote failure or terminable breach followed by a Kimberly-Clark takeover proposal and deal within twelve months",
+      "value": "Kimberly-Clark adverse recommendation change, or outside date, stockholder vote failure or terminable breach followed by a takeover proposal and deal within the tail period",
       "section": "9.03",
       "section_id": "9.03",
       "section_label": "Section 9.03 Fees and Expenses",
-      "quote": "shall pay to Kenvue the Kimberly-Clark Termination Fee if:"
+      "quote": "Kenvue terminates this Agreement pursuant to Section 9.01(f) (Kimberly-Clark Adverse Recommendation Change)"
      },
      "outside_date": {
       "field": "outside_date",
@@ -4147,7 +4149,7 @@
       "field": "outside_date_extension",
       "status": "pass",
       "reasons": [],
-      "value": "Automatic extension to May 3, 2027 if, on the Outside Date, antitrust, foreign investment or legal restraint conditions are unsatisfied but all other conditions are satisfied or waived",
+      "value": "Automatically extended to May 3, 2027 if on the Outside Date only antitrust, foreign investment or legal restraint conditions remain unsatisfied",
       "section": "9.01",
       "section_id": "9.01",
       "section_label": "Section 9.01 Termination",
@@ -4191,7 +4193,7 @@
       "section": "10.08",
       "section_id": "10.08",
       "section_label": "Section 10.08 Specific Performance",
-      "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically"
+      "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the performance"
      }
     },
     "summary": {
@@ -4205,13 +4207,13 @@
    },
    "usage": {
     "llm_calls": 20,
-    "input_tokens": 992793,
-    "output_tokens": 21139,
+    "input_tokens": 992783,
+    "output_tokens": 20042,
     "cache_read_tokens": 911865,
-    "cost_usd": 0.029803,
-    "llm_seconds": 133.94,
-    "cached_calls": 0,
-    "wall_seconds": 136.95
+    "cost_usd": 0.029253,
+    "llm_seconds": 131.72,
+    "cached_calls": 19,
+    "wall_seconds": 18.25
    },
    "calls": [
     {
@@ -4223,7 +4225,7 @@
      "cache_creation_input_tokens": 129,
      "cost_usd": 0.00018,
      "seconds": 3.0,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4235,7 +4237,7 @@
      "cache_creation_input_tokens": 2974,
      "cost_usd": 0.00063,
      "seconds": 3.66,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4247,7 +4249,7 @@
      "cache_creation_input_tokens": 9910,
      "cost_usd": 0.001603,
      "seconds": 6.61,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4259,7 +4261,7 @@
      "cache_creation_input_tokens": 6612,
      "cost_usd": 0.001192,
      "seconds": 3.28,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4271,7 +4273,7 @@
      "cache_creation_input_tokens": 5635,
      "cost_usd": 0.001172,
      "seconds": 3.98,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4283,7 +4285,7 @@
      "cache_creation_input_tokens": 4477,
      "cost_usd": 0.001084,
      "seconds": 3.97,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4295,7 +4297,7 @@
      "cache_creation_input_tokens": 4108,
      "cost_usd": 0.001068,
      "seconds": 4.12,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4307,7 +4309,7 @@
      "cache_creation_input_tokens": 5389,
      "cost_usd": 0.001333,
      "seconds": 4.64,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4319,7 +4321,7 @@
      "cache_creation_input_tokens": 6680,
      "cost_usd": 0.001751,
      "seconds": 8.78,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4331,7 +4333,7 @@
      "cache_creation_input_tokens": 4454,
      "cost_usd": 0.001439,
      "seconds": 5.32,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4343,7 +4345,7 @@
      "cache_creation_input_tokens": 2941,
      "cost_usd": 0.001115,
      "seconds": 3.97,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4355,7 +4357,7 @@
      "cache_creation_input_tokens": 3836,
      "cost_usd": 0.001477,
      "seconds": 5.72,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4367,7 +4369,7 @@
      "cache_creation_input_tokens": 3222,
      "cost_usd": 0.001376,
      "seconds": 5.05,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4379,7 +4381,7 @@
      "cache_creation_input_tokens": 3949,
      "cost_usd": 0.001405,
      "seconds": 8.44,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4391,7 +4393,7 @@
      "cache_creation_input_tokens": 3294,
      "cost_usd": 0.001555,
      "seconds": 6.1,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4403,7 +4405,7 @@
      "cache_creation_input_tokens": 3182,
      "cost_usd": 0.001404,
      "seconds": 4.98,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4415,7 +4417,7 @@
      "cache_creation_input_tokens": 2658,
      "cost_usd": 0.001457,
      "seconds": 7.28,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4427,7 +4429,7 @@
      "cache_creation_input_tokens": 2933,
      "cost_usd": 0.001371,
      "seconds": 4.46,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4439,18 +4441,18 @@
      "cache_creation_input_tokens": 2542,
      "cost_usd": 0.00374,
      "seconds": 21.52,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
      "tag": "v3:19",
      "model": "claude-haiku-5-5",
      "input_tokens": 2,
-     "output_tokens": 4783,
+     "output_tokens": 3686,
      "cache_read_input_tokens": 81392,
-     "cache_creation_input_tokens": 1961,
-     "cost_usd": 0.003451,
-     "seconds": 19.06,
+     "cache_creation_input_tokens": 1951,
+     "cost_usd": 0.002901,
+     "seconds": 16.84,
      "cached": false,
      "stop_reason": "tool_use"
     }
@@ -4470,7 +4472,7 @@
      "section": "PRE",
      "section_id": "PRE",
      "section_label": "Preamble Parties and recitals",
-     "quote": "Kimberly-Clark Corporation, a Delaware"
+     "quote": "Kimberly-Clark Corporation, a Delaware corporation (\u201cKimberly-Clark\u201d)"
     },
     "agreement_date": {
      "field": "agreement_date",
@@ -4510,7 +4512,7 @@
      "section": "3.01",
      "section_id": "3.01",
      "section_label": "Section 3.01 Effect on Capital Stock of the Mergers",
-     "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d) of Kimberly-Clark Common Stock"
+     "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d)"
     },
     "consideration_type": {
      "field": "consideration_type",
@@ -4630,7 +4632,7 @@
      "section": "7.07-p6",
      "section_id": "7.07-p6",
      "section_label": "Section 7.07 Financing",
-     "quote": "obtaining the Financing is not a condition to the Closing"
+     "quote": "(i) obtaining the Financing is not a condition to the Closing, (ii) notwithstanding anything contained in this Agreement to the contrary"
     },
     "target_termination_fee_usd": {
      "field": "target_termination_fee_usd",
@@ -4640,27 +4642,27 @@
      "section": "1.01-p8",
      "section_id": "1.01-p8",
      "section_label": "Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d)",
-     "quote": "Fee\u201d means $1,136,000,000."
+     "quote": "\u201cKenvue Termination Fee\u201d means $1,136,000,000."
     },
     "reverse_termination_fee_usd": {
      "field": "reverse_termination_fee_usd",
      "status": "pass",
      "reasons": [],
      "value": 1136000000.0,
-     "section": "1.01-p8",
-     "section_id": "1.01-p8",
-     "section_label": "Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d)",
-     "quote": "Fee\u201d means $1,136,000,000."
+     "section": "1.01-p9",
+     "section_id": "1.01-p9",
+     "section_label": "Section 1.01 Definitions (definition of \u201cKimberly-Clark Termination Fee\u201d)",
+     "quote": "\u201cKimberly-Clark Termination Fee\u201d means $1,136,000,000."
     },
     "reverse_fee_trigger": {
      "field": "reverse_fee_trigger",
      "status": "pass",
      "reasons": [],
-     "value": "Payable by Kimberly-Clark if Kenvue terminates after a Kimberly-Clark adverse recommendation change, or after an outside date, stockholder-vote failure or terminable breach followed by a Kimberly-Clark takeover proposal and deal within twelve months",
+     "value": "Kimberly-Clark adverse recommendation change, or outside date, stockholder vote failure or terminable breach followed by a takeover proposal and deal within the tail period",
      "section": "9.03",
      "section_id": "9.03",
      "section_label": "Section 9.03 Fees and Expenses",
-     "quote": "shall pay to Kenvue the Kimberly-Clark Termination Fee if:"
+     "quote": "Kenvue terminates this Agreement pursuant to Section 9.01(f) (Kimberly-Clark Adverse Recommendation Change)"
     },
     "outside_date": {
      "field": "outside_date",
@@ -4676,7 +4678,7 @@
      "field": "outside_date_extension",
      "status": "pass",
      "reasons": [],
-     "value": "Automatic extension to May 3, 2027 if, on the Outside Date, antitrust, foreign investment or legal restraint conditions are unsatisfied but all other conditions are satisfied or waived",
+     "value": "Automatically extended to May 3, 2027 if on the Outside Date only antitrust, foreign investment or legal restraint conditions remain unsatisfied",
      "section": "9.01",
      "section_id": "9.01",
      "section_label": "Section 9.01 Termination",
@@ -4720,7 +4722,7 @@
      "section": "10.08",
      "section_id": "10.08",
      "section_label": "Section 10.08 Specific Performance",
-     "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically"
+     "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the performance"
     }
    },
    "summary": {
@@ -4739,7 +4741,7 @@
    "status": "pass",
    "section_id": "PRE",
    "section_label": "Preamble Parties and recitals",
-   "quote": "Kimberly-Clark Corporation, a Delaware"
+   "quote": "Kimberly-Clark Corporation, a Delaware corporation (\u201cKimberly-Clark\u201d)"
   },
   "agreement_date": {
    "value": "2025-11-02",
@@ -4767,7 +4769,7 @@
    "status": "pass",
    "section_id": "3.01",
    "section_label": "Section 3.01 Effect on Capital Stock of the Mergers",
-   "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d) of Kimberly-Clark Common Stock"
+   "quote": "0.14625 validly issued, fully paid and non-assessable shares (the \u201cExchange Ratio\u201d)"
   },
   "consideration_type": {
    "value": "mixed",
@@ -4851,28 +4853,28 @@
    "status": "pass",
    "section_id": "7.07-p6",
    "section_label": "Section 7.07 Financing",
-   "quote": "obtaining the Financing is not a condition to the Closing"
+   "quote": "(i) obtaining the Financing is not a condition to the Closing, (ii) notwithstanding anything contained in this Agreement to the contrary"
   },
   "target_termination_fee_usd": {
    "value": 1136000000.0,
    "status": "pass",
    "section_id": "1.01-p8",
    "section_label": "Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d)",
-   "quote": "Fee\u201d means $1,136,000,000."
+   "quote": "\u201cKenvue Termination Fee\u201d means $1,136,000,000."
   },
   "reverse_termination_fee_usd": {
    "value": 1136000000.0,
    "status": "pass",
    "section_id": "1.01-p9",
    "section_label": "Section 1.01 Definitions (definition of \u201cKimberly-Clark Termination Fee\u201d)",
-   "quote": "Fee\u201d means $1,136,000,000."
+   "quote": "\u201cKimberly-Clark Termination Fee\u201d means $1,136,000,000."
   },
   "reverse_fee_trigger": {
-   "value": "Payable by Kimberly-Clark if Kenvue terminates after a Kimberly-Clark adverse recommendation change, or after an outside date, stockholder-vote failure or terminable breach followed by a Kimberly-Clark takeover proposal and deal within twelve months",
+   "value": "Kimberly-Clark adverse recommendation change, or outside date, stockholder vote failure or terminable breach followed by a takeover proposal and deal within the tail period",
    "status": "pass",
    "section_id": "9.03",
    "section_label": "Section 9.03 Fees and Expenses",
-   "quote": "shall pay to Kenvue the Kimberly-Clark Termination Fee if:"
+   "quote": "Kenvue terminates this Agreement pursuant to Section 9.01(f) (Kimberly-Clark Adverse Recommendation Change)"
   },
   "outside_date": {
    "value": "2026-11-02",
@@ -4882,7 +4884,7 @@
    "quote": "if the First Merger is not consummated on or before November 2, 2026 (the \u201cOutside Date\u201d)"
   },
   "outside_date_extension": {
-   "value": "Automatic extension to May 3, 2027 if, on the Outside Date, antitrust, foreign investment or legal restraint conditions are unsatisfied but all other conditions are satisfied or waived",
+   "value": "Automatically extended to May 3, 2027 if on the Outside Date only antitrust, foreign investment or legal restraint conditions remain unsatisfied",
    "status": "pass",
    "section_id": "9.01",
    "section_label": "Section 9.01 Termination",
@@ -4914,7 +4916,7 @@
    "status": "pass",
    "section_id": "10.08",
    "section_label": "Section 10.08 Specific Performance",
-   "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically"
+   "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the performance"
   }
  },
  "market": {
@@ -5159,7 +5161,7 @@
     },
     {
      "term": "Reverse fee trigger",
-     "value": "Payable by Kimberly-Clark if Kenvue terminates after a Kimberly-Clark adverse recommendation change, or after an outside date, stockholder-vote failure or terminable breach followed by a Kimberly-Clark takeover proposal and deal within twelve months",
+     "value": "Kimberly-Clark adverse recommendation change, or outside date, stockholder vote failure or terminable breach followed by a takeover proposal and deal within the tail period",
      "section": "9.03",
      "section_label": "Section 9.03 Fees and Expenses",
      "check": "verified"
@@ -5173,7 +5175,7 @@
     },
     {
      "term": "Outside date extension",
-     "value": "Automatic extension to May 3, 2027 if, on the Outside Date, antitrust, foreign investment or legal restraint conditions are unsatisfied but all other conditions are satisfied or waived",
+     "value": "Automatically extended to May 3, 2027 if on the Outside Date only antitrust, foreign investment or legal restraint conditions remain unsatisfied",
      "section": "9.01",
      "section_label": "Section 9.01 Termination",
      "check": "verified"
@@ -5253,89 +5255,87 @@
    ]
   },
   "prose": {
-   "summary": "Kimberly-Clark is acquiring Kenvue (KVUE) in a mixed deal of $3.50 cash plus 0.14625 Kimberly-Clark shares per share, valued at $18.22 on the current acquirer price of $100.64 (the press release headline is $21.01). On the illustrative $18.00 price (no real quote exists), the spread is 1.20%, or 1.4% annualized, for an expected return of 0.39% over 320 days. The expected return is thin against a 3.2% adverse-break probability and a 31.21% loss if the deal breaks, so the break-even break probability of 3.7% leaves little margin.",
+   "summary": "Kimberly-Clark agrees to buy Kenvue (KVUE) for $3.50 cash plus 0.14625 Kimberly-Clark shares per share, headline $21.01 per share, which is $18.22 at the current acquirer price of $100.64. The $18.00 target price is illustrative, set to a 1.20% spread (1.4% annualized), so the expected return is only 0.39% (0.4% annualized) over 320 days. The 3.2% historical break rate sits just under the 3.7% break-even, and a break would cost 31.21%, so the spread pays little for the main risk, a long timeline with exposure to acquirer stock.",
    "risks": [
     {
-     "title": "Value floats with Kimberly-Clark's share price",
-     "why": "Consideration is a fixed 0.14625 exchange ratio plus $3.50 cash, and no collar is stated. The $18.22 offer value therefore moves with the acquirer price, and both companies' shareholders must vote.",
+     "title": "Fixed exchange ratio, no collar stated",
+     "why": "Most of the value is 0.14625 acquirer shares, so the offer value moves with the Kimberly-Clark price. The $18.22 offer value is well below the $21.01 headline, and no collar was found in the agreement.",
      "sections": [
       "3.01",
-      "8.01"
-     ]
-    },
-    {
-     "title": "Timing and antitrust path may run long",
-     "why": "HSR clearance is a regulatory approval condition. The model forecasts a 2026-09-22 close with an 80% interval to 2027-01-27, past the 2026-11-02 outside date. That date extends automatically to May 3, 2027 if antitrust or legal-restraint conditions are unmet, which would stretch the days a thin spread must cover.",
-     "sections": [
-      "1.01-p13",
-      "9.01",
       "PR-4"
      ]
     },
     {
-     "title": "Lopsided downside if the deal breaks",
-     "why": "A break would take the price to about $12.38, a 31.21% loss, against a 1.20% spread. Protections are the absence of a financing condition, specific performance, and a $1.14 billion reverse fee. The fee is payable only in defined cases such as a Kimberly-Clark adverse recommendation change, and it does not cover a failed vote or antitrust block on its own.",
+     "title": "Two shareholder votes and the reverse fee",
+     "why": "Both Kenvue and Kimberly-Clark holders must approve. A Kimberly-Clark vote failure or adverse recommendation change can trigger the $1.14 billion reverse fee, but the fee goes to Kenvue, not to us, and the deal would still be broken.",
      "sections": [
-      "7.07-p6",
-      "10.08",
-      "1.01-p9",
-      "9.03"
+      "8.01",
+      "9.03",
+      "1.01-p9"
+     ]
+    },
+    {
+     "title": "Antitrust clearance and timing",
+     "why": "HSR clearance is required, and the model's 80% closing interval runs to 2027-01-27, past the 2026-11-02 outside date. That date extends automatically to May 3, 2027 if only antitrust, foreign investment or legal restraint conditions remain open, which lengthens the hold at a 0.4% annualized expected return.",
+     "sections": [
+      "1.01-p13",
+      "9.01"
      ]
     }
    ],
    "thesis_breakers": [
-    "A second request or other sign of a prolonged antitrust review that pushes the expected close past the 2026-11-02 outside date and into the automatic extension.",
-    "Kimberly-Clark shareholders vote down the deal, or its board makes an adverse recommendation change.",
-    "A sharp fall in the Kimberly-Clark share price that cuts the $18.22 offer value, since no collar is stated.",
-    "Disclosure of additional antitrust, foreign or sector approvals not found in the agreement review, which would add conditions and time."
+    "A sharp fall in the Kimberly-Clark share price, since no collar protects the exchange ratio.",
+    "A Kimberly-Clark adverse recommendation change or a failed shareholder vote on either side.",
+    "An antitrust process that pushes closing past the 2026-11-02 outside date into the extension to May 3, 2027.",
+    "A competing bid or other development that moves the break probability above the 3.7% break-even."
    ],
    "monitoring": [
     {
-     "date": "2026-07-01",
-     "trigger": "Start of the stated closing window (second half of 2026); check HSR status and whether closing steps are on track."
+     "date": null,
+     "trigger": "Kenvue and Kimberly-Clark shareholder meeting dates and vote results"
     },
     {
      "date": null,
-     "trigger": "Dates of the Kenvue and Kimberly-Clark shareholder votes and any board recommendation changes."
+     "trigger": "HSR status, including any second request, and any other antitrust or foreign approvals"
+    },
+    {
+     "date": "2026-07-01",
+     "trigger": "Start of the stated closing window (second half of 2026)"
     },
     {
      "date": "2026-09-22",
-     "trigger": "Model-forecast closing date; if the deal has not closed, reassess the timing and the annualized return."
+     "trigger": "Model forecast closing date; check whether the remaining conditions are on track"
     },
     {
      "date": "2026-11-02",
-     "trigger": "Outside date; watch for the automatic extension to May 3, 2027 if antitrust or legal-restraint conditions are unmet."
-    },
-    {
-     "date": "2026-12-31",
-     "trigger": "End of the stated closing window; a miss means the company's own timing guidance has failed."
+     "trigger": "Outside date; confirm whether the automatic extension to May 3, 2027 applies"
     },
     {
      "date": "2027-01-27",
-     "trigger": "Upper end of the 80% closing interval; the spread must still pay for the delay."
+     "trigger": "Upper end of the 80% closing interval"
     }
    ]
   },
   "gate": "ship",
   "problems": [],
-  "markdown": "# Kenvue Inc. (KVUE): merger arbitrage underwriting memo\n\nAnnounced 2025-11-03 \u00b7 acquirer Kimberly-Clark Corporation \u00b7 as of 2025-11-04 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Kimberly-Clark is acquiring Kenvue (KVUE) in a mixed deal of $3.50 cash plus 0.14625 Kimberly-Clark shares per share, valued at $18.22 on the current acquirer price of $100.64 (the press release headline is $21.01). On the illustrative $18.00 price (no real quote exists), the spread is 1.20%, or 1.4% annualized, for an expected return of 0.39% over 320 days. The expected return is thin against a 3.2% adverse-break probability and a 31.21% loss if the deal breaks, so the break-even break probability of 3.7% leaves little margin.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $18.22 (3.50 cash + 0.14625 x acquirer price 100.64) |\n| Target price | $18.00 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 1.4% |\n| Deal value | $34.90 billion |\n| Industry | Perfumes, Cosmetics & Other Toilet Preparations |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $21.01 | Press release | \u2713 |\n| Cash per share | $3.50 | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Exchange ratio | 0.14625 acquirer shares per share | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Consideration | mixed | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Structure | one step merger | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Target shareholder vote | yes | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Acquirer shareholder vote | yes | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| HSR clearance | yes | Section 1.01 Definitions (definition of \u201cRegulatory Approvals\u201d) | \u2713 |\n| CFIUS | no | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Financing condition | no | Section 7.07 Financing | \u2713 |\n| Target termination fee | $1.14 billion | Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d) | \u2713 |\n| Reverse termination fee | $1.14 billion | Section 1.01 Definitions (definition of \u201cKimberly-Clark Termination Fee\u201d) | \u2713 |\n| Reverse fee trigger | Payable by Kimberly-Clark if Kenvue terminates after a Kimberly-Clark adverse recommendation change, or after an outside date, stockholder-vote failure or termi | Section 9.03 Fees and Expenses | \u2713 |\n| Outside date | 2026-11-02 | Section 9.01 Termination | \u2713 |\n| Outside date extension | Automatic extension to May 3, 2027 if, on the Outside Date, antitrust, foreign investment or legal restraint conditions are unsatisfied but all other conditions | Section 9.01 Termination | \u2713 |\n| Stated expected closing | in the second half of 2026 | Press release | \u2713 |\n| Specific performance | yes | Section 10.08 Specific Performance | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-09-22 (323 days); 80% interval 2026-04-14 to 2027-01-27 |\n| Stated expected closing | in the second half of 2026 (2026-07-01 to 2026-12-31) |\n| Outside date | 2026-11-02 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| Market-implied p_mkt | n/a (unaffected price n/a) |\n| P(adverse break) | 3.2% (P1 historical adverse-break rate (no unaffected price, so no market-implied probability)) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $12.38 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.39% \u00b7 320 |\n| **Expected annualized return** | **0.4%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs model 3.2% |\n\n## Top 3 risks\n\n1. **Value floats with Kimberly-Clark's share price** Consideration is a fixed 0.14625 exchange ratio plus $3.50 cash, and no collar is stated. The $18.22 offer value therefore moves with the acquirer price, and both companies' shareholders must vote. (3.01; 8.01)\n2. **Timing and antitrust path may run long** HSR clearance is a regulatory approval condition. The model forecasts a 2026-09-22 close with an 80% interval to 2027-01-27, past the 2026-11-02 outside date. That date extends automatically to May 3, 2027 if antitrust or legal-restraint conditions are unmet, which would stretch the days a thin spread must cover. (1.01; 9.01; press release)\n3. **Lopsided downside if the deal breaks** A break would take the price to about $12.38, a 31.21% loss, against a 1.20% spread. Protections are the absence of a financing condition, specific performance, and a $1.14 billion reverse fee. The fee is payable only in defined cases such as a Kimberly-Clark adverse recommendation change, and it does not cover a failed vote or antitrust block on its own. (1.01; 10.08; 7.07; 9.03)\n\n## What would break the thesis\n\n- A second request or other sign of a prolonged antitrust review that pushes the expected close past the 2026-11-02 outside date and into the automatic extension.\n- Kimberly-Clark shareholders vote down the deal, or its board makes an adverse recommendation change.\n- A sharp fall in the Kimberly-Clark share price that cuts the $18.22 offer value, since no collar is stated.\n- Disclosure of additional antitrust, foreign or sector approvals not found in the agreement review, which would add conditions and time.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| 2026-07-01 | Start of the stated closing window (second half of 2026); check HSR status and whether closing steps are on track. |\n| no date | Dates of the Kenvue and Kimberly-Clark shareholder votes and any board recommendation changes. |\n| 2026-09-22 | Model-forecast closing date; if the deal has not closed, reassess the timing and the annualized return. |\n| 2026-11-02 | Outside date; watch for the automatic extension to May 3, 2027 if antitrust or legal-restraint conditions are unmet. |\n| 2026-12-31 | End of the stated closing window; a miss means the company's own timing guidance has failed. |\n| 2027-01-27 | Upper end of the 80% closing interval; the spread must still pay for the delay. |\n\n## Not found or needing review\n\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Go-shop (not stated)\n",
+  "markdown": "# Kenvue Inc. (KVUE): merger arbitrage underwriting memo\n\nAnnounced 2025-11-03 \u00b7 acquirer Kimberly-Clark Corporation \u00b7 as of 2025-11-04 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Kimberly-Clark agrees to buy Kenvue (KVUE) for $3.50 cash plus 0.14625 Kimberly-Clark shares per share, headline $21.01 per share, which is $18.22 at the current acquirer price of $100.64. The $18.00 target price is illustrative, set to a 1.20% spread (1.4% annualized), so the expected return is only 0.39% (0.4% annualized) over 320 days. The 3.2% historical break rate sits just under the 3.7% break-even, and a break would cost 31.21%, so the spread pays little for the main risk, a long timeline with exposure to acquirer stock.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $18.22 (3.50 cash + 0.14625 x acquirer price 100.64) |\n| Target price | $18.00 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 1.4% |\n| Deal value | $34.90 billion |\n| Industry | Perfumes, Cosmetics & Other Toilet Preparations |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $21.01 | Press release | \u2713 |\n| Cash per share | $3.50 | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Exchange ratio | 0.14625 acquirer shares per share | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Consideration | mixed | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Structure | one step merger | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Target shareholder vote | yes | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Acquirer shareholder vote | yes | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| HSR clearance | yes | Section 1.01 Definitions (definition of \u201cRegulatory Approvals\u201d) | \u2713 |\n| CFIUS | no | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Financing condition | no | Section 7.07 Financing | \u2713 |\n| Target termination fee | $1.14 billion | Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d) | \u2713 |\n| Reverse termination fee | $1.14 billion | Section 1.01 Definitions (definition of \u201cKimberly-Clark Termination Fee\u201d) | \u2713 |\n| Reverse fee trigger | Kimberly-Clark adverse recommendation change, or outside date, stockholder vote failure or terminable breach followed by a takeover proposal and deal within the | Section 9.03 Fees and Expenses | \u2713 |\n| Outside date | 2026-11-02 | Section 9.01 Termination | \u2713 |\n| Outside date extension | Automatically extended to May 3, 2027 if on the Outside Date only antitrust, foreign investment or legal restraint conditions remain unsatisfied | Section 9.01 Termination | \u2713 |\n| Stated expected closing | in the second half of 2026 | Press release | \u2713 |\n| Specific performance | yes | Section 10.08 Specific Performance | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-09-22 (323 days); 80% interval 2026-04-14 to 2027-01-27 |\n| Stated expected closing | in the second half of 2026 (2026-07-01 to 2026-12-31) |\n| Outside date | 2026-11-02 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| Market-implied p_mkt | n/a (unaffected price n/a) |\n| P(adverse break) | 3.2% (P1 historical adverse-break rate (no unaffected price, so no market-implied probability)) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $12.38 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.39% \u00b7 320 |\n| **Expected annualized return** | **0.4%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs model 3.2% |\n\n## Top 3 risks\n\n1. **Fixed exchange ratio, no collar stated** Most of the value is 0.14625 acquirer shares, so the offer value moves with the Kimberly-Clark price. The $18.22 offer value is well below the $21.01 headline, and no collar was found in the agreement. (3.01; press release)\n2. **Two shareholder votes and the reverse fee** Both Kenvue and Kimberly-Clark holders must approve. A Kimberly-Clark vote failure or adverse recommendation change can trigger the $1.14 billion reverse fee, but the fee goes to Kenvue, not to us, and the deal would still be broken. (1.01; 8.01; 9.03)\n3. **Antitrust clearance and timing** HSR clearance is required, and the model's 80% closing interval runs to 2027-01-27, past the 2026-11-02 outside date. That date extends automatically to May 3, 2027 if only antitrust, foreign investment or legal restraint conditions remain open, which lengthens the hold at a 0.4% annualized expected return. (1.01; 9.01)\n\n## What would break the thesis\n\n- A sharp fall in the Kimberly-Clark share price, since no collar protects the exchange ratio.\n- A Kimberly-Clark adverse recommendation change or a failed shareholder vote on either side.\n- An antitrust process that pushes closing past the 2026-11-02 outside date into the extension to May 3, 2027.\n- A competing bid or other development that moves the break probability above the 3.7% break-even.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| no date | Kenvue and Kimberly-Clark shareholder meeting dates and vote results |\n| no date | HSR status, including any second request, and any other antitrust or foreign approvals |\n| 2026-07-01 | Start of the stated closing window (second half of 2026) |\n| 2026-09-22 | Model forecast closing date; check whether the remaining conditions are on track |\n| 2026-11-02 | Outside date; confirm whether the automatic extension to May 3, 2027 applies |\n| 2027-01-27 | Upper end of the 80% closing interval |\n\n## Not found or needing review\n\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Go-shop (not stated)\n",
   "calls": [
    {
     "tag": "memo:1",
     "model": "claude-sonnet-5-5",
     "input_tokens": 4,
-    "output_tokens": 1772,
+    "output_tokens": 1647,
     "cache_read_input_tokens": 0,
-    "cache_creation_input_tokens": 2995,
-    "cost_usd": 0.025215,
-    "seconds": 13.95,
+    "cache_creation_input_tokens": 2945,
+    "cost_usd": 0.023841,
+    "seconds": 11.97,
     "cached": false,
     "stop_reason": "end_turn"
    }
   ],
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.025215,
-  "seconds": 13.95
+  "cost_usd": 0.023841,
+  "seconds": 11.97
  },
  "sections": {
   "1.01-p13": {
@@ -5584,8 +5584,8 @@
     "cache_read_tokens": 1308,
     "cost_usd": 0.000757,
     "llm_seconds": 8.47,
-    "cached_calls": 0,
-    "wall_seconds": 9.4
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "v1": {
     "llm_calls": 1,
@@ -5594,8 +5594,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.129671,
     "llm_seconds": 45.98,
-    "cached_calls": 0,
-    "wall_seconds": 45.99
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "v2": {
     "llm_calls": 1,
@@ -5604,26 +5604,26 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.007212,
     "llm_seconds": 23.48,
-    "cached_calls": 0,
-    "wall_seconds": 23.62
+    "cached_calls": 1,
+    "wall_seconds": 0.17
    },
    "v3": {
     "llm_calls": 20,
-    "input_tokens": 992793,
-    "output_tokens": 21139,
+    "input_tokens": 992783,
+    "output_tokens": 20042,
     "cache_read_tokens": 911865,
-    "cost_usd": 0.029803,
-    "llm_seconds": 133.94,
-    "cached_calls": 0,
-    "wall_seconds": 136.95
+    "cost_usd": 0.029253,
+    "llm_seconds": 131.72,
+    "cached_calls": 19,
+    "wall_seconds": 18.25
    }
   },
   "memo": {
-   "cost_usd": 0.025215,
-   "seconds": 13.95
+   "cost_usd": 0.023841,
+   "seconds": 11.97
   },
-  "wall_seconds": 252.9,
-  "ledger_total_usd": 0.5505
+  "wall_seconds": 32.5,
+  "ledger_total_usd": 3.0771
  },
  "slug": "KVUE_2025-11-03"
 }

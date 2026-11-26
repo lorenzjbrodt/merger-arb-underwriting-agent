@@ -204,6 +204,7 @@ def check_field(name: str, obj, chunks: list[Chunk], markers: dict[str, str] | N
     res["section_label"] = targets[0].short_label
     hay = norm(" ".join(c.text for c in targets))
     needle = norm(quote).strip(" .\"'")
+    term, context = None, ""
     for c in targets:
         flat = norm(c.text)
         i = flat.find(needle) if needle else -1
@@ -212,6 +213,7 @@ def check_field(name: str, obj, chunks: list[Chunk], markers: dict[str, str] | N
             term = defined_term_at(flat, i) if "“" in c.heading or "definition" in c.heading.lower() else None
             if term:
                 res["section_label"] = f"{c.short_label} (definition of “{term}”)"
+            context = flat[max(0, i - 400):i + len(needle) + 200]
             break
     if not needle or needle not in hay:
         elsewhere = [c.id for c in chunks if needle and needle in norm(c.text)]
@@ -228,8 +230,27 @@ def check_field(name: str, obj, chunks: list[Chunk], markers: dict[str, str] | N
         res["reasons"].append(f"value has {', '.join(str(int(x) if isinstance(x, float) and x.is_integer() else x) for x in missing)} "
                               "but the quote does not")
         return res
+    why = meaning_check(name, term, context)
+    if why:
+        res["reasons"].append(why)
+        return res
     res["status"] = "pass"
     return res
+
+
+# Meaning rules: a few deterministic checks on WHERE a grounded quote comes from (found in the first runs: EA's 45-day
+# "Window Shop Period", in which the target may only answer unsolicited bids, was read as a go-shop).
+_GO_SHOP_TERM = re.compile(r"(?i)go[\s\-]?shop|no[\s\-]?shop period start|solicitation period|excluded party")
+
+
+def meaning_check(name: str, term: str | None, context: str) -> str | None:
+    if name not in ("go_shop_days", "go_shop_reduced_fee_usd"):
+        return None
+    if re.search(r"(?i)window[\s\-]?shop", f"{term or ''} {context}") and not re.search(r"(?i)go[\s\-]?shop", context):
+        return "meaning: the quote is about a window-shop period (the target may only answer unsolicited bids), not a go-shop"
+    if name == "go_shop_days" and term and not _GO_SHOP_TERM.search(term):
+        return f"meaning: the quote comes from the definition of “{term}”, which is not a go-shop term"
+    return None
 
 
 def verify(fields: dict | None, chunks: list[Chunk], markers: dict[str, str] | None = None) -> dict:

@@ -11,6 +11,7 @@ import re
 import time
 from datetime import date, datetime, timedelta
 
+from . import PIPELINE_VERSION
 from . import config as C
 from . import edgar, llm, market, memo, returns, timing
 from .chunking import chunk_agreement, chunk_press_release, html_to_text
@@ -120,7 +121,7 @@ def run(cik: str | None = None, ticker: str | None = None, announce_date: str | 
     rt["sensitivity"] = returns.sensitivity(ov["value"], unaff, remaining)
     log(f"timing: {tm['date']} ({tm['days']:.0f} days; {tm['model']}) | price {px if px is None else round(px, 2)} | "
         f"spread {rt.get('spread')} | P(break) {rt.get('p_break')} | expected annualized return {rt.get('expected_annualized_return')}")
-    out = {"schema": 1, "created": datetime.now().isoformat(timespec="seconds"), "as_of": as_of,
+    out = {"schema": 1, "pipeline_version": PIPELINE_VERSION, "created": datetime.now().isoformat(timespec="seconds"), "as_of": as_of,
            "deal": {**deal.meta, "company": deal.company, "cik": deal.cik, "announce_date": deal.announce_date, "ticker": target_t,
                     "fiscal_year_end": a.fiscal_year_end, "sic_description": a.sic_description, "sic": a.sic, "passages": len(deal.chunks)},
            "versions": ext, "extraction": {"version": mv, "model": rec["model"], "verify": rec["verify"]}, "terms": terms,

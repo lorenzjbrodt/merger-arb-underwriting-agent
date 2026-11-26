@@ -20,12 +20,15 @@ part of a long section but found in another part of the same section now passes 
 splits a section). *Diagnosis:* single-shot extraction blends neighbouring clauses, and a deterministic check needs
 calibration against false alarms just like a model.
 
-**3. Right quote, wrong meaning: passes the verifier (v1, v3 on EA).** Both returned a 45-day go-shop with the verbatim
-quote "the date that is forty-five (45) days after the date of this Agreement". The quote is real, but it defines EA's
-"Window Shop Period": EA could not solicit bids, only answer unsolicited ones at a reduced $540 million fee. The memo
-then reads "Go-shop: 45 days", which overstates the chance of a topping bid. *Diagnosis:* the verifier proves
-grounding, not interpretation. *Fixes to try:* require that a quote taken from a definition defines a term that
-matches the field (a "Go-Shop" term for go_shop_days), and keep a person's sign-off on the key terms.
+**3. Right quote, wrong meaning: passed the verifier until a meaning rule was added (v1, v3 on EA).** In pipeline 1.0
+both returned a 45-day go-shop with the verbatim quote "the date that is forty-five (45) days after the date of this
+Agreement". The quote is real, but it defines EA's "Window Shop Period": EA could not solicit bids, only answer
+unsolicited ones at a reduced $540 million fee. The memo read "Go-shop: 45 days", which overstates the chance of a
+topping bid. *Diagnosis:* grounding is not interpretation. *Fix (pipeline 1.1):* for the go-shop fields the verifier now
+fails a quote whose defined term or surrounding text is about a window-shop period, or that comes from the definition
+of a non-go-shop term. Rerun on EA, v1 and v2 now fail those two fields (sent to review), and the v3 agent, told why,
+returns them as not stated; on a dev deal with a real go-shop (Couchbase, "Section 5.4 Go Shop") v2 and v3 still
+pass. Meaning rules stay narrow, so a person still signs off on the key terms.
 
 **4. A bug in the glue code, not the model: the wrong ticker (fixed).** Merck issued Cidara's press release and listed
 "(NYSE: MRK)" first. Cidara is delisted, so EDGAR no longer lists its ticker, and the first press-release ticker was

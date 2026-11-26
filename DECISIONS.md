@@ -11,7 +11,8 @@ Every choice made while building the agent without asking, with the reason. Newe
    `ANTHROPIC_API_KEY`. Why: a terminal opened before the fix still holds the old placeholder `sk-parley-…`, which
    must be skipped, not sent. A Parley key always goes to `https://parley.api.mit.edu`, whatever
    `ANTHROPIC_BASE_URL` says (`MUA_BASE_URL` overrides): Claude Code sets `ANTHROPIC_BASE_URL` in its own shells,
-   and the first probe went to the wrong host with the placeholder key (401, no real key sent).
+   and the first probe went to the wrong host with the placeholder key (401, no real key sent). The key was never
+   printed in full; one masked check of `~/.zshrc` showed its prefix and last two characters.
 3. **SDK.** `anthropic` 2.14 (latest). It sends API version `2026-10-21` and the key as a Bearer token; the client
    also sends `X-Api-Key` for Parley keys, since gateways may read that header. No sampling parameters
    (`temperature`) are used anywhere, so nothing depends on the old API version.
@@ -140,3 +141,16 @@ Every choice made while building the agent without asking, with the reason. Newe
 25. **Evaluation spend.** v1 is the expensive rung: whole agreements run 110-190K tokens and Haiku 5.5 bills prompts over
     100K tokens at the long-context rate, about $0.10 per deal; v3 costs about $0.02 per deal thanks to prompt caching;
     v2 under $0.01. All four versions were run on all 20 evaluation deals under the session cap.
+26. **Budget update (from the PM, mid-session).** The Parley account held about $26.70 and the $4 session cap was
+    dropped; at least $8 must stay unspent for next week's final runs. The ledger guard is now $20 in total
+    (`MUA_BUDGET_USD`; about $2.60 had been spent when the rule changed, so $20 leaves more than $8 of the balance).
+    The response cache stays; only what changed is rerun.
+27. **A meaning rule in the verifier.** Grounding alone let EA's 45-day "Window Shop Period" (the target may only answer
+    unsolicited bids) pass as a go-shop. For the go-shop fields the verifier now fails a quote whose surrounding text or
+    defined term is about a window-shop period, or that comes from the definition of a term that is not a go-shop term.
+    Rules like this are cheap, deterministic and narrow; each one should come from an observed failure.
+28. **What was rerun after the verifier changes** (decisions 23 and 27). v0-v2 are single calls whose answers do not
+    depend on the verifier: they were re-checked without any LLM call. v3 talks to the verifier inside its loop, so v3
+    was rerun on all 23 deals; every turn up to the first submission is an identical request and comes from the cache,
+    so only the turns after a changed verdict cost anything. Memos were rebuilt only where their facts changed (an
+    unchanged request is a cache hit).

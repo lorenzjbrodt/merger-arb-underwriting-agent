@@ -36,7 +36,8 @@ git config core.hooksPath scripts/hooks   # commit guard: secrets, data/, licens
 ```
 
 A Parley key is sent to `https://parley.api.mit.edu` (an `ANTHROPIC_API_KEY` also works). Every LLM response is cached
-in `data/llm_cache/`; a ledger in `data/logs/` caps spend (`MUA_BUDGET_USD`, default $4). Without `SEC_USER_AGENT`,
+in `data/llm_cache/`, so reruns are free; a ledger in `data/logs/` refuses calls beyond `MUA_BUDGET_USD` (default $20,
+set to keep a reserve on the Parley account). Without `SEC_USER_AGENT`,
 `www.sec.gov` refuses filing downloads; the code then reads public filings that Project 1 cached (`MUA_P1_ROOT`).
 
 ## Usage

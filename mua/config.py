@@ -44,8 +44,9 @@ PRICES = {
 LONG_CONTEXT = {"claude-haiku-5-5": (100_000, (0.50, 2.50))}
 CONTEXT_LIMIT = {"claude-haiku-4-5": 200_000, "claude-haiku-5-5": 1_000_000, "claude-sonnet-5-5": 1_000_000}
 
-# Hard cap on estimated LLM spend across every run on this machine (the ledger in data/logs).
-BUDGET_USD = float(os.environ.get("MUA_BUDGET_USD", "4.0"))
+# Cap on estimated LLM spend across every run on this machine (the ledger in data/logs). Not a fixed project budget:
+# it protects the reserve the PM wants left on the Parley account (2026-11-25: ~$26.70 balance, keep >= $8 unspent).
+BUDGET_USD = float(os.environ.get("MUA_BUDGET_USD", "20.0"))
 
 # SEC EDGAR asks automated clients to identify themselves ("Name contact-address"). Set
 # SEC_USER_AGENT in the environment or in .env; without it a generic client name is sent.

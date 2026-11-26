@@ -1,5 +1,8 @@
 """Run every extraction version on the evaluation deals -> eval/runs/<deal_id>/<version>.json.
 
+The 20 deals are a held-out test set: run them once per frozen pipeline version (mua.PIPELINE_VERSION), never to
+develop or debug. Output: eval/runs/<version>/<deal_id>/<extraction version>.json.
+
 No memo, no prices: the evaluation scores the extracted terms (against blind hand labels, eval/score.py) and the
 timing forecast built from each version's verified terms (against the closing date EDGAR shows). Runs are resumable
 (existing files are skipped) and stop cleanly at the budget cap. Do not open eval/runs/ before labeling.
@@ -16,12 +19,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from mua import llm, market, returns, timing  # noqa: E402
+from mua import PIPELINE_VERSION, llm, market, returns, timing  # noqa: E402
 from mua.extract import extract  # noqa: E402
 from mua.pipeline import load_deal  # noqa: E402
 from mua.retrieval import Retriever  # noqa: E402
 
-RUNS = ROOT / "eval" / "runs"
+RUNS = ROOT / "eval" / "runs" / PIPELINE_VERSION          # one folder per frozen pipeline version
 
 
 def forecast(verified: dict, deal, a) -> tuple[dict, dict | None]:
@@ -38,28 +41,10 @@ def main() -> None:
     ap.add_argument("--versions", default="v0,v1,v2,v3")
     ap.add_argument("--only")
     ap.add_argument("--force", action="store_true")
-    ap.add_argument("--reverify", action="store_true", help="re-check stored runs with the current verifier (no LLM call)")
     a = ap.parse_args()
     rows = list(csv.DictReader(open(ROOT / "eval" / "deals.csv")))
     if a.only:
         rows = [r for r in rows if r["deal_id"] in a.only.split(",")]
-    if a.reverify:
-        from mua.verifier import reverify
-        for r in rows:
-            files = [RUNS / r["deal_id"] / f"{v}.json" for v in a.versions.split(",") if (RUNS / r["deal_id"] / f"{v}.json").exists()]
-            if not files:
-                continue
-            deal, ann = load_deal(cik=r["cik"], announce_date=r["announce_date"])
-            for p in files:
-                out = json.loads(p.read_text())
-                ver = reverify(out["fields"], deal.chunks)
-                changed = sum(ver["fields"][n]["status"] != out["fields"][n]["status"] for n in ver["fields"])
-                verified = {n: (f["value"] if f["status"] == "pass" else None) for n, f in ver["fields"].items()}
-                out["timing"], out["stated_closing"] = forecast(verified, deal, ann)
-                out["fields"], out["summary"] = ver["fields"], ver["summary"]
-                p.write_text(json.dumps(out, indent=1, default=str))
-                print(f"{p.parent.name} {p.stem}: {changed} statuses changed; pass {ver['summary']['pass']} fail {ver['summary']['fail']}")
-        return
     for r in rows:
         todo = [v for v in a.versions.split(",") if a.force or not (RUNS / r["deal_id"] / f"{v}.json").exists()]
         if not todo:
@@ -75,7 +60,7 @@ def main() -> None:
             fields = rec["verify"]["fields"]
             verified = {n: (f["value"] if f["status"] == "pass" else None) for n, f in fields.items()}
             tm, g = forecast(verified, deal, ann)
-            out = {"deal_id": r["deal_id"], "company": deal.company, "cik": deal.cik, "announce_date": deal.announce_date,
+            out = {"pipeline": PIPELINE_VERSION, "deal_id": r["deal_id"], "company": deal.company, "cik": deal.cik, "announce_date": deal.announce_date,
                    "version": v, "model": rec["model"], "effort": rec["effort"], "error": rec.get("error"),
                    "summary": rec["verify"]["summary"], "fields": fields, "usage": rec["usage"], "timing": tm, "stated_closing": g,
                    "notes": rec.get("notes", []), "submissions": rec.get("submissions"),

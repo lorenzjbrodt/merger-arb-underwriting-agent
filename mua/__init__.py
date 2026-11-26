@@ -1,0 +1,6 @@
+"""Merger arbitrage deal underwriting agent."""
+
+# Frozen pipeline versions are evaluated once on the 20 held-out deals (eval/runs/<version>/).
+# 1.0  code as of 2026-11-25 20:19, before the verifier calibration on the demo deals
+# 1.1  + verifier: whole cited section, section references exempt, window-shop meaning rule (demo deals only)
+PIPELINE_VERSION = "1.1"

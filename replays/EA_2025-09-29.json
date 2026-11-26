@@ -1,6 +1,7 @@
 {
  "schema": 1,
- "created": "2026-11-25T20:12:58",
+ "pipeline_version": "1.1",
+ "created": "2026-11-25T20:34:17",
  "as_of": "2025-09-30",
  "deal": {
   "cik": "0000712515",
@@ -31,7 +32,7 @@
   "tender_filings": [],
   "closing": {
    "date": "2026-08-04",
-   "evidence": "8-K Item 2.01 (completion of acquisition), filed 2026-08-04",
+   "evidence": "8-K Items 1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,7.01,8.01,9.01 (completion of the acquisition), filed 2026-08-04",
    "accession": "0001140361-26-031157",
    "url": "https://www.sec.gov/Archives/edgar/data/712515/000114036126031157/0001140361-26-031157-index.htm"
   },
@@ -497,8 +498,8 @@
     "cache_read_tokens": 0,
     "cost_usd": 0.001293,
     "llm_seconds": 10.52,
-    "cached_calls": 0,
-    "wall_seconds": 11.41
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "calls": [
     {
@@ -510,7 +511,7 @@
      "cache_creation_input_tokens": 1363,
      "cost_usd": 0.001293,
      "seconds": 10.52,
-     "cached": false,
+     "cached": true,
      "stop_reason": "end_turn"
     }
    ]
@@ -811,7 +812,7 @@
       "status": "pass",
       "reasons": [],
       "value": "OAK-EAGLE ACQUIRECO, INC.",
-      "section": "PRE",
+      "section": "S8",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "OAK-EAGLE ACQUIRECO, INC., a Delaware corporation (\u201cParent\u201d)"
@@ -821,7 +822,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2025-09-28",
-      "section": "PRE",
+      "section": "S8",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "dated as of September 28, 2025, is by and among OAK-EAGLE ACQUIRECO, INC."
@@ -831,7 +832,7 @@
       "status": "pass",
       "reasons": [],
       "value": 210.0,
-      "section": "4.1",
+      "section": "S17",
       "section_id": "4.1",
       "section_label": "Section 4.1 Effect",
       "quote": "shall be converted into the right to receive $210.00 per Share in cash, without interest"
@@ -841,7 +842,7 @@
       "status": "pass",
       "reasons": [],
       "value": 210.0,
-      "section": "4.1",
+      "section": "S17",
       "section_id": "4.1",
       "section_label": "Section 4.1 Effect",
       "quote": "shall be converted into the right to receive $210.00 per Share in cash, without interest"
@@ -861,7 +862,7 @@
       "status": "pass",
       "reasons": [],
       "value": "cash",
-      "section": "PR-1",
+      "section": "S1",
       "section_id": "PR-1",
       "section_label": "Press release",
       "quote": "in an all-cash transaction that values EA at an enterprise value of approximately $55"
@@ -891,7 +892,7 @@
       "status": "pass",
       "reasons": [],
       "value": 168.32,
-      "section": "PR-1",
+      "section": "S1",
       "section_id": "PR-1",
       "section_label": "Press release",
       "quote": "a 25% premium to EA\u2019s unaffected share price of $168.32 at market close on September 25, 2025"
@@ -901,7 +902,7 @@
       "status": "pass",
       "reasons": [],
       "value": "one_step_merger",
-      "section": "1.1",
+      "section": "S10",
       "section_id": "1.1",
       "section_label": "Section 1.1 The Merger",
       "quote": "Merger Sub shall be merged with and into the Company, and the separate corporate existence of Merger Sub shall thereupon cease"
@@ -911,7 +912,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "7.1",
+      "section": "S92",
       "section_id": "7.1",
       "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger",
       "quote": "(a) Company Stockholder Approval. The Company Stockholder Approval shall have been obtained."
@@ -921,7 +922,7 @@
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "5.2",
+      "section": "S44",
       "section_id": "5.2",
       "section_label": "Section 5.2 Representations and Warranties of Parent and Merger Sub",
       "quote": "No vote of holders of capital stock of Parent is necessary to approve this Agreement or the Merger"
@@ -931,7 +932,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "7.1",
+      "section": "S92",
       "section_id": "7.1",
       "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger",
       "quote": "The waiting period (or any extensions thereof) applicable to the Merger under the HSR Act"
@@ -951,7 +952,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "7.1",
+      "section": "S92",
       "section_id": "7.1",
       "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger",
       "quote": "(c) CFIUS Approval. CFIUS Approval shall have been obtained."
@@ -961,17 +962,17 @@
       "status": "not stated",
       "reasons": [],
       "value": null,
-      "section": null,
+      "section": "S92",
       "section_id": null,
       "section_label": null,
-      "quote": null
+      "quote": "(d) Other Governmental Approvals. The governmental approvals required under the Regulatory Laws of the"
      },
      "financing_condition": {
       "field": "financing_condition",
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "5.2-p4",
+      "section": "S47",
       "section_id": "5.2-p4",
       "section_label": "Section 5.2 Representations and Warranties of Parent and Merger Sub",
       "quote": "Parent and Merger Sub acknowledge and agree that their respective obligations under this Agreement are not in any way contingent or otherwise subject to"
@@ -981,7 +982,7 @@
       "status": "pass",
       "reasons": [],
       "value": 1000000000.0,
-      "section": "EXA-p2",
+      "section": "S125",
       "section_id": "EXA-p2",
       "section_label": "Annex A (definition of \u201cCompany Termination Fee\u201d)",
       "quote": "if payable in any other circumstance, an amount equal to $1,000,000,000."
@@ -991,7 +992,7 @@
       "status": "pass",
       "reasons": [],
       "value": 1000000000.0,
-      "section": "8.2-p2",
+      "section": "S99",
       "section_id": "8.2-p2",
       "section_label": "Section 8.2 Effect of Termination and Abandonment",
       "quote": "Parent shall pay or cause to be paid a termination fee of $1,000,000,000 (the \u201cParent Termination Fee\u201d)"
@@ -1001,7 +1002,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Termination under Section 8.1(d) for a Regulatory Law order, or Outside Date termination while regulatory conditions (HSR, CFIUS, Required Jurisdictions) remain unsatisfied; also Company termination for Parent Willful and Material Breach or Parent failure to close",
-      "section": "8.2-p2",
+      "section": "S99",
       "section_id": "8.2-p2",
       "section_label": "Section 8.2 Effect of Termination and Abandonment",
       "quote": "7.1(b), Section 7.1(c), Section 7.1(d) or Section 7.1(e) has not been satisfied (in the case of Section 7.1(e), solely with respect to any such Law or Order relating to a Regulatory Law)"
@@ -1011,7 +1012,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2026-09-28",
-      "section": "8.1",
+      "section": "S95",
       "section_id": "8.1",
       "section_label": "Section 8.1 Termination",
       "quote": "if the Merger shall not have been consummated on or before September 28, 2026"
@@ -1023,27 +1024,31 @@
        "value has 45 but the quote does not"
       ],
       "value": "Automatic extension to December 28, 2026 if on the third Business Day before the Outside Date all conditions other than certain regulatory conditions are satisfied or capable of being satisfied; further extension to three Business Days after a Marketing Period expires if it has commenced but not completed; optional 45-day extension by either party if conditions are satisfied but the Marketing Period is not completed",
-      "section": "8.1",
+      "section": "S95",
       "section_id": "8.1",
       "section_label": "Section 8.1 Termination",
       "quote": "then the Outside Date shall automatically be extended to December 28, 2026 and such date shall be the new Outside Date"
      },
      "go_shop_days": {
       "field": "go_shop_days",
-      "status": "pass",
-      "reasons": [],
+      "status": "fail",
+      "reasons": [
+       "meaning: the quote is about a window-shop period (the target may only answer unsolicited bids), not a go-shop"
+      ],
       "value": 45.0,
-      "section": "EXA-p17",
+      "section": "S140",
       "section_id": "EXA-p17",
       "section_label": "Annex A (definition of \u201cWindow Shop Period\u201d)",
       "quote": "the date that is forty-five (45) days after the date of this Agreement"
      },
      "go_shop_reduced_fee_usd": {
       "field": "go_shop_reduced_fee_usd",
-      "status": "pass",
-      "reasons": [],
+      "status": "fail",
+      "reasons": [
+       "meaning: the quote is about a window-shop period (the target may only answer unsolicited bids), not a go-shop"
+      ],
       "value": 540000000.0,
-      "section": "EXA-p2",
+      "section": "S125",
       "section_id": "EXA-p2",
       "section_label": "Annex A (definition of \u201cCompany Termination Fee\u201d)",
       "quote": "an amount equal to $540,000,000 and (b)"
@@ -1053,7 +1058,7 @@
       "status": "pass",
       "reasons": [],
       "value": "in Q1 FY27",
-      "section": "PR-3",
+      "section": "S3",
       "section_id": "PR-3",
       "section_label": "Press release",
       "quote": "is expected to close in Q1 FY27 and is subject to customary closing conditions"
@@ -1063,19 +1068,19 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "9.5",
+      "section": "S108",
       "section_id": "9.5",
       "section_label": "Section 9.5 Governing Law and Venue; Waiver of Jury Trial; Specific Performance",
       "quote": "the Parties shall be entitled to an injunction or injunctions, specific performance and other equitable relief"
      }
     },
     "summary": {
-     "pass": 20,
-     "fail": 1,
+     "pass": 18,
+     "fail": 3,
      "missing": 0,
      "not_stated": 5,
      "given": 21,
-     "pass_rate": 0.952
+     "pass_rate": 0.857
     }
    },
    "usage": {
@@ -1085,8 +1090,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.090463,
     "llm_seconds": 39.07,
-    "cached_calls": 0,
-    "wall_seconds": 39.08
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "calls": [
     {
@@ -1098,7 +1103,7 @@
      "cache_creation_input_tokens": 122192,
      "cost_usd": 0.090463,
      "seconds": 39.07,
-     "cached": false,
+     "cached": true,
      "stop_reason": "end_turn"
     }
    ]
@@ -2440,7 +2445,7 @@
       "status": "pass",
       "reasons": [],
       "value": "OAK-EAGLE ACQUIRECO, INC.",
-      "section": "PRE",
+      "section": "S4",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "OAK-EAGLE ACQUIRECO, INC., a Delaware corporation (\u201cParent\u201d), OAK-EAGLE MERGERCO, INC., a Delaware corporation and a wholly owned Subsidiary of Parent"
@@ -2450,7 +2455,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2025-09-28",
-      "section": "PRE",
+      "section": "S4",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "dated as of September 28, 2025, is by and among OAK-EAGLE ACQUIRECO, INC."
@@ -2460,7 +2465,7 @@
       "status": "pass",
       "reasons": [],
       "value": 210.0,
-      "section": "4.1",
+      "section": "S7",
       "section_id": "4.1",
       "section_label": "Section 4.1 Effect",
       "quote": "shall be converted into the right to receive $210.00 per Share in cash, without interest"
@@ -2470,7 +2475,7 @@
       "status": "pass",
       "reasons": [],
       "value": 210.0,
-      "section": "4.1",
+      "section": "S7",
       "section_id": "4.1",
       "section_label": "Section 4.1 Effect",
       "quote": "shall be converted into the right to receive $210.00 per Share in cash, without interest"
@@ -2490,7 +2495,7 @@
       "status": "pass",
       "reasons": [],
       "value": "cash",
-      "section": "PR-1",
+      "section": "S17",
       "section_id": "PR-1",
       "section_label": "Press release",
       "quote": "EA stockholders will receive $210 per share in cash."
@@ -2520,7 +2525,7 @@
       "status": "pass",
       "reasons": [],
       "value": 168.32,
-      "section": "PR-1",
+      "section": "S17",
       "section_id": "PR-1",
       "section_label": "Press release",
       "quote": "EA\u2019s unaffected share price of $168.32 at market close on September 25, 2025"
@@ -2530,7 +2535,7 @@
       "status": "pass",
       "reasons": [],
       "value": "one_step_merger",
-      "section": "1.1",
+      "section": "S6",
       "section_id": "1.1",
       "section_label": "Section 1.1 The Merger",
       "quote": "Merger Sub shall be merged with and into the Company, and the separate corporate existence of Merger Sub shall thereupon cease."
@@ -2540,7 +2545,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "7.1",
+      "section": "S27",
       "section_id": "7.1",
       "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger",
       "quote": "(a) Company Stockholder Approval. The Company Stockholder Approval shall have been obtained."
@@ -2550,7 +2555,7 @@
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "5.2",
+      "section": "S1",
       "section_id": "5.2",
       "section_label": "Section 5.2 Representations and Warranties of Parent and Merger Sub",
       "quote": "No vote of holders of capital stock of Parent is necessary to approve this Agreement or the Merger"
@@ -2560,7 +2565,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "7.1",
+      "section": "S27",
       "section_id": "7.1",
       "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger",
       "quote": "(b) HSR Clearance. The waiting period (or any extensions thereof) applicable to the Merger under the HSR Act"
@@ -2570,17 +2575,17 @@
       "status": "not stated",
       "reasons": [],
       "value": null,
-      "section": null,
+      "section": "S27",
       "section_id": null,
       "section_label": null,
-      "quote": null
+      "quote": "The governmental approvals required under the Regulatory Laws of the jurisdictions listed in Section 7.1(d) of the Company Disclosure Schedule"
      },
      "cfius_required": {
       "field": "cfius_required",
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "7.1",
+      "section": "S27",
       "section_id": "7.1",
       "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger",
       "quote": "(c) CFIUS Approval. CFIUS Approval shall have been obtained."
@@ -2600,7 +2605,7 @@
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "5.2-p6",
+      "section": "S3",
       "section_id": "5.2-p6",
       "section_label": "Section 5.2 Representations and Warranties of Parent and Merger Sub",
       "quote": "its obligations to consummate the transactions under this Agreement are not conditioned or contingent on its or its Affiliates\u2019 (i) receipt or availability of any funds (including any Financing)"
@@ -2610,7 +2615,7 @@
       "status": "pass",
       "reasons": [],
       "value": 1000000000.0,
-      "section": "EXA-p2",
+      "section": "S32",
       "section_id": "EXA-p2",
       "section_label": "Annex A (definition of \u201cCompany Termination Fee\u201d)",
       "quote": "(b) if payable in any other circumstance, an amount equal to $1,000,000,000."
@@ -2620,7 +2625,7 @@
       "status": "pass",
       "reasons": [],
       "value": 1000000000.0,
-      "section": "8.2-p2",
+      "section": "S38",
       "section_id": "8.2-p2",
       "section_label": "Section 8.2 Effect of Termination and Abandonment",
       "quote": "Parent shall pay or cause to be paid a termination fee of $1,000,000,000 (the \u201cParent Termination Fee\u201d)"
@@ -2630,7 +2635,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Termination under Section 8.1 where a regulatory condition (HSR, CFIUS, Required Jurisdictions or a Regulatory Law order) fails without a Company Section 6.5 breach being the primary cause, or following a Willful and Material Breach by Parent or Parent's failure to close.",
-      "section": "8.2-p5",
+      "section": "S38",
       "section_id": "8.2-p5",
       "section_label": "Section 8.2 Effect of Termination and Abandonment",
       "quote": "the Company\u2019s right to receive the Parent Termination Fee"
@@ -2640,7 +2645,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2026-09-28",
-      "section": "8.1",
+      "section": "S39",
       "section_id": "8.1",
       "section_label": "Section 8.1 Termination",
       "quote": "if the Merger shall not have been consummated on or before September 28, 2026"
@@ -2652,7 +2657,7 @@
        "value has 45 but the quote does not"
       ],
       "value": "Automatic extension to December 28, 2026 if all conditions other than the specified regulatory conditions are satisfied or capable of being satisfied three Business Days before the outside date; further extension tied to the Marketing Period; optional extension by either party of up to 45 days if only the Marketing Period is outstanding; and mutual agreement to any other date.",
-      "section": "8.1",
+      "section": "S39",
       "section_id": "8.1",
       "section_label": "Section 8.1 Termination",
       "quote": "the Outside Date shall automatically be extended to December 28, 2026 and such date shall be the new Outside Date"
@@ -2669,10 +2674,12 @@
      },
      "go_shop_reduced_fee_usd": {
       "field": "go_shop_reduced_fee_usd",
-      "status": "pass",
-      "reasons": [],
+      "status": "fail",
+      "reasons": [
+       "meaning: the quote is about a window-shop period (the target may only answer unsolicited bids), not a go-shop"
+      ],
       "value": 540000000.0,
-      "section": "EXA-p2",
+      "section": "S32",
       "section_id": "EXA-p2",
       "section_label": "Annex A (definition of \u201cCompany Termination Fee\u201d)",
       "quote": "an amount equal to $540,000,000 and (b) if payable in any other circumstance"
@@ -2682,7 +2689,7 @@
       "status": "pass",
       "reasons": [],
       "value": "in Q1 FY27",
-      "section": "PR-3",
+      "section": "S18",
       "section_id": "PR-3",
       "section_label": "Press release",
       "quote": "is expected to close in Q1 FY27 and is subject to customary closing conditions"
@@ -2692,19 +2699,19 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "8.2-p5",
+      "section": "S35",
       "section_id": "8.2-p5",
       "section_label": "Section 8.2 Effect of Termination and Abandonment",
       "quote": "(vii) the Company\u2019s right to seek an order of specific performance as permitted by and subject to the requirements of Section 9.5"
      }
     },
     "summary": {
-     "pass": 19,
-     "fail": 1,
+     "pass": 18,
+     "fail": 2,
      "missing": 0,
      "not_stated": 6,
      "given": 20,
-     "pass_rate": 0.95
+     "pass_rate": 0.9
     }
    },
    "usage": {
@@ -2714,8 +2721,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.007047,
     "llm_seconds": 22.34,
-    "cached_calls": 0,
-    "wall_seconds": 22.48
+    "cached_calls": 1,
+    "wall_seconds": 0.26
    },
    "calls": [
     {
@@ -2727,7 +2734,7 @@
      "cache_creation_input_tokens": 38743,
      "cost_usd": 0.007047,
      "seconds": 22.34,
-     "cached": false,
+     "cached": true,
      "stop_reason": "end_turn"
     }
    ]
@@ -2739,134 +2746,134 @@
    "effort": "low",
    "fields": {
     "acquirer": {
-     "quote": "OAK-EAGLE ACQUIRECO, INC., a Delaware corporation (\u201cParent\u201d), OAK-EAGLE MERGERCO, INC., a Delaware corporation and a wholly owned Subsidiary of Parent",
+     "value": "Oak-Eagle Acquireco, Inc.",
      "section": "PRE",
-     "value": "Oak-Eagle Acquireco, Inc."
+     "quote": "OAK-EAGLE ACQUIRECO, INC., a Delaware corporation (\u201cParent\u201d), OAK-EAGLE MERGERCO, INC., a Delaware corporation and a wholly owned Subsidiary of Parent"
     },
     "agreement_date": {
-     "quote": "dated as of September 28, 2025, is by and among OAK-EAGLE ACQUIRECO, INC.",
+     "value": "2025-09-28",
      "section": "PRE",
-     "value": "2025-09-28"
+     "quote": "dated as of September 28, 2025, is by and among OAK-EAGLE ACQUIRECO, INC."
     },
     "offer_price_per_share": {
-     "quote": "shall be converted into the right to receive $210.00 per Share in cash, without interest",
+     "value": 210,
      "section": "4.1",
-     "value": 210
+     "quote": "shall be converted into the right to receive $210.00 per Share in cash, without interest"
     },
     "cash_per_share": {
-     "quote": "shall be converted into the right to receive $210.00 per Share in cash, without interest",
+     "value": 210,
      "section": "4.1",
-     "value": 210
+     "quote": "shall be converted into the right to receive $210.00 per Share in cash, without interest"
     },
     "exchange_ratio": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "consideration_type": {
-     "quote": "EA stockholders will receive $210 per share in cash.",
+     "value": "cash",
      "section": "PR-1",
-     "value": "cash"
+     "quote": "EA stockholders will receive $210 per share in cash."
     },
     "collar": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "cvr": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "unaffected_price": {
-     "quote": "unaffected share price of $168.32 at market close on September 25, 2025",
+     "value": 168.32,
      "section": "PR-1",
-     "value": 168.32
+     "quote": "unaffected share price of $168.32 at market close on September 25, 2025"
     },
     "structure": {
-     "quote": "(a) Company Stockholder Approval. The Company Stockholder Approval shall have been obtained.",
+     "value": "one_step_merger",
      "section": "7.1",
-     "value": "one_step_merger"
+     "quote": "(a) Company Stockholder Approval. The Company Stockholder Approval shall have been obtained."
     },
     "target_shareholder_vote": {
-     "quote": "(a) Company Stockholder Approval. The Company Stockholder Approval shall have been obtained.",
+     "value": true,
      "section": "7.1",
-     "value": true
+     "quote": "(a) Company Stockholder Approval. The Company Stockholder Approval shall have been obtained."
     },
     "acquirer_shareholder_vote": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "hsr_required": {
-     "quote": "The waiting period (or any extensions thereof) applicable to the Merger under the HSR Act, and any mutually agreed agreements",
+     "value": true,
      "section": "7.1",
-     "value": true
+     "quote": "The waiting period (or any extensions thereof) applicable to the Merger under the HSR Act, and any mutually agreed agreements"
     },
     "other_antitrust_or_foreign_approvals": {
-     "quote": "The governmental approvals required under the Regulatory Laws of the jurisdictions listed in Section 7.1(d) of the Company Disclosure Schedule",
-     "section": "7.1",
-     "value": null
+     "value": null,
+     "section": null,
+     "quote": null
     },
     "cfius_required": {
-     "quote": "(c) CFIUS Approval. CFIUS Approval shall have been obtained.",
+     "value": true,
      "section": "7.1",
-     "value": true
+     "quote": "(c) CFIUS Approval. CFIUS Approval shall have been obtained."
     },
     "sector_regulators": {
-     "quote": "No court or other Governmental Authority of competent jurisdiction in the U.S. or any of the jurisdictions as listed in Section",
+     "value": [],
      "section": "7.1",
-     "value": []
+     "quote": "No court or other Governmental Authority of competent jurisdiction in the U.S. or any of the jurisdictions as listed in Section"
     },
     "financing_condition": {
-     "quote": "event shall the receipt or availability of any funds or financing (including the Financing) by Parent or any of its Affiliates or any other financing or other transactions be a condition to any of Parent\u2019s or Merger Sub\u2019s obligations",
+     "value": false,
      "section": "6.16-p6",
-     "value": false
+     "quote": "event shall the receipt or availability of any funds or financing (including the Financing) by Parent or any of its Affiliates or any other financing or other transactions be a condition to any of Parent\u2019s or Merger Sub\u2019s obligations"
     },
     "target_termination_fee_usd": {
-     "quote": "if payable in any other circumstance, an amount equal to $1,000,000,000.",
+     "value": 1000000000,
      "section": "EXA-p2",
-     "value": 1000000000
+     "quote": "if payable in any other circumstance, an amount equal to $1,000,000,000."
     },
     "reverse_termination_fee_usd": {
-     "quote": "Parent shall pay or cause to be paid a termination fee of $1,000,000,000 (the \u201cParent Termination Fee\u201d)",
+     "value": 1000000000,
      "section": "8.2-p2",
-     "value": 1000000000
+     "quote": "Parent shall pay or cause to be paid a termination fee of $1,000,000,000 (the \u201cParent Termination Fee\u201d)"
     },
     "reverse_fee_trigger": {
-     "quote": "then, in each case, within three (3) Business Days after termination of this Agreement, Parent shall pay or cause to be paid a termination fee",
+     "value": "Termination for failure of regulatory conditions (Outside Date or illegality under a Regulatory Law), or for Parent breach or Parent failure to close",
      "section": "8.2-p2",
-     "value": "Regulatory failure (Outside Date termination or illegality under a Regulatory Law, with company stockholder approval and other conditions satisfied) or Parent breach / Parent failure to close"
+     "quote": "then, in each case, within three (3) Business Days after termination of this Agreement, Parent shall pay or cause to be paid a termination fee of $1,000,000,000"
     },
     "outside_date": {
-     "quote": "if the Merger shall not have been consummated on or before September 28, 2026",
+     "value": "2026-09-28",
      "section": "8.1",
-     "value": "2026-09-28"
+     "quote": "if the Merger shall not have been consummated on or before September 28, 2026"
     },
     "outside_date_extension": {
-     "quote": "the Outside Date may be extended (or further extended) by either the Company or Parent for a period of up to forty-five (45) days by written notice to the other",
+     "value": "Automatically extended to December 28, 2026 if only regulatory-type conditions remain unsatisfied near the Outside Date; further extensions tied to the Marketing Period",
      "section": "8.1",
-     "value": "Automatic extension to a later fixed date if only regulatory/HSR-type conditions remain unsatisfied at the third Business Day before the Outside Date; automatic extension to three Business Days after the Marketing Period ends if it has not been completed; and optional extension by either party for up to forty-five (45) days if only the Marketing Period is incomplete"
+     "quote": "then the Outside Date shall automatically be extended to December 28, 2026 and such date shall be the new Outside Date"
     },
     "go_shop_days": {
-     "quote": "the date that is forty-five (45) days after the date of this Agreement",
-     "section": "EXA-p17",
-     "value": 45
+     "value": null,
+     "section": null,
+     "quote": null
     },
     "go_shop_reduced_fee_usd": {
-     "quote": "an amount equal to $540,000,000 and (b)",
-     "section": "EXA-p2",
-     "value": 540000000
+     "value": null,
+     "section": null,
+     "quote": null
     },
     "expected_closing": {
-     "quote": "is expected to close in Q1 FY27 and is subject to customary closing conditions",
+     "value": "in Q1 FY27",
      "section": "PR-3",
-     "value": "in Q1 FY27"
+     "quote": "is expected to close in Q1 FY27 and is subject to customary closing conditions"
     },
     "specific_performance": {
-     "quote": "the Company shall be entitled to specific performance (or any other equitable relief) to cause Parent and Merger Sub to consummate the Closing",
+     "value": true,
      "section": "9.5-p2",
-     "value": true
+     "quote": "the Company shall be entitled to specific performance (or any other equitable relief) to cause Parent and Merger Sub to consummate the Closing"
     }
    },
    "error": null,
@@ -3274,31 +3281,27 @@
      "step": "submit",
      "turn": 8,
      "n": 1,
-     "pass": 18,
+     "pass": 16,
      "fail": [
       "reverse_fee_trigger",
-      "outside_date_extension"
+      "outside_date_extension",
+      "go_shop_days",
+      "go_shop_reduced_fee_usd"
      ],
      "not_stated": 6
     },
     {
      "step": "verifier_feedback",
      "turn": 8,
-     "text": "The verifier rejected these fields:\n- reverse_fee_trigger: value has 8.1, 8.1, 8.2 but the quote does not\n- outside_date_extension: value has 12, 45, 2026-09-28 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
-    },
-    {
-     "step": "read",
-     "turn": 9,
-     "id": "8.2-p2",
-     "label": "Section 8.2 Effect of Termination and Abandonment (part 2/6)"
+     "text": "The verifier rejected these fields:\n- reverse_fee_trigger: value has 8.1 but the quote does not\n- outside_date_extension: value has 12, 45, 2026-09-28 but the quote does not\n- go_shop_days: meaning: the quote is about a window-shop period (the target may only answer unsolicited bids), not a go-shop\n- go_shop_reduced_fee_usd: meaning: the quote is about a window-shop period (the target may only answer unsolicited bids), not a go-shop\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
     },
     {
      "step": "submit",
-     "turn": 10,
+     "turn": 9,
      "n": 2,
-     "pass": 20,
+     "pass": 18,
      "fail": [],
-     "not_stated": 6
+     "not_stated": 8
     }
    ],
    "submissions": 2,
@@ -3331,13 +3334,14 @@
     "specific_performance": "submission 2"
    },
    "first_submission_summary": {
-    "pass": 18,
-    "fail": 2,
+    "pass": 16,
+    "fail": 4,
+    "missing": 0,
     "not_stated": 6,
     "given": 20,
-    "pass_rate": 0.9
+    "pass_rate": 0.8
    },
-   "turns": 11,
+   "turns": 10,
    "verify": {
     "fields": {
      "acquirer": {
@@ -3495,10 +3499,10 @@
       "status": "not stated",
       "reasons": [],
       "value": null,
-      "section": null,
+      "section": "7.1",
       "section_id": null,
       "section_label": null,
-      "quote": null
+      "quote": "No court or other Governmental Authority of competent jurisdiction in the U.S. or any of the jurisdictions as listed in Section"
      },
      "financing_condition": {
       "field": "financing_condition",
@@ -3534,11 +3538,11 @@
       "field": "reverse_fee_trigger",
       "status": "pass",
       "reasons": [],
-      "value": "Regulatory failure (Outside Date termination or illegality under a Regulatory Law, with company stockholder approval and other conditions satisfied) or Parent breach / Parent failure to close",
+      "value": "Termination for failure of regulatory conditions (Outside Date or illegality under a Regulatory Law), or for Parent breach or Parent failure to close",
       "section": "8.2-p2",
       "section_id": "8.2-p2",
       "section_label": "Section 8.2 Effect of Termination and Abandonment",
-      "quote": "then, in each case, within three (3) Business Days after termination of this Agreement, Parent shall pay or cause to be paid a termination fee"
+      "quote": "then, in each case, within three (3) Business Days after termination of this Agreement, Parent shall pay or cause to be paid a termination fee of $1,000,000,000"
      },
      "outside_date": {
       "field": "outside_date",
@@ -3554,31 +3558,31 @@
       "field": "outside_date_extension",
       "status": "pass",
       "reasons": [],
-      "value": "Automatic extension to a later fixed date if only regulatory/HSR-type conditions remain unsatisfied at the third Business Day before the Outside Date; automatic extension to three Business Days after the Marketing Period ends if it has not been completed; and optional extension by either party for up to forty-five (45) days if only the Marketing Period is incomplete",
+      "value": "Automatically extended to December 28, 2026 if only regulatory-type conditions remain unsatisfied near the Outside Date; further extensions tied to the Marketing Period",
       "section": "8.1",
       "section_id": "8.1",
       "section_label": "Section 8.1 Termination",
-      "quote": "the Outside Date may be extended (or further extended) by either the Company or Parent for a period of up to forty-five (45) days by written notice to the other"
+      "quote": "then the Outside Date shall automatically be extended to December 28, 2026 and such date shall be the new Outside Date"
      },
      "go_shop_days": {
       "field": "go_shop_days",
-      "status": "pass",
+      "status": "not stated",
       "reasons": [],
-      "value": 45.0,
-      "section": "EXA-p17",
-      "section_id": "EXA-p17",
-      "section_label": "Annex A (definition of \u201cWindow Shop Period\u201d)",
-      "quote": "the date that is forty-five (45) days after the date of this Agreement"
+      "value": null,
+      "section": null,
+      "section_id": null,
+      "section_label": null,
+      "quote": null
      },
      "go_shop_reduced_fee_usd": {
       "field": "go_shop_reduced_fee_usd",
-      "status": "pass",
+      "status": "not stated",
       "reasons": [],
-      "value": 540000000.0,
-      "section": "EXA-p2",
-      "section_id": "EXA-p2",
-      "section_label": "Annex A (definition of \u201cCompany Termination Fee\u201d)",
-      "quote": "an amount equal to $540,000,000 and (b)"
+      "value": null,
+      "section": null,
+      "section_id": null,
+      "section_label": null,
+      "quote": null
      },
      "expected_closing": {
       "field": "expected_closing",
@@ -3602,23 +3606,23 @@
      }
     },
     "summary": {
-     "pass": 20,
+     "pass": 18,
      "fail": 0,
      "missing": 0,
-     "not_stated": 6,
-     "given": 20,
+     "not_stated": 8,
+     "given": 18,
      "pass_rate": 1.0
     }
    },
    "usage": {
-    "llm_calls": 11,
-    "input_tokens": 258719,
-    "output_tokens": 16723,
-    "cache_read_tokens": 221833,
-    "cost_usd": 0.01519,
-    "llm_seconds": 87.3,
-    "cached_calls": 1,
-    "wall_seconds": 84.75
+    "llm_calls": 10,
+    "input_tokens": 221943,
+    "output_tokens": 14326,
+    "cache_read_tokens": 186284,
+    "cost_usd": 0.013483,
+    "llm_seconds": 78.02,
+    "cached_calls": 9,
+    "wall_seconds": 21.16
    },
    "calls": [
     {
@@ -3642,7 +3646,7 @@
      "cache_creation_input_tokens": 2545,
      "cost_usd": 0.000561,
      "seconds": 3.4,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -3654,7 +3658,7 @@
      "cache_creation_input_tokens": 7052,
      "cost_usd": 0.001217,
      "seconds": 4.15,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -3666,7 +3670,7 @@
      "cache_creation_input_tokens": 4407,
      "cost_usd": 0.000911,
      "seconds": 3.66,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -3678,7 +3682,7 @@
      "cache_creation_input_tokens": 7477,
      "cost_usd": 0.001435,
      "seconds": 4.56,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -3690,7 +3694,7 @@
      "cache_creation_input_tokens": 4420,
      "cost_usd": 0.001432,
      "seconds": 7.75,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -3702,7 +3706,7 @@
      "cache_creation_input_tokens": 2340,
      "cost_usd": 0.001236,
      "seconds": 9.15,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -3714,7 +3718,7 @@
      "cache_creation_input_tokens": 2030,
      "cost_usd": 0.001255,
      "seconds": 8.04,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -3726,30 +3730,18 @@
      "cache_creation_input_tokens": 564,
      "cost_usd": 0.002262,
      "seconds": 15.13,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
      "tag": "v3:9",
      "model": "claude-haiku-5-5",
      "input_tokens": 2,
-     "output_tokens": 3391,
+     "output_tokens": 4214,
      "cache_read_input_tokens": 33436,
-     "cache_creation_input_tokens": 2113,
-     "cost_usd": 0.002294,
-     "seconds": 16.38,
-     "cached": false,
-     "stop_reason": "tool_use"
-    },
-    {
-     "tag": "v3:10",
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "output_tokens": 3220,
-     "cache_read_input_tokens": 35549,
-     "cache_creation_input_tokens": 1313,
-     "cost_usd": 0.00213,
-     "seconds": 12.41,
+     "cache_creation_input_tokens": 2201,
+     "cost_usd": 0.002717,
+     "seconds": 19.51,
      "cached": false,
      "stop_reason": "tool_use"
     }
@@ -3916,10 +3908,10 @@
      "status": "not stated",
      "reasons": [],
      "value": null,
-     "section": null,
+     "section": "7.1",
      "section_id": null,
      "section_label": null,
-     "quote": null
+     "quote": "No court or other Governmental Authority of competent jurisdiction in the U.S. or any of the jurisdictions as listed in Section"
     },
     "financing_condition": {
      "field": "financing_condition",
@@ -3955,11 +3947,11 @@
      "field": "reverse_fee_trigger",
      "status": "pass",
      "reasons": [],
-     "value": "Regulatory failure (Outside Date termination or illegality under a Regulatory Law, with company stockholder approval and other conditions satisfied) or Parent breach / Parent failure to close",
+     "value": "Termination for failure of regulatory conditions (Outside Date or illegality under a Regulatory Law), or for Parent breach or Parent failure to close",
      "section": "8.2-p2",
      "section_id": "8.2-p2",
      "section_label": "Section 8.2 Effect of Termination and Abandonment",
-     "quote": "then, in each case, within three (3) Business Days after termination of this Agreement, Parent shall pay or cause to be paid a termination fee"
+     "quote": "then, in each case, within three (3) Business Days after termination of this Agreement, Parent shall pay or cause to be paid a termination fee of $1,000,000,000"
     },
     "outside_date": {
      "field": "outside_date",
@@ -3975,31 +3967,31 @@
      "field": "outside_date_extension",
      "status": "pass",
      "reasons": [],
-     "value": "Automatic extension to a later fixed date if only regulatory/HSR-type conditions remain unsatisfied at the third Business Day before the Outside Date; automatic extension to three Business Days after the Marketing Period ends if it has not been completed; and optional extension by either party for up to forty-five (45) days if only the Marketing Period is incomplete",
+     "value": "Automatically extended to December 28, 2026 if only regulatory-type conditions remain unsatisfied near the Outside Date; further extensions tied to the Marketing Period",
      "section": "8.1",
      "section_id": "8.1",
      "section_label": "Section 8.1 Termination",
-     "quote": "the Outside Date may be extended (or further extended) by either the Company or Parent for a period of up to forty-five (45) days by written notice to the other"
+     "quote": "then the Outside Date shall automatically be extended to December 28, 2026 and such date shall be the new Outside Date"
     },
     "go_shop_days": {
      "field": "go_shop_days",
-     "status": "pass",
+     "status": "not stated",
      "reasons": [],
-     "value": 45.0,
-     "section": "EXA-p17",
-     "section_id": "EXA-p17",
-     "section_label": "Annex A (definition of \u201cWindow Shop Period\u201d)",
-     "quote": "the date that is forty-five (45) days after the date of this Agreement"
+     "value": null,
+     "section": null,
+     "section_id": null,
+     "section_label": null,
+     "quote": null
     },
     "go_shop_reduced_fee_usd": {
      "field": "go_shop_reduced_fee_usd",
-     "status": "pass",
+     "status": "not stated",
      "reasons": [],
-     "value": 540000000.0,
-     "section": "EXA-p2",
-     "section_id": "EXA-p2",
-     "section_label": "Annex A (definition of \u201cCompany Termination Fee\u201d)",
-     "quote": "an amount equal to $540,000,000 and (b)"
+     "value": null,
+     "section": null,
+     "section_id": null,
+     "section_label": null,
+     "quote": null
     },
     "expected_closing": {
      "field": "expected_closing",
@@ -4023,11 +4015,11 @@
     }
    },
    "summary": {
-    "pass": 20,
+    "pass": 18,
     "fail": 0,
     "missing": 0,
-    "not_stated": 6,
-    "given": 20,
+    "not_stated": 8,
+    "given": 18,
     "pass_rate": 1.0
    }
   }
@@ -4129,7 +4121,7 @@
    "status": "not stated",
    "section_id": null,
    "section_label": null,
-   "quote": "The governmental approvals required under the Regulatory Laws of the jurisdictions listed in Section 7.1(d) of the Company Disclosure Schedule"
+   "quote": null
   },
   "cfius_required": {
    "value": true,
@@ -4167,11 +4159,11 @@
    "quote": "Parent shall pay or cause to be paid a termination fee of $1,000,000,000 (the \u201cParent Termination Fee\u201d)"
   },
   "reverse_fee_trigger": {
-   "value": "Regulatory failure (Outside Date termination or illegality under a Regulatory Law, with company stockholder approval and other conditions satisfied) or Parent breach / Parent failure to close",
+   "value": "Termination for failure of regulatory conditions (Outside Date or illegality under a Regulatory Law), or for Parent breach or Parent failure to close",
    "status": "pass",
    "section_id": "8.2-p2",
    "section_label": "Section 8.2 Effect of Termination and Abandonment",
-   "quote": "then, in each case, within three (3) Business Days after termination of this Agreement, Parent shall pay or cause to be paid a termination fee"
+   "quote": "then, in each case, within three (3) Business Days after termination of this Agreement, Parent shall pay or cause to be paid a termination fee of $1,000,000,000"
   },
   "outside_date": {
    "value": "2026-09-28",
@@ -4181,25 +4173,25 @@
    "quote": "if the Merger shall not have been consummated on or before September 28, 2026"
   },
   "outside_date_extension": {
-   "value": "Automatic extension to a later fixed date if only regulatory/HSR-type conditions remain unsatisfied at the third Business Day before the Outside Date; automatic extension to three Business Days after the Marketing Period ends if it has not been completed; and optional extension by either party for up to forty-five (45) days if only the Marketing Period is incomplete",
+   "value": "Automatically extended to December 28, 2026 if only regulatory-type conditions remain unsatisfied near the Outside Date; further extensions tied to the Marketing Period",
    "status": "pass",
    "section_id": "8.1",
    "section_label": "Section 8.1 Termination",
-   "quote": "the Outside Date may be extended (or further extended) by either the Company or Parent for a period of up to forty-five (45) days by written notice to the other"
+   "quote": "then the Outside Date shall automatically be extended to December 28, 2026 and such date shall be the new Outside Date"
   },
   "go_shop_days": {
-   "value": 45.0,
-   "status": "pass",
-   "section_id": "EXA-p17",
-   "section_label": "Annex A (definition of \u201cWindow Shop Period\u201d)",
-   "quote": "the date that is forty-five (45) days after the date of this Agreement"
+   "value": null,
+   "status": "not stated",
+   "section_id": null,
+   "section_label": null,
+   "quote": null
   },
   "go_shop_reduced_fee_usd": {
-   "value": 540000000.0,
-   "status": "pass",
-   "section_id": "EXA-p2",
-   "section_label": "Annex A (definition of \u201cCompany Termination Fee\u201d)",
-   "quote": "an amount equal to $540,000,000 and (b)"
+   "value": null,
+   "status": "not stated",
+   "section_id": null,
+   "section_label": null,
+   "quote": null
   },
   "expected_closing": {
    "value": "in Q1 FY27",
@@ -4237,16 +4229,16 @@
   "text": "in Q1 FY27"
  },
  "timing": {
-  "days": 235.7,
-  "date": "2026-05-23",
+  "days": 233.3,
+  "date": "2026-05-20",
   "model": "real",
   "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
-  "lo_days": 135.2,
-  "hi_days": 279.8,
+  "lo_days": 135.4,
+  "hi_days": 283.1,
   "lo_date": "2026-02-11",
-  "hi_date": "2026-07-06",
+  "hi_date": "2026-07-09",
   "interval": "80% (conformal)",
-  "remaining_days": 234.7,
+  "remaining_days": 232.3,
   "features": {
    "tender": 0.0,
    "cons_stock": 0.0,
@@ -4268,7 +4260,7 @@
    "financing_condition": 0.0,
    "target_vote": 1.0,
    "acquirer_vote": NaN,
-   "go_shop": 1.0,
+   "go_shop": 0.0,
    "cvr": 0.0,
    "collar": 0.0,
    "fee_target_pct": 0.019031837619482923,
@@ -4290,7 +4282,7 @@
   "offer_value": 210.0,
   "price": 207.5160330839847,
   "unaffected_price": 168.32,
-  "days_to_close": 234.7,
+  "days_to_close": 232.3,
   "loss_if_break": 0.31214,
   "p_topped": 0.014108,
   "topping_bump": 0.14951,
@@ -4305,48 +4297,48 @@
   "p_break_source": "P1 day-1 market logistic (p_mkt and spread)",
   "p_close": 0.9640290267391919,
   "expected_return": 0.006993278816439536,
-  "expected_days": 235.67128495809914,
-  "expected_annualized_return": 0.010830962153298639,
-  "annualized_spread": 0.0186154665530465,
+  "expected_days": 233.3576152939251,
+  "expected_annualized_return": 0.010938347843439245,
+  "annualized_spread": 0.018807791648730147,
   "sensitivity": [
    {
     "spread": 0.005,
     "price": 208.95522388059703,
     "p_break": 0.020389210100612218,
-    "expected_annualized_return": 0.0009969051610153722,
-    "annualized_spread": 0.0077758841073709475,
+    "expected_annualized_return": 0.0010068141260031868,
+    "annualized_spread": 0.007856220404648992,
     "break_even_p_break": 0.01576590780097085
    },
    {
     "spread": 0.01,
     "price": 207.92079207920793,
     "p_break": 0.021438235451162257,
-    "expected_annualized_return": 0.008060756364529801,
-    "annualized_spread": 0.01555176821474224,
+    "expected_annualized_return": 0.008140734417874756,
+    "annualized_spread": 0.015712440809298334,
     "break_even_p_break": 0.031042403923759884
    },
    {
     "spread": 0.02,
     "price": 205.88235294117646,
     "p_break": 0.023662768300035827,
-    "expected_annualized_return": 0.02204375817048167,
-    "annualized_spread": 0.03110353642948448,
+    "expected_annualized_return": 0.022261642945474048,
+    "annualized_spread": 0.03142488161859667,
     "break_even_p_break": 0.06021557174685379
    },
    {
     "spread": 0.03,
     "price": 203.88349514563106,
     "p_break": 0.02606303181765062,
-    "expected_annualized_return": 0.03582025462634063,
-    "annualized_spread": 0.04665530464422672,
+    "expected_annualized_return": 0.036172855977409574,
+    "annualized_spread": 0.047137322427895,
     "break_even_p_break": 0.08768340445431702
    },
    {
     "spread": 0.05,
     "price": 200.0,
     "p_break": 0.031424639170298724,
-    "expected_annualized_return": 0.06268605009275323,
-    "annualized_spread": 0.0777588410737112,
+    "expected_annualized_return": 0.06329745805877483,
+    "annualized_spread": 0.07856220404649167,
     "break_even_p_break": 0.13806815043905685
    }
   ]
@@ -4439,7 +4431,7 @@
     },
     {
      "term": "Reverse fee trigger",
-     "value": "Regulatory failure (Outside Date termination or illegality under a Regulatory Law, with company stockholder approval and other conditions satisfied) or Parent breach / Parent failure to close",
+     "value": "Termination for failure of regulatory conditions (Outside Date or illegality under a Regulatory Law), or for Parent breach or Parent failure to close",
      "section": "8.2-p2",
      "section_label": "Section 8.2 Effect of Termination and Abandonment",
      "check": "verified"
@@ -4453,16 +4445,9 @@
     },
     {
      "term": "Outside date extension",
-     "value": "Automatic extension to a later fixed date if only regulatory/HSR-type conditions remain unsatisfied at the third Business Day before the Outside Date; automatic extension to three Business Days after the Marketing Period ends if it has not been completed; and optional extension by either party for up to forty-five (45) days if only the Marketing Period is incomplete",
+     "value": "Automatically extended to December 28, 2026 if only regulatory-type conditions remain unsatisfied near the Outside Date; further extensions tied to the Marketing Period",
      "section": "8.1",
      "section_label": "Section 8.1 Termination",
-     "check": "verified"
-    },
-    {
-     "term": "Go-shop",
-     "value": "45 days",
-     "section": "EXA-p17",
-     "section_label": "Annex A (definition of \u201cWindow Shop Period\u201d)",
      "check": "verified"
     },
     {
@@ -4482,9 +4467,9 @@
    ],
    "timing": {
     "model": "trained on P1 deals 2001-2018 (local, licensed inputs)",
-    "forecast_close": "2026-05-23",
-    "forecast_days": "236",
-    "interval_80": "2026-02-11 to 2026-07-06",
+    "forecast_close": "2026-05-20",
+    "forecast_days": "233",
+    "interval_80": "2026-02-11 to 2026-07-09",
     "stated_expected_closing": "in Q1 FY27 (2026-04-01 to 2026-06-30)",
     "outside_date": "2026-09-28"
    },
@@ -4504,22 +4489,18 @@
    },
    "returns": {
     "expected_return": "0.70%",
-    "expected_days": "236",
+    "expected_days": "233",
     "expected_annualized_return": "1.1%",
     "break_even_p_break": "3.7%",
     "p_topped": "1.41%"
    },
    "candidate_dates": [
     {
-     "date": "2025-11-12",
-     "what": "go-shop period ends"
-    },
-    {
      "date": "2026-04-01",
      "what": "start of the stated closing window"
     },
     {
-     "date": "2026-05-23",
+     "date": "2026-05-20",
      "what": "model forecast of the closing date"
     },
     {
@@ -4527,7 +4508,7 @@
      "what": "end of the stated closing window"
     },
     {
-     "date": "2026-07-06",
+     "date": "2026-07-09",
      "what": "upper end of the 80% closing interval"
     },
     {
@@ -4541,92 +4522,92 @@
     "CVR / deferred payment (not stated)",
     "Acquirer shareholder vote (not stated)",
     "Other antitrust / foreign approvals (not stated)",
-    "Sector regulators (not stated)"
+    "Sector regulators (not stated)",
+    "Go-shop (not stated)"
    ]
   },
   "prose": {
-   "summary": "Oak-Eagle Acquireco, Inc. is buying Electronic Arts (EA) for $210.00 per share in cash, a $52.54 billion one-step merger. At an illustrative price of $207.52 the spread is 1.20% (1.9% annualized), and the expected return is 0.70% over 236 days (1.1% annualized). That return is thin against a 31.21% loss to $142.74 if the deal breaks. The market-implied break probability is 6.0%, and the break-even is 3.7%.",
+   "summary": "Oak-Eagle Acquireco, Inc. is buying Electronic Arts for $210.00 per share in cash through a one-step merger, a deal valued at $52.54 billion. At the illustrative price of $207.52 the spread is 1.20% (1.9% annualized), for an expected return of 0.70% over 233 days (1.1% annualized). The break-even break probability is 3.7%, against a modeled adverse break probability of 2.2%, so the cushion is thin. The main risk is regulatory and CFIUS timing, with a loss of 31.21% if the deal breaks.",
    "risks": [
     {
-     "title": "Regulatory and CFIUS clearance",
-     "why": "Closing requires HSR clearance and CFIUS clearance. The outside date of 2026-09-28 extends automatically if only regulatory conditions remain open, so a delay could run past the forecast. The facts list no other antitrust or foreign approvals, and that gap needs review.",
+     "title": "Regulatory and CFIUS approval",
+     "why": "Closing requires both HSR clearance and CFIUS clearance. The reverse fee is payable if the deal is terminated for failure of the regulatory conditions, which shows that regulatory failure is a contemplated outcome. The price is illustrative, so the spread is not a real market read of this risk.",
      "sections": [
       "7.1",
-      "8.1"
+      "8.2-p2"
      ]
     },
     {
-     "title": "Thin spread against large downside",
-     "why": "The 1.20% spread pays for a 31.21% loss to $142.74 if the deal fails. The 2.2% adverse break probability is below the 3.7% break-even, but the cushion is small. The $1.00 billion reverse fee covers regulatory failure and Parent breach, and specific performance is available. These protections do not offset the downside to shareholders.",
-     "sections": [
-      "8.2-p2",
-      "9.5-p2",
-      "EXA-p2"
-     ]
-    },
-    {
-     "title": "Timing and financing mechanics",
-     "why": "The model forecasts close on 2026-05-23, with an 80% interval of 2026-02-11 to 2026-07-06. The stated window is Q1 FY27. The outside date can be extended through the Marketing Period, by up to 45 days. The merger has no financing condition, but it depends on Parent's financing cooperation and the Marketing Period. A stretched timeline would cut the annualized return below 1.1%.",
+     "title": "Timeline slippage and outside date extension",
+     "why": "The model forecasts closing on 2026-05-20, with an 80% interval of 2026-02-11 to 2026-07-09. The outside date of 2026-09-28 is automatically extended to December 28, 2026 if only regulatory-type conditions remain, and further extensions are tied to the Marketing Period. A slower close erodes the 1.9% annualized spread.",
      "sections": [
       "8.1",
-      "6.16-p6",
       "PR-3"
+     ]
+    },
+    {
+     "title": "Asymmetric downside and a small reverse fee",
+     "why": "If the deal breaks, the loss is 31.21% (downside price $142.74), against 1.20% of upside. The $1.00 billion reverse fee is small relative to the $52.54 billion deal value. Specific performance is available, and there is no financing condition, so the main protection is the buyer's obligation to close.",
+     "sections": [
+      "8.2-p2",
+      "6.16-p6",
+      "9.5-p2"
      ]
     }
    ],
    "thesis_breakers": [
-    "CFIUS or HSR review turns adverse, for example through a second request or a mitigation demand that pushes closing toward or past the outside date of 2026-09-28.",
-    "Parent fails to close or its financing falls through. This would trigger the $1.00 billion reverse fee and a fall toward the $142.74 downside price.",
-    "The company stockholder vote fails, or the go-shop produces a topping bid that changes the deal, with the topping probability at 1.41%.",
-    "Extensions push the expected close well beyond the 80% interval ending 2026-07-06, which would erode the 1.1% annualized return."
+    "Any sign that CFIUS review is extended, or that clearance is refused or made conditional.",
+    "A second request, a suit to block, or any other HSR obstacle that pushes closing past the 2026-07-09 upper end of the interval.",
+    "Invoking the automatic extension beyond the 2026-09-28 outside date, or any Marketing Period or financing dispute.",
+    "Termination notice from either party under the Section 8.1 termination rights."
    ],
    "monitoring": [
     {
-     "date": "2025-11-12",
-     "trigger": "Go-shop period ends. Check whether any competing proposal emerged."
-    },
-    {
      "date": "2026-04-01",
-     "trigger": "Start of the stated closing window. Check the status of HSR and CFIUS clearances."
+     "trigger": "Start of the stated Q1 FY27 closing window. Check HSR and CFIUS status and any buyer guidance."
     },
     {
-     "date": "2026-05-23",
-     "trigger": "Model forecast of the closing date. Compare actual progress and the spread against it."
+     "date": "2026-05-20",
+     "trigger": "Model forecast closing date. If the deal has not closed, check which conditions remain open."
     },
     {
      "date": "2026-06-30",
-     "trigger": "End of the stated closing window. A miss signals delay or a regulatory problem."
+     "trigger": "End of the stated closing window. A miss suggests the timeline has slipped."
     },
     {
-     "date": "2026-07-06",
-     "trigger": "Upper end of the 80% closing interval. Closing after this date is an outlier against the model."
+     "date": "2026-07-09",
+     "trigger": "Upper end of the 80% closing interval. Reassess the expected return if the deal is still open."
     },
     {
      "date": "2026-09-28",
-     "trigger": "Outside date before extensions. Watch for automatic or optional extension and for any termination or reverse-fee claim."
+     "trigger": "Outside date before extensions. Watch for automatic extension to December 28, 2026 or a termination notice."
+    },
+    {
+     "date": null,
+     "trigger": "Any announcement of CFIUS or HSR outcomes, or of a competing bid (modeled topping probability 1.41%)."
     }
    ]
   },
   "gate": "ship",
   "problems": [],
-  "markdown": "# ELECTRONIC ARTS INC. (EA): merger arbitrage underwriting memo\n\nAnnounced 2025-09-29 \u00b7 acquirer Oak-Eagle Acquireco, Inc. \u00b7 as of 2025-09-30 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Oak-Eagle Acquireco, Inc. is buying Electronic Arts (EA) for $210.00 per share in cash, a $52.54 billion one-step merger. At an illustrative price of $207.52 the spread is 1.20% (1.9% annualized), and the expected return is 0.70% over 236 days (1.1% annualized). That return is thin against a 31.21% loss to $142.74 if the deal breaks. The market-implied break probability is 6.0%, and the break-even is 3.7%.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $210.00 (cash per share) |\n| Target price | $207.52 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 1.9% |\n| Deal value | $52.54 billion |\n| Industry | Services-Prepackaged Software |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $210.00 | Section 4.1 Effect | \u2713 |\n| Cash per share | $210.00 | Section 4.1 Effect | \u2713 |\n| Consideration | cash | Press release | \u2713 |\n| Structure | one step merger | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| Target shareholder vote | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| HSR clearance | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| CFIUS | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| Financing condition | no | Section 6.16 Financing Cooperation | \u2713 |\n| Target termination fee | $1.00 billion | Annex A (definition of \u201cCompany Termination Fee\u201d) | \u2713 |\n| Reverse termination fee | $1.00 billion | Section 8.2 Effect of Termination and Abandonment | \u2713 |\n| Reverse fee trigger | Regulatory failure (Outside Date termination or illegality under a Regulatory Law, with company stockholder approval and other conditions satisfied) or Parent b | Section 8.2 Effect of Termination and Abandonment | \u2713 |\n| Outside date | 2026-09-28 | Section 8.1 Termination | \u2713 |\n| Outside date extension | Automatic extension to a later fixed date if only regulatory/HSR-type conditions remain unsatisfied at the third Business Day before the Outside Date; automatic | Section 8.1 Termination | \u2713 |\n| Go-shop | 45 days | Annex A (definition of \u201cWindow Shop Period\u201d) | \u2713 |\n| Stated expected closing | in Q1 FY27 | Press release | \u2713 |\n| Specific performance | yes | Section 9.5 Governing Law and Venue; Waiver of Jury Trial; Specific Performance | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-05-23 (236 days); 80% interval 2026-02-11 to 2026-07-06 |\n| Stated expected closing | in Q1 FY27 (2026-04-01 to 2026-06-30) |\n| Outside date | 2026-09-28 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| Market-implied p_mkt | 6.0% (unaffected price $168.32) |\n| P(adverse break) | 2.2% (P1 day-1 market logistic (p_mkt and spread)) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $142.74 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.70% \u00b7 236 |\n| **Expected annualized return** | **1.1%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs model 2.2% |\n\n## Top 3 risks\n\n1. **Regulatory and CFIUS clearance** Closing requires HSR clearance and CFIUS clearance. The outside date of 2026-09-28 extends automatically if only regulatory conditions remain open, so a delay could run past the forecast. The facts list no other antitrust or foreign approvals, and that gap needs review. (7.1; 8.1)\n2. **Thin spread against large downside** The 1.20% spread pays for a 31.21% loss to $142.74 if the deal fails. The 2.2% adverse break probability is below the 3.7% break-even, but the cushion is small. The $1.00 billion reverse fee covers regulatory failure and Parent breach, and specific performance is available. These protections do not offset the downside to shareholders. (8.2; 9.5; EXA)\n3. **Timing and financing mechanics** The model forecasts close on 2026-05-23, with an 80% interval of 2026-02-11 to 2026-07-06. The stated window is Q1 FY27. The outside date can be extended through the Marketing Period, by up to 45 days. The merger has no financing condition, but it depends on Parent's financing cooperation and the Marketing Period. A stretched timeline would cut the annualized return below 1.1%. (6.16; 8.1; press release)\n\n## What would break the thesis\n\n- CFIUS or HSR review turns adverse, for example through a second request or a mitigation demand that pushes closing toward or past the outside date of 2026-09-28.\n- Parent fails to close or its financing falls through. This would trigger the $1.00 billion reverse fee and a fall toward the $142.74 downside price.\n- The company stockholder vote fails, or the go-shop produces a topping bid that changes the deal, with the topping probability at 1.41%.\n- Extensions push the expected close well beyond the 80% interval ending 2026-07-06, which would erode the 1.1% annualized return.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| 2025-11-12 | Go-shop period ends. Check whether any competing proposal emerged. |\n| 2026-04-01 | Start of the stated closing window. Check the status of HSR and CFIUS clearances. |\n| 2026-05-23 | Model forecast of the closing date. Compare actual progress and the spread against it. |\n| 2026-06-30 | End of the stated closing window. A miss signals delay or a regulatory problem. |\n| 2026-07-06 | Upper end of the 80% closing interval. Closing after this date is an outlier against the model. |\n| 2026-09-28 | Outside date before extensions. Watch for automatic or optional extension and for any termination or reverse-fee claim. |\n\n## Not found or needing review\n\n- Exchange ratio (not stated)\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Acquirer shareholder vote (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n",
+  "markdown": "# ELECTRONIC ARTS INC. (EA): merger arbitrage underwriting memo\n\nAnnounced 2025-09-29 \u00b7 acquirer Oak-Eagle Acquireco, Inc. \u00b7 as of 2025-09-30 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Oak-Eagle Acquireco, Inc. is buying Electronic Arts for $210.00 per share in cash through a one-step merger, a deal valued at $52.54 billion. At the illustrative price of $207.52 the spread is 1.20% (1.9% annualized), for an expected return of 0.70% over 233 days (1.1% annualized). The break-even break probability is 3.7%, against a modeled adverse break probability of 2.2%, so the cushion is thin. The main risk is regulatory and CFIUS timing, with a loss of 31.21% if the deal breaks.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $210.00 (cash per share) |\n| Target price | $207.52 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 1.9% |\n| Deal value | $52.54 billion |\n| Industry | Services-Prepackaged Software |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $210.00 | Section 4.1 Effect | \u2713 |\n| Cash per share | $210.00 | Section 4.1 Effect | \u2713 |\n| Consideration | cash | Press release | \u2713 |\n| Structure | one step merger | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| Target shareholder vote | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| HSR clearance | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| CFIUS | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| Financing condition | no | Section 6.16 Financing Cooperation | \u2713 |\n| Target termination fee | $1.00 billion | Annex A (definition of \u201cCompany Termination Fee\u201d) | \u2713 |\n| Reverse termination fee | $1.00 billion | Section 8.2 Effect of Termination and Abandonment | \u2713 |\n| Reverse fee trigger | Termination for failure of regulatory conditions (Outside Date or illegality under a Regulatory Law), or for Parent breach or Parent failure to close | Section 8.2 Effect of Termination and Abandonment | \u2713 |\n| Outside date | 2026-09-28 | Section 8.1 Termination | \u2713 |\n| Outside date extension | Automatically extended to December 28, 2026 if only regulatory-type conditions remain unsatisfied near the Outside Date; further extensions tied to the Marketin | Section 8.1 Termination | \u2713 |\n| Stated expected closing | in Q1 FY27 | Press release | \u2713 |\n| Specific performance | yes | Section 9.5 Governing Law and Venue; Waiver of Jury Trial; Specific Performance | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-05-20 (233 days); 80% interval 2026-02-11 to 2026-07-09 |\n| Stated expected closing | in Q1 FY27 (2026-04-01 to 2026-06-30) |\n| Outside date | 2026-09-28 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| Market-implied p_mkt | 6.0% (unaffected price $168.32) |\n| P(adverse break) | 2.2% (P1 day-1 market logistic (p_mkt and spread)) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $142.74 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.70% \u00b7 233 |\n| **Expected annualized return** | **1.1%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs model 2.2% |\n\n## Top 3 risks\n\n1. **Regulatory and CFIUS approval** Closing requires both HSR clearance and CFIUS clearance. The reverse fee is payable if the deal is terminated for failure of the regulatory conditions, which shows that regulatory failure is a contemplated outcome. The price is illustrative, so the spread is not a real market read of this risk. (7.1; 8.2)\n2. **Timeline slippage and outside date extension** The model forecasts closing on 2026-05-20, with an 80% interval of 2026-02-11 to 2026-07-09. The outside date of 2026-09-28 is automatically extended to December 28, 2026 if only regulatory-type conditions remain, and further extensions are tied to the Marketing Period. A slower close erodes the 1.9% annualized spread. (8.1; press release)\n3. **Asymmetric downside and a small reverse fee** If the deal breaks, the loss is 31.21% (downside price $142.74), against 1.20% of upside. The $1.00 billion reverse fee is small relative to the $52.54 billion deal value. Specific performance is available, and there is no financing condition, so the main protection is the buyer's obligation to close. (6.16; 8.2; 9.5)\n\n## What would break the thesis\n\n- Any sign that CFIUS review is extended, or that clearance is refused or made conditional.\n- A second request, a suit to block, or any other HSR obstacle that pushes closing past the 2026-07-09 upper end of the interval.\n- Invoking the automatic extension beyond the 2026-09-28 outside date, or any Marketing Period or financing dispute.\n- Termination notice from either party under the Section 8.1 termination rights.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| 2026-04-01 | Start of the stated Q1 FY27 closing window. Check HSR and CFIUS status and any buyer guidance. |\n| 2026-05-20 | Model forecast closing date. If the deal has not closed, check which conditions remain open. |\n| 2026-06-30 | End of the stated closing window. A miss suggests the timeline has slipped. |\n| 2026-07-09 | Upper end of the 80% closing interval. Reassess the expected return if the deal is still open. |\n| 2026-09-28 | Outside date before extensions. Watch for automatic extension to December 28, 2026 or a termination notice. |\n| no date | Any announcement of CFIUS or HSR outcomes, or of a competing bid (modeled topping probability 1.41%). |\n\n## Not found or needing review\n\n- Exchange ratio (not stated)\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Acquirer shareholder vote (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Go-shop (not stated)\n",
   "calls": [
    {
     "tag": "memo:1",
     "model": "claude-sonnet-5-5",
     "input_tokens": 4,
-    "output_tokens": 1169,
+    "output_tokens": 1142,
     "cache_read_input_tokens": 0,
-    "cache_creation_input_tokens": 2918,
-    "cost_usd": 0.018993,
-    "seconds": 9.45,
+    "cache_creation_input_tokens": 2746,
+    "cost_usd": 0.018293,
+    "seconds": 10.88,
     "cached": false,
     "stop_reason": "end_turn"
    }
   ],
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.018993,
-  "seconds": 9.45
+  "cost_usd": 0.018293,
+  "seconds": 10.88
  },
  "sections": {
   "1.1": {
@@ -4835,8 +4816,8 @@
     "cache_read_tokens": 0,
     "cost_usd": 0.001293,
     "llm_seconds": 10.52,
-    "cached_calls": 0,
-    "wall_seconds": 11.41
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "v1": {
     "llm_calls": 1,
@@ -4845,8 +4826,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.090463,
     "llm_seconds": 39.07,
-    "cached_calls": 0,
-    "wall_seconds": 39.08
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "v2": {
     "llm_calls": 1,
@@ -4855,26 +4836,26 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.007047,
     "llm_seconds": 22.34,
-    "cached_calls": 0,
-    "wall_seconds": 22.48
+    "cached_calls": 1,
+    "wall_seconds": 0.26
    },
    "v3": {
-    "llm_calls": 11,
-    "input_tokens": 258719,
-    "output_tokens": 16723,
-    "cache_read_tokens": 221833,
-    "cost_usd": 0.01519,
-    "llm_seconds": 87.3,
-    "cached_calls": 1,
-    "wall_seconds": 84.75
+    "llm_calls": 10,
+    "input_tokens": 221943,
+    "output_tokens": 14326,
+    "cache_read_tokens": 186284,
+    "cost_usd": 0.013483,
+    "llm_seconds": 78.02,
+    "cached_calls": 9,
+    "wall_seconds": 21.16
    }
   },
   "memo": {
-   "cost_usd": 0.018993,
-   "seconds": 9.45
+   "cost_usd": 0.018293,
+   "seconds": 10.88
   },
-  "wall_seconds": 181.4,
-  "ledger_total_usd": 0.1896
+  "wall_seconds": 34.6,
+  "ledger_total_usd": 2.9048
  },
  "slug": "EA_2025-09-29"
 }

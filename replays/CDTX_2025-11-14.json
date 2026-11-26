@@ -1,6 +1,7 @@
 {
  "schema": 1,
- "created": "2026-11-25T20:18:25",
+ "pipeline_version": "1.1",
+ "created": "2026-11-25T20:34:31",
  "as_of": "2025-11-17",
  "deal": {
   "cik": "0001610618",
@@ -861,7 +862,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Merck Sharp & Dohme LLC",
-      "section": "9.8",
+      "section": "S118",
       "section_id": "9.8",
       "section_label": "Section 9.8 Notices",
       "quote": "Merck Sharp & Dohme LLC"
@@ -881,7 +882,7 @@
       "status": "pass",
       "reasons": [],
       "value": 221.5,
-      "section": "PRE",
+      "section": "S9",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "for $221.50 per Common Share"
@@ -891,7 +892,7 @@
       "status": "pass",
       "reasons": [],
       "value": 221.5,
-      "section": "PRE",
+      "section": "S9",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "for $221.50 per Common Share"
@@ -911,7 +912,7 @@
       "status": "pass",
       "reasons": [],
       "value": "cash",
-      "section": "PRE",
+      "section": "S9",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
       "quote": "for $221.50 per Common Share"
@@ -951,7 +952,7 @@
       "status": "pass",
       "reasons": [],
       "value": "tender_offer",
-      "section": "PR-2",
+      "section": "S2",
       "section_id": "PR-2",
       "section_label": "Press release",
       "quote": "The acquisition is subject to a majority of Cidara Therapeutics\u2019 stockholders tendering their shares in a tender offer that will be initiated by a subsidiary of Merck."
@@ -961,7 +962,7 @@
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "3.23",
+      "section": "S59",
       "section_id": "3.23",
       "section_label": "Section 3.23 Merger Approval",
       "quote": "no vote of the holders of any class or series of the Company\u2019s capital stock will be required in order to adopt this Agreement and the Merger."
@@ -971,7 +972,7 @@
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "4.4",
+      "section": "S65",
       "section_id": "4.4",
       "section_label": "Section 4.4 Non-Contravention; Consents",
       "quote": "No vote of Parent\u2019s stockholders is necessary to approve this Agreement or any of the Transactions."
@@ -981,7 +982,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "PR-2",
+      "section": "S2",
       "section_id": "PR-2",
       "section_label": "Press release",
       "quote": "The closing of the proposed transaction will be subject to certain conditions, including the expiration of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act"
@@ -1031,7 +1032,7 @@
       "status": "pass",
       "reasons": [],
       "value": 300563308.0,
-      "section": "8.3",
+      "section": "S107",
       "section_id": "8.3",
       "section_label": "Section 8.3 Expenses; Termination Fees",
       "quote": "\u201cCompany Termination Fee\u201d shall mean a cash amount equal to $300,563,308.00."
@@ -1041,7 +1042,7 @@
       "status": "pass",
       "reasons": [],
       "value": 462405090.0,
-      "section": "8.3-p2",
+      "section": "S108",
       "section_id": "8.3-p2",
       "section_label": "Section 8.3 Expenses; Termination Fees",
       "quote": "a cash amount equal to $462,405,090.00 (the \u201cReverse Termination Fee\u201d)"
@@ -1051,7 +1052,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Antitrust/regulatory failure: termination under 8.1(b) for an antitrust order, 8.1(d) end-date termination when only antitrust conditions remain unsatisfied, or 8.1(g) Company termination for Parent breach of the antitrust covenant in Section 6.2",
-      "section": "8.3-p2",
+      "section": "S108",
       "section_id": "8.3-p2",
       "section_label": "Section 8.3 Expenses; Termination Fees",
       "quote": "the Company pursuant to Section 8.1(g) in connection with a breach by Parent or Purchaser of any covenant or agreement set forth in Section 6.2 hereof relating to the Antitrust Laws"
@@ -1061,7 +1062,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2026-05-13",
-      "section": "8.1",
+      "section": "S103",
       "section_id": "8.1",
       "section_label": "Section 8.1 Termination",
       "quote": "on or prior to 5:00 p.m. Eastern Time on May 13, 2026 (such date, the \u201cEnd Date\u201d)"
@@ -1071,7 +1072,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Automatically extended by 90 days if the Annex I clause (e) conditions (regulatory) are still outstanding at the initial End Date",
-      "section": "8.1",
+      "section": "S103",
       "section_id": "8.1",
       "section_label": "Section 8.1 Termination",
       "quote": "the End Date shall be automatically extended for an additional 90 days if the conditions set forth in clause \u201ce\u201d of Annex I are still outstanding"
@@ -1101,7 +1102,7 @@
       "status": "pass",
       "reasons": [],
       "value": "in the first quarter of 2026",
-      "section": "PR-2",
+      "section": "S2",
       "section_id": "PR-2",
       "section_label": "Press release",
       "quote": "The transaction is expected to close in the first quarter of 2026"
@@ -1111,7 +1112,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "9.5",
+      "section": "S114",
       "section_id": "9.5",
       "section_label": "Section 9.5 Applicable Laws; Jurisdiction; Specific Performance; Remedies",
       "quote": "the Parties shall be entitled to seek an injunction, specific performance, or other equitable relief"
@@ -2488,7 +2489,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Merck",
-      "section": "PR-1",
+      "section": "S15",
       "section_id": "PR-1",
       "section_label": "Press release",
       "quote": "Merck (NYSE: MRK), known as MSD outside of the United States and Canada"
@@ -2508,7 +2509,7 @@
       "status": "pass",
       "reasons": [],
       "value": 221.5,
-      "section": "PR-1",
+      "section": "S15",
       "section_id": "PR-1",
       "section_label": "Press release",
       "quote": "will acquire Cidara for $221.50 per share in cash, for a total transaction value of approximately $9.2 billion."
@@ -2518,7 +2519,7 @@
       "status": "pass",
       "reasons": [],
       "value": 221.5,
-      "section": "PR-1",
+      "section": "S15",
       "section_id": "PR-1",
       "section_label": "Press release",
       "quote": "will acquire Cidara for $221.50 per share in cash"
@@ -2538,7 +2539,7 @@
       "status": "pass",
       "reasons": [],
       "value": "cash",
-      "section": "PR-1",
+      "section": "S15",
       "section_id": "PR-1",
       "section_label": "Press release",
       "quote": "will acquire Cidara for $221.50 per share in cash"
@@ -2578,7 +2579,7 @@
       "status": "pass",
       "reasons": [],
       "value": "tender_offer",
-      "section": "PR-2",
+      "section": "S16",
       "section_id": "PR-2",
       "section_label": "Press release",
       "quote": "The acquisition is subject to a majority of Cidara Therapeutics\u2019 stockholders tendering their shares in a tender offer that will be initiated by a subsidiary of Merck."
@@ -2588,7 +2589,7 @@
       "status": "pass",
       "reasons": [],
       "value": false,
-      "section": "2.1",
+      "section": "S1",
       "section_id": "2.1",
       "section_label": "Section 2.1 Merger of Purchaser into the Company",
       "quote": "in accordance with Section 251(h) of the DGCL, at the Effective Time, the Company and Parent shall consummate the Merger"
@@ -2608,7 +2609,7 @@
       "status": "pass",
       "reasons": [],
       "value": true,
-      "section": "PR-2",
+      "section": "S16",
       "section_id": "PR-2",
       "section_label": "Press release",
       "quote": "the expiration of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act and other customary conditions"
@@ -2658,7 +2659,7 @@
       "status": "pass",
       "reasons": [],
       "value": 300563308.0,
-      "section": "8.3",
+      "section": "S32",
       "section_id": "8.3",
       "section_label": "Section 8.3 Expenses; Termination Fees",
       "quote": "As used herein, \u201cCompany Termination Fee\u201d shall mean a cash amount equal to $300,563,308.00."
@@ -2668,7 +2669,7 @@
       "status": "pass",
       "reasons": [],
       "value": 462405090.0,
-      "section": "8.3-p2",
+      "section": "S34",
       "section_id": "8.3-p2",
       "section_label": "Section 8.3 Expenses; Termination Fees",
       "quote": "a cash amount equal to $462,405,090.00 (the \u201cReverse Termination Fee\u201d)"
@@ -2678,7 +2679,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Antitrust-related failure: termination under Section 8.1(b) for an antitrust order, End Date termination with antitrust conditions unsatisfied, or Company termination for breach of antitrust covenants under Section 8.1(g).",
-      "section": "8.3-p2",
+      "section": "S34",
       "section_id": "8.3-p2",
       "section_label": "Section 8.3 Expenses; Termination Fees",
       "quote": "this Agreement is terminated by either Parent or the Company pursuant to Section 8.1(b) (to the extent the applicable order, decree, ruling or other action causing such termination arises under the HSR Act or any other Antitrust Laws)"
@@ -2688,7 +2689,7 @@
       "status": "pass",
       "reasons": [],
       "value": "2026-05-13",
-      "section": "8.1",
+      "section": "S33",
       "section_id": "8.1",
       "section_label": "Section 8.1 Termination",
       "quote": "shall not have occurred on or prior to 5:00 p.m. Eastern Time on May 13, 2026"
@@ -2698,7 +2699,7 @@
       "status": "pass",
       "reasons": [],
       "value": "Automatically extended by 90 days if the conditions in clause \u201ce\u201d of Annex I are still outstanding as of the initial End Date.",
-      "section": "8.1",
+      "section": "S33",
       "section_id": "8.1",
       "section_label": "Section 8.1 Termination",
       "quote": "the End Date shall be automatically extended for an additional 90 days if the conditions set forth in clause \u201ce\u201d of Annex I are still outstanding as of the initial End Date"
@@ -2728,7 +2729,7 @@
       "status": "pass",
       "reasons": [],
       "value": "in the first quarter of 2026",
-      "section": "PR-2",
+      "section": "S16",
       "section_id": "PR-2",
       "section_label": "Press release",
       "quote": "The transaction is expected to close in the first quarter of 2026"
@@ -2785,134 +2786,134 @@
    "effort": "low",
    "fields": {
     "acquirer": {
-     "quote": "MERCK SHARP & DOHME LLC",
+     "value": "Merck Sharp & Dohme LLC",
      "section": "SIG",
-     "value": "Merck Sharp & Dohme LLC"
+     "quote": "MERCK SHARP & DOHME LLC"
     },
     "agreement_date": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "offer_price_per_share": {
-     "quote": "for $221.50 per Common Share (such amount or any higher amount per share paid pursuant to the Offer",
+     "value": 221.5,
      "section": "PRE",
-     "value": 221.5
+     "quote": "for $221.50 per Common Share (such amount or any higher amount per share paid pursuant to the Offer"
     },
     "cash_per_share": {
-     "quote": "for $221.50 per Common Share (such amount or any higher amount per share paid pursuant to the Offer",
+     "value": 221.5,
      "section": "PRE",
-     "value": 221.5
+     "quote": "for $221.50 per Common Share (such amount or any higher amount per share paid pursuant to the Offer"
     },
     "exchange_ratio": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "consideration_type": {
-     "quote": "for $221.50 per Common Share (such amount or any higher amount per share paid pursuant to the Offer",
+     "value": "cash",
      "section": "PRE",
-     "value": "cash"
+     "quote": "for $221.50 per Common Share (such amount or any higher amount per share paid pursuant to the Offer"
     },
     "collar": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "cvr": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "unaffected_price": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "structure": {
-     "quote": "be effected pursuant to Section 251(h) of the DGCL and shall, subject to satisfaction of the conditions set forth in this Agreement, be consummated as soon as practicable following the Offer Acceptance Time",
-     "section": "PRE",
-     "value": "tender_offer"
+     "value": "tender_offer",
+     "section": "PRE-p2",
+     "quote": "Each of Parent, Purchaser and the Company acknowledges and agrees that the Merger shall be effected pursuant to Section 251(h) of the DGCL"
     },
     "target_shareholder_vote": {
-     "quote": "no vote of the holders of any class or series of the Company\u2019s capital stock will be required in order to adopt this Agreement and the Merger.",
+     "value": false,
      "section": "3.23",
-     "value": false
+     "quote": "no vote of the holders of any class or series of the Company\u2019s capital stock will be required in order to adopt this Agreement and the Merger."
     },
     "acquirer_shareholder_vote": {
-     "quote": "No vote of Parent\u2019s stockholders is necessary to approve this Agreement or any of the Transactions.",
+     "value": false,
      "section": "4.4",
-     "value": false
+     "quote": "No vote of Parent\u2019s stockholders is necessary to approve this Agreement or any of the Transactions."
     },
     "hsr_required": {
-     "quote": "The closing of the proposed transaction will be subject to certain conditions, including the expiration of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act",
+     "value": true,
      "section": "PR-2",
-     "value": true
+     "quote": "The closing of the proposed transaction will be subject to certain conditions, including the expiration of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act"
     },
     "other_antitrust_or_foreign_approvals": {
-     "quote": null,
-     "section": null,
-     "value": null
+     "value": null,
+     "section": "8.3-p2",
+     "quote": "the Regulatory Condition (as such condition relates to the HSR Act and any other Antitrust Laws)"
     },
     "cfius_required": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "sector_regulators": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "financing_condition": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "target_termination_fee_usd": {
-     "quote": "shall mean a cash amount equal to $300,563,308.00",
+     "value": 300563308,
      "section": "8.3",
-     "value": 300563308
+     "quote": "shall mean a cash amount equal to $300,563,308.00"
     },
     "reverse_termination_fee_usd": {
-     "quote": "Parent will promptly pay or cause to be paid to the Company a cash amount equal to $462,405,090.00",
+     "value": 462405090,
      "section": "8.3-p2",
-     "value": 462405090
+     "quote": "Parent will promptly pay or cause to be paid to the Company a cash amount equal to $462,405,090.00"
     },
     "reverse_fee_trigger": {
-     "quote": "this Agreement is terminated by the Company pursuant to Section 8.1(g) in connection with a breach by Parent or Purchaser of any covenant or agreement set forth in Section 6.2",
+     "value": "Termination under Section 8.1(b) for an antitrust-related order; termination under Section 8.1(d) (End Date) while the antitrust/HSR Regulatory Condition or Offer Condition (e) is unsatisfied; or Company termination for Parent breach of the Section 6.2 antitrust covenants",
      "section": "8.3-p2",
-     "value": "Termination under Section 8.1(b) for an antitrust-related order; termination under Section 8.1(d) (End Date) while the antitrust/HSR Regulatory Condition or Offer Condition (e) is unsatisfied; or Company termination for Parent breach of the Section 6.2 antitrust covenants"
+     "quote": "this Agreement is terminated by the Company pursuant to Section 8.1(g) in connection with a breach by Parent or Purchaser of any covenant or agreement set forth in Section 6.2"
     },
     "outside_date": {
-     "quote": "on May 13, 2026 (such date, the \u201cEnd Date\u201d)",
+     "value": "2026-05-13",
      "section": "8.1",
-     "value": "2026-05-13"
+     "quote": "on May 13, 2026 (such date, the \u201cEnd Date\u201d)"
     },
     "outside_date_extension": {
-     "quote": "the End Date shall be automatically extended for an additional 90 days if the conditions set forth in clause \u201ce\u201d of Annex I are still outstanding",
+     "value": "Automatically extended for an additional 90 days if the conditions set forth in clause \u201ce\u201d of Annex I are still outstanding as of the initial End Date",
      "section": "8.1",
-     "value": "Automatically extended for an additional 90 days if the conditions set forth in clause \u201ce\u201d of Annex I are still outstanding as of the initial End Date"
+     "quote": "the End Date shall be automatically extended for an additional 90 days if the conditions set forth in clause \u201ce\u201d of Annex I are still outstanding"
     },
     "go_shop_days": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "go_shop_reduced_fee_usd": {
-     "quote": null,
+     "value": null,
      "section": null,
-     "value": null
+     "quote": null
     },
     "expected_closing": {
-     "quote": "The transaction is expected to close in the first quarter of 2026",
+     "value": "in the first quarter of 2026",
      "section": "PR-2",
-     "value": "in the first quarter of 2026"
+     "quote": "The transaction is expected to close in the first quarter of 2026"
     },
     "specific_performance": {
-     "quote": "the Parties shall be entitled to seek an injunction, specific performance, or other equitable relief, to prevent breaches of this Agreement",
+     "value": true,
      "section": "9.5",
-     "value": true
+     "quote": "the Parties shall be entitled to seek an injunction, specific performance, or other equitable relief, to prevent breaches of this Agreement"
     }
    },
    "error": null,
@@ -3897,68 +3898,49 @@
      "step": "submit",
      "turn": 21,
      "n": 1,
-     "pass": 14,
-     "fail": [
-      "structure"
-     ],
-     "not_stated": 11
-    },
-    {
-     "step": "verifier_feedback",
-     "turn": 21,
-     "text": "The verifier rejected these fields:\n- structure: quote not found verbatim in Preamble Parties and recitals (it appears in PRE)\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
-    },
-    {
-     "step": "note",
-     "turn": 22,
-     "text": "The verifier rejected only the `structure` quote, which is in the recitals (PRE), not PRE-p2. I'm fixing that and also clearing `other_antitrust_or_foreign_approvals`, which had a value with a quote that didn't support it."
-    },
-    {
-     "step": "submit",
-     "turn": 22,
-     "n": 2,
      "pass": 15,
      "fail": [],
      "not_stated": 11
     }
    ],
-   "submissions": 2,
+   "submissions": 1,
    "field_source": {
-    "acquirer": "submission 2",
-    "agreement_date": "submission 2",
-    "offer_price_per_share": "submission 2",
-    "cash_per_share": "submission 2",
-    "exchange_ratio": "submission 2",
-    "consideration_type": "submission 2",
-    "collar": "submission 2",
-    "cvr": "submission 2",
-    "unaffected_price": "submission 2",
-    "structure": "submission 2",
-    "target_shareholder_vote": "submission 2",
-    "acquirer_shareholder_vote": "submission 2",
-    "hsr_required": "submission 2",
-    "other_antitrust_or_foreign_approvals": "submission 2",
-    "cfius_required": "submission 2",
-    "sector_regulators": "submission 2",
-    "financing_condition": "submission 2",
-    "target_termination_fee_usd": "submission 2",
-    "reverse_termination_fee_usd": "submission 2",
-    "reverse_fee_trigger": "submission 2",
-    "outside_date": "submission 2",
-    "outside_date_extension": "submission 2",
-    "go_shop_days": "submission 2",
-    "go_shop_reduced_fee_usd": "submission 2",
-    "expected_closing": "submission 2",
-    "specific_performance": "submission 2"
+    "acquirer": "submission 1",
+    "agreement_date": "submission 1",
+    "offer_price_per_share": "submission 1",
+    "cash_per_share": "submission 1",
+    "exchange_ratio": "submission 1",
+    "consideration_type": "submission 1",
+    "collar": "submission 1",
+    "cvr": "submission 1",
+    "unaffected_price": "submission 1",
+    "structure": "submission 1",
+    "target_shareholder_vote": "submission 1",
+    "acquirer_shareholder_vote": "submission 1",
+    "hsr_required": "submission 1",
+    "other_antitrust_or_foreign_approvals": "submission 1",
+    "cfius_required": "submission 1",
+    "sector_regulators": "submission 1",
+    "financing_condition": "submission 1",
+    "target_termination_fee_usd": "submission 1",
+    "reverse_termination_fee_usd": "submission 1",
+    "reverse_fee_trigger": "submission 1",
+    "outside_date": "submission 1",
+    "outside_date_extension": "submission 1",
+    "go_shop_days": "submission 1",
+    "go_shop_reduced_fee_usd": "submission 1",
+    "expected_closing": "submission 1",
+    "specific_performance": "submission 1"
    },
    "first_submission_summary": {
-    "pass": 14,
-    "fail": 1,
+    "pass": 15,
+    "fail": 0,
+    "missing": 0,
     "not_stated": 11,
     "given": 15,
-    "pass_rate": 0.933
+    "pass_rate": 1.0
    },
-   "turns": 23,
+   "turns": 22,
    "verify": {
     "fields": {
      "acquirer": {
@@ -4056,10 +4038,10 @@
       "status": "pass",
       "reasons": [],
       "value": "tender_offer",
-      "section": "PRE",
+      "section": "PRE-p2",
       "section_id": "PRE",
       "section_label": "Preamble Parties and recitals",
-      "quote": "be effected pursuant to Section 251(h) of the DGCL and shall, subject to satisfaction of the conditions set forth in this Agreement, be consummated as soon as practicable following the Offer Acceptance Time"
+      "quote": "Each of Parent, Purchaser and the Company acknowledges and agrees that the Merger shall be effected pursuant to Section 251(h) of the DGCL"
      },
      "target_shareholder_vote": {
       "field": "target_shareholder_vote",
@@ -4096,10 +4078,10 @@
       "status": "not stated",
       "reasons": [],
       "value": null,
-      "section": null,
+      "section": "8.3-p2",
       "section_id": null,
       "section_label": null,
-      "quote": null
+      "quote": "the Regulatory Condition (as such condition relates to the HSR Act and any other Antitrust Laws)"
      },
      "cfius_required": {
       "field": "cfius_required",
@@ -4232,14 +4214,14 @@
     }
    },
    "usage": {
-    "llm_calls": 23,
-    "input_tokens": 918367,
-    "output_tokens": 17267,
-    "cache_read_tokens": 854611,
-    "cost_usd": 0.02515,
-    "llm_seconds": 120.49,
-    "cached_calls": 23,
-    "wall_seconds": 0.24
+    "llm_calls": 22,
+    "input_tokens": 852190,
+    "output_tokens": 13881,
+    "cache_read_tokens": 790165,
+    "cost_usd": 0.022596,
+    "llm_seconds": 107.37,
+    "cached_calls": 22,
+    "wall_seconds": 0.21
    },
    "calls": [
     {
@@ -4505,18 +4487,6 @@
      "seconds": 16.51,
      "cached": true,
      "stop_reason": "tool_use"
-    },
-    {
-     "tag": "v3:22",
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "output_tokens": 3386,
-     "cache_read_input_tokens": 64446,
-     "cache_creation_input_tokens": 1729,
-     "cost_usd": 0.002554,
-     "seconds": 13.12,
-     "cached": true,
-     "stop_reason": "tool_use"
     }
    ]
   }
@@ -4621,10 +4591,10 @@
      "status": "pass",
      "reasons": [],
      "value": "tender_offer",
-     "section": "PRE",
+     "section": "PRE-p2",
      "section_id": "PRE",
      "section_label": "Preamble Parties and recitals",
-     "quote": "be effected pursuant to Section 251(h) of the DGCL and shall, subject to satisfaction of the conditions set forth in this Agreement, be consummated as soon as practicable following the Offer Acceptance Time"
+     "quote": "Each of Parent, Purchaser and the Company acknowledges and agrees that the Merger shall be effected pursuant to Section 251(h) of the DGCL"
     },
     "target_shareholder_vote": {
      "field": "target_shareholder_vote",
@@ -4661,10 +4631,10 @@
      "status": "not stated",
      "reasons": [],
      "value": null,
-     "section": null,
+     "section": "8.3-p2",
      "section_id": null,
      "section_label": null,
-     "quote": null
+     "quote": "the Regulatory Condition (as such condition relates to the HSR Act and any other Antitrust Laws)"
     },
     "cfius_required": {
      "field": "cfius_required",
@@ -4866,7 +4836,7 @@
    "status": "pass",
    "section_id": "PRE",
    "section_label": "Preamble Parties and recitals",
-   "quote": "be effected pursuant to Section 251(h) of the DGCL and shall, subject to satisfaction of the conditions set forth in this Agreement, be consummated as soon as practicable following the Offer Acceptance Time"
+   "quote": "Each of Parent, Purchaser and the Company acknowledges and agrees that the Merger shall be effected pursuant to Section 251(h) of the DGCL"
   },
   "target_shareholder_vote": {
    "value": false,
@@ -4894,7 +4864,7 @@
    "status": "not stated",
    "section_id": null,
    "section_label": null,
-   "quote": null
+   "quote": "the Regulatory Condition (as such condition relates to the HSR Act and any other Antitrust Laws)"
   },
   "cfius_required": {
    "value": null,
@@ -5367,7 +5337,7 @@
     "cache_creation_input_tokens": 2649,
     "cost_usd": 0.024191,
     "seconds": 13.73,
-    "cached": false,
+    "cached": true,
     "stop_reason": "end_turn"
    }
   ],
@@ -5634,22 +5604,22 @@
     "wall_seconds": 0.13
    },
    "v3": {
-    "llm_calls": 23,
-    "input_tokens": 918367,
-    "output_tokens": 17267,
-    "cache_read_tokens": 854611,
-    "cost_usd": 0.02515,
-    "llm_seconds": 120.49,
-    "cached_calls": 23,
-    "wall_seconds": 0.24
+    "llm_calls": 22,
+    "input_tokens": 852190,
+    "output_tokens": 13881,
+    "cache_read_tokens": 790165,
+    "cost_usd": 0.022596,
+    "llm_seconds": 107.37,
+    "cached_calls": 22,
+    "wall_seconds": 0.21
    }
   },
   "memo": {
    "cost_usd": 0.024191,
    "seconds": 13.73
   },
-  "wall_seconds": 16.4,
-  "ledger_total_usd": 0.4954
+  "wall_seconds": 1.8,
+  "ledger_total_usd": 2.9059
  },
  "slug": "CDTX_2025-11-14"
 }

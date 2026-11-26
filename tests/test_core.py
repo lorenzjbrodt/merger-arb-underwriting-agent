@@ -101,3 +101,18 @@ def test_memo_number_check():
     assert memo_violations("The spread is 1.2% at $207.52, closing 2026-05-22 after 235 days; fee $1.0 billion.", allowed, years) == []
     bad = memo_violations("The spread is 2.4% and the fee $900 million (Section 8.3).", allowed, years)
     assert [b["token"] for b in bad] == ["2.4%", "$900 million"]
+
+
+def test_meaning_rule_window_shop_is_not_a_go_shop():
+    text = "\n".join(["Section 1.1 Definitions. As used herein:",
+                      *[f"“Term {i}” means the thing number {i} in this Agreement, as amended from time to time and in effect." for i in range(1, 7)],
+                      "“Window Shop Period” means the period ending at 11:59 p.m. on the date that is forty-five (45) days after the date of this Agreement.",
+                      "“Go-Shop Period” means the period ending on the date that is thirty (30) days after the date of this Agreement.",
+                      "Section 2.1 The Merger. Merger Sub shall merge with and into the Company on the terms set forth in this Agreement.",
+                      "Section 2.2 Closing. The closing shall take place on the third Business Day after the conditions are satisfied."])
+    ch = chunk_agreement(text)
+    sec = next(c.id for c in ch if c.section == "1.1")
+    bad = check_field("go_shop_days", {"value": 45, "section": sec, "quote": "the date that is forty-five (45) days after the date of this Agreement"}, ch)
+    assert bad["status"] == "fail" and bad["reasons"][0].startswith("meaning")
+    good = check_field("go_shop_days", {"value": 30, "section": sec, "quote": "the date that is thirty (30) days after the date of this Agreement"}, ch)
+    assert good["status"] == "pass"
