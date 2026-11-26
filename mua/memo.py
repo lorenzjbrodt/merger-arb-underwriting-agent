@@ -26,10 +26,13 @@ Rules
   Do not compute, add, convert or annualize anything yourself.
 - Tie each risk to the terms it comes from and cite their section ids exactly as listed in FACTS ("section" fields).
 - Monitoring dates must be taken from FACTS.candidate_dates (or null for an event without a known date).
+- Break risk: the summary weighs P1's break probability against the break-even, as FACTS.break_risk.verdict states it.
+  The raw market-implied probability may appear only as a secondary figure and only with its explanation
+  (FACTS.break_risk.raw_market_implied_note). Never compare a spread or a return with a probability.
 - Be specific to this deal, short and plain. No boilerplate, no advice beyond what the numbers show.
 
 Return one JSON object and nothing else:
-{"summary": "2-3 sentences: the deal, what the spread pays for the risk taken, the main risk",
+{"summary": "2-3 sentences: the deal, P1's break probability against the break-even (FACTS.break_risk), the main risk",
  "risks": [{"title": "...", "why": "1-2 sentences", "sections": ["..."]}, {"...": "..."}, {"...": "..."}],
  "thesis_breakers": ["...", "..."],
  "monitoring": [{"date": "YYYY-MM-DD or null", "trigger": "..."}]}
@@ -141,11 +144,35 @@ def build_facts(run: dict) -> dict:
         "returns": {"expected_return": pct(rt.get("expected_return")), "expected_days": f"{rt['expected_days']:.0f}" if rt.get("expected_days") else None,
                     "expected_annualized_return": pct(rt.get("expected_annualized_return"), 1),
                     "break_even_p_break": pct(rt.get("break_even_p_break"), 1), "p_topped": pct(rt.get("p_topped"))},
+        "break_risk": break_risk(rt),
         "candidate_dates": cand,
         "not_found_or_review": [NICE.get(n, n) + (" (not stated)" if r["status"] == "not stated" else " (failed verification)")
                                 for n, r in ver.items() if r["status"] != "pass" and n in KEY_TERMS],
     }
     return facts
+
+
+def break_risk(rt: dict) -> dict | None:
+    """P1's break probability against the break-even, decided in code (pipeline 1.3). The raw market-implied
+    probability is kept only as a secondary figure with its assumption spelled out."""
+    pb, be, pm = rt.get("p_break"), rt.get("break_even_p_break"), rt.get("p_mkt")
+    if pb is None or be is None:
+        return None
+    calibrated = "logistic" in (rt.get("p_break_source") or "")
+    name = "calibrated break probability" if calibrated else "historical break probability"
+    gap = abs(be - pb) * 100
+    side = ("below", "pays for") if pb < be else ("above", "does not pay for")
+    out = {"p_break": pct(pb, 1), "p_break_kind": name, "p_break_source": rt.get("p_break_source"), "break_even": pct(be, 1),
+           "gap": f"{gap:.1f} percentage points",
+           "verdict": f"P1's {name} ({pct(pb, 1)}) is {side[0]} the break-even ({pct(be, 1)}) by {gap:.1f} percentage points: "
+                      f"the spread {side[1]} the modelled break risk."}
+    if pm is not None and rt.get("unaffected_price") and rt.get("price"):
+        fall = 1 - rt["unaffected_price"] / rt["price"]
+        out["raw_market_implied"] = pct(pm, 1)
+        out["raw_market_implied_note"] = (f"The raw market-implied probability ({pct(pm, 1)}) assumes that a break sends the price "
+                                          f"back to the unaffected {usd(rt['unaffected_price'], True)} (a {pct(fall, 1)} fall); P1's "
+                                          f"day-1 market logistic, fitted on 2001-2018 deals, turns it into the calibrated {pct(pb, 1)}.")
+    return out
 
 
 def allowed_numbers(facts: dict) -> tuple[list[float], set[int]]:
@@ -177,6 +204,55 @@ def check(prose: dict, facts: dict, chunks: list[Chunk]) -> list[str]:
             out.append(f"monitoring date {d} is not one of FACTS.candidate_dates")
     if len(prose.get("risks", [])) != 3:
         out.append(f"{len(prose.get('risks', []))} risks instead of 3")
+    out += break_risk_violations(prose, facts)
+    return out
+
+
+_CH = r"(?:[^.;:]|(?<=\d)\.(?=\d))"           # any character of the same clause (a decimal point does not end it)
+_PROB = r"probabilit\w*|break-even|p\(break\)|p_mkt"
+_CMP = r"\b(?:above|below|beyond|exceed\w*|over|under|than|past|higher|lower|greater|less)\b"
+_SPREAD_VS_PROB = [
+    re.compile(rf"\bspreads?\b(?:(?!{_PROB}){_CH}){{0,80}}?{_CMP}{_CH}{{0,60}}?(?:{_PROB})", re.I),
+    re.compile(rf"(?:{_PROB})(?:(?!spread){_CH}){{0,80}}?{_CMP}(?:(?!{_PROB}){_CH}){{0,60}}?\bspreads?\b", re.I),
+]
+_EXPLAINED = re.compile(r"(?i)unaffected|falls? back|fell back|sends? the price|raw|assum")
+
+
+def _sentences(text: str) -> list[str]:
+    return [x for x in re.split(r"(?<=[.!?])\s+(?=[A-Z(])", str(text)) if x.strip()]
+
+
+def _has_pct(sentence: str, value: str | None) -> bool:
+    if not value or value == "n/a":
+        return False
+    v = float(value.rstrip("%"))
+    return any(abs(float(x) - v) <= 0.051 for x in re.findall(r"(\d+(?:\.\d+)?)\s*(?:%|percent)", sentence))
+
+
+def break_risk_violations(prose: dict, facts: dict) -> list[str]:
+    """Pipeline 1.3 rules: the summary weighs P1's break probability against the break-even; the raw market-implied
+    probability appears only with its explanation and never alone against the break-even; no spread is compared
+    with a probability."""
+    out, br = [], facts.get("break_risk")
+    texts = [("summary", prose.get("summary", ""))] + [(f"risk {i + 1}", f"{r.get('title', '')}. {r.get('why', '')}") for i, r in enumerate(prose.get("risks", []))] \
+        + [("thesis breaker", t) for t in prose.get("thesis_breakers", [])] + [("monitoring", m.get("trigger", "")) for m in prose.get("monitoring", [])]
+    if br:
+        summ = str(prose.get("summary", ""))
+        if not (_has_pct(summ, br["p_break"]) and _has_pct(summ, br["break_even"])):
+            out.append(f"the summary must weigh P1's {br['p_break_kind']} ({br['p_break']}) against the break-even ({br['break_even']})")
+        raw = br.get("raw_market_implied")
+        for where, t in texts:
+            for sent in _sentences(t):
+                if raw and _has_pct(sent, raw) and not _has_pct(sent, br["p_break"]):
+                    if _has_pct(sent, br["break_even"]):
+                        out.append(f"{where}: the raw market-implied probability ({raw}) is set against the break-even instead of "
+                                   f"P1's {br['p_break_kind']} ({br['p_break']}): \"{sent[:160]}\"")
+                    elif not _EXPLAINED.search(sent):
+                        out.append(f"{where}: the raw market-implied probability ({raw}) appears without its explanation: \"{sent[:160]}\"")
+    for where, t in texts:
+        for sent in _sentences(t):
+            if any(rx.search(sent) for rx in _SPREAD_VS_PROB):
+                out.append(f"{where}: a spread is compared with a probability: \"{sent[:160]}\"")
     return out
 
 
@@ -228,13 +304,14 @@ def render(run: dict, f: dict, p: dict, gate: str, problems: list[str]) -> str:
           f"| Stated expected closing | {t['stated_expected_closing']} |", f"| Outside date | {t['outside_date']} |",
           f"| Timing model | {t['model']} |", "",
           "## Break risk and downside", "", "| | |", "|---|---|",
-          f"| Market-implied p_mkt | {m['market_implied_p_mkt']} (unaffected price {m['unaffected_price']}) |",
-          f"| P(adverse break) | {m['p_adverse_break']} ({m['p_break_source']}) |",
+          f"| P(adverse break), P1 | {m['p_adverse_break']} ({m['p_break_source']}) |",
+          f"| Raw market-implied probability | {m['market_implied_p_mkt']} (if a break sent the price back to the unaffected {m['unaffected_price']}; not P1's estimate) |",
           f"| Loss if it breaks | {m['loss_if_break']} (P1 sizing value) → downside price {m['downside_price']} |", "",
           "## Expected return", "", "| | |", "|---|---|",
           f"| Expected return · expected holding days | {r['expected_return']} · {r['expected_days'] or 'n/a'} |",
           f"| **Expected annualized return** | **{r['expected_annualized_return']}** |",
-          f"| Break-even break probability (spread / (spread + loss)) | {r['break_even_p_break']} vs model {m['p_adverse_break']} |", ""]
+          f"| Break-even break probability (spread / (spread + loss)) | {r['break_even_p_break']} vs P1's {m['p_adverse_break']} |",
+          f"| Verdict (computed) | {(f.get('break_risk') or {}).get('verdict', 'n/a: no price')} |", ""]
     if run["returns"].get("sensitivity") and not run["returns"].get("price"):
         L += ["No price: expected annualized return at other spreads.", "", "| Spread | Price | P(break) | Expected annualized return |", "|---|---|---|---|"]
         for s in run["returns"]["sensitivity"]:

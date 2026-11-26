@@ -199,3 +199,17 @@ Every choice made while building the agent without asking, with the reason. Newe
     (b) v3 returned the foreign approvals as not stated although closing depends on Foreign Investment Law approvals
     (the jurisdictions sit in the non-public disclosure letter); the memo lists the field under "needing review";
     (c) v0 declined to fill the schema for a deal after its training data, as it should.
+33. **Pipeline 1.3: the memo weighs the right probability** (memo only, developed on PTC and the three demo deals; not
+    on evaluation results). Code now writes the break-risk verdict into FACTS: P1's break probability (calibrated by the
+    day-1 market logistic, or the historical rate when there is no unaffected price) against the break-even, with the
+    gap in percentage points; the raw market-implied probability is kept only as a secondary figure with its
+    assumption spelled out (the fall back to the unaffected price). The prompt asks the summary to state that verdict,
+    and the memo check gained three deterministic rules: the summary must name both P1's probability and the
+    break-even; the raw market-implied probability may appear only with its explanation and never alone against the
+    break-even; no sentence may compare a spread with a probability. As before, a failing draft gets one rewrite with
+    the violations, then goes to human review. On the four dev deals, PTC and EA shipped after one rewrite, Cidara and
+    Kenvue at once. Extraction, prompts for extraction and the verifier are unchanged; the 1.3 evaluation pass exists
+    only to show that.
+34. **Evaluation runner options for the requested checks** (not pipeline code): `--label` writes to its own folder,
+    `--model` runs a pre-registered model ablation, and `--fresh` bypasses the response cache by giving the run its own
+    cache folder, so the original responses stay untouched and the repeat stays reproducible.

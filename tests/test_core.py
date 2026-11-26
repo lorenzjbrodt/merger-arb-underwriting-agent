@@ -125,3 +125,21 @@ def test_live_quote_skips_unfinished_bar():
     c = complete_bars(h)
     assert len(c) == 2 and c["Close"].iloc[-1] == 108.70
     assert complete_bars(pd.DataFrame({"Close": [float("nan")]})) is None
+
+
+def test_memo_break_risk_rules():
+    from mua.memo import break_risk, break_risk_violations
+    br = break_risk({"p_break": 0.026, "break_even_p_break": 0.128, "p_mkt": 0.148, "unaffected_price": 144.03, "price": 196.0,
+                     "p_break_source": "P1 day-1 market logistic (p_mkt and spread)"})
+    assert "below the break-even" in br["verdict"] and br["raw_market_implied"] == "14.8%"
+    facts = {"break_risk": br}
+    good = {"summary": "At $196.00 the spread is 4.59%. P1's calibrated break probability of 2.6% sits well below the 12.8% "
+                       "break-even. The raw market-implied 14.8% assumes a fall back to the unaffected $144.03.",
+            "risks": [], "thesis_breakers": [], "monitoring": []}
+    assert break_risk_violations(good, facts) == []
+    bad = {"summary": "The market-implied break probability of 14.8% is above the 12.8% break-even, so the spread pays thinly.",
+           "risks": [], "thesis_breakers": ["The spread widens well beyond the 12.8% break-even break probability."], "monitoring": []}
+    v = break_risk_violations(bad, facts)
+    assert any("summary must weigh" in x for x in v)
+    assert any("instead of" in x for x in v)
+    assert any("spread is compared" in x for x in v)
