@@ -1,0 +1,361 @@
+{
+ "pipeline": "1.3",
+ "code_version": "1.3",
+ "fresh_cache": false,
+ "deal_id": "E17",
+ "company": "Berry Corp (bry)",
+ "cik": "0001705873",
+ "announce_date": "2025-09-16",
+ "version": "v0",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": "no JSON in the reply (no JSON object in the reply)",
+ "summary": {
+  "pass": 0,
+  "fail": 0,
+  "missing": 26,
+  "not_stated": 0,
+  "given": 0,
+  "pass_rate": null
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "collar": {
+   "field": "collar",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "fail",
+   "reasons": [
+    "missing: the field was not returned"
+   ],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 1363,
+  "output_tokens": 848,
+  "cache_read_tokens": 1308,
+  "cost_usd": 0.000444,
+  "llm_seconds": 6.16,
+  "cached_calls": 1,
+  "wall_seconds": 0.0
+ },
+ "timing": {
+  "days": 49.9,
+  "date": "2025-11-05",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 29.1,
+  "hi_days": 212.4,
+  "lo_date": "2025-10-15",
+  "hi_date": "2026-04-16",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

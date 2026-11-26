@@ -1,0 +1,845 @@
+{
+ "pipeline": "1.1-sonnet",
+ "code_version": "1.2",
+ "fresh_cache": false,
+ "deal_id": "E06",
+ "company": "Shutterstock, Inc.",
+ "cik": "0001549346",
+ "announce_date": "2025-01-07",
+ "version": "v3",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 17,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Getty Images Holdings, Inc.",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Getty Images Holdings, Inc., a\nDelaware corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-01-06",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of January 6, 2025"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 28.8487,
+   "section": "PR-3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "$28.84870\n\nper share in cash for each share of Shutterstock common stock they own"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 9.5,
+   "section": "2.1-p3",
+   "section_id": "2.1-p3",
+   "section_label": "Section 2.1 Effect on Capital Stock (definition of \u201cMixed Election Per Share Cash Consideration\u201d)",
+   "quote": "\u201cMixed Election Per Share Cash Consideration\u201d means $9.50."
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 9.17,
+   "section": "2.1-p3",
+   "section_id": "2.1-p3",
+   "section_label": "Section 2.1 Effect on Capital Stock (definition of \u201cMixed Election Exchange Ratio\u201d)",
+   "quote": "\u201cMixed Election Exchange Ratio\u201d means 9.17."
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "mixed",
+   "section": "PR-3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "a\nmixed consideration of 9.17 shares of Getty Images common stock plus $9.50 in cash for each share of Shutterstock common stock they own."
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "PRE-p2",
+   "section_id": "PRE-p2",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "resolved to submit this Agreement to the stockholders of the Company and to recommend the adoption of this Agreement by the stockholders of the Company"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "6.1",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "The Company Stockholder Approval and the Parent Stockholder Approval\nshall have been obtained"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "6.1",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "The Company Stockholder Approval and the Parent Stockholder Approval\nshall have been obtained"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "6.1",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "Any waiting period applicable to the Transactions under the HSR Act\nshall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "4.26",
+   "section_id": "4.26",
+   "section_label": "Section 4.26 Sufficient Funds",
+   "quote": "their obligations under this Agreement, including their obligations to consummate the Transactions, are not subject to, or conditioned on, the receipt or availability of any funds or financing."
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32700000.0,
+   "section": "7.3",
+   "section_id": "7.3",
+   "section_label": "Section 7.3 Company Termination Fee",
+   "quote": "\u201cCompany Termination Fee\u201d means thirty two million seven hundred thousand dollars ($32,700,000)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32700000.0,
+   "section": "7.4-p2",
+   "section_id": "7.4-p2",
+   "section_label": "Section 7.4 Parent Termination Fee",
+   "quote": "\u201cParent Termination Fee\u201d means thirty two million seven hundred thousand dollars\n($32,700,000), in cash."
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Parent Termination Fee payable on Parent stockholder approval failure after a Parent takeover proposal, Parent adverse recommendation change, or Parent superior proposal; separate $40,000,000 Parent Additional Termination Fee if Company terminates for Existing Debt Modification failure or insufficient funds.",
+   "section": "7.4-p2",
+   "section_id": "7.4-p2",
+   "section_label": "Section 7.4 Parent Termination Fee",
+   "quote": "\u201cParent Additional Termination Fee\u201d means forty million dollars ($40,000,000), in cash."
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-01-06",
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination or Abandonment",
+   "quote": "on January 6, 2026 (the \u201cInitial End Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Automatically extended to April 6, 2026 if only regulatory (HSR/Regulatory Law) conditions remain unsatisfied, with further automatic extensions (Second Extended End Date, then Outside End Date) on the same basis or if a Regulatory Law proceeding is pending.",
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination or Abandonment",
+   "quote": "the Initial End Date will automatically be extended to 11:59 p.m., Eastern Time, on April 6, 2026 (the \u201cExtended End Date\u201d)"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "8.5",
+   "section_id": "8.5",
+   "section_label": "Section 8.5 Jurisdiction; Specific Enforcement",
+   "quote": "to enforce specifically the terms and provisions of this\nAgreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 13,
+  "input_tokens": 371785,
+  "output_tokens": 7516,
+  "cache_read_tokens": 329715,
+  "cost_usd": 0.246263,
+  "llm_seconds": 60.86,
+  "cached_calls": 0,
+  "wall_seconds": 61.09
+ },
+ "timing": {
+  "days": 139.5,
+  "date": "2025-05-26",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 87.1,
+  "hi_days": 210.9,
+  "lo_date": "2025-04-04",
+  "hi_date": "2025-08-06",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 15,
+  "fail": 2,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 0.882
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Agreement and Plan of Merger dated as of, Parent, Merger Sub",
+   "hits": [
+    "4.25",
+    "5.15-p2",
+    "5.21",
+    "6.2",
+    "PRE-p2"
+   ],
+   "labels": [
+    "Section 4.25 Organization",
+    "Section 5.15 Tax Matters (part 2/2)",
+    "Section 5.21 Parent Merger Subs, HoldCo and Merger Sub 1 Stockholder Vote",
+    "Section 6.2 Conditions to Obligations of Parent and Parent Merger Subs",
+    "Preamble Parties and recitals (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Consideration per share exchange ratio cash",
+   "hits": [
+    "2.1-p3",
+    "2.1-p6",
+    "2.1-p4",
+    "2.2-p4",
+    "2.1-p2"
+   ],
+   "labels": [
+    "Section 2.1 Effect on Capital Stock (definitions \u201cEquity Award Exchange Ratio\u201d to \u201cPer Share Cash Consideration\u201d) (part 3/6)",
+    "Section 2.1 Effect on Capital Stock: Stock Only Exchange Ratio (part 6/6)",
+    "Section 2.1 Effect on Capital Stock: Stock Only Exchange Ratio (part 4/6)",
+    "Section 2.2 Exchange of Shares (part 4/7)",
+    "Section 2.1 Effect on Capital Stock (part 2/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Termination Fee payable by the Company",
+   "hits": [
+    "7.3-p2",
+    "7.4-p2",
+    "7.3",
+    "7.4-p3",
+    "7.4"
+   ],
+   "labels": [
+    "Section 7.3 Company Termination Fee (part 2/2)",
+    "Section 7.4 Parent Termination Fee (part 2/3)",
+    "Section 7.3 Company Termination Fee (part 1/2)",
+    "Section 7.4 Parent Termination Fee (part 3/3)",
+    "Section 7.4 Parent Termination Fee (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "End Date outside date termination",
+   "hits": [
+    "7.1",
+    "7.1-p2",
+    "5.18",
+    "5.3-p3",
+    "7.4"
+   ],
+   "labels": [
+    "Section 7.1 Termination or Abandonment (part 1/3)",
+    "Section 7.1 Termination or Abandonment (part 2/3)",
+    "Section 5.18 Termination of Stockholders Agreement",
+    "Section 5.3 Access (part 3/3)",
+    "Section 7.4 Parent Termination Fee (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "premium unaffected share price expected to close",
+   "hits": [
+    "5.11-p2",
+    "PR-3",
+    "2.1-p3",
+    "7.2",
+    "2.1-p4"
+   ],
+   "labels": [
+    "Section 5.11 Indemnification and Insurance (part 2/3)",
+    "Press release (3/9)",
+    "Section 2.1 Effect on Capital Stock (definitions \u201cEquity Award Exchange Ratio\u201d to \u201cPer Share Cash Consideration\u201d) (part 3/6)",
+    "Section 7.2 Effect of Termination",
+    "Section 2.1 Effect on Capital Stock: Stock Only Exchange Ratio (part 4/6)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE-p2",
+   "label": "Preamble Parties and recitals (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.1-p2",
+   "label": "Section 2.1 Effect on Capital Stock (part 2/6)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.1-p3",
+   "label": "Section 2.1 Effect on Capital Stock (definitions \u201cEquity Award Exchange Ratio\u201d to \u201cPer Share Cash Consideration\u201d) (part 3/6)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.1-p4",
+   "label": "Section 2.1 Effect on Capital Stock: Stock Only Exchange Ratio (part 4/6)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-3",
+   "label": "Press release (3/9)"
+  },
+  {
+   "step": "search",
+   "turn": 1,
+   "query": "Getty Images Shutterstock announce merger per share value premium",
+   "hits": [
+    "PR-1",
+    "PR-3",
+    "PR-6",
+    "PR-4",
+    "PR-9",
+    "PR-2",
+    "PR-5",
+    "PRE"
+   ],
+   "labels": [
+    "Press release (1/9)",
+    "Press release (3/9)",
+    "Press release (6/9)",
+    "Press release (4/9)",
+    "Press release (9/9)",
+    "Press release (2/9)",
+    "Press release (5/9)",
+    "Preamble Parties and recitals (part 1/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-1",
+   "label": "Press release (1/9)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-4",
+   "label": "Press release (4/9)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "7.1",
+   "label": "Section 7.1 Termination or Abandonment (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "7.3",
+   "label": "Section 7.3 Company Termination Fee (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "7.4",
+   "label": "Section 7.4 Parent Termination Fee (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.4-p2",
+   "label": "Section 7.4 Parent Termination Fee (part 2/3)"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Section 6.1 Conditions to Each Party's Obligations HSR Act Regulatory Law",
+   "hits": [
+    "6.1",
+    "5.7-p3",
+    "5.7",
+    "6.2",
+    "5.7-p4"
+   ],
+   "labels": [
+    "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+    "Section 5.7 Regulatory Approvals; Efforts (part 3/4)",
+    "Section 5.7 Regulatory Approvals; Efforts (part 1/4)",
+    "Section 6.2 Conditions to Obligations of Parent and Parent Merger Subs",
+    "Section 5.7 Regulatory Approvals; Efforts (part 4/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "specific performance",
+   "hits": [
+    "8.5-p2",
+    "8.5",
+    "2.3-p3",
+    "8.17-p14",
+    "8.17-p4"
+   ],
+   "labels": [
+    "Section 8.5 Jurisdiction; Specific Enforcement (part 2/2)",
+    "Section 8.5 Jurisdiction; Specific Enforcement (part 1/2)",
+    "Section 2.3 Company Equity Awards (part 3/3)",
+    "Section 8.17 Definitions (part 14/22)",
+    "Section 8.17 Definitions (part 4/22)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "no financing condition; Parent Existing Debt Modification",
+   "hits": [
+    "5.22-p2",
+    "5.22",
+    "7.1-p3",
+    "7.4-p2",
+    "5.23-p2"
+   ],
+   "labels": [
+    "Section 5.22 Existing Debt Modifications; Parent Financing Cooperation (part 2/2)",
+    "Section 5.22 Existing Debt Modifications; Parent Financing Cooperation (part 1/2)",
+    "Section 7.1 Termination or Abandonment (part 3/3)",
+    "Section 7.4 Parent Termination Fee (part 2/3)",
+    "Section 5.23 Financing Cooperation (part 2/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Company Stockholder Approval definition adoption of this Agreement",
+   "hits": [
+    "3.1-p2",
+    "5.8-p3",
+    "5.8-p4",
+    "4.1-p2",
+    "5.8-p5"
+   ],
+   "labels": [
+    "Section 3.1 Organization; Authority; Enforceability (part 2/2)",
+    "Section 5.8 Parent Stockholder Written Consent; Preparation of Registration Statement, Information Statement and Proxy Statement/Prospectus; Stockholders Meetings (part 3/6)",
+    "Section 5.8 Parent Stockholder Written Consent; Preparation of Registration Statement, Information Statement and Proxy Statement/Prospectus; Stockholders Meetings (part 4/6)",
+    "Section 4.1 Organization; Authority; Enforceability (part 2/2)",
+    "Section 5.8 Parent Stockholder Written Consent; Preparation of Registration Statement, Information Statement and Proxy Statement/Prospectus; Stockholders Meetings (part 5/6)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "6.1",
+   "label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "6.2",
+   "label": "Section 6.2 Conditions to Obligations of Parent and Parent Merger Subs"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "8.5",
+   "label": "Section 8.5 Jurisdiction; Specific Enforcement (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.1-p3",
+   "label": "Section 7.1 Termination or Abandonment (part 3/3)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.1-p2",
+   "label": "Section 7.1 Termination or Abandonment (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "PR-2",
+   "label": "Press release (2/9)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "5.7",
+   "label": "Section 5.7 Regulatory Approvals; Efforts (part 1/4)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Financing not a condition to obligations; obligations not subject to financing",
+   "hits": [
+    "5.23-p3",
+    "5.23-p4",
+    "8.14",
+    "8.8",
+    "8.17-p11"
+   ],
+   "labels": [
+    "Section 5.23 Financing Cooperation (part 3/4)",
+    "Section 5.23 Financing Cooperation (part 4/4)",
+    "Section 8.14 Lender Related Parties",
+    "Section 8.8 Assignment; Binding Effect",
+    "Section 8.17 Definitions (part 11/22)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Regulatory Law definition foreign investment competition CMA European Commission",
+   "hits": [
+    "8.17-p18",
+    "5.7-p2",
+    "8.17",
+    "5.7-p3",
+    "8.17-p4"
+   ],
+   "labels": [
+    "Section 8.17 Definitions (part 18/22)",
+    "Section 5.7 Regulatory Approvals; Efforts (part 2/4)",
+    "Section 8.17 Definitions (part 1/22)",
+    "Section 5.7 Regulatory Approvals; Efforts (part 3/4)",
+    "Section 8.17 Definitions (part 4/22)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Parent Stockholder Approval definition Stockholder Written Consent",
+   "hits": [
+    "4.1-p2",
+    "5.8-p5",
+    "5.8-p6",
+    "5.8",
+    "5.8-p4"
+   ],
+   "labels": [
+    "Section 4.1 Organization; Authority; Enforceability (part 2/2)",
+    "Section 5.8 Parent Stockholder Written Consent; Preparation of Registration Statement, Information Statement and Proxy Statement/Prospectus; Stockholders Meetings (part 5/6)",
+    "Section 5.8 Parent Stockholder Written Consent; Preparation of Registration Statement, Information Statement and Proxy Statement/Prospectus; Stockholders Meetings (part 6/6)",
+    "Section 5.8 Parent Stockholder Written Consent; Preparation of Registration Statement, Information Statement and Proxy Statement/Prospectus; Stockholders Meetings (part 1/6)",
+    "Section 5.8 Parent Stockholder Written Consent; Preparation of Registration Statement, Information Statement and Proxy Statement/Prospectus; Stockholders Meetings (part 4/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Parent represents sufficient funds; Closing not conditioned on Financing",
+   "hits": [
+    "4.26",
+    "1.1-p2",
+    "5.22",
+    "5.23-p3",
+    "5.23-p2"
+   ],
+   "labels": [
+    "Section 4.26 Sufficient Funds",
+    "Section 1.1 The Transactions (part 2/2)",
+    "Section 5.22 Existing Debt Modifications; Parent Financing Cooperation (part 1/2)",
+    "Section 5.23 Financing Cooperation (part 3/4)",
+    "Section 5.23 Financing Cooperation (part 2/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "expected to close in 2025 second half",
+   "hits": [
+    "5.15-p2",
+    "5.3-p3",
+    "7.1",
+    "1.1",
+    "8.17-p2"
+   ],
+   "labels": [
+    "Section 5.15 Tax Matters (part 2/2)",
+    "Section 5.3 Access (part 3/3)",
+    "Section 7.1 Termination or Abandonment (part 1/3)",
+    "Section 1.1 The Transactions (part 1/2)",
+    "Section 8.17 Definitions (part 2/22)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "4.1-p2",
+   "label": "Section 4.1 Organization; Authority; Enforceability (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "5.22",
+   "label": "Section 5.22 Existing Debt Modifications; Parent Financing Cooperation (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "1.1-p2",
+   "label": "Section 1.1 The Transactions (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "5.23-p3",
+   "label": "Section 5.23 Financing Cooperation (part 3/4)"
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "\"Regulatory Law\" means antitrust foreign investment laws",
+   "hits": [
+    "8.17-p18",
+    "5.7-p2",
+    "8.17-p9",
+    "8.17-p8",
+    "5.7-p3"
+   ],
+   "labels": [
+    "Section 8.17 Definitions (part 18/22)",
+    "Section 5.7 Regulatory Approvals; Efforts (part 2/4)",
+    "Section 8.17 Definitions (part 9/22)",
+    "Section 8.17 Definitions (part 8/22)",
+    "Section 5.7 Regulatory Approvals; Efforts (part 3/4)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "8.17-p18",
+   "label": "Section 8.17 Definitions (part 18/22)"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "8.17-p9",
+   "label": "Section 8.17 Definitions (part 9/22)"
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "implied value per Shutterstock share premium closing price",
+   "hits": [
+    "PR-3",
+    "PR-9",
+    "PR-4",
+    "2.1-p3",
+    "PR-1"
+   ],
+   "labels": [
+    "Press release (3/9)",
+    "Press release (9/9)",
+    "Press release (4/9)",
+    "Section 2.1 Effect on Capital Stock (definitions \u201cEquity Award Exchange Ratio\u201d to \u201cPer Share Cash Consideration\u201d) (part 3/6)",
+    "Press release (1/9)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "financing condition shall not be a condition to Closing",
+   "hits": [
+    "1.1-p2",
+    "5.23-p3",
+    "8.17-p11",
+    "4.26",
+    "7.1-p3"
+   ],
+   "labels": [
+    "Section 1.1 The Transactions (part 2/2)",
+    "Section 5.23 Financing Cooperation (part 3/4)",
+    "Section 8.17 Definitions (part 11/22)",
+    "Section 4.26 Sufficient Funds",
+    "Section 7.1 Termination or Abandonment (part 3/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "4.26",
+   "label": "Section 4.26 Sufficient Funds"
+  },
+  {
+   "step": "submit",
+   "turn": 11,
+   "n": 1,
+   "pass": 15,
+   "fail": [
+    "reverse_fee_trigger",
+    "outside_date_extension"
+   ],
+   "not_stated": 9
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 11,
+   "text": "The verifier rejected these fields:\n- reverse_fee_trigger: value has 48 but the quote does not\n- outside_date_extension: value has 2026-04-06, 2026-07-06 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 12,
+   "n": 2,
+   "pass": 17,
+   "fail": [],
+   "not_stated": 9
+  }
+ ]
+}

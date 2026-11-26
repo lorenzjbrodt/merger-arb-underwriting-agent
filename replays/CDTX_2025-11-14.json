@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "pipeline_version": "1.1",
- "created": "2026-11-25T20:34:31",
+ "pipeline_version": "1.3",
+ "created": "2026-11-25T21:39:41",
  "as_of": "2025-11-17",
  "deal": {
   "cik": "0001610618",
@@ -4221,7 +4221,7 @@
     "cost_usd": 0.022596,
     "llm_seconds": 107.37,
     "cached_calls": 22,
-    "wall_seconds": 0.21
+    "wall_seconds": 0.22
    },
    "calls": [
     {
@@ -5232,6 +5232,14 @@
     "break_even_p_break": "3.7%",
     "p_topped": "1.41%"
    },
+   "break_risk": {
+    "p_break": "3.2%",
+    "p_break_kind": "historical break probability",
+    "p_break_source": "P1 historical adverse-break rate (no unaffected price, so no market-implied probability)",
+    "break_even": "3.7%",
+    "gap": "0.5 percentage points",
+    "verdict": "P1's historical break probability (3.2%) is below the break-even (3.7%) by 0.5 percentage points: the spread pays for the modelled break risk."
+   },
    "candidate_dates": [
     {
      "date": "2026-01-01",
@@ -5266,84 +5274,87 @@
    ]
   },
   "prose": {
-   "summary": "Merck Sharp & Dohme LLC is buying Cidara Therapeutics for $221.50 per share in cash through a tender offer, a deal value of $6.96 billion. At the illustrative price of $218.88 (no live quote exists), the 1.20% spread annualizes to 7.5%, but the expected return is only 0.39% over 69 days, or 2.0% annualized. The main risk is a break: the downside price of $150.56 means a 31.21% loss, and the 3.7% break-even break probability sits only slightly above the 3.2% historical adverse-break rate.",
+   "summary": "Merck Sharp & Dohme LLC is acquiring Cidara Therapeutics (CDTX) for $221.50 cash per share ($6.96 billion) by tender offer, with no shareholder vote on either side (3.23, 4.4). P1's historical break probability (3.2%) is below the break-even (3.7%) by 0.5 percentage points, so the spread pays for the modelled break risk, but only just. The main risk is that a break costs 31.21% (downside $150.56) against an expected return of 0.39% over 69 days, and the price behind the 1.20% spread is illustrative because there is no quote.",
    "risks": [
     {
-     "title": "Thin cushion against a break",
-     "why": "The spread pays for a 3.7% chance of break, against a 3.2% historical adverse-break rate. A fall to $150.56 would cost 31.21%, so small changes in odds or timing erase the expected return. The price is illustrative and there is no unaffected price, so the market-implied break probability is unavailable.",
-     "sections": [
-      "PRE"
-     ]
-    },
-    {
-     "title": "Antitrust condition and extendable outside date",
-     "why": "HSR clearance is reported in the press release, but the reverse fee of $462.4 million is still tied to antitrust orders and to an unsatisfied Offer Condition (e) at the End Date. If condition (e) is outstanding on 2026-05-13, the outside date extends automatically by 90 days. Other antitrust or foreign approvals are not stated, so they need review.",
+     "title": "Antitrust-linked termination despite HSR clearance",
+     "why": "The press release reports HSR clearance, but the $462.4 million reverse fee is still triggered by an antitrust-related order, by an End Date termination while the antitrust/HSR or Offer Condition (e) is unsatisfied, or by Merck breaching its Section 6.2 antitrust covenants. Other antitrust or foreign approvals are not stated in the terms extracted, so they need review.",
      "sections": [
       "PR-2",
-      "8.1",
-      "8.3-p2"
+      "8.3-p2",
+      "8.1"
      ]
     },
     {
-     "title": "Tender-offer timing and a possible topping bid",
-     "why": "There is no target or acquirer shareholder vote, so closing depends on the tender offer and its conditions. The model forecasts 2026-01-14, with an 80% interval of 2025-12-30 to 2026-03-02, against the stated Q1 2026 close. A rival bid is unlikely (p_topped 1.41%) and would have to cover the $300.6 million target termination fee. Specific performance is available to enforce the deal. Whether a go-shop exists is not stated.",
+     "title": "Timing slippage and outside date extension",
+     "why": "The model forecasts closing on 2026-01-14 (80% interval 2025-12-30 to 2026-03-02), inside the stated first-quarter 2026 window. If clause (e) of Annex I is still outstanding at the 2026-05-13 outside date, the date extends automatically by 90 days. That would stretch the 69-day expected hold and dilute the 2.0% annualized return.",
+     "sections": [
+      "8.1",
+      "PR-2"
+     ]
+    },
+    {
+     "title": "Fixed cash price with little upside and a large break loss",
+     "why": "Consideration is $221.50 in cash with no CVR or other deferred payment stated, and the chance of a topping bid is only 1.41%. The target termination fee of $300.6 million further limits any interloper. The gap between the 0.5-percentage-point cushion and the 31.21% loss if the deal breaks leaves little room for error.",
      "sections": [
       "PRE",
-      "3.23",
-      "4.4",
-      "8.3",
-      "9.5"
+      "8.3"
      ]
     }
    ],
    "thesis_breakers": [
-    "A second request, antitrust order or other regulatory challenge that leaves Offer Condition (e) unsatisfied, triggering the reverse-fee provisions.",
-    "Closing slips past the 80% interval (2026-03-02) toward the 2026-05-13 outside date or its 90-day extension, which cuts the 2.0% annualized return further.",
-    "Merck amends, delays or withdraws the tender offer, or a clinical, regulatory or other development puts the downside price of $150.56 in play."
+    "A second request, an antitrust-related order or another sign that the HSR clearance reported in the press release is not final (8.1(b), 8.3-p2).",
+    "Any indication that Offer Condition (e) will remain unsatisfied, pointing to the automatic 90-day extension beyond 2026-05-13 (8.1).",
+    "A dispute over Merck's Section 6.2 antitrust covenants, or any sign that Merck is reconsidering the deal.",
+    "Evidence that the break probability exceeds the 3.7% break-even, for example a sharp widening of the spread."
    ],
    "monitoring": [
     {
      "date": "2026-01-01",
-     "trigger": "Start of the stated closing window. Check tender offer expiration and extensions and the status of the remaining conditions."
+     "trigger": "Start of the stated closing window: check tender offer status and any extension of the offer period."
     },
     {
      "date": "2026-01-14",
-     "trigger": "Model-forecast close. Absence of a completion announcement by this date means the deal is slower than the base case."
+     "trigger": "Model forecast closing date: confirm the offer has closed or find out what condition is outstanding."
     },
     {
      "date": "2026-03-02",
-     "trigger": "Upper end of the 80% closing interval. Treat a missed close here as a timing red flag and re-examine the antitrust condition."
+     "trigger": "Upper end of the 80% closing interval: a still-open deal means timing is slipping beyond the model range."
     },
     {
      "date": "2026-03-31",
-     "trigger": "End of the stated Q1 2026 closing window. Look for any revised closing guidance."
+     "trigger": "End of the stated first-quarter 2026 closing window: reassess if the deal has not closed."
     },
     {
      "date": "2026-05-13",
-     "trigger": "Outside date before extension. If condition (e) is still outstanding, the 90-day extension applies and the reverse fee exposure stays open."
+     "trigger": "Outside date before extension: check whether the 90-day extension for clause (e) of Annex I is triggered."
+    },
+    {
+     "date": null,
+     "trigger": "Any announcement of a second request, antitrust order or other regulatory development (no date known)."
     }
    ]
   },
   "gate": "ship",
   "problems": [],
-  "markdown": "# Cidara Therapeutics, Inc. (CDTX): merger arbitrage underwriting memo\n\nAnnounced 2025-11-14 \u00b7 acquirer Merck Sharp & Dohme LLC \u00b7 as of 2025-11-17 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Merck Sharp & Dohme LLC is buying Cidara Therapeutics for $221.50 per share in cash through a tender offer, a deal value of $6.96 billion. At the illustrative price of $218.88 (no live quote exists), the 1.20% spread annualizes to 7.5%, but the expected return is only 0.39% over 69 days, or 2.0% annualized. The main risk is a break: the downside price of $150.56 means a 31.21% loss, and the 3.7% break-even break probability sits only slightly above the 3.2% historical adverse-break rate.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $221.50 (cash per share) |\n| Target price | $218.88 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 7.5% |\n| Deal value | $6.96 billion |\n| Industry | Biological Products, (No Diagnostic Substances) |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $221.50 | Preamble Parties and recitals | \u2713 |\n| Cash per share | $221.50 | Preamble Parties and recitals | \u2713 |\n| Consideration | cash | Preamble Parties and recitals | \u2713 |\n| Structure | tender offer | Preamble Parties and recitals | \u2713 |\n| Target shareholder vote | no | Section 3.23 Merger Approval | \u2713 |\n| Acquirer shareholder vote | no | Section 4.4 Non-Contravention; Consents | \u2713 |\n| HSR clearance | yes | Press release | \u2713 |\n| Target termination fee | $300.6 million | Section 8.3 Expenses; Termination Fees | \u2713 |\n| Reverse termination fee | $462.4 million | Section 8.3 Expenses; Termination Fees | \u2713 |\n| Reverse fee trigger | Termination under Section 8.1(b) for an antitrust-related order; termination under Section 8.1(d) (End Date) while the antitrust/HSR Regulatory Condition or Off | Section 8.3 Expenses; Termination Fees | \u2713 |\n| Outside date | 2026-05-13 | Section 8.1 Termination | \u2713 |\n| Outside date extension | Automatically extended for an additional 90 days if the conditions set forth in clause \u201ce\u201d of Annex I are still outstanding as of the initial End Date | Section 8.1 Termination | \u2713 |\n| Stated expected closing | in the first quarter of 2026 | Press release | \u2713 |\n| Specific performance | yes | Section 9.5 Applicable Laws; Jurisdiction; Specific Performance; Remedies | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-01-14 (61 days); 80% interval 2025-12-30 to 2026-03-02 |\n| Stated expected closing | in the first quarter of 2026 (2026-01-01 to 2026-03-31) |\n| Outside date | 2026-05-13 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| Market-implied p_mkt | n/a (unaffected price n/a) |\n| P(adverse break) | 3.2% (P1 historical adverse-break rate (no unaffected price, so no market-implied probability)) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $150.56 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.39% \u00b7 69 |\n| **Expected annualized return** | **2.0%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs model 3.2% |\n\n## Top 3 risks\n\n1. **Thin cushion against a break** The spread pays for a 3.7% chance of break, against a 3.2% historical adverse-break rate. A fall to $150.56 would cost 31.21%, so small changes in odds or timing erase the expected return. The price is illustrative and there is no unaffected price, so the market-implied break probability is unavailable. (press release)\n2. **Antitrust condition and extendable outside date** HSR clearance is reported in the press release, but the reverse fee of $462.4 million is still tied to antitrust orders and to an unsatisfied Offer Condition (e) at the End Date. If condition (e) is outstanding on 2026-05-13, the outside date extends automatically by 90 days. Other antitrust or foreign approvals are not stated, so they need review. (8.1; 8.3; press release)\n3. **Tender-offer timing and a possible topping bid** There is no target or acquirer shareholder vote, so closing depends on the tender offer and its conditions. The model forecasts 2026-01-14, with an 80% interval of 2025-12-30 to 2026-03-02, against the stated Q1 2026 close. A rival bid is unlikely (p_topped 1.41%) and would have to cover the $300.6 million target termination fee. Specific performance is available to enforce the deal. Whether a go-shop exists is not stated. (3.23; 4.4; 8.3; 9.5; press release)\n\n## What would break the thesis\n\n- A second request, antitrust order or other regulatory challenge that leaves Offer Condition (e) unsatisfied, triggering the reverse-fee provisions.\n- Closing slips past the 80% interval (2026-03-02) toward the 2026-05-13 outside date or its 90-day extension, which cuts the 2.0% annualized return further.\n- Merck amends, delays or withdraws the tender offer, or a clinical, regulatory or other development puts the downside price of $150.56 in play.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| 2026-01-01 | Start of the stated closing window. Check tender offer expiration and extensions and the status of the remaining conditions. |\n| 2026-01-14 | Model-forecast close. Absence of a completion announcement by this date means the deal is slower than the base case. |\n| 2026-03-02 | Upper end of the 80% closing interval. Treat a missed close here as a timing red flag and re-examine the antitrust condition. |\n| 2026-03-31 | End of the stated Q1 2026 closing window. Look for any revised closing guidance. |\n| 2026-05-13 | Outside date before extension. If condition (e) is still outstanding, the 90-day extension applies and the reverse fee exposure stays open. |\n\n## Not found or needing review\n\n- Exchange ratio (not stated)\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Other antitrust / foreign approvals (not stated)\n- CFIUS (not stated)\n- Sector regulators (not stated)\n- Financing condition (not stated)\n- Go-shop (not stated)\n",
+  "markdown": "# Cidara Therapeutics, Inc. (CDTX): merger arbitrage underwriting memo\n\nAnnounced 2025-11-14 \u00b7 acquirer Merck Sharp & Dohme LLC \u00b7 as of 2025-11-17 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Merck Sharp & Dohme LLC is acquiring Cidara Therapeutics (CDTX) for $221.50 cash per share ($6.96 billion) by tender offer, with no shareholder vote on either side (3.23, 4.4). P1's historical break probability (3.2%) is below the break-even (3.7%) by 0.5 percentage points, so the spread pays for the modelled break risk, but only just. The main risk is that a break costs 31.21% (downside $150.56) against an expected return of 0.39% over 69 days, and the price behind the 1.20% spread is illustrative because there is no quote.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $221.50 (cash per share) |\n| Target price | $218.88 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 7.5% |\n| Deal value | $6.96 billion |\n| Industry | Biological Products, (No Diagnostic Substances) |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $221.50 | Preamble Parties and recitals | \u2713 |\n| Cash per share | $221.50 | Preamble Parties and recitals | \u2713 |\n| Consideration | cash | Preamble Parties and recitals | \u2713 |\n| Structure | tender offer | Preamble Parties and recitals | \u2713 |\n| Target shareholder vote | no | Section 3.23 Merger Approval | \u2713 |\n| Acquirer shareholder vote | no | Section 4.4 Non-Contravention; Consents | \u2713 |\n| HSR clearance | yes | Press release | \u2713 |\n| Target termination fee | $300.6 million | Section 8.3 Expenses; Termination Fees | \u2713 |\n| Reverse termination fee | $462.4 million | Section 8.3 Expenses; Termination Fees | \u2713 |\n| Reverse fee trigger | Termination under Section 8.1(b) for an antitrust-related order; termination under Section 8.1(d) (End Date) while the antitrust/HSR Regulatory Condition or Off | Section 8.3 Expenses; Termination Fees | \u2713 |\n| Outside date | 2026-05-13 | Section 8.1 Termination | \u2713 |\n| Outside date extension | Automatically extended for an additional 90 days if the conditions set forth in clause \u201ce\u201d of Annex I are still outstanding as of the initial End Date | Section 8.1 Termination | \u2713 |\n| Stated expected closing | in the first quarter of 2026 | Press release | \u2713 |\n| Specific performance | yes | Section 9.5 Applicable Laws; Jurisdiction; Specific Performance; Remedies | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-01-14 (61 days); 80% interval 2025-12-30 to 2026-03-02 |\n| Stated expected closing | in the first quarter of 2026 (2026-01-01 to 2026-03-31) |\n| Outside date | 2026-05-13 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| P(adverse break), P1 | 3.2% (P1 historical adverse-break rate (no unaffected price, so no market-implied probability)) |\n| Raw market-implied probability | n/a (if a break sent the price back to the unaffected n/a; not P1's estimate) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $150.56 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.39% \u00b7 69 |\n| **Expected annualized return** | **2.0%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs P1's 3.2% |\n| Verdict (computed) | P1's historical break probability (3.2%) is below the break-even (3.7%) by 0.5 percentage points: the spread pays for the modelled break risk. |\n\n## Top 3 risks\n\n1. **Antitrust-linked termination despite HSR clearance** The press release reports HSR clearance, but the $462.4 million reverse fee is still triggered by an antitrust-related order, by an End Date termination while the antitrust/HSR or Offer Condition (e) is unsatisfied, or by Merck breaching its Section 6.2 antitrust covenants. Other antitrust or foreign approvals are not stated in the terms extracted, so they need review. (8.1; 8.3; press release)\n2. **Timing slippage and outside date extension** The model forecasts closing on 2026-01-14 (80% interval 2025-12-30 to 2026-03-02), inside the stated first-quarter 2026 window. If clause (e) of Annex I is still outstanding at the 2026-05-13 outside date, the date extends automatically by 90 days. That would stretch the 69-day expected hold and dilute the 2.0% annualized return. (8.1; press release)\n3. **Fixed cash price with little upside and a large break loss** Consideration is $221.50 in cash with no CVR or other deferred payment stated, and the chance of a topping bid is only 1.41%. The target termination fee of $300.6 million further limits any interloper. The gap between the 0.5-percentage-point cushion and the 31.21% loss if the deal breaks leaves little room for error. (8.3; press release)\n\n## What would break the thesis\n\n- A second request, an antitrust-related order or another sign that the HSR clearance reported in the press release is not final (8.1(b), 8.3-p2).\n- Any indication that Offer Condition (e) will remain unsatisfied, pointing to the automatic 90-day extension beyond 2026-05-13 (8.1).\n- A dispute over Merck's Section 6.2 antitrust covenants, or any sign that Merck is reconsidering the deal.\n- Evidence that the break probability exceeds the 3.7% break-even, for example a sharp widening of the spread.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| 2026-01-01 | Start of the stated closing window: check tender offer status and any extension of the offer period. |\n| 2026-01-14 | Model forecast closing date: confirm the offer has closed or find out what condition is outstanding. |\n| 2026-03-02 | Upper end of the 80% closing interval: a still-open deal means timing is slipping beyond the model range. |\n| 2026-03-31 | End of the stated first-quarter 2026 closing window: reassess if the deal has not closed. |\n| 2026-05-13 | Outside date before extension: check whether the 90-day extension for clause (e) of Annex I is triggered. |\n| no date | Any announcement of a second request, antitrust order or other regulatory development (no date known). |\n\n## Not found or needing review\n\n- Exchange ratio (not stated)\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Other antitrust / foreign approvals (not stated)\n- CFIUS (not stated)\n- Sector regulators (not stated)\n- Financing condition (not stated)\n- Go-shop (not stated)\n",
   "calls": [
    {
     "tag": "memo:1",
     "model": "claude-sonnet-5-5",
     "input_tokens": 4,
-    "output_tokens": 1756,
-    "cache_read_input_tokens": 0,
-    "cache_creation_input_tokens": 2649,
-    "cost_usd": 0.024191,
-    "seconds": 13.73,
+    "output_tokens": 2081,
+    "cache_read_input_tokens": 605,
+    "cache_creation_input_tokens": 2332,
+    "cost_usd": 0.026769,
+    "seconds": 15.84,
     "cached": true,
     "stop_reason": "end_turn"
    }
   ],
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.024191,
-  "seconds": 13.73
+  "cost_usd": 0.026769,
+  "seconds": 15.84
  },
  "sections": {
   "1.1": {
@@ -5611,15 +5622,15 @@
     "cost_usd": 0.022596,
     "llm_seconds": 107.37,
     "cached_calls": 22,
-    "wall_seconds": 0.21
+    "wall_seconds": 0.22
    }
   },
   "memo": {
-   "cost_usd": 0.024191,
-   "seconds": 13.73
+   "cost_usd": 0.026769,
+   "seconds": 15.84
   },
-  "wall_seconds": 1.8,
-  "ledger_total_usd": 2.9059
+  "wall_seconds": 1.7,
+  "ledger_total_usd": 6.9936
  },
  "slug": "CDTX_2025-11-14"
 }

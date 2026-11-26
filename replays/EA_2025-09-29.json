@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "pipeline_version": "1.1",
- "created": "2026-11-25T20:34:17",
+ "pipeline_version": "1.3",
+ "created": "2026-11-25T21:39:38",
  "as_of": "2025-09-30",
  "deal": {
   "cik": "0000712515",
@@ -2722,7 +2722,7 @@
     "cost_usd": 0.007047,
     "llm_seconds": 22.34,
     "cached_calls": 1,
-    "wall_seconds": 0.26
+    "wall_seconds": 0.17
    },
    "calls": [
     {
@@ -3621,8 +3621,8 @@
     "cache_read_tokens": 186284,
     "cost_usd": 0.013483,
     "llm_seconds": 78.02,
-    "cached_calls": 9,
-    "wall_seconds": 21.16
+    "cached_calls": 10,
+    "wall_seconds": 0.13
    },
    "calls": [
     {
@@ -3742,7 +3742,7 @@
      "cache_creation_input_tokens": 2201,
      "cost_usd": 0.002717,
      "seconds": 19.51,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     }
    ]
@@ -4494,6 +4494,16 @@
     "break_even_p_break": "3.7%",
     "p_topped": "1.41%"
    },
+   "break_risk": {
+    "p_break": "2.2%",
+    "p_break_kind": "calibrated break probability",
+    "p_break_source": "P1 day-1 market logistic (p_mkt and spread)",
+    "break_even": "3.7%",
+    "gap": "1.5 percentage points",
+    "verdict": "P1's calibrated break probability (2.2%) is below the break-even (3.7%) by 1.5 percentage points: the spread pays for the modelled break risk.",
+    "raw_market_implied": "6.0%",
+    "raw_market_implied_note": "The raw market-implied probability (6.0%) assumes that a break sends the price back to the unaffected $168.32 (a 18.9% fall); P1's day-1 market logistic, fitted on 2001-2018 deals, turns it into the calibrated 2.2%."
+   },
    "candidate_dates": [
     {
      "date": "2026-04-01",
@@ -4527,87 +4537,95 @@
    ]
   },
   "prose": {
-   "summary": "Oak-Eagle Acquireco, Inc. is buying Electronic Arts for $210.00 per share in cash through a one-step merger, a deal valued at $52.54 billion. At the illustrative price of $207.52 the spread is 1.20% (1.9% annualized), for an expected return of 0.70% over 233 days (1.1% annualized). The break-even break probability is 3.7%, against a modeled adverse break probability of 2.2%, so the cushion is thin. The main risk is regulatory and CFIUS timing, with a loss of 31.21% if the deal breaks.",
+   "summary": "Oak-Eagle Acquireco, Inc. is buying Electronic Arts for $210.00 per share in cash ($52.54 billion) in a one-step merger. P1's calibrated break probability (2.2%) is below the break-even (3.7%) by 1.5 percentage points, so the spread pays for the modelled break risk. The main risk is regulatory and CFIUS timing, which could push closing toward the outside date of 2026-09-28 and beyond.",
    "risks": [
     {
-     "title": "Regulatory and CFIUS approval",
-     "why": "Closing requires both HSR clearance and CFIUS clearance. The reverse fee is payable if the deal is terminated for failure of the regulatory conditions, which shows that regulatory failure is a contemplated outcome. The price is illustrative, so the spread is not a real market read of this risk.",
+     "title": "Regulatory and CFIUS clearance",
+     "why": "Closing requires both HSR clearance and CFIUS clearance. A delay or a block would extend the timeline or break the deal, with a loss of 31.21% to the downside price of $142.74.",
      "sections": [
-      "7.1",
-      "8.2-p2"
+      "7.1"
      ]
     },
     {
-     "title": "Timeline slippage and outside date extension",
-     "why": "The model forecasts closing on 2026-05-20, with an 80% interval of 2026-02-11 to 2026-07-09. The outside date of 2026-09-28 is automatically extended to December 28, 2026 if only regulatory-type conditions remain, and further extensions are tied to the Marketing Period. A slower close erodes the 1.9% annualized spread.",
+     "title": "Outside date and extension",
+     "why": "The outside date is 2026-09-28. It extends automatically to December 28, 2026 if only regulatory-type conditions remain open, and further extensions are tied to the Marketing Period. Forecast close is 2026-05-20, with an 80% interval of 2026-02-11 to 2026-07-09. A slip lowers the return, which is already thin at 1.1% annualized.",
      "sections": [
       "8.1",
       "PR-3"
      ]
     },
     {
-     "title": "Asymmetric downside and a small reverse fee",
-     "why": "If the deal breaks, the loss is 31.21% (downside price $142.74), against 1.20% of upside. The $1.00 billion reverse fee is small relative to the $52.54 billion deal value. Specific performance is available, and there is no financing condition, so the main protection is the buyer's obligation to close.",
+     "title": "Shareholder vote and recourse on a break",
+     "why": "A target shareholder vote is a closing condition. The reverse termination fee is $1.00 billion, payable on termination for failed regulatory conditions, Parent breach or Parent failure to close. There is no financing condition and specific performance is available, which supports completion but does not remove the regulatory risk.",
      "sections": [
+      "7.1",
       "8.2-p2",
-      "6.16-p6",
-      "9.5-p2"
+      "9.5-p2",
+      "6.16-p6"
      ]
     }
    ],
    "thesis_breakers": [
-    "Any sign that CFIUS review is extended, or that clearance is refused or made conditional.",
-    "A second request, a suit to block, or any other HSR obstacle that pushes closing past the 2026-07-09 upper end of the interval.",
-    "Invoking the automatic extension beyond the 2026-09-28 outside date, or any Marketing Period or financing dispute.",
-    "Termination notice from either party under the Section 8.1 termination rights."
+    "A second request, a CFIUS review extension or a regulatory challenge that makes closing before the 2026-09-28 outside date unlikely.",
+    "P1's calibrated break probability, re-estimated on new market data, rises above the 3.7% break-even (currently 2.2%).",
+    "A failed target shareholder vote, or a competing bid or termination that changes the terms in Section 8.2.",
+    "A dispute over a Parent breach or Parent failure to close that leads to litigation over specific performance."
    ],
    "monitoring": [
     {
      "date": "2026-04-01",
-     "trigger": "Start of the stated Q1 FY27 closing window. Check HSR and CFIUS status and any buyer guidance."
+     "trigger": "Start of the stated closing window (Q1 FY27): check HSR and CFIUS status and whether the shareholder vote is complete."
     },
     {
      "date": "2026-05-20",
-     "trigger": "Model forecast closing date. If the deal has not closed, check which conditions remain open."
+     "trigger": "Model forecast of the closing date: confirm that all conditions in Section 7.1 are on track."
     },
     {
      "date": "2026-06-30",
-     "trigger": "End of the stated closing window. A miss suggests the timeline has slipped."
+     "trigger": "End of the stated closing window: a miss signals slippage beyond company guidance."
     },
     {
      "date": "2026-07-09",
-     "trigger": "Upper end of the 80% closing interval. Reassess the expected return if the deal is still open."
+     "trigger": "Upper end of the 80% closing interval: any remaining open condition raises the risk of extension."
     },
     {
      "date": "2026-09-28",
-     "trigger": "Outside date before extensions. Watch for automatic extension to December 28, 2026 or a termination notice."
-    },
-    {
-     "date": null,
-     "trigger": "Any announcement of CFIUS or HSR outcomes, or of a competing bid (modeled topping probability 1.41%)."
+     "trigger": "Outside date before extensions: watch for the automatic extension to December 28, 2026 and the reverse termination fee mechanics."
     }
    ]
   },
-  "gate": "ship",
+  "gate": "ship after rewrite",
   "problems": [],
-  "markdown": "# ELECTRONIC ARTS INC. (EA): merger arbitrage underwriting memo\n\nAnnounced 2025-09-29 \u00b7 acquirer Oak-Eagle Acquireco, Inc. \u00b7 as of 2025-09-30 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Oak-Eagle Acquireco, Inc. is buying Electronic Arts for $210.00 per share in cash through a one-step merger, a deal valued at $52.54 billion. At the illustrative price of $207.52 the spread is 1.20% (1.9% annualized), for an expected return of 0.70% over 233 days (1.1% annualized). The break-even break probability is 3.7%, against a modeled adverse break probability of 2.2%, so the cushion is thin. The main risk is regulatory and CFIUS timing, with a loss of 31.21% if the deal breaks.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $210.00 (cash per share) |\n| Target price | $207.52 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 1.9% |\n| Deal value | $52.54 billion |\n| Industry | Services-Prepackaged Software |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $210.00 | Section 4.1 Effect | \u2713 |\n| Cash per share | $210.00 | Section 4.1 Effect | \u2713 |\n| Consideration | cash | Press release | \u2713 |\n| Structure | one step merger | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| Target shareholder vote | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| HSR clearance | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| CFIUS | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| Financing condition | no | Section 6.16 Financing Cooperation | \u2713 |\n| Target termination fee | $1.00 billion | Annex A (definition of \u201cCompany Termination Fee\u201d) | \u2713 |\n| Reverse termination fee | $1.00 billion | Section 8.2 Effect of Termination and Abandonment | \u2713 |\n| Reverse fee trigger | Termination for failure of regulatory conditions (Outside Date or illegality under a Regulatory Law), or for Parent breach or Parent failure to close | Section 8.2 Effect of Termination and Abandonment | \u2713 |\n| Outside date | 2026-09-28 | Section 8.1 Termination | \u2713 |\n| Outside date extension | Automatically extended to December 28, 2026 if only regulatory-type conditions remain unsatisfied near the Outside Date; further extensions tied to the Marketin | Section 8.1 Termination | \u2713 |\n| Stated expected closing | in Q1 FY27 | Press release | \u2713 |\n| Specific performance | yes | Section 9.5 Governing Law and Venue; Waiver of Jury Trial; Specific Performance | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-05-20 (233 days); 80% interval 2026-02-11 to 2026-07-09 |\n| Stated expected closing | in Q1 FY27 (2026-04-01 to 2026-06-30) |\n| Outside date | 2026-09-28 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| Market-implied p_mkt | 6.0% (unaffected price $168.32) |\n| P(adverse break) | 2.2% (P1 day-1 market logistic (p_mkt and spread)) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $142.74 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.70% \u00b7 233 |\n| **Expected annualized return** | **1.1%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs model 2.2% |\n\n## Top 3 risks\n\n1. **Regulatory and CFIUS approval** Closing requires both HSR clearance and CFIUS clearance. The reverse fee is payable if the deal is terminated for failure of the regulatory conditions, which shows that regulatory failure is a contemplated outcome. The price is illustrative, so the spread is not a real market read of this risk. (7.1; 8.2)\n2. **Timeline slippage and outside date extension** The model forecasts closing on 2026-05-20, with an 80% interval of 2026-02-11 to 2026-07-09. The outside date of 2026-09-28 is automatically extended to December 28, 2026 if only regulatory-type conditions remain, and further extensions are tied to the Marketing Period. A slower close erodes the 1.9% annualized spread. (8.1; press release)\n3. **Asymmetric downside and a small reverse fee** If the deal breaks, the loss is 31.21% (downside price $142.74), against 1.20% of upside. The $1.00 billion reverse fee is small relative to the $52.54 billion deal value. Specific performance is available, and there is no financing condition, so the main protection is the buyer's obligation to close. (6.16; 8.2; 9.5)\n\n## What would break the thesis\n\n- Any sign that CFIUS review is extended, or that clearance is refused or made conditional.\n- A second request, a suit to block, or any other HSR obstacle that pushes closing past the 2026-07-09 upper end of the interval.\n- Invoking the automatic extension beyond the 2026-09-28 outside date, or any Marketing Period or financing dispute.\n- Termination notice from either party under the Section 8.1 termination rights.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| 2026-04-01 | Start of the stated Q1 FY27 closing window. Check HSR and CFIUS status and any buyer guidance. |\n| 2026-05-20 | Model forecast closing date. If the deal has not closed, check which conditions remain open. |\n| 2026-06-30 | End of the stated closing window. A miss suggests the timeline has slipped. |\n| 2026-07-09 | Upper end of the 80% closing interval. Reassess the expected return if the deal is still open. |\n| 2026-09-28 | Outside date before extensions. Watch for automatic extension to December 28, 2026 or a termination notice. |\n| no date | Any announcement of CFIUS or HSR outcomes, or of a competing bid (modeled topping probability 1.41%). |\n\n## Not found or needing review\n\n- Exchange ratio (not stated)\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Acquirer shareholder vote (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Go-shop (not stated)\n",
+  "markdown": "# ELECTRONIC ARTS INC. (EA): merger arbitrage underwriting memo\n\nAnnounced 2025-09-29 \u00b7 acquirer Oak-Eagle Acquireco, Inc. \u00b7 as of 2025-09-30 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked after one rewrite\n\n**Summary.** Oak-Eagle Acquireco, Inc. is buying Electronic Arts for $210.00 per share in cash ($52.54 billion) in a one-step merger. P1's calibrated break probability (2.2%) is below the break-even (3.7%) by 1.5 percentage points, so the spread pays for the modelled break risk. The main risk is regulatory and CFIUS timing, which could push closing toward the outside date of 2026-09-28 and beyond.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $210.00 (cash per share) |\n| Target price | $207.52 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 1.9% |\n| Deal value | $52.54 billion |\n| Industry | Services-Prepackaged Software |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $210.00 | Section 4.1 Effect | \u2713 |\n| Cash per share | $210.00 | Section 4.1 Effect | \u2713 |\n| Consideration | cash | Press release | \u2713 |\n| Structure | one step merger | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| Target shareholder vote | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| HSR clearance | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| CFIUS | yes | Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger | \u2713 |\n| Financing condition | no | Section 6.16 Financing Cooperation | \u2713 |\n| Target termination fee | $1.00 billion | Annex A (definition of \u201cCompany Termination Fee\u201d) | \u2713 |\n| Reverse termination fee | $1.00 billion | Section 8.2 Effect of Termination and Abandonment | \u2713 |\n| Reverse fee trigger | Termination for failure of regulatory conditions (Outside Date or illegality under a Regulatory Law), or for Parent breach or Parent failure to close | Section 8.2 Effect of Termination and Abandonment | \u2713 |\n| Outside date | 2026-09-28 | Section 8.1 Termination | \u2713 |\n| Outside date extension | Automatically extended to December 28, 2026 if only regulatory-type conditions remain unsatisfied near the Outside Date; further extensions tied to the Marketin | Section 8.1 Termination | \u2713 |\n| Stated expected closing | in Q1 FY27 | Press release | \u2713 |\n| Specific performance | yes | Section 9.5 Governing Law and Venue; Waiver of Jury Trial; Specific Performance | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-05-20 (233 days); 80% interval 2026-02-11 to 2026-07-09 |\n| Stated expected closing | in Q1 FY27 (2026-04-01 to 2026-06-30) |\n| Outside date | 2026-09-28 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| P(adverse break), P1 | 2.2% (P1 day-1 market logistic (p_mkt and spread)) |\n| Raw market-implied probability | 6.0% (if a break sent the price back to the unaffected $168.32; not P1's estimate) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $142.74 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.70% \u00b7 233 |\n| **Expected annualized return** | **1.1%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs P1's 2.2% |\n| Verdict (computed) | P1's calibrated break probability (2.2%) is below the break-even (3.7%) by 1.5 percentage points: the spread pays for the modelled break risk. |\n\n## Top 3 risks\n\n1. **Regulatory and CFIUS clearance** Closing requires both HSR clearance and CFIUS clearance. A delay or a block would extend the timeline or break the deal, with a loss of 31.21% to the downside price of $142.74. (7.1)\n2. **Outside date and extension** The outside date is 2026-09-28. It extends automatically to December 28, 2026 if only regulatory-type conditions remain open, and further extensions are tied to the Marketing Period. Forecast close is 2026-05-20, with an 80% interval of 2026-02-11 to 2026-07-09. A slip lowers the return, which is already thin at 1.1% annualized. (8.1; press release)\n3. **Shareholder vote and recourse on a break** A target shareholder vote is a closing condition. The reverse termination fee is $1.00 billion, payable on termination for failed regulatory conditions, Parent breach or Parent failure to close. There is no financing condition and specific performance is available, which supports completion but does not remove the regulatory risk. (6.16; 7.1; 8.2; 9.5)\n\n## What would break the thesis\n\n- A second request, a CFIUS review extension or a regulatory challenge that makes closing before the 2026-09-28 outside date unlikely.\n- P1's calibrated break probability, re-estimated on new market data, rises above the 3.7% break-even (currently 2.2%).\n- A failed target shareholder vote, or a competing bid or termination that changes the terms in Section 8.2.\n- A dispute over a Parent breach or Parent failure to close that leads to litigation over specific performance.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| 2026-04-01 | Start of the stated closing window (Q1 FY27): check HSR and CFIUS status and whether the shareholder vote is complete. |\n| 2026-05-20 | Model forecast of the closing date: confirm that all conditions in Section 7.1 are on track. |\n| 2026-06-30 | End of the stated closing window: a miss signals slippage beyond company guidance. |\n| 2026-07-09 | Upper end of the 80% closing interval: any remaining open condition raises the risk of extension. |\n| 2026-09-28 | Outside date before extensions: watch for the automatic extension to December 28, 2026 and the reverse termination fee mechanics. |\n\n## Not found or needing review\n\n- Exchange ratio (not stated)\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Acquirer shareholder vote (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Go-shop (not stated)\n",
   "calls": [
    {
     "tag": "memo:1",
     "model": "claude-sonnet-5-5",
     "input_tokens": 4,
-    "output_tokens": 1142,
-    "cache_read_input_tokens": 0,
-    "cache_creation_input_tokens": 2746,
-    "cost_usd": 0.018293,
-    "seconds": 10.88,
-    "cached": false,
+    "output_tokens": 1047,
+    "cache_read_input_tokens": 605,
+    "cache_creation_input_tokens": 2545,
+    "cost_usd": 0.016962,
+    "seconds": 8.25,
+    "cached": true,
+    "stop_reason": "end_turn"
+   },
+   {
+    "tag": "memo:2",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 4,
+    "output_tokens": 1587,
+    "cache_read_input_tokens": 3150,
+    "cache_creation_input_tokens": 1151,
+    "cost_usd": 0.019385,
+    "seconds": 9.98,
+    "cached": true,
     "stop_reason": "end_turn"
    }
   ],
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.018293,
-  "seconds": 10.88
+  "cost_usd": 0.036347,
+  "seconds": 18.23
  },
  "sections": {
   "1.1": {
@@ -4837,7 +4855,7 @@
     "cost_usd": 0.007047,
     "llm_seconds": 22.34,
     "cached_calls": 1,
-    "wall_seconds": 0.26
+    "wall_seconds": 0.17
    },
    "v3": {
     "llm_calls": 10,
@@ -4846,16 +4864,16 @@
     "cache_read_tokens": 186284,
     "cost_usd": 0.013483,
     "llm_seconds": 78.02,
-    "cached_calls": 9,
-    "wall_seconds": 21.16
+    "cached_calls": 10,
+    "wall_seconds": 0.13
    }
   },
   "memo": {
-   "cost_usd": 0.018293,
-   "seconds": 10.88
+   "cost_usd": 0.036347,
+   "seconds": 18.23
   },
-  "wall_seconds": 34.6,
-  "ledger_total_usd": 2.9048
+  "wall_seconds": 1.6,
+  "ledger_total_usd": 6.9539
  },
  "slug": "EA_2025-09-29"
 }

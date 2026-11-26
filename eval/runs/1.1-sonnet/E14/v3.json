@@ -1,0 +1,712 @@
+{
+ "pipeline": "1.1-sonnet",
+ "code_version": "1.2",
+ "fresh_cache": false,
+ "deal_id": "E14",
+ "company": "Olo Inc.",
+ "cik": "0001431695",
+ "announce_date": "2025-07-03",
+ "version": "v3",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 18,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 8,
+  "given": 18,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Project Hospitality Parent, LLC",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Project Hospitality Parent, LLC, a Delaware limited liability company (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-07-03",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated July 3, 2025"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 10.25,
+   "section": "2.03",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares",
+   "quote": "the right to receive $10.25 in cash without interest"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 10.25,
+   "section": "2.03",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares",
+   "quote": "the right to receive $10.25 in cash without interest"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "2.03",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares",
+   "quote": "the right to receive $10.25 in cash without interest"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "pass",
+   "reasons": [],
+   "value": 6.2,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "a premium of 65% over Olo\u2019s unaffected share price of $6.20 as of April 30, 2025"
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "resolved to recommend that the stockholders of the Company adopt this Agreement and directed that such matter be submitted for consideration of the stockholders of the Company at the Company Stockholder Meeting"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "(a) the Stockholder Approval shall have been obtained;"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.06",
+   "section_id": "5.06",
+   "section_label": "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+   "quote": "No vote\nor consent of the holders of any class or series of capital stock of Parent or the holders of any other securities of Parent (equity or otherwise) is necessary to adopt this Agreement"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "applicable to the Merger under the HSR Act shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "Antitrust Law consents in jurisdictions listed on Section 7.01(c) of the Company Disclosure Schedule (not named in agreement text)"
+   ],
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "all consents required under any other Antitrust Law of the jurisdictions set forth on Section 7.01(c) of the Company Disclosure\nSchedule shall have been obtained"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "the applicable waiting period (and any extension thereof, subject to Section 6.12)"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "7.01",
+   "section_id": null,
+   "section_label": null,
+   "quote": "no Governmental Authority having jurisdiction over any party hereto shall have issued any"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "6.17-p2",
+   "section_id": "6.17-p2",
+   "section_label": "Section 6.17 Financing",
+   "quote": "the obtaining of the Equity Financing, or any alternative financing (including any Debt Financing contemplated by Section 6.17(c)), is not a condition to Closing."
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 73725000.0,
+   "section": "1.01-p6",
+   "section_id": "1.01-p6",
+   "section_label": "Section 1.01 Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $73,725,000"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-01-03",
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "if the Closing Date\nhas not occurred on or before January 3, 2026 (the \u201cEnd Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Automatically extended until April 3, 2026 if the HSR/antitrust-related condition in Section 7.01(b) or 7.01(c) has not been satisfied as of the close of business on the Business Day before the End Date",
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "the End Date shall be\nautomatically extended until April 3, 2026 if the condition set forth in Section 7.01(b) (if the Order or Applicable Law relates to Antitrust Laws) or Section 7.01(c) shall not have been satisfied"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "by the end of calendar year 2025",
+   "section": "PR-2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "is expected to close by the end of calendar year 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.09",
+   "section_id": "9.09",
+   "section_label": "Section 9.09 Specific Performance",
+   "quote": "the parties hereto shall be entitled to an injunction or injunctions from a court of competent jurisdiction as set forth in Section 9.07 to\nprevent breaches (or threatened breaches) of this Agreement and to enforce specifically"
+  }
+ },
+ "usage": {
+  "llm_calls": 9,
+  "input_tokens": 164171,
+  "output_tokens": 3721,
+  "cache_read_tokens": 138966,
+  "cost_usd": 0.128005,
+  "llm_seconds": 32.06,
+  "cached_calls": 0,
+  "wall_seconds": 32.24
+ },
+ "timing": {
+  "days": 69.7,
+  "date": "2025-09-11",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 56.2,
+  "hi_days": 137.0,
+  "lo_date": "2025-08-28",
+  "hi_date": "2025-11-17",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-07-03",
+  "hi": "2025-12-31",
+  "mid": "2025-10-01",
+  "lo_days": 0,
+  "hi_days": 181,
+  "days": 90,
+  "text": "by the end of calendar year 2025"
+ },
+ "notes": [],
+ "submissions": 1,
+ "first_submission_summary": {
+  "pass": 18,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 8,
+  "given": 18,
+  "pass_rate": 1.0
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Agreement and Plan of Merger dated as of, Parent, Merger Sub, Olo",
+   "hits": [
+    "PRE",
+    "5.05",
+    "SIG",
+    "6.09",
+    "9.12-p2"
+   ],
+   "labels": [
+    "Preamble Parties and recitals (part 1/2)",
+    "Section 5.05 Capitalization and Operation of Merger Sub",
+    "Signatures",
+    "Section 6.09 Obligations of Merger Sub",
+    "Section 9.12 Entire Agreement; No Reliance; Access to Information (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Consideration per share in cash",
+   "hits": [
+    "2.03",
+    "6.21",
+    "2.06-p2",
+    "2.04-p2",
+    "1.01-p2"
+   ],
+   "labels": [
+    "Section 2.03 Conversion of Shares",
+    "Section 6.21 Cooperation on Cash Funding",
+    "Section 2.06 Company Equity Awards (part 2/4)",
+    "Section 2.04 Surrender and Payment (part 2/2)",
+    "Section 1.01 Definitions (definitions \u201cAggregate Merger Consideration\u201d to \u201cCompany Disclosure Schedule\u201d) (part 2/14)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee",
+   "hits": [
+    "9.04",
+    "9.04-p2",
+    "8.01-p2",
+    "1.01-p6",
+    "5.13"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 1.01 Definitions (definitions \u201cCompany PSU\u201d to \u201cGAAP\u201d) (part 6/14)",
+    "Section 5.13 Brokers\u2019 Fees"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Go-Shop Period",
+   "hits": [
+    "6.03-p2",
+    "2.06-p4",
+    "6.03-p3",
+    "7.01",
+    "6.17-p2"
+   ],
+   "labels": [
+    "Section 6.03 Company Recommendation (part 2/3)",
+    "Section 2.06 Company Equity Awards (part 4/4)",
+    "Section 6.03 Company Recommendation (part 3/3)",
+    "Section 7.01 Conditions to the Obligations of Each Party",
+    "Section 6.17 Financing (part 2/7)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "End Date outside date",
+   "hits": [
+    "8.01",
+    "2.06-p4",
+    "4.09",
+    "6.06",
+    "6.12-p3"
+   ],
+   "labels": [
+    "Section 8.01 Termination (part 1/2)",
+    "Section 2.06 Company Equity Awards (part 4/4)",
+    "Section 4.09 Absence of Certain Changes",
+    "Section 6.06 Notice of Certain Events",
+    "Section 6.12 Reasonable Best Efforts (part 3/4)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.03",
+   "label": "Section 2.03 Conversion of Shares"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "9.04",
+   "label": "Section 9.04 Fees and Expenses (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01",
+   "label": "Section 8.01 Termination (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01-p2",
+   "label": "Section 8.01 Termination (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "7.01",
+   "label": "Section 7.01 Conditions to the Obligations of Each Party"
+  },
+  {
+   "step": "search",
+   "turn": 1,
+   "query": "press release premium unaffected closing expected",
+   "hits": [
+    "6.14",
+    "PR-5",
+    "PR-4",
+    "2.01",
+    "7.03"
+   ],
+   "labels": [
+    "Section 6.14 Public Announcements",
+    "Press release (5/6)",
+    "Press release (4/6)",
+    "Section 2.01 The Closing",
+    "Section 7.03 Conditions to the Obligations of the Company"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "9.04-p2",
+   "label": "Section 9.04 Fees and Expenses (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-1",
+   "label": "Press release (1/6)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-2",
+   "label": "Press release (2/6)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "\"Company Termination Fee\" means $",
+   "hits": [
+    "9.04",
+    "1.01-p6",
+    "9.04-p2",
+    "8.01-p2",
+    "1.01-p2"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 1.01 Definitions (definitions \u201cCompany PSU\u201d to \u201cGAAP\u201d) (part 6/14)",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 1.01 Definitions (definitions \u201cAggregate Merger Consideration\u201d to \u201cCompany Disclosure Schedule\u201d) (part 2/14)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Parent Termination Fee means",
+   "hits": [
+    "9.04",
+    "9.04-p2",
+    "8.01-p2",
+    "5.13",
+    "1.01-p6"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 5.13 Brokers\u2019 Fees",
+    "Section 1.01 Definitions (definitions \u201cCompany PSU\u201d to \u201cGAAP\u201d) (part 6/14)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "no financing condition; specific performance",
+   "hits": [
+    "9.09",
+    "6.17-p2",
+    "9.09-p2",
+    "6.17-p6",
+    "6.17-p5"
+   ],
+   "labels": [
+    "Section 9.09 Specific Performance (part 1/2)",
+    "Section 6.17 Financing (part 2/7)",
+    "Section 9.09 Specific Performance (part 2/2)",
+    "Section 6.17 Financing (part 6/7)",
+    "Section 6.17 Financing (part 5/7)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "1.01-p6",
+   "label": "Section 1.01 Definitions (definitions \u201cCompany PSU\u201d to \u201cGAAP\u201d) (part 6/14)"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "\"Damages Commitment\" means",
+   "hits": [
+    "9.04-p2",
+    "1.01-p6",
+    "1.01-p12",
+    "9.09",
+    "9.05"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 1.01 Definitions (definitions \u201cCompany PSU\u201d to \u201cGAAP\u201d) (part 6/14)",
+    "Section 1.01 Definitions (definitions \u201cSuperior Proposal\u201d to \u201cUnvested Company RSU\u201d) (part 12/14)",
+    "Section 9.09 Specific Performance (part 1/2)",
+    "Section 9.05 Assignment; Benefit"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.09",
+   "label": "Section 9.09 Specific Performance (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.03",
+   "label": "Section 7.03 Conditions to the Obligations of the Company"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Section 7.01(c) Company Disclosure Schedule foreign investment antitrust jurisdictions",
+   "hits": [
+    "9.14",
+    "7.01",
+    "1.01-p2",
+    "4.06",
+    "6.01"
+   ],
+   "labels": [
+    "Section 9.14 Company Disclosure Schedule",
+    "Section 7.01 Conditions to the Obligations of Each Party",
+    "Section 1.01 Definitions (definitions \u201cAggregate Merger Consideration\u201d to \u201cCompany Disclosure Schedule\u201d) (part 2/14)",
+    "Section 4.06 Subsidiaries",
+    "Section 6.01 Conduct of the Company (part 1/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Effect of termination Parent liable damages; obligations not subject to financing condition",
+   "hits": [
+    "8.02",
+    "9.09",
+    "9.04-p2",
+    "8.01-p2",
+    "6.17-p6"
+   ],
+   "labels": [
+    "Section 8.02 Effect of Termination",
+    "Section 9.09 Specific Performance (part 1/2)",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 6.17 Financing (part 6/7)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Section 7.02 Conditions to the Obligations of Parent and Merger Sub",
+   "hits": [
+    "7.02",
+    "7.03",
+    "6.09",
+    "5.02",
+    "7.01"
+   ],
+   "labels": [
+    "Section 7.02 Conditions to the Obligations of Parent and Merger Sub",
+    "Section 7.03 Conditions to the Obligations of the Company",
+    "Section 6.09 Obligations of Merger Sub",
+    "Section 5.02 Valid Authorization",
+    "Section 7.01 Conditions to the Obligations of Each Party"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "8.02",
+   "label": "Section 8.02 Effect of Termination"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "7.02",
+   "label": "Section 7.02 Conditions to the Obligations of Parent and Merger Sub"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.17-p2",
+   "label": "Section 6.17 Financing (part 2/7)"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "CFIUS foreign investment approval",
+   "hits": [
+    "5.06",
+    "6.04",
+    "4.23",
+    "5.13"
+   ],
+   "labels": [
+    "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+    "Section 6.04 Approval of Merger Agreement (part 1/3)",
+    "Section 4.23 Brokers\u2019 Fees",
+    "Section 5.13 Brokers\u2019 Fees"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Company Stockholder Meeting no vote of Parent stockholders required; Stockholder Approval definition",
+   "hits": [
+    "5.06",
+    "6.04",
+    "6.10",
+    "EXB-p3"
+   ],
+   "labels": [
+    "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+    "Section 6.04 Approval of Merger Agreement (part 1/3)",
+    "Section 6.10 Voting of Shares",
+    "Exhibit B (part 3/18)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "5.06",
+   "label": "Section 5.06 No Vote of Parent Stockholders; Required Approval"
+  },
+  {
+   "step": "submit",
+   "turn": 8,
+   "n": 1,
+   "pass": 18,
+   "fail": [],
+   "not_stated": 8
+  }
+ ]
+}

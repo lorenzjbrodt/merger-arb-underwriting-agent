@@ -1,0 +1,95 @@
+{
+ "haiku_v3": {
+  "deals": 20,
+  "given_per_deal": 16.85,
+  "not_stated_per_deal": 9.15,
+  "field_accuracy": 0.8963730569948186,
+  "n_fields": 193,
+  "verified_accuracy": 0.9813664596273292,
+  "citation_validity": 0.9703264094955489,
+  "abstention_precision": 0.65,
+  "n_abstentions": 40,
+  "hallucination_rate": 0.037037037037037035,
+  "n_label_absent": 27,
+  "cost_per_deal": 0.020364550000000002,
+  "seconds_per_deal": 95.885,
+  "timing_mae_days": 27.27777777777778,
+  "timing_deals": 18
+ },
+ "sonnet_v3": {
+  "deals": 20,
+  "given_per_deal": 16.9,
+  "not_stated_per_deal": 9.1,
+  "field_accuracy": 0.9119170984455959,
+  "n_fields": 193,
+  "verified_accuracy": 0.9939024390243902,
+  "citation_validity": 0.9881656804733728,
+  "abstention_precision": 0.627906976744186,
+  "n_abstentions": 43,
+  "hallucination_rate": 0.0,
+  "n_label_absent": 27,
+  "cost_per_deal": 0.198711,
+  "seconds_per_deal": 53.0425,
+  "timing_mae_days": 27.333333333333332,
+  "timing_deals": 18
+ },
+ "bootstrap": {
+  "haiku | field_accuracy": {
+   "point": 0.8963730569948186,
+   "ci95": [
+    0.859375,
+    0.9333333333333333
+   ]
+  },
+  "haiku | verified_accuracy": {
+   "point": 0.9813664596273292,
+   "ci95": [
+    0.9515151515151515,
+    1.0
+   ]
+  },
+  "haiku | citation_validity": {
+   "point": 0.9703264094955489,
+   "ci95": [
+    0.9545454545454546,
+    0.9852507374631269
+   ]
+  },
+  "sonnet | field_accuracy": {
+   "point": 0.9119170984455959,
+   "ci95": [
+    0.875,
+    0.9479166666666666
+   ]
+  },
+  "sonnet | verified_accuracy": {
+   "point": 0.9939024390243902,
+   "ci95": [
+    0.9817073170731707,
+    1.0
+   ]
+  },
+  "sonnet | citation_validity": {
+   "point": 0.9881656804733728,
+   "ci95": [
+    0.9761904761904762,
+    0.9971098265895953
+   ]
+  },
+  "sonnet - haiku | field_accuracy": {
+   "point": 0.015544041450777257,
+   "ci95": [
+    -0.026315789473684292,
+    0.05759162303664922
+   ],
+   "share_draws_above_0": 0.7126
+  }
+ },
+ "mcnemar": {
+  "cells": 193,
+  "first_right_second_wrong": 8,
+  "first_wrong_second_right": 5,
+  "p_exact": 0.5810546875
+ },
+ "deals": 20
+}

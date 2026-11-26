@@ -213,3 +213,36 @@ Every choice made while building the agent without asking, with the reason. Newe
 34. **Evaluation runner options for the requested checks** (not pipeline code): `--label` writes to its own folder,
     `--model` runs a pre-registered model ablation, and `--fresh` bypasses the response cache by giving the run its own
     cache folder, so the original responses stay untouched and the repeat stays reproducible.
+
+## Uncertainty, stability, model and licence checks (requested after the labels)
+
+35. **Pipeline 1.3 on the held-out deals.** 1.3 ran the 20 deals once, like every frozen version, only to show that it
+    leaves extraction alone: all 80 run files equal 1.1's in fields, verifier summary, timing and stated closing, and
+    so do 1.2's. Its scores (`results/eval_scores_1.3.md`) are therefore 1.1's.
+36. **Confidence intervals and paired tests** (`eval/stats.py`). The deal is the sampling unit: each of 10,000
+    bootstrap draws (seed 15071) resamples the 20 deals with replacement and pools their cells, so cells of one deal
+    are not treated as independent. Differences between versions use the same draws (paired). McNemar's exact test
+    runs on the discordant label cells of two versions; it does treat cells as independent, so the reading leans on the
+    paired bootstrap where the two differ. Citation validity gets intervals but no test across versions, because each
+    version cites a different set of values.
+37. **Stability runs** (`eval/runs/1.1-rep2`, `1.1-rep3`; `eval/stability.py`). Same code, model, effort and prompts;
+    only the response cache is bypassed (`--fresh` gives each repeat its own cache folder, so the original responses
+    stay untouched). The repeats record code version 1.2 because they started before 1.3 was tagged: `git diff
+    pipeline-1.1` touches only the live-quote path, the memo, the version string and the runner options, and the runner
+    uses no live quotes. Nothing was tuned; the headline stays the original 1.1 run. One consequence outside the
+    pipeline: consideration type and the reverse termination fee moved to the "always a person" list in
+    `docs/deployment.md`, because each changed between two verified values across runs.
+38. **Model ablation, pre-registered** (`eval/runs/1.1-sonnet`). Fixed before the run: v3 with claude-sonnet-5-5
+    instead of claude-haiku-5-5, everything else equal, one run, the same scorer with cost and seconds, and the headline
+    stays Haiku whatever the result. Cost estimated first from one deal (E01: $0.28 against Haiku's $0.026), about $5
+    for 20 deals, inside the budget guard with the $8 reserve intact; the run cost $3.97.
+39. **Licence and secret scan** (`scripts/license_scan.py`, reads Project 1's deal table only to match it). It covers
+    every blob reachable from any ref, every path any commit touched, every commit message and the files about to be
+    committed: blocked paths and file types, key formats and the local `.env` values (read in process, never printed),
+    Capital IQ identifiers (checked against Project 1's 9,278 deal and company IDs) and Excel mnemonics, header lines
+    or JSON records with three or more Capital IQ (Project 1), CRSP or Compustat column names, any blob naming 20 or
+    more of Project 1's 3,375 targets, CSVs over 100 rows and blobs over 2 MB. Positive controls (a fake key, IDs from
+    the table, a CRSP header, a list of 40 targets) are all caught. The only hit was the placeholder
+    `sk-parley-your-key-here` in `.env.example`, now excepted. The most Project 1 targets in one file is 11, in
+    `eval/labels_template.csv`: 11 of the 20 evaluation targets also appear in Project 1's Capital IQ table, as public
+    US deals do; their names come from EDGAR and no Capital IQ field is used.

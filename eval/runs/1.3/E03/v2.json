@@ -1,0 +1,319 @@
+{
+ "pipeline": "1.3",
+ "code_version": "1.3",
+ "fresh_cache": false,
+ "deal_id": "E03",
+ "company": "ENVESTNET, INC.",
+ "cik": "0001337619",
+ "announce_date": "2024-07-11",
+ "version": "v2",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 13,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 13,
+  "given": 13,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "BCPE Pequod Buyer, Inc.",
+   "section": "S4",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "BCPE Pequod Buyer, Inc., a Delaware corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-07-11",
+   "section": "S4",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of July 11, 2024 is by and among BCPE Pequod Buyer, Inc."
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 63.15,
+   "section": "S6",
+   "section_id": "2.5",
+   "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+   "quote": "be converted into the right to receive $63.15 per Common Share, in cash"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 63.15,
+   "section": "S6",
+   "section_id": "2.5",
+   "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+   "quote": "be converted into the right to receive $63.15 per Common Share, in cash"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S6",
+   "section_id": "2.5",
+   "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+   "quote": "be converted into the right to receive $63.15 per Common Share, in cash"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S4",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub shall merge with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S22",
+   "section_id": "4.2",
+   "section_label": "Section 4.2 Authorization",
+   "quote": "The Company Shareholder Approval is the only vote or approval of the holders of any of the Company\u2019s Capital Stock necessary"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "FINRA"
+   ],
+   "section": "S5",
+   "section_id": "9.2",
+   "section_label": "Section 9.2 Additional Conditions to the Obligations of Parent and Merger Sub",
+   "quote": "each Broker-Dealer Entity shall have received from FINRA its written approval of the respective CMA"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S13",
+   "section_id": "8.9-p7",
+   "section_label": "Section 8.9 Financing",
+   "quote": "the obligations of Parent and Merger Sub under this Agreement, including their obligations to consummate the Transactions, are not in any way conditioned or contingent upon"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Termination by the Company for Parent's uncured breach (10.1(d)(ii)) or Parent's failure to close when required (10.1(d)(iii))",
+   "section": "S37",
+   "section_id": "10.3",
+   "section_label": "Section 10.3 Expenses and Other Payments",
+   "quote": "by the Company pursuant to Section 10.1(d)(ii) (or by Parent or the Company pursuant to Section 10.1(b)(ii)"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-01-11",
+   "section": "S25",
+   "section_id": "10.1",
+   "section_label": "Section 10.1 Termination",
+   "quote": "if the Closing has not yet occurred by 5:00 p.m. on January 11, 2025 (the \u201cOutside Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2024",
+   "section": "S17",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "The transaction is expected to close in the fourth quarter of 2024"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S39",
+   "section_id": "10.3-p3",
+   "section_label": "Section 10.3 Expenses and Other Payments",
+   "quote": "nothing in this Section 10.3 shall impair the Company\u2019s rights under Section 11.10 (including the right to compel specific performance pursuant to Section"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 36313,
+  "output_tokens": 3256,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.00598,
+  "llm_seconds": 17.96,
+  "cached_calls": 1,
+  "wall_seconds": 0.3
+ },
+ "timing": {
+  "days": 102.7,
+  "date": "2024-10-22",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 71.6,
+  "hi_days": 152.9,
+  "lo_date": "2024-09-21",
+  "hi_date": "2024-12-11",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2024-10-01",
+  "hi": "2024-12-31",
+  "mid": "2024-11-15",
+  "lo_days": 82,
+  "hi_days": 173,
+  "days": 127,
+  "text": "in the fourth quarter of 2024"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

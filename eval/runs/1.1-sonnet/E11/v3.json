@@ -1,0 +1,786 @@
+{
+ "pipeline": "1.1-sonnet",
+ "code_version": "1.2",
+ "fresh_cache": false,
+ "deal_id": "E11",
+ "company": "Regulus Therapeutics Inc.",
+ "cik": "0001505512",
+ "announce_date": "2025-04-30",
+ "version": "v3",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 18,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 8,
+  "given": 18,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Novartis AG",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "by and among Novartis AG, a company limited by shares (Aktiengesellschafl) incorporated under the laws of Switzerland"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-04-29",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "is made and entered into as of April 29, 2025"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 7.0,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Novartis to acquire Regulus for $7.00 per share in cash, with potential to receive an additional $7.00 per share in cash through a"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 7.0,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "$7.00 in cash per Company Share, subject to any applicable withholding, without interest thereon"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "$7.00 in cash per Company Share, subject to any applicable withholding, without interest thereon"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "pass",
+   "reasons": [],
+   "value": "One CVR per share paying an additional $7.00 in cash upon achievement of a regulatory approval milestone for farabursen (first U.S. regulatory approval for ADPKD)",
+   "section": "PR-2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "plus a non-tradeable CVR for an additional $7.00 per share in cash, payable upon the achievement of a specified milestone with respect to regulatory approval of"
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "commence a tender offer (as it may be extended, amended or supplemented from time to time in accordance with this Agreement, the \u201cOffer\u201d)"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.3",
+   "section_id": "7.3",
+   "section_label": "Section 7.3 Merger",
+   "quote": "without a meeting of the Company Stockholders, in accordance with Section 251(h) of the DGCL"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "PRE-p2",
+   "section_id": "PRE-p2",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "adopt this Agreement by written consent in lieu of a meeting effective immediately following the execution and delivery of this Agreement"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "EXA",
+   "section_id": "EXA",
+   "section_label": "Annex A",
+   "quote": "under the HSR Act shall have expired or been terminated;"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.7",
+   "section_id": "5.7",
+   "section_label": "Section 5.7 Sufficient Funds",
+   "quote": "are not subject to a condition regarding Parent\u2019s or Merger Sub\u2019s obtaining of funds to consummate the transactions"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 27293938.0,
+   "section": "9.3",
+   "section_id": "9.3",
+   "section_label": "Section 9.3 Fees and Expenses",
+   "quote": "The Company shall pay to Parent\n$27,293,938 (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 41990674.0,
+   "section": "9.3-p3",
+   "section_id": "9.3-p3",
+   "section_label": "Section 9.3 Fees and Expenses",
+   "quote": "$41,990,674 (the \u201cRegulatory Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Payable by Parent if agreement terminated at the Termination Date or by final non-appealable Order under Antitrust Laws while HSR (or antitrust-law illegality) condition unsatisfied and other offer conditions satisfied",
+   "section": "9.3-p3",
+   "section_id": "9.3-p3",
+   "section_label": "Section 9.3 Fees and Expenses",
+   "quote": "then Parent shall, no later than five (5) Business Days following such termination, pay, or cause to be paid, in immediately available funds by wire transfer, an amount equal to"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-07-29",
+   "section": "9.1",
+   "section_id": "9.1",
+   "section_label": "Section 9.1 Termination Prior to the Acceptance Time",
+   "quote": "on or before 5:00 p.m. New York City time on July 29, 2026"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Extendable only by mutual written consent of the parties; no automatic extension stated",
+   "section": "9.1",
+   "section_id": "9.1",
+   "section_label": "Section 9.1 Termination Prior to the Acceptance Time",
+   "quote": "as such date may be extended pursuant to the immediately succeeding proviso or by the mutual written consent of the parties hereto, the \u201cTermination Date\u201d"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the second half of 2025",
+   "section": "PR-2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "Completion of the transaction is expected in the second half of 2025,"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "10.8",
+   "section_id": "10.8",
+   "section_label": "Section 10.8 Remedies",
+   "quote": "to specifically enforce the terms and provisions of this Agreement to prevent breaches or threatened breaches of,"
+  }
+ },
+ "usage": {
+  "llm_calls": 13,
+  "input_tokens": 314748,
+  "output_tokens": 7118,
+  "cache_read_tokens": 279571,
+  "cost_usd": 0.215022,
+  "llm_seconds": 57.63,
+  "cached_calls": 0,
+  "wall_seconds": 57.88
+ },
+ "timing": {
+  "days": 79.7,
+  "date": "2025-07-19",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 48.9,
+  "hi_days": 174.7,
+  "lo_date": "2025-06-18",
+  "hi_date": "2025-10-22",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-07-01",
+  "hi": "2025-12-31",
+  "mid": "2025-09-30",
+  "lo_days": 62,
+  "hi_days": 245,
+  "days": 153,
+  "text": "in the second half of 2025"
+ },
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 17,
+  "fail": 2,
+  "missing": 0,
+  "not_stated": 7,
+  "given": 19,
+  "pass_rate": 0.895
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Agreement and Plan of Merger dated as of Parent Merger Sub Company",
+   "hits": [
+    "10.4",
+    "PRE-p2",
+    "EXA",
+    "2.1-p5",
+    "7.3"
+   ],
+   "labels": [
+    "Section 10.4 Confidentiality",
+    "Preamble Parties and recitals (part 2/2)",
+    "Annex A (part 1/2)",
+    "Section 2.1 The Offer (part 5/5)",
+    "Section 7.3 Merger"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Offer Price per Share CVR contingent value right",
+   "hits": [
+    "3.7-p3",
+    "3.7",
+    "EXDx",
+    "2.1-p2",
+    "2.1"
+   ],
+   "labels": [
+    "Section 3.7 Effect on Capital Stock (part 3/6)",
+    "Section 3.7 Effect on Capital Stock (part 1/6)",
+    "Annex D (definitions \u201cActing Holders\u201d to \u201cAssignee\u201d) (part 1/20)",
+    "Section 2.1 The Offer (part 2/5)",
+    "Section 2.1 The Offer (part 1/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Termination Fee payable by Company",
+   "hits": [
+    "9.3-p2",
+    "9.3",
+    "9.3-p3",
+    "9.2",
+    "5.9"
+   ],
+   "labels": [
+    "Section 9.3 Fees and Expenses (part 2/3)",
+    "Section 9.3 Fees and Expenses (part 1/3)",
+    "Section 9.3 Fees and Expenses (part 3/3)",
+    "Section 9.2 Notice of Termination; Effect of Termination",
+    "Section 5.9 Brokers"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "End Date outside date termination",
+   "hits": [
+    "9.1",
+    "9.1-p3",
+    "2.1-p3",
+    "5.5",
+    "9.2"
+   ],
+   "labels": [
+    "Section 9.1 Termination Prior to the Acceptance Time (part 1/3)",
+    "Section 9.1 Termination Prior to the Acceptance Time (part 3/3)",
+    "Section 2.1 The Offer (part 3/5)",
+    "Section 5.5 Litigation",
+    "Section 9.2 Notice of Termination; Effect of Termination"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE-p2",
+   "label": "Preamble Parties and recitals (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "3.7",
+   "label": "Section 3.7 Effect on Capital Stock (part 1/6)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "9.3",
+   "label": "Section 9.3 Fees and Expenses (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "9.1",
+   "label": "Section 9.1 Termination Prior to the Acceptance Time (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "EXA",
+   "label": "Annex A (part 1/2)"
+  },
+  {
+   "step": "search",
+   "turn": 1,
+   "query": "press release premium unaffected closing expected",
+   "hits": [
+    "7.4",
+    "PR-4",
+    "PR-3",
+    "6.4",
+    "7.8-p3"
+   ],
+   "labels": [
+    "Section 7.4 Public Statements and Disclosure",
+    "Press release (4/5)",
+    "Press release (3/5)",
+    "Section 6.4 Pre-Closing Conversion",
+    "Section 7.8 Directors\u2019 and Officers\u2019 Indemnification and Insurance (part 3/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-1",
+   "label": "Press release (1/5)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-2",
+   "label": "Press release (2/5)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "2.1",
+   "label": "Section 2.1 The Offer (part 1/5)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "9.3-p2",
+   "label": "Section 9.3 Fees and Expenses (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "9.1-p2",
+   "label": "Section 9.1 Termination Prior to the Acceptance Time (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.3-p3",
+   "label": "Section 9.3 Fees and Expenses (part 3/3)"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "specific performance",
+   "hits": [
+    "1.1-p7",
+    "10.1",
+    "4.3"
+   ],
+   "labels": [
+    "Section 1.1 Certain Definitions: Company Material Adverse Effect (part 7/18)",
+    "Section 10.1 Survival of Representations, Warranties and Covenants",
+    "Section 4.3 Corporate Power; Enforceability"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "financing not a condition; sufficient funds",
+   "hits": [
+    "5.7",
+    "1.1-p15",
+    "2.1-p4"
+   ],
+   "labels": [
+    "Section 5.7 Sufficient Funds",
+    "Section 1.1 Certain Definitions (definitions \u201cOrder\u201d to \u201cPermitted Liens\u201d) (part 15/18)",
+    "Section 2.1 The Offer (part 4/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "CVR Milestone Payment $7.00 definition Offer Price",
+   "hits": [
+    "EXDx-p3",
+    "5.7",
+    "EXDx-p7",
+    "EXDx-p14",
+    "EXDx-p8"
+   ],
+   "labels": [
+    "Annex D (definitions \u201cEntity\u201d to \u201cOfficer\u2019s Certificate\u201d) (part 3/20)",
+    "Section 5.7 Sufficient Funds",
+    "Annex D U.S. Regulatory Approval (part 7/20)",
+    "Annex D U.S. Regulatory Approval (part 14/20)",
+    "Annex D U.S. Regulatory Approval (part 8/20)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Section 251(h) no stockholder vote; Parent stockholder approval not required",
+   "hits": [
+    "4.5",
+    "7.14",
+    "5.6",
+    "7.3"
+   ],
+   "labels": [
+    "Section 4.5 Stockholder Approval",
+    "Section 7.14 Parent Stockholder Consent",
+    "Section 5.6 Interested Stockholder",
+    "Section 7.3 Merger"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "5.7",
+   "label": "Section 5.7 Sufficient Funds"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "10.1",
+   "label": "Section 10.1 Survival of Representations, Warranties and Covenants"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.3",
+   "label": "Section 7.3 Merger"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "EXDx-p8",
+   "label": "Annex D U.S. Regulatory Approval (part 8/20)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "CVR Agreement Milestone Offer Price means $7.00 plus one CVR",
+   "hits": [
+    "5.7",
+    "EXDx-p3",
+    "EXD"
+   ],
+   "labels": [
+    "Section 5.7 Sufficient Funds",
+    "Annex D (definitions \u201cEntity\u201d to \u201cOfficer\u2019s Certificate\u201d) (part 3/20)",
+    "Annex D"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "parties entitled to an injunction or injunctions to prevent breaches, specifically enforce terms",
+   "hits": [
+    "10.8",
+    "5.5",
+    "EXDx-p11",
+    "EXDx-p19",
+    "10.5"
+   ],
+   "labels": [
+    "Section 10.8 Remedies",
+    "Section 5.5 Litigation",
+    "Annex D U.S. Regulatory Approval (part 11/20)",
+    "Annex D U.S. Regulatory Approval (part 19/20)",
+    "Section 10.5 Entire Agreement"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Termination Date shall be automatically extended antitrust",
+   "hits": [
+    "9.1-p3",
+    "2.1-p3",
+    "7.2",
+    "9.1",
+    "5.5"
+   ],
+   "labels": [
+    "Section 9.1 Termination Prior to the Acceptance Time (part 3/3)",
+    "Section 2.1 The Offer (part 3/5)",
+    "Section 7.2 Antitrust Obligations (part 1/2)",
+    "Section 9.1 Termination Prior to the Acceptance Time (part 1/3)",
+    "Section 5.5 Litigation"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "\"Offer Price\" shall mean $7.00 per Company Share in cash plus one CVR Milestone Payment $7.00",
+   "hits": [
+    "3.7-p3",
+    "3.7-p5",
+    "2.1-p4",
+    "1.1-p15",
+    "3.7"
+   ],
+   "labels": [
+    "Section 3.7 Effect on Capital Stock (part 3/6)",
+    "Section 3.7 Effect on Capital Stock (part 5/6)",
+    "Section 2.1 The Offer (part 4/5)",
+    "Section 1.1 Certain Definitions (definitions \u201cOrder\u201d to \u201cPermitted Liens\u201d) (part 15/18)",
+    "Section 3.7 Effect on Capital Stock (part 1/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "foreign antitrust approvals, foreign investment, CFIUS, consents of Governmental Authority",
+   "hits": [
+    "7.2",
+    "4.6",
+    "7.2-p2",
+    "5.4",
+    "6.5"
+   ],
+   "labels": [
+    "Section 7.2 Antitrust Obligations (part 1/2)",
+    "Section 4.6 Consents and Approvals; No Violation",
+    "Section 7.2 Antitrust Obligations (part 2/2)",
+    "Section 5.4 Consents and Approvals; No Violation",
+    "Section 6.5 Communications and Interactions with Governmental Authorities; Other Regulatory Matters (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "10.8",
+   "label": "Section 10.8 Remedies"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "3.7-p3",
+   "label": "Section 3.7 Effect on Capital Stock (part 3/6)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/2)"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Offer Price definition $7.00 in cash CVR",
+   "hits": [
+    "3.7-p3",
+    "5.7",
+    "3.8"
+   ],
+   "labels": [
+    "Section 3.7 Effect on Capital Stock (part 3/6)",
+    "Section 5.7 Sufficient Funds",
+    "Section 3.8 Payment for Company Securities (part 1/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "Milestone means U.S. Regulatory Approval of farabursen",
+   "hits": [
+    "PR-2",
+    "4.21-p3",
+    "EXDx-p3",
+    "EXDx-p14",
+    "EXDx-p8"
+   ],
+   "labels": [
+    "Press release (2/5)",
+    "Section 4.21 Regulatory Compliance (part 3/3)",
+    "Annex D (definitions \u201cEntity\u201d to \u201cOfficer\u2019s Certificate\u201d) (part 3/20)",
+    "Annex D U.S. Regulatory Approval (part 14/20)",
+    "Annex D U.S. Regulatory Approval (part 8/20)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "2.1-p3",
+   "label": "Section 2.1 The Offer (part 3/5)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "PR-3",
+   "label": "Press release (3/5)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "\"Milestone\" means the first approval by FDA marketing authorization farabursen CVR Milestone Payment",
+   "hits": [
+    "EXDx-p3",
+    "EXDx-p14",
+    "EXDx-p7",
+    "EXDx-p8",
+    "EXDx-p9"
+   ],
+   "labels": [
+    "Annex D (definitions \u201cEntity\u201d to \u201cOfficer\u2019s Certificate\u201d) (part 3/20)",
+    "Annex D U.S. Regulatory Approval (part 14/20)",
+    "Annex D U.S. Regulatory Approval (part 7/20)",
+    "Annex D U.S. Regulatory Approval (part 8/20)",
+    "Annex D U.S. Regulatory Approval (part 9/20)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "9.1-p3",
+   "label": "Section 9.1 Termination Prior to the Acceptance Time (part 3/3)"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "EXDx-p3",
+   "label": "Annex D (definitions \u201cEntity\u201d to \u201cOfficer\u2019s Certificate\u201d) (part 3/20)"
+  },
+  {
+   "step": "submit",
+   "turn": 11,
+   "n": 1,
+   "pass": 17,
+   "fail": [
+    "cvr",
+    "cfius_required"
+   ],
+   "not_stated": 7
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 11,
+   "text": "The verifier rejected these fields:\n- cvr: value has 31, 2034-12-31 but the quote does not\n- cfius_required: no quote or no section given\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 12,
+   "n": 2,
+   "pass": 18,
+   "fail": [],
+   "not_stated": 8
+  }
+ ]
+}

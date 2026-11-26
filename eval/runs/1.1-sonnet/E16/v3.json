@@ -1,0 +1,935 @@
+{
+ "pipeline": "1.1-sonnet",
+ "code_version": "1.2",
+ "fresh_cache": false,
+ "deal_id": "E16",
+ "company": "POTBELLY CORP",
+ "cik": "0001195734",
+ "announce_date": "2025-09-10",
+ "version": "v3",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 14,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 12,
+  "given": 14,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "RaceTrac, Inc.",
+   "section": "SIG",
+   "section_id": "SIG",
+   "section_label": "Signatures",
+   "quote": "RACETRAC, INC."
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-09-09",
+   "section": "PR-5",
+   "section_id": "PR-5",
+   "section_label": "Press release",
+   "quote": "Agreement and Plan of Merger, dated as of September 9, 2025, by and among the Company, RaceTrac and Merger Sub"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 17.12,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "to acquire all of the outstanding shares of Potbelly for $17.12 per share, in an all-cash transaction"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 17.12,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "at a price per share of Company Common Stock of $17.12"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "to acquire all of the outstanding shares of Potbelly for $17.12 per share, in an all-cash transaction"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Following consummation of the Offer, subject to the terms and conditions of this Agreement and in accordance with Section 251(h) of"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "2.3",
+   "section_id": "2.3",
+   "section_label": "Section 2.3 The Merger",
+   "quote": "effected under Section 251(h) of the DGCL without the adoption of this Agreement by the Company Stockholders"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "4.9",
+   "section_id": "4.9",
+   "section_label": "Section 4.9 No Parent Vote or Approval Required",
+   "quote": "No vote or consent of the holders of any\ncapital stock of, or other equity or voting interest in, Parent is necessary to approve this Agreement, the Offer or the Merger."
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "EXI1",
+   "section_id": "EXI1",
+   "section_label": "Annex I-1",
+   "quote": "the waiting periods applicable to the Offer pursuant to the HSR Act shall have expired or otherwise been terminated;"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 19800000.0,
+   "section": "1.1-p5",
+   "section_id": "1.1-p5",
+   "section_label": "Section 1.1 Certain Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $19,800,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-03-09",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "if the Closing has not occurred by 11:59 p.m., New York\nCity time, on March 9, 2026 (the \u201cTermination Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Automatically extended to July 9, 2026 if the HSR waiting period condition (clause (f)) or an antitrust-related Law/Order condition (clause (g)) is not satisfied or waived as of the Termination Date",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "then the Termination Date shall automatically be extended until 11:59 p.m., New York City time, on July 9, 2026"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2025",
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "The acquisition is expected to close in\nthe fourth quarter of 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.8",
+   "section_id": "9.8",
+   "section_label": "Section 9.8 Remedies",
+   "quote": "the Parties will be entitled, in addition to any other remedy to which they are entitled at Law or in equity, to an injunction, specific performance"
+  }
+ },
+ "usage": {
+  "llm_calls": 20,
+  "input_tokens": 564499,
+  "output_tokens": 7345,
+  "cache_read_tokens": 525598,
+  "cost_usd": 0.275799,
+  "llm_seconds": 72.44,
+  "cached_calls": 0,
+  "wall_seconds": 72.74
+ },
+ "timing": {
+  "days": 43.0,
+  "date": "2025-10-23",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 35.8,
+  "hi_days": 67.8,
+  "lo_date": "2025-10-16",
+  "hi_date": "2025-11-17",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-10-01",
+  "hi": "2025-12-31",
+  "mid": "2025-11-15",
+  "lo_days": 21,
+  "hi_days": 112,
+  "days": 66,
+  "text": "in the fourth quarter of 2025"
+ },
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 14,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 11,
+  "given": 15,
+  "pass_rate": 0.933
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Agreement and Plan of Merger dated as of Parent Purchaser Offer Price",
+   "hits": [
+    "2.1",
+    "PRE",
+    "2.1-p2",
+    "9.4",
+    "2.1-p3",
+    "2.1-p4",
+    "4.13",
+    "8.4"
+   ],
+   "labels": [
+    "Section 2.1 The Offer (part 1/6)",
+    "Preamble Parties and recitals",
+    "Section 2.1 The Offer (part 2/6)",
+    "Section 9.4 Confidentiality",
+    "Section 2.1 The Offer (part 3/6)",
+    "Section 2.1 The Offer (part 4/6)",
+    "Section 4.13 Stockholder and Management Arrangements",
+    "Section 8.4 Amendment"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee",
+   "hits": [
+    "8.3",
+    "1.1-p5",
+    "8.1-p2",
+    "8.1",
+    "EXI2"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 1.1 Certain Definitions (part 5/15)",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 8.1 Termination (part 1/2)",
+    "Annex I-2"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "End Date outside date termination",
+   "hits": [
+    "9.8-p2",
+    "8.1",
+    "2.1-p2",
+    "8.1-p2",
+    "EXI2"
+   ],
+   "labels": [
+    "Section 9.8 Remedies (part 2/2)",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 2.1 The Offer (part 2/6)",
+    "Section 8.1 Termination (part 2/2)",
+    "Annex I-2"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "premium unaffected closing price expected to close",
+   "hits": [
+    "6.6-p3",
+    "2.2",
+    "2.1",
+    "3.17-p2",
+    "8.2"
+   ],
+   "labels": [
+    "Section 6.6 Directors\u2019 and Officers\u2019 Exculpation, Indemnification and Insurance (part 3/4)",
+    "Section 2.2 The Closing",
+    "Section 2.1 The Offer (part 1/6)",
+    "Section 3.17 Tax Matters (part 2/3)",
+    "Section 8.2 Manner and Notice of Termination; Effect of Termination"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.1",
+   "label": "Section 8.1 Termination (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.3",
+   "label": "Section 8.3 Fees and Expenses (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "EXI2",
+   "label": "Annex I-2"
+  },
+  {
+   "step": "search",
+   "turn": 1,
+   "query": "press release Potbelly premium to unaffected stock price",
+   "hits": [
+    "PR-2",
+    "PR-6",
+    "PR-4",
+    "PR-1",
+    "PR-3"
+   ],
+   "labels": [
+    "Press release (2/6)",
+    "Press release (6/6)",
+    "Press release (4/6)",
+    "Press release (1/6)",
+    "Press release (3/6)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-1",
+   "label": "Press release (1/6)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "2.1",
+   "label": "Section 2.1 The Offer (part 1/6)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "first page Agreement and Plan of Merger by and among RaceTrac Merger Sub Potbelly dated",
+   "hits": [
+    "PR-5",
+    "PR-3",
+    "PR-6",
+    "PR-2",
+    "SIG"
+   ],
+   "labels": [
+    "Press release (5/6)",
+    "Press release (3/6)",
+    "Press release (6/6)",
+    "Press release (2/6)",
+    "Signatures"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Annex I conditions HSR Act waiting period Antitrust Laws Minimum Condition",
+   "hits": [
+    "6.2",
+    "6.2-p4",
+    "6.2-p3",
+    "EXI2",
+    "EXI"
+   ],
+   "labels": [
+    "Section 6.2 Antitrust Matters (part 1/4)",
+    "Section 6.2 Antitrust Matters (part 4/4)",
+    "Section 6.2 Antitrust Matters (part 3/4)",
+    "Annex I-2",
+    "Annex I"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "financing not a condition; specific performance",
+   "hits": [
+    "9.8",
+    "1.1-p4",
+    "9.6",
+    "3.4",
+    "EXI"
+   ],
+   "labels": [
+    "Section 9.8 Remedies (part 1/2)",
+    "Section 1.1 Certain Definitions (part 4/15)",
+    "Section 9.6 Third Party Beneficiaries",
+    "Section 3.4 Non-Contravention",
+    "Annex I"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "EXI",
+   "label": "Annex I"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.8",
+   "label": "Section 9.8 Remedies (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "PR-2",
+   "label": "Press release (2/6)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "SIG",
+   "label": "Signatures"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "dated as of September 2025 among RaceTrac, Inc., Merger Sub and Potbelly Corporation",
+   "hits": [
+    "PR-1",
+    "PR-3",
+    "PR-2",
+    "PR-5",
+    "SIG"
+   ],
+   "labels": [
+    "Press release (1/6)",
+    "Press release (3/6)",
+    "Press release (2/6)",
+    "Press release (5/6)",
+    "Signatures"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "(f) any waiting period applicable to the Offer under the HSR Act shall have expired or been terminated",
+   "hits": [
+    "6.2-p3",
+    "6.2-p4",
+    "2.1-p2",
+    "6.2",
+    "2.1-p3"
+   ],
+   "labels": [
+    "Section 6.2 Antitrust Matters (part 3/4)",
+    "Section 6.2 Antitrust Matters (part 4/4)",
+    "Section 2.1 The Offer (part 2/6)",
+    "Section 6.2 Antitrust Matters (part 1/4)",
+    "Section 2.1 The Offer (part 3/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "This Agreement and Plan of Merger is made and entered into as of September 2025",
+   "hits": [
+    "PR-5",
+    "9.4",
+    "1.2",
+    "6.13",
+    "4.13"
+   ],
+   "labels": [
+    "Press release (5/6)",
+    "Section 9.4 Confidentiality",
+    "Section 1.2 Index of Additional Defined Terms",
+    "Section 6.13 Parent Vote",
+    "Section 4.13 Stockholder and Management Arrangements"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "no financing condition; Parent has sufficient funds; Financing",
+   "hits": [
+    "4.10",
+    "8.3",
+    "2.9-p2",
+    "EXI2",
+    "4.14"
+   ],
+   "labels": [
+    "Section 4.10 Available Funds (part 1/2)",
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 2.9 Exchange of Certificates and Company Warrants (part 2/4)",
+    "Annex I-2",
+    "Section 4.14 No Other Representations or Warranties (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Reverse termination fee Parent Termination Fee payable by Parent",
+   "hits": [
+    "8.3",
+    "EXI2",
+    "8.1-p2",
+    "8.1",
+    "2.9-p2"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Annex I-2",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 2.9 Exchange of Certificates and Company Warrants (part 2/4)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "4.10",
+   "label": "Section 4.10 Available Funds (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.2",
+   "label": "Section 6.2 Antitrust Matters (part 1/4)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Annex I-1 no Law or Order Antitrust Laws prohibiting Offer; waiting period expired",
+   "hits": [
+    "6.2-p4",
+    "8.1",
+    "EXI1",
+    "6.2-p3",
+    "6.2"
+   ],
+   "labels": [
+    "Section 6.2 Antitrust Matters (part 4/4)",
+    "Section 8.1 Termination (part 1/2)",
+    "Annex I-1",
+    "Section 6.2 Antitrust Matters (part 3/4)",
+    "Section 6.2 Antitrust Matters (part 1/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Merger Agreement dated September 9, 2025",
+   "hits": [
+    "PR-5",
+    "9.4",
+    "PRE",
+    "1.2",
+    "2.3"
+   ],
+   "labels": [
+    "Press release (5/6)",
+    "Section 9.4 Confidentiality",
+    "Preamble Parties and recitals",
+    "Section 1.2 Index of Additional Defined Terms",
+    "Section 2.3 The Merger"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "EXI1",
+   "label": "Annex I-1"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Agreement Date \"date of this Agreement\" means September",
+   "hits": [
+    "1.3",
+    "3.11",
+    "1.1",
+    "2.1-p2",
+    "1.1-p9"
+   ],
+   "labels": [
+    "Section 1.3 Certain Interpretations (part 1/2)",
+    "Section 3.11 Absence of Certain Changes",
+    "Section 1.1 Certain Definitions (part 1/15)",
+    "Section 2.1 The Offer (part 2/6)",
+    "Section 1.1 Certain Definitions: Exchange Act (part 9/15)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "1.2",
+   "label": "Section 1.2 Index of Additional Defined Terms"
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "\"Agreement\") is entered into as of September 9, 2025 by and among RaceTrac, Inc., a Georgia corporation",
+   "hits": [
+    "PR-2",
+    "PR-1",
+    "PR-5",
+    "PR-3",
+    "9.2",
+    "SIG",
+    "9.4",
+    "PR-6"
+   ],
+   "labels": [
+    "Press release (2/6)",
+    "Press release (1/6)",
+    "Press release (5/6)",
+    "Press release (3/6)",
+    "Section 9.2 Notices",
+    "Signatures",
+    "Section 9.4 Confidentiality",
+    "Press release (6/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "go-shop Window Shop no solicitation Acquisition Proposal",
+   "hits": [
+    "5.3-p5",
+    "5.3",
+    "5.3-p2"
+   ],
+   "labels": [
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 5/5)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 1/5)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 2/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "as of September 9, 2025 (the \"Agreement\")",
+   "hits": [
+    "9.4",
+    "PR-5",
+    "9.5",
+    "6.7",
+    "3.11",
+    "9.3",
+    "8.4",
+    "PRE"
+   ],
+   "labels": [
+    "Section 9.4 Confidentiality",
+    "Press release (5/6)",
+    "Section 9.5 Entire Agreement",
+    "Section 6.7 Employee Matters (part 1/2)",
+    "Section 3.11 Absence of Certain Changes",
+    "Section 9.3 Assignment",
+    "Section 8.4 Amendment",
+    "Preamble Parties and recitals"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Parent Termination Fee Parent shall pay Company fee failure to consummate",
+   "hits": [
+    "8.3",
+    "8.1-p2",
+    "8.1"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 8.1 Termination (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "8.1-p2",
+   "label": "Section 8.1 Termination (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "8.2",
+   "label": "Section 8.2 Manner and Notice of Termination; Effect of Termination"
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "AGREEMENT AND PLAN OF MERGER by and among RaceTrac, Inc., Hero Sub Inc. and Potbelly Corporation, Dated as of",
+   "hits": [
+    "PR-3",
+    "PR-2",
+    "SIG",
+    "PR-1",
+    "PR-5",
+    "9.4",
+    "PR-6",
+    "PR-4"
+   ],
+   "labels": [
+    "Press release (3/6)",
+    "Press release (2/6)",
+    "Signatures",
+    "Press release (1/6)",
+    "Press release (5/6)",
+    "Section 9.4 Confidentiality",
+    "Press release (6/6)",
+    "Press release (4/6)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "PR-5",
+   "label": "Press release (5/6)"
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "PR-4",
+   "label": "Press release (4/6)"
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "8.3-p2",
+   "label": "Section 8.3 Fees and Expenses (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 13,
+   "id": "1.1-p5",
+   "label": "Section 1.1 Certain Definitions (part 5/15)"
+  },
+  {
+   "step": "search",
+   "turn": 14,
+   "query": "obligations not conditioned upon receipt of financing",
+   "hits": [
+    "5.1",
+    "6.1",
+    "6.14",
+    "3.10"
+   ],
+   "labels": [
+    "Section 5.1 Affirmative Obligations",
+    "Section 6.1 Required Action and Forbearance; Efforts",
+    "Section 6.14 Assistance with Restructuring Transactions (part 1/2)",
+    "Section 3.10 No Undisclosed Liabilities"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 15,
+   "id": "4.10-p2",
+   "label": "Section 4.10 Available Funds (part 2/2)"
+  },
+  {
+   "step": "search",
+   "turn": 16,
+   "query": "no vote of stockholders of Parent required; Company Stockholder vote not required Section 251(h)",
+   "hits": [
+    "4.9",
+    "4.13",
+    "6.13",
+    "2.1-p5"
+   ],
+   "labels": [
+    "Section 4.9 No Parent Vote or Approval Required",
+    "Section 4.13 Stockholder and Management Arrangements",
+    "Section 6.13 Parent Vote",
+    "Section 2.1 The Offer (part 5/6)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 17,
+   "id": "2.3",
+   "label": "Section 2.3 The Merger"
+  },
+  {
+   "step": "read",
+   "turn": 17,
+   "id": "4.9",
+   "label": "Section 4.9 No Parent Vote or Approval Required"
+  },
+  {
+   "step": "submit",
+   "turn": 18,
+   "n": 1,
+   "pass": 14,
+   "fail": [
+    "cfius_required"
+   ],
+   "not_stated": 11
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 18,
+   "text": "The verifier rejected these fields:\n- cfius_required: no quote or no section given\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 19,
+   "n": 2,
+   "pass": 14,
+   "fail": [],
+   "not_stated": 12
+  }
+ ]
+}

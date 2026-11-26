@@ -1,0 +1,942 @@
+{
+ "pipeline": "1.1-sonnet",
+ "code_version": "1.2",
+ "fresh_cache": false,
+ "deal_id": "E12",
+ "company": "PHX MINERALS INC.",
+ "cik": "0000315131",
+ "announce_date": "2025-05-12",
+ "version": "v3",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 17,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "WhiteHawk Acquisition, Inc.",
+   "section": "SIG",
+   "section_id": "SIG",
+   "section_label": "Signatures",
+   "quote": "WHITEHAWK ACQUISITION, INC."
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-05-08",
+   "section": "EXAx",
+   "section_id": "EXAx",
+   "section_label": "Exhibit A",
+   "quote": "dated as of May 8, 2025 (this \u201cAgreement\u201d)"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 4.35,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "at a price of $4.35 per Company\nCommon Share, net to the holder thereof, in cash"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 4.35,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "at a price of $4.35 per Company\nCommon Share, net to the holder thereof, in cash"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "3.1",
+   "section_id": "3.1",
+   "section_label": "Section 3.1 Conversion of Securities",
+   "quote": "shall be converted into the right to receive cash in an amount equal to the Offer Price"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "commence a cash tender offer"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "without a vote or approval of the Company Stockholders\nin accordance with Section 251(h) of the DGCL"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.2",
+   "section_id": "5.2",
+   "section_label": "Section 5.2 Authority",
+   "quote": "no other corporate proceedings on the part of Parent or Merger Sub are necessary\nto adopt this Agreement or to consummate the Offer or the Merger"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "EXA",
+   "section_id": "EXA",
+   "section_label": "Annex A",
+   "quote": "the Minimum\nCondition and the additional conditions set forth in clauses (a) through (g) below"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "EXA",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the Minimum\nCondition and the additional conditions set forth in clauses (a) through (g) below"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "EXA",
+   "section_id": "EXA",
+   "section_label": "Annex A",
+   "quote": "the Minimum\nCondition and the additional conditions set forth in clauses (a) through (g) below"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "EXA",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the Minimum\nCondition and the additional conditions set forth in clauses (a) through (g) below"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.12-p2",
+   "section_id": "5.12-p2",
+   "section_label": "Section 5.12 Financing",
+   "quote": "is not in any way contingent upon or otherwise subject to Parent and Merger Sub\u2019s consummation of any financing\narrangements"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 6800000.0,
+   "section": "9.6-p7",
+   "section_id": "9.6-p7",
+   "section_label": "Section 9.6 Certain Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means an amount in cash\nequal to $6,800,000.00."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 6800000.0,
+   "section": "9.6-p11",
+   "section_id": "9.6-p11",
+   "section_label": "Section 9.6 Certain Definitions (definition of \u201cParent Termination Fee\u201d)",
+   "quote": "\u201cParent Termination Fee\u201d means\nan amount in cash equal to $6,800,000.00."
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Payable if the Company terminates because Merger Sub fails to consummate the Offer after conditions are satisfied (Section 8.1(i)), including a Section 8.1(b) outside-date termination in such circumstances",
+   "section": "8.3",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Fees and Expenses",
+   "quote": "if this Agreement is terminated by the Company pursuant to (x) Section 8.1(i) or (y) Section\n8.1(b) under circumstances in which the Company would have been entitled to terminate the Agreement pursuant to Section 8.1(i)"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-11-10",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "if the Acceptance Time shall not have occurred on or before November 10, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Only by mutual written consent of the parties",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "(as such date may\nbe extended by the mutual written consent of the parties hereto, the \u201cOutside Date\u201d)"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.16",
+   "section_id": "9.16",
+   "section_label": "Section 9.16 Specific Performance",
+   "quote": "the parties hereto shall be entitled to\nan injunction or injunctions to prevent or remedy breaches of this Agreement and to specific performance of the terms hereof"
+  }
+ },
+ "usage": {
+  "llm_calls": 14,
+  "input_tokens": 387627,
+  "output_tokens": 5973,
+  "cache_read_tokens": 342934,
+  "cost_usd": 0.240034,
+  "llm_seconds": 53.82,
+  "cached_calls": 0,
+  "wall_seconds": 54.1
+ },
+ "timing": {
+  "days": 78.3,
+  "date": "2025-07-29",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 32.3,
+  "hi_days": 157.9,
+  "lo_date": "2025-06-13",
+  "hi_date": "2025-10-17",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": 1,
+ "first_submission_summary": {
+  "pass": 17,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 1.0
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Agreement and Plan of Merger dated as of, Parent, Merger Sub",
+   "hits": [
+    "EXAx",
+    "5.3",
+    "5.2",
+    "EXAx-p7",
+    "5.5"
+   ],
+   "labels": [
+    "Exhibit A (part 1/15)",
+    "Section 5.3 No Conflict",
+    "Section 5.2 Authority",
+    "Exhibit A (part 7/15)",
+    "Section 5.5 Litigation"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Consideration per share cash exchange ratio",
+   "hits": [
+    "3.1",
+    "3.4",
+    "3.2",
+    "3.2-p4",
+    "PRE"
+   ],
+   "labels": [
+    "Section 3.1 Conversion of Securities",
+    "Section 3.4 Treatment of Company Equity Awards (part 1/2)",
+    "Section 3.2 Payment for Securities; Surrender of Certificates (part 1/5)",
+    "Section 3.2 Payment for Securities; Surrender of Certificates (part 4/5)",
+    "Preamble Parties and recitals (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Termination Fee payable by the Company",
+   "hits": [
+    "8.3",
+    "8.3-p2",
+    "8.1",
+    "6.3-p4",
+    "9.6-p11"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 8.3 Fees and Expenses (part 2/2)",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 6.3 No Solicitation by the Company (part 4/5)",
+    "Section 9.6 Certain Definitions (definitions \u201cLien\u201d to \u201cParent Termination Fee\u201d) (part 11/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "press release premium unaffected closing price expected to close",
+   "hits": [
+    "PR-12",
+    "6.6",
+    "6.14",
+    "PR-9",
+    "PR-3"
+   ],
+   "labels": [
+    "Press release (12/12)",
+    "Section 6.6 Public Announcements",
+    "Section 6.14 Payoff Letter",
+    "Press release (9/12)",
+    "Press release (3/12)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "3.1",
+   "label": "Section 3.1 Conversion of Securities"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.3",
+   "label": "Section 8.3 Fees and Expenses (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.1",
+   "label": "Section 8.1 Termination (part 1/2)"
+  },
+  {
+   "step": "search",
+   "turn": 1,
+   "query": "PHX Minerals announces definitive agreement to be acquired premium per share",
+   "hits": [
+    "PR-1",
+    "PR-11",
+    "SIG",
+    "EXAx",
+    "EXB"
+   ],
+   "labels": [
+    "Press release (1/12)",
+    "Press release (11/12)",
+    "Signatures",
+    "Exhibit A (part 1/15)",
+    "Exhibit B"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-1",
+   "label": "Press release (1/12)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "This AGREEMENT AND PLAN OF MERGER is made and entered into as of May 8, 2025 by and among",
+   "hits": [
+    "PRE-p2",
+    "EXAx",
+    "8.1",
+    "5.11",
+    "6.1-p3"
+   ],
+   "labels": [
+    "Preamble Parties and recitals (part 2/2)",
+    "Exhibit A (part 1/15)",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 5.11 Absence of Certain Arrangements",
+    "Section 6.1 Conduct of Business by the Company and Parent Pending the Closing (part 3/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Parent Termination Fee means; Company Termination Fee means",
+   "hits": [
+    "8.3",
+    "9.6-p11",
+    "8.3-p2",
+    "8.1",
+    "6.3-p4"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 9.6 Certain Definitions (definitions \u201cLien\u201d to \u201cParent Termination Fee\u201d) (part 11/15)",
+    "Section 8.3 Fees and Expenses (part 2/2)",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 6.3 No Solicitation by the Company (part 4/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Annex A conditions to the Offer HSR Act waiting period Minimum Condition",
+   "hits": [
+    "EXA",
+    "1.1-p3",
+    "8.1-p2",
+    "1.1-p2",
+    "EXA-p2"
+   ],
+   "labels": [
+    "Annex A (part 1/2)",
+    "Section 1.1 The Offer (part 3/6)",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 1.1 The Offer (part 2/6)",
+    "Annex A (part 2/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.6-p11",
+   "label": "Section 9.6 Certain Definitions (definitions \u201cLien\u201d to \u201cParent Termination Fee\u201d) (part 11/15)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "EXA",
+   "label": "Annex A (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.1-p2",
+   "label": "Section 8.1 Termination (part 2/2)"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "WhiteHawk premium to unaffected closing price; expected to close third quarter",
+   "hits": [
+    "PR-2",
+    "EXAx-p15",
+    "PR-3",
+    "SIG",
+    "PR-4"
+   ],
+   "labels": [
+    "Press release (2/12)",
+    "Exhibit A (part 15/15)",
+    "Press release (3/12)",
+    "Signatures",
+    "Press release (4/12)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "specific performance",
+   "hits": [
+    "9.16-p2",
+    "9.16",
+    "9.6-p6",
+    "EXAx-p13",
+    "9.3"
+   ],
+   "labels": [
+    "Section 9.16 Specific Performance (part 2/2)",
+    "Section 9.16 Specific Performance (part 1/2)",
+    "Section 9.6 Certain Definitions: Company Material Adverse Effect (part 6/15)",
+    "Exhibit A (part 13/15)",
+    "Section 9.3 Non-Survival of Representations and Warranties"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "9.6-p4",
+   "label": "Section 9.6 Certain Definitions (definitions \u201cCompany Intervening Event\u201d to \u201cCompany Licensed Intellectual Property\u201d) (part 4/15)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "EXA-p2",
+   "label": "Annex A (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "9.16-p2",
+   "label": "Section 9.16 Specific Performance (part 2/2)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "\"Company Termination Fee\" means an amount in cash equal to",
+   "hits": [
+    "9.6-p11",
+    "8.3",
+    "8.3-p2",
+    "9.6-p7",
+    "8.1"
+   ],
+   "labels": [
+    "Section 9.6 Certain Definitions (definitions \u201cLien\u201d to \u201cParent Termination Fee\u201d) (part 11/15)",
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 8.3 Fees and Expenses (part 2/2)",
+    "Section 9.6 Certain Definitions (definitions \u201cCompany Performance-Based Restricted Share\u201d to \u201cCompany Time-Based Restricted Share\u201d) (part 7/15)",
+    "Section 8.1 Termination (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "HSR Act antitrust approvals financing condition not a condition",
+   "hits": [
+    "6.16-p4",
+    "6.15-p2",
+    "9.16-p2",
+    "5.12-p2",
+    "6.4-p3"
+   ],
+   "labels": [
+    "Section 6.16 Financing (part 4/4)",
+    "Section 6.15 Financing Cooperation (part 2/2)",
+    "Section 9.16 Specific Performance (part 2/2)",
+    "Section 5.12 Financing (part 2/3)",
+    "Section 6.4 Efforts (part 3/4)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "9.6-p5",
+   "label": "Section 9.6 Certain Definitions: Company Material Adverse Effect (part 5/15)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "9.16",
+   "label": "Section 9.16 Specific Performance (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.4",
+   "label": "Section 6.4 Efforts (part 1/4)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "no financing condition; obligations not subject to financing",
+   "hits": [
+    "6.15-p2",
+    "6.16-p4",
+    "5.12-p2",
+    "9.17-p2",
+    "5.12"
+   ],
+   "labels": [
+    "Section 6.15 Financing Cooperation (part 2/2)",
+    "Section 6.16 Financing (part 4/4)",
+    "Section 5.12 Financing (part 2/3)",
+    "Section 9.17 Non-Recourse (part 2/2)",
+    "Section 5.12 Financing (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Minimum Condition means majority tendered shares",
+   "hits": [
+    "EXA",
+    "1.1-p4",
+    "1.1",
+    "EXAx-p2",
+    "7.1"
+   ],
+   "labels": [
+    "Annex A (part 1/2)",
+    "Section 1.1 The Offer (part 4/6)",
+    "Section 1.1 The Offer (part 1/6)",
+    "Exhibit A (part 2/15)",
+    "Section 7.1 Purchase of Company Shares"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "5.12-p2",
+   "label": "Section 5.12 Financing (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "9.6-p3",
+   "label": "Section 9.6 Certain Definitions (definitions \u201cCompany Change of Board Recommendation\u201d to \u201cCompany Intellectual Property\u201d) (part 3/15)"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "WhiteHawk Energy, LLC Parent Merger Sub PHX Minerals Inc. date of Agreement",
+   "hits": [
+    "EXAx",
+    "SIG",
+    "PR-1",
+    "PR-11",
+    "EXAx-p15"
+   ],
+   "labels": [
+    "Exhibit A (part 1/15)",
+    "Signatures",
+    "Press release (1/12)",
+    "Press release (11/12)",
+    "Exhibit A (part 15/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Competition Laws HSR Act filing not required",
+   "hits": [
+    "4.5",
+    "5.4",
+    "6.4-p3",
+    "9.6-p9",
+    "6.3-p5"
+   ],
+   "labels": [
+    "Section 4.5 Required Filings and Consents",
+    "Section 5.4 Required Filings and Consents",
+    "Section 6.4 Efforts (part 3/4)",
+    "Section 9.6 Certain Definitions (definitions \u201cExchange Act\u201d to \u201cIndebtedness\u201d) (part 9/15)",
+    "Section 6.3 No Solicitation by the Company (part 5/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "9.6-p8",
+   "label": "Section 9.6 Certain Definitions (definitions \u201cDebt Commitment Letter\u201d to \u201cERISA Affiliate\u201d) (part 8/15)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "9.6-p7",
+   "label": "Section 9.6 Certain Definitions (definitions \u201cCompany Performance-Based Restricted Share\u201d to \u201cCompany Time-Based Restricted Share\u201d) (part 7/15)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "5.4",
+   "label": "Section 5.4 Required Filings and Consents"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "SIG",
+   "label": "Signatures"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "PR-2",
+   "label": "Press release (2/12)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "AGREEMENT AND PLAN OF MERGER by and among WhiteHawk Acquisition, Inc., WhiteHawk Merger Sub, Inc.",
+   "hits": [
+    "SIG",
+    "EXAx",
+    "EXAx-p15",
+    "PRE-p2",
+    "6.2-p2"
+   ],
+   "labels": [
+    "Signatures",
+    "Exhibit A (part 1/15)",
+    "Exhibit A (part 15/15)",
+    "Preamble Parties and recitals (part 2/2)",
+    "Section 6.2 Access to Information; Confidentiality (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Minimum Condition majority of Company Common Shares outstanding",
+   "hits": [
+    "EXA",
+    "1.1",
+    "1.1-p4",
+    "4.2",
+    "7.1"
+   ],
+   "labels": [
+    "Annex A (part 1/2)",
+    "Section 1.1 The Offer (part 1/6)",
+    "Section 1.1 The Offer (part 4/6)",
+    "Section 4.2 Capitalization (part 1/2)",
+    "Section 7.1 Purchase of Company Shares"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "expected to close, closing anticipated",
+   "hits": [
+    "2.2",
+    "6.14",
+    "6.7",
+    "6.7-p3",
+    "6.1-p5"
+   ],
+   "labels": [
+    "Section 2.2 Closing and Effective Time of the Merger",
+    "Section 6.14 Payoff Letter",
+    "Section 6.7 Employee Benefit Matters (part 1/3)",
+    "Section 6.7 Employee Benefit Matters (part 3/3)",
+    "Section 6.1 Conduct of Business by the Company and Parent Pending the Closing (part 5/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Oklahoma Corporation Commission or other regulatory approval required Governmental Entity consent closing",
+   "hits": [
+    "4.5",
+    "5.4",
+    "6.1-p5",
+    "4.17-p2",
+    "6.4-p2"
+   ],
+   "labels": [
+    "Section 4.5 Required Filings and Consents",
+    "Section 5.4 Required Filings and Consents",
+    "Section 6.1 Conduct of Business by the Company and Parent Pending the Closing (part 5/5)",
+    "Section 4.17 Tax Matters (part 2/2)",
+    "Section 6.4 Efforts (part 2/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "is entered into as of May 2025 by and among WhiteHawk Acquisition, Inc., a Delaware corporation (\u201cParent\u201d)",
+   "hits": [
+    "EXAx",
+    "EXAx-p15",
+    "PRE-p2",
+    "SIG",
+    "6.2-p2",
+    "EXB",
+    "EXAx-p11",
+    "EXAx-p9"
+   ],
+   "labels": [
+    "Exhibit A (part 1/15)",
+    "Exhibit A (part 15/15)",
+    "Preamble Parties and recitals (part 2/2)",
+    "Signatures",
+    "Section 6.2 Access to Information; Confidentiality (part 2/2)",
+    "Exhibit B",
+    "Exhibit A (part 11/15)",
+    "Exhibit A (part 9/15)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "1.1-p4",
+   "label": "Section 1.1 The Offer (part 4/6)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "1.1",
+   "label": "Section 1.1 The Offer (part 1/6)"
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Agreement and Plan of Merger dated as of May 8, 2025 WhiteHawk Acquisition, Inc. cover page",
+   "hits": [
+    "SIG",
+    "EXAx",
+    "EXAx-p15",
+    "PRE-p2",
+    "6.2-p2",
+    "PR-2",
+    "EXAx-p9",
+    "8.1"
+   ],
+   "labels": [
+    "Signatures",
+    "Exhibit A (part 1/15)",
+    "Exhibit A (part 15/15)",
+    "Preamble Parties and recitals (part 2/2)",
+    "Section 6.2 Access to Information; Confidentiality (part 2/2)",
+    "Press release (2/12)",
+    "Exhibit A (part 9/15)",
+    "Section 8.1 Termination (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "2.2",
+   "label": "Section 2.2 Closing and Effective Time of the Merger"
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "premium unaffected stock price WhiteHawk acquire PHX all-cash transaction",
+   "hits": [
+    "PR-2",
+    "PR-1",
+    "SIG",
+    "PR-11",
+    "PR-5",
+    "6.2-p2",
+    "EXAx",
+    "EXAx-p15"
+   ],
+   "labels": [
+    "Press release (2/12)",
+    "Press release (1/12)",
+    "Signatures",
+    "Press release (11/12)",
+    "Press release (5/12)",
+    "Section 6.2 Access to Information; Confidentiality (part 2/2)",
+    "Exhibit A (part 1/15)",
+    "Exhibit A (part 15/15)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "EXAx",
+   "label": "Exhibit A (part 1/15)"
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "7.1",
+   "label": "Section 7.1 Purchase of Company Shares"
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "5.2",
+   "label": "Section 5.2 Authority"
+  },
+  {
+   "step": "submit",
+   "turn": 13,
+   "n": 1,
+   "pass": 17,
+   "fail": [],
+   "not_stated": 9
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "pipeline": "1.3",
+ "code_version": "1.3",
+ "fresh_cache": false,
+ "deal_id": "E11",
+ "company": "Regulus Therapeutics Inc.",
+ "cik": "0001505512",
+ "announce_date": "2025-04-30",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 18,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 7,
+  "given": 19,
+  "pass_rate": 0.947
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Novartis AG",
+   "section": "S6",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "by and among Novartis AG, a company limited by shares (Aktiengesellschafl) incorporated under the laws of Switzerland (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-04-29",
+   "section": "S6",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "is made and entered into as of April 29, 2025"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 7.0,
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "for a price of $7.00 per share in cash at closing"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 7.0,
+   "section": "S6",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "(i) $7.00 in cash per Company Share, subject to any applicable withholding"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "for a price of $7.00 per share in cash at closing, plus a non-tradeable CVR for an additional $7.00 per share in cash"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "pass",
+   "reasons": [],
+   "value": "Non-tradeable CVR of $7.00 per share in cash, payable upon achievement of a specified regulatory approval milestone for farabursen",
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "plus a non-tradeable CVR for an additional $7.00 per share in cash, payable upon the achievement of a specified milestone with respect to regulatory approval of farabursen"
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "Novartis, through a subsidiary, will initiate a tender offer to acquire all of Regulus\u2019 outstanding shares"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S62",
+   "section_id": "4.5",
+   "section_label": "Section 4.5 Stockholder Approval",
+   "quote": "absent Section 251(h) of the DGCL, would have been necessary under applicable Law"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S98",
+   "section_id": "5.2",
+   "section_label": "Section 5.2 Authority",
+   "quote": "No vote of Parent\u2019s stockholders is necessary to approve this Agreement, the CVR Agreement or any of the transactions contemplated hereby."
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S168",
+   "section_id": "EXA",
+   "section_label": "Annex A",
+   "quote": "under the HSR Act shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S168",
+   "section_id": null,
+   "section_label": null,
+   "quote": "any of the conditions set forth below shall not have been satisfied or waived in writing by Parent and Merger Sub"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S168",
+   "section_id": "EXA",
+   "section_label": "Annex A",
+   "quote": "any of the conditions set forth below shall not have been satisfied or waived in writing by Parent and Merger Sub"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S168",
+   "section_id": null,
+   "section_label": null,
+   "quote": "any of the conditions set forth below shall not have been satisfied or waived in writing by Parent and Merger Sub"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S103",
+   "section_id": "5.7",
+   "section_label": "Section 5.7 Sufficient Funds",
+   "quote": "are not subject to a condition regarding Parent\u2019s or Merger Sub\u2019s obtaining of funds to consummate"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 27293938.0,
+   "section": "S148",
+   "section_id": "9.3",
+   "section_label": "Section 9.3 Fees and Expenses",
+   "quote": "The Company shall pay to Parent $27,293,938 (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 41990674.0,
+   "section": "S150",
+   "section_id": "9.3-p3",
+   "section_label": "Section 9.3 Fees and Expenses",
+   "quote": "an amount equal to $41,990,674 (the \u201cRegulatory Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "fail",
+   "reasons": [
+    "quote not found verbatim in Section 9.3 Fees and Expenses"
+   ],
+   "value": "Regulatory failure: Agreement terminated at the Termination Date or after a final non-appealable antitrust Order, with the HSR/antitrust condition (Annex A clause (A) or (C)(1)) unsatisfied and other Annex A conditions satisfied or waived",
+   "section": "S150",
+   "section_id": "9.3",
+   "section_label": "Section 9.3 Fees and Expenses",
+   "quote": "the condition set forth in clause (A) of Annex A or the condition set forth in clause (C)(1) of Annex A has not been satisfied (or waived)"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-07-29",
+   "section": "S144",
+   "section_id": "9.1",
+   "section_label": "Section 9.1 Termination Prior to the Acceptance Time",
+   "quote": "on or before 5:00 p.m. New York City time on July 29, 2026"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Extendable by mutual written consent of the parties",
+   "section": "S144",
+   "section_id": "9.1",
+   "section_label": "Section 9.1 Termination Prior to the Acceptance Time",
+   "quote": "as such date may be extended pursuant to the immediately succeeding proviso or by the mutual written consent of the parties hereto"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the second half of 2025",
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "in the second half of 2025, subject to customary closing conditions"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S160",
+   "section_id": "10.8",
+   "section_label": "Section 10.8 Remedies",
+   "quote": "shall be entitled (without proof of actual damages or otherwise or posting or securing any bond or other security)"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 145259,
+  "output_tokens": 5777,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.104294,
+  "llm_seconds": 41.29,
+  "cached_calls": 1,
+  "wall_seconds": 0.0
+ },
+ "timing": {
+  "days": 79.2,
+  "date": "2025-07-18",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 50.5,
+  "hi_days": 175.3,
+  "lo_date": "2025-06-19",
+  "hi_date": "2025-10-22",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-07-01",
+  "hi": "2025-12-31",
+  "mid": "2025-09-30",
+  "lo_days": 62,
+  "hi_days": 245,
+  "days": 153,
+  "text": "in the second half of 2025"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

@@ -1,0 +1,309 @@
+{
+ "pipeline": "1.3",
+ "code_version": "1.3",
+ "fresh_cache": false,
+ "deal_id": "E02",
+ "company": "AssetMark Financial Holdings, Inc.",
+ "cik": "0001591587",
+ "announce_date": "2024-04-25",
+ "version": "v2",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 14,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 12,
+  "given": 14,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "GTCR Everest Borrower, LLC",
+   "section": "S4",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "GTCR Everest Borrower, LLC, a Delaware limited liability company (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-04-25",
+   "section": "S4",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of April 25, 2024 by and among AssetMark Financial Holdings, Inc."
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 35.25,
+   "section": "S7",
+   "section_id": "2.02",
+   "section_label": "Section 2.02 Conversion of Shares",
+   "quote": "converted into the right to receive $35.25 in cash, without interest"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 35.25,
+   "section": "S7",
+   "section_id": "2.02",
+   "section_label": "Section 2.02 Conversion of Shares",
+   "quote": "converted into the right to receive $35.25 in cash, without interest"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S7",
+   "section_id": "2.02",
+   "section_label": "Section 2.02 Conversion of Shares",
+   "quote": "converted into the right to receive $35.25 in cash, without interest"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S4",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Parent would acquire the Company by means of a merger of Merger Sub with and into the Company"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S21",
+   "section_id": "4.02",
+   "section_label": "Section 4.02 Corporate Authorization",
+   "quote": "The affirmative vote of the holders of a majority of the outstanding shares of Company Stock (including by obtaining the Written Consent) is the only vote"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S22",
+   "section_id": "9.01",
+   "section_label": "Section 9.01 Conditions to the Obligations of Each Party",
+   "quote": "any applicable waiting period (and any extension thereof) under the HSR Act relating to the Merger shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 80760870.0,
+   "section": "S35",
+   "section_id": "11.04",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "in immediately available funds $80,760,870 (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 161521740.0,
+   "section": "S35",
+   "section_id": "11.04",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "in immediately available funds $161,521,740"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Payable if the Company terminates under Section 10.01(d)(ii) (Parent breach of representations or covenants not cured) or Section 10.01(d)(iii) (Parent fails to close when required)",
+   "section": "S35",
+   "section_id": "11.04",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "In the event that this Agreement is terminated by the Company pursuant to \u200eSection 10.01(d)(ii) or \u200eSection 10.01(d)(iii)"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-05-01",
+   "section": "S36",
+   "section_id": "10.01",
+   "section_label": "Section 10.01 Termination",
+   "quote": "the Merger has not been consummated on or before May 1, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "May be extended pursuant to Section 11.03 or the written agreement of the Parties",
+   "section": "S36",
+   "section_id": "10.01",
+   "section_label": "Section 10.01 Termination",
+   "quote": "as such date may be extended pursuant to \u200eSection 11.03 or the written agreement of the Parties"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S37",
+   "section_id": "11.04-p2",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "the Company\u2019s entitlement to seek and obtain specific performance"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 36483,
+  "output_tokens": 3997,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.006372,
+  "llm_seconds": 21.47,
+  "cached_calls": 1,
+  "wall_seconds": 0.25
+ },
+ "timing": {
+  "days": 133.3,
+  "date": "2024-09-05",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 76.6,
+  "hi_days": 261.8,
+  "lo_date": "2024-07-11",
+  "hi_date": "2025-01-12",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

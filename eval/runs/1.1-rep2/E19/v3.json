@@ -1,0 +1,930 @@
+{
+ "pipeline": "1.1-rep2",
+ "code_version": "1.2",
+ "fresh_cache": true,
+ "deal_id": "E19",
+ "company": "Warner Bros. Discovery, Inc.",
+ "cik": "0001437107",
+ "announce_date": "2025-12-05",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 18,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 7,
+  "given": 19,
+  "pass_rate": 0.947
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Netflix, Inc.",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Netflix, Inc., a Delaware corporation (\u201cBuyer\u201d), Nightingale Sub, Inc., a Delaware corporation and a wholly owned Subsidiary of Buyer"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-12-04",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of December 4, 2025, is entered into by and among"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 27.75,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "valued at $27.75 per WBD share (subject to a collar as detailed below)"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 23.25,
+   "section": "EXA12",
+   "section_id": "EXA12",
+   "section_label": "Annex A-12 (definition of \u201cPer Share Cash Amount\u201d)",
+   "quote": "means $23.25, provided, that, if the Company has given notice of a Specified Amount Reduction"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.046,
+   "section": "EXA7",
+   "section_id": "EXA7",
+   "section_label": "Annex A-7 (definition of \u201cExchange Ratio\u201d)",
+   "quote": "then the Exchange Ratio shall be 0.0460;"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "mixed",
+   "section": "PR-3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "each WBD shareholder will receive $23.25 in cash and $4.501 in shares of Netflix common stock"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "fail",
+   "reasons": [
+    "value has 0.046, 0.0376 but the quote does not"
+   ],
+   "value": "Stock component valued at $4.50 per share while the 15-day VWAP of Netflix stock is between $97.91 and $119.67; below $97.91 the exchange ratio is fixed at 0.0460, and above $119.67 it is fixed at 0.0376",
+   "section": "PR-3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "valued at $4.50 per share, provided the 15-day volume weighted average price (\u201cVWAP\u201d) of Netflix stock price (measured three trading days prior to closing) falls between $97.91 and $119.67."
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination or Abandonment",
+   "quote": "the Company Stockholder Approval shall not have been obtained upon a vote taken thereon"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "6.16-p9",
+   "section_id": "6.16-p9",
+   "section_label": "Section 6.16 Financing",
+   "quote": "The Company Stockholder Approval shall have been obtained."
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.3",
+   "section_id": "5.3",
+   "section_label": "Section 5.3 Corporate Authority and Approval",
+   "quote": "No vote of the holders of any class of equity securities of Buyer or Merger Sub is required for the execution and delivery of this Agreement"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "6.16-p9",
+   "section_id": "6.16-p9",
+   "section_label": "Section 6.16 Financing",
+   "quote": "Any applicable waiting period under the HSR Act relating to the Merger shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.10-p2",
+   "section_id": "5.10-p2",
+   "section_label": "Section 5.10 Financial Ability",
+   "quote": "In no event shall the receipt or availability of any funds or financing by or to Buyer or any of its Affiliates or any other financing transaction be a condition"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 2800000000.0,
+   "section": "8.3",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Termination Fees",
+   "quote": "a fee of $2,800,000,000 in cash (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 5800000000.0,
+   "section": "8.3",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Termination Fees",
+   "quote": "a fee of $5,800,000,000 in cash (the \u201cRegulatory Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Termination due to failure of antitrust or foreign regulatory conditions (Sections 7.1(d)/(e) as they relate to Antitrust Law or Foreign Regulatory Law) under Section 8.1(b)(i) or 8.1(b)(ii), with all other conditions satisfied",
+   "section": "8.3",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Termination Fees",
+   "quote": "by (A) the Company or Buyer pursuant to Section 8.1(b)(i), and at the time of such termination"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2027-03-04",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination or Abandonment",
+   "quote": "the Effective Time shall not have occurred on or before March 4, 2027, or such other date agreed in writing by Buyer and the Company"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Automatically extended to June 4, 2027 if antitrust or foreign-law conditions are unsatisfied at the End Date, with a further automatic extension if still unsatisfied; also extended to a later Specified Date if other conditions are met; not available to a party whose material breach caused the failure to close",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination or Abandonment",
+   "quote": "the End Date shall be automatically extended, without any further action on the part of any Party hereto, to June 4, 2027"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "In 12-18 months from announcement",
+   "section": "PR-3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "The transaction is expected to close in 12-18 months."
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.5",
+   "section_id": "9.5",
+   "section_label": "Section 9.5 Specific Performance",
+   "quote": "each Party shall be entitled to enforce specifically the terms and provisions of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 11,
+  "input_tokens": 314260,
+  "output_tokens": 14888,
+  "cache_read_tokens": 267241,
+  "cost_usd": 0.015992,
+  "llm_seconds": 76.31,
+  "cached_calls": 0,
+  "wall_seconds": 76.6
+ },
+ "timing": {
+  "days": 251.0,
+  "date": "2026-08-13",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 85.9,
+  "hi_days": 383.3,
+  "lo_date": "2026-03-01",
+  "hi_date": "2026-12-23",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 14,
+  "fail": 5,
+  "missing": 0,
+  "not_stated": 7,
+  "given": 19,
+  "pass_rate": 0.737
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "merger agreement dated as of Warner Bros. Discovery",
+   "hits": [
+    "PR-1",
+    "PR-4",
+    "SIG",
+    "PRE",
+    "PR-2",
+    "EXAxxx-p16",
+    "PR-3",
+    "EXF-p10"
+   ],
+   "labels": [
+    "Press release (1/8)",
+    "Press release (4/8)",
+    "Signatures",
+    "Preamble Parties and recitals (part 1/3)",
+    "Press release (2/8)",
+    "Exhibit A U.S. (part 16/43)",
+    "Press release (3/8)",
+    "Exhibit F (definitions \u201cExisting Company Receivables Facility\u201d to \u201cGroup\u201d) (part 10/81)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date Outside Date",
+   "hits": [
+    "8.3-p2",
+    "8.3",
+    "8.1",
+    "8.2",
+    "8.1-p2",
+    "EXDxxx-p11",
+    "EXAxxx-p13",
+    "6.3-p4"
+   ],
+   "labels": [
+    "Section 8.3 Termination Fees (part 2/2)",
+    "Section 8.3 Termination Fees (part 1/2)",
+    "Section 8.1 Termination or Abandonment (part 1/2)",
+    "Section 8.2 Effect of Termination",
+    "Section 8.1 Termination or Abandonment (part 2/2)",
+    "Exhibit D (part 11/33)",
+    "Exhibit A U.S. (part 13/43)",
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 4/8)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Exchange Ratio Per Share Merger Consideration cash",
+   "hits": [
+    "EXA12",
+    "EXA7",
+    "2.1",
+    "3.1",
+    "3.9-p2",
+    "3.9",
+    "EXAxxx-p26",
+    "3.9-p4"
+   ],
+   "labels": [
+    "Annex A-12 (definitions \u201cLow End Collar Price\u201d to \u201cPerson\u201d)",
+    "Annex A-7 (definitions \u201cEffective Time FD Share Count\u201d to \u201cExchange Ratio Reduction\u201d)",
+    "Section 2.1 Effect of the Merger on Capital Stock of the Company and Merger Sub",
+    "Section 3.1 Exchange Agent",
+    "Section 3.9 Treatment of Equity Awards (part 2/5)",
+    "Section 3.9 Treatment of Equity Awards (part 1/5)",
+    "Exhibit A U.S. (part 26/43)",
+    "Section 3.9 Treatment of Equity Awards (part 4/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-1",
+   "label": "Press release (1/8)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.1",
+   "label": "Section 2.1 Effect of the Merger on Capital Stock of the Company and Merger Sub"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.3",
+   "label": "Section 8.3 Termination Fees (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.3-p2",
+   "label": "Section 8.3 Termination Fees (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.1",
+   "label": "Section 8.1 Termination or Abandonment (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.1-p2",
+   "label": "Section 8.1 Termination or Abandonment (part 2/2)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Cash Consideration Stock Consideration Buyer Share Price collar Exchange Ratio",
+   "hits": [
+    "EXA7",
+    "EXA12",
+    "EXA3",
+    "3.1",
+    "3.2-p2",
+    "2.1",
+    "3.9-p3",
+    "3.9"
+   ],
+   "labels": [
+    "Annex A-7 (definitions \u201cEffective Time FD Share Count\u201d to \u201cExchange Ratio Reduction\u201d)",
+    "Annex A-12 (definitions \u201cLow End Collar Price\u201d to \u201cPerson\u201d)",
+    "Annex A-3 (definitions \u201cCash Consideration Percentage\u201d to \u201cCompany Material Adverse Effect\u201d)",
+    "Section 3.1 Exchange Agent",
+    "Section 3.2 Exchange Procedures (part 2/2)",
+    "Section 2.1 Effect of the Merger on Capital Stock of the Company and Merger Sub",
+    "Section 3.9 Treatment of Equity Awards (part 3/5)",
+    "Section 3.9 Treatment of Equity Awards (part 1/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Regulatory Termination Fee Buyer reverse termination fee financing",
+   "hits": [
+    "8.3-p2",
+    "8.3",
+    "6.16-p3",
+    "6.16-p2",
+    "5.10-p2",
+    "8.2",
+    "6.3-p4",
+    "EXDxxx-p11"
+   ],
+   "labels": [
+    "Section 8.3 Termination Fees (part 2/2)",
+    "Section 8.3 Termination Fees (part 1/2)",
+    "Section 6.16 Financing (part 3/9)",
+    "Section 6.16 Financing (part 2/9)",
+    "Section 5.10 Financial Ability (part 2/2)",
+    "Section 8.2 Effect of Termination",
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 4/8)",
+    "Exhibit D (part 11/33)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "conditions to obligations HSR Act waiting period CFIUS Foreign Regulatory Law approval",
+   "hits": [
+    "4.4",
+    "6.16-p9",
+    "6.4",
+    "5.4",
+    "EXA9",
+    "7.3",
+    "7.2",
+    "6.4-p4"
+   ],
+   "labels": [
+    "Section 4.4 Governmental Filings; No Violations",
+    "Section 6.16 Financing (part 9/9)",
+    "Section 6.4 Cooperation; Efforts to Consummate (part 1/4)",
+    "Section 5.4 Governmental Filings; No Violations",
+    "Annex A-9 (definitions \u201cForeign Regulators\u201d to \u201cGuilds\u201d)",
+    "Section 7.3 Conditions to Obligation of Buyer and Merger Sub to Effect the Merger",
+    "Section 7.2 Conditions to Obligation of the Company to Effect the Merger",
+    "Section 6.4 Cooperation; Efforts to Consummate (part 4/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "specific performance Company Stockholder Approval go-shop unaffected share price premium",
+   "hits": [
+    "6.3-p8",
+    "6.3-p6",
+    "6.3-p4",
+    "EXF-p79",
+    "6.16-p9",
+    "EXAxxx-p25",
+    "3.9",
+    "3.9-p2"
+   ],
+   "labels": [
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 8/8)",
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 6/8)",
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 4/8)",
+    "Exhibit F Company Liabilities (part 79/81)",
+    "Section 6.16 Financing (part 9/9)",
+    "Exhibit A U.S. (part 25/43)",
+    "Section 3.9 Treatment of Equity Awards (part 1/5)",
+    "Section 3.9 Treatment of Equity Awards (part 2/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "EXA12",
+   "label": "Annex A-12 (definitions \u201cLow End Collar Price\u201d to \u201cPerson\u201d)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-2",
+   "label": "Press release (2/8)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "EXA3",
+   "label": "Annex A-3 (definitions \u201cCash Consideration Percentage\u201d to \u201cCompany Material Adverse Effect\u201d)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "EXA7",
+   "label": "Annex A-7 (definitions \u201cEffective Time FD Share Count\u201d to \u201cExchange Ratio Reduction\u201d)"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Merger Consideration Stock Consideration Exchange Ratio Average Buyer Stock Price Buyer Share Price",
+   "hits": [
+    "EXA7",
+    "EXA12",
+    "2.1",
+    "3.1",
+    "EXA3",
+    "3.9",
+    "3.9-p2",
+    "5.2"
+   ],
+   "labels": [
+    "Annex A-7 (definitions \u201cEffective Time FD Share Count\u201d to \u201cExchange Ratio Reduction\u201d)",
+    "Annex A-12 (definitions \u201cLow End Collar Price\u201d to \u201cPerson\u201d)",
+    "Section 2.1 Effect of the Merger on Capital Stock of the Company and Merger Sub",
+    "Section 3.1 Exchange Agent",
+    "Annex A-3 (definitions \u201cCash Consideration Percentage\u201d to \u201cCompany Material Adverse Effect\u201d)",
+    "Section 3.9 Treatment of Equity Awards (part 1/5)",
+    "Section 3.9 Treatment of Equity Awards (part 2/5)",
+    "Section 5.2 Capital Structure (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "PR-3",
+   "label": "Press release (3/8)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "PR-4",
+   "label": "Press release (4/8)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "premium to WBD closing share price unaffected trading day prior to announcement",
+   "hits": [
+    "PR-3",
+    "1.2",
+    "EXA1",
+    "PR-6",
+    "PR-8",
+    "PR-7",
+    "5.10-p2",
+    "2.1"
+   ],
+   "labels": [
+    "Press release (3/8)",
+    "Section 1.2 Closing",
+    "Annex A-1 (definitions \u201cBusiness Day\u201d to \u201cBuyer Material Adverse Effect\u201d)",
+    "Press release (6/8)",
+    "Press release (8/8)",
+    "Press release (7/8)",
+    "Section 5.10 Financial Ability (part 2/2)",
+    "Section 2.1 Effect of the Merger on Capital Stock of the Company and Merger Sub"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.3",
+   "label": "Section 7.3 Conditions to Obligation of Buyer and Merger Sub to Effect the Merger"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.2",
+   "label": "Section 7.2 Conditions to Obligation of the Company to Effect the Merger"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "6.16-p9",
+   "label": "Section 6.16 Financing (part 9/9)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Section 9.5 specific performance equitable remedies",
+   "hits": [
+    "9.5",
+    "EXF-p79",
+    "EXAxxx-p15",
+    "EXDxxx-p16",
+    "EXEx-p34",
+    "9.7"
+   ],
+   "labels": [
+    "Section 9.5 Specific Performance",
+    "Exhibit F Company Liabilities (part 79/81)",
+    "Exhibit A U.S. (part 15/43)",
+    "Exhibit D (part 16/33)",
+    "Exhibit E Unqualified Tax Opinion (part 34/38)",
+    "Section 9.7 Entire Agreement (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Buyer stockholder approval Nasdaq issuance of Buyer Common Stock vote",
+   "hits": [
+    "6.7",
+    "6.16-p9",
+    "5.2",
+    "3.2-p2",
+    "2.3",
+    "3.9-p4"
+   ],
+   "labels": [
+    "Section 6.7 Exchange Act Deregistration",
+    "Section 6.16 Financing (part 9/9)",
+    "Section 5.2 Capital Structure (part 1/2)",
+    "Section 3.2 Exchange Procedures (part 2/2)",
+    "Section 2.3 Fractional Shares",
+    "Section 3.9 Treatment of Equity Awards (part 4/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "9.5",
+   "label": "Section 9.5 Specific Performance"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "PR-1",
+   "label": "Press release (1/8)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Section 6.16 Financing Debt Commitment Letter Required Amounts Buyer obligations not conditioned",
+   "hits": [
+    "6.16-p3",
+    "6.16",
+    "6.16-p2",
+    "5.10",
+    "5.10-p2",
+    "6.16-p6"
+   ],
+   "labels": [
+    "Section 6.16 Financing (part 3/9)",
+    "Section 6.16 Financing (part 1/9)",
+    "Section 6.16 Financing (part 2/9)",
+    "Section 5.10 Financial Ability (part 1/2)",
+    "Section 5.10 Financial Ability (part 2/2)",
+    "Section 6.16 Financing (part 6/9)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Buyer Stockholder Approval not required Buyer Common Stock issued in the Merger",
+   "hits": [
+    "5.2",
+    "6.7",
+    "6.16-p9",
+    "3.6",
+    "2.1",
+    "6.3-p8"
+   ],
+   "labels": [
+    "Section 5.2 Capital Structure (part 1/2)",
+    "Section 6.7 Exchange Act Deregistration",
+    "Section 6.16 Financing (part 9/9)",
+    "Section 3.6 Abandoned Property, Escheat or Similar Laws",
+    "Section 2.1 Effect of the Merger on Capital Stock of the Company and Merger Sub",
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 8/8)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Foreign Regulatory Laws Antitrust Law European Commission CMA approval condition Buyer Disclosure Letter 7.1(d)(ii)",
+   "hits": [
+    "5.4",
+    "5.8",
+    "EXA9",
+    "6.4-p2",
+    "6.5",
+    "4.20"
+   ],
+   "labels": [
+    "Section 5.4 Governmental Filings; No Violations",
+    "Section 5.8 Compliance with Laws",
+    "Annex A-9 (definitions \u201cForeign Regulators\u201d to \u201cGuilds\u201d)",
+    "Section 6.4 Cooperation; Efforts to Consummate (part 2/4)",
+    "Section 6.5 Status; Notifications",
+    "Section 4.20 No Other Representations and Warranties"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "go-shop solicitation period Company Superior Proposal Acquisition Proposal before the date",
+   "hits": [
+    "6.3-p5",
+    "6.3-p4",
+    "6.3-p2",
+    "6.3",
+    "6.3-p3",
+    "6.2"
+   ],
+   "labels": [
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 5/8)",
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 4/8)",
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 2/8)",
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 1/8)",
+    "Section 6.3 Notwithstanding anything to the contrary in this Agreement but subject to the first sentence of Section 6.2(b), prior to (but not after) obt (part 3/8)",
+    "Section 6.2 No Solicitation"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "EXA9",
+   "label": "Annex A-9 (definitions \u201cForeign Regulators\u201d to \u201cGuilds\u201d)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "5.10",
+   "label": "Section 5.10 Financial Ability (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "6.16",
+   "label": "Section 6.16 Financing (part 1/9)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "6.2",
+   "label": "Section 6.2 No Solicitation"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Company Stockholder Approval majority of the outstanding shares of Company Stock",
+   "hits": [
+    "4.2",
+    "4.2-p2",
+    "2.1",
+    "2.4",
+    "5.2",
+    "3.9-p2"
+   ],
+   "labels": [
+    "Section 4.2 Capital Structure (part 1/2)",
+    "Section 4.2 Capital Structure (part 2/2)",
+    "Section 2.1 Effect of the Merger on Capital Stock of the Company and Merger Sub",
+    "Section 2.4 Appraisal Shares",
+    "Section 5.2 Capital Structure (part 1/2)",
+    "Section 3.9 Treatment of Equity Awards (part 2/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "5.10-p2",
+   "label": "Section 5.10 Financial Ability (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "5.3",
+   "label": "Section 5.3 Corporate Authority and Approval"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "PR-5",
+   "label": "Press release (5/8)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "PR-7",
+   "label": "Press release (7/8)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "CFIUS Committee on Foreign Investment in the United States",
+   "hits": [
+    "EXA8",
+    "EXA9",
+    "EXAxxx-p31",
+    "EXAxxx-p18",
+    "3.8",
+    "EXF-p44"
+   ],
+   "labels": [
+    "Annex A-8 (definitions \u201cExisting Company Bridge Loan Facility\u201d to \u201cFinancing Related Parties\u201d) (part 1/2)",
+    "Annex A-9 (definitions \u201cForeign Regulators\u201d to \u201cGuilds\u201d)",
+    "Exhibit A U.S. (part 31/43)",
+    "Exhibit A U.S. (part 18/43)",
+    "Section 3.8 Investment of Exchange Funds",
+    "Exhibit F Company Liabilities (part 44/81)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "closing price of WBD common stock on December 3, 2025 premium",
+   "hits": [
+    "PR-3",
+    "PR-5",
+    "PR-4",
+    "EXA3",
+    "PR-7",
+    "4.2"
+   ],
+   "labels": [
+    "Press release (3/8)",
+    "Press release (5/8)",
+    "Press release (4/8)",
+    "Annex A-3 (definitions \u201cCash Consideration Percentage\u201d to \u201cCompany Material Adverse Effect\u201d)",
+    "Press release (7/8)",
+    "Section 4.2 Capital Structure (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "PR-6",
+   "label": "Press release (6/8)"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "PR-8",
+   "label": "Press release (8/8)"
+  },
+  {
+   "step": "submit",
+   "turn": 9,
+   "n": 1,
+   "pass": 14,
+   "fail": [
+    "collar",
+    "target_shareholder_vote",
+    "hsr_required",
+    "outside_date_extension",
+    "expected_closing"
+   ],
+   "not_stated": 7
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 9,
+   "text": "The verifier rejected these fields:\n- collar: value has 97.91, 119.67, 97.91, 0.046, 119.67, 0.0376 but the quote does not\n- target_shareholder_vote: cited section '7.1' does not exist\n- hsr_required: cited section '7.1' does not exist\n- outside_date_extension: value has 2027-09-04 but the quote does not\n- expected_closing: value has 2026 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 10,
+   "n": 2,
+   "pass": 18,
+   "fail": [
+    "collar"
+   ],
+   "not_stated": 7
+  }
+ ]
+}

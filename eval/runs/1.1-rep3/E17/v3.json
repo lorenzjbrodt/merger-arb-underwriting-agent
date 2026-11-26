@@ -1,0 +1,1141 @@
+{
+ "pipeline": "1.1-rep3",
+ "code_version": "1.2",
+ "fresh_cache": true,
+ "deal_id": "E17",
+ "company": "Berry Corp (bry)",
+ "cik": "0001705873",
+ "announce_date": "2025-09-16",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 15,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 0.938
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "California Resources Corporation",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "California Resources Corporation, a Delaware corporation (\u201cParent\u201d), and Dornoch Merger Sub, LLC"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-09-14",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of September 14, 2025, is entered into by and among Berry Corporation (bry)"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "2.1",
+   "section_id": "2.1",
+   "section_label": "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+   "quote": "become exchangeable for 0.0718 (the \u201cExchange Ratio\u201d) shares of Parent Common Stock"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.0718,
+   "section": "2.1",
+   "section_id": "2.1",
+   "section_label": "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+   "quote": "become exchangeable for 0.0718 (the \u201cExchange Ratio\u201d) shares of Parent Common Stock"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "2.1",
+   "section_id": "2.1",
+   "section_label": "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+   "quote": "become exchangeable for 0.0718 (the \u201cExchange Ratio\u201d) shares of Parent Common Stock"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub shall merge with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+   "quote": "This Agreement shall have been duly adopted by holders of shares of Company Common Stock constituting the Requisite Company Vote"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.3",
+   "section_id": "5.3",
+   "section_label": "Section 5.3 Authority; No Violations; Consents and Approvals",
+   "quote": "No vote of holders of capital stock of Parent is necessary to approve this Agreement and the Transactions."
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+   "quote": "Any waiting period applicable to the Merger and under the HSR Act shall have been terminated or shall have expired"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "5.4",
+   "section_id": null,
+   "section_label": null,
+   "quote": "except for: (a) the filing of a premerger notification report by Parent under the HSR Act, and the expiration or termination of any applicable waiting period with respect thereto"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+   "quote": "The respective obligation of each Party to consummate the Merger is subject to the satisfaction or waiver at or prior to the Effective Time of each of the following conditions:"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "FERC"
+   ],
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+   "quote": "the FERC Approval shall have been received and shall be in full force and effect"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 12044370.0,
+   "section": "8.5",
+   "section_id": "8.5",
+   "section_label": "Section 8.5 Effect of Termination and Abandonment",
+   "quote": "the Company shall pay a termination fee of $12,044,370.00 (the"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-03-14",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination by Mutual Written Consent",
+   "quote": "the Merger shall not have been consummated by 5:00 p.m., (Pacific Time) on March 14, 2026"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Either Party may extend the Outside Date by three months by written notice not less than five Business Days before the Initial Outside Date, and again by three months if all conditions other than the Section 7.1(c) regulatory conditions are satisfied, provided the terminating party has not materially breached",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination by Mutual Written Consent",
+   "quote": "either Party may extend the Outside Date by three months by delivery of written notice of such extension"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the first quarter of 2026",
+   "section": "PR-3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "expected to close in the first quarter of 2026"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.5",
+   "section_id": "9.5",
+   "section_label": "Section 9.5 Specific Performance",
+   "quote": "each Party shall be entitled to enforce specifically the terms and provisions of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 14,
+  "input_tokens": 456224,
+  "output_tokens": 16693,
+  "cache_read_tokens": 401969,
+  "cost_usd": 0.019149,
+  "llm_seconds": 95.0,
+  "cached_calls": 0,
+  "wall_seconds": 95.28
+ },
+ "timing": {
+  "days": 100.1,
+  "date": "2025-12-25",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 90.3,
+  "hi_days": 199.7,
+  "lo_date": "2025-12-15",
+  "hi_date": "2026-04-04",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2026-01-01",
+  "hi": "2026-03-31",
+  "mid": "2026-02-14",
+  "lo_days": 107,
+  "hi_days": 196,
+  "days": 151,
+  "text": "in the first quarter of 2026"
+ },
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 14,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 11,
+  "given": 15,
+  "pass_rate": 0.933
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "merger agreement dated as of Berry Corporation",
+   "hits": [
+    "PRE",
+    "PR-1",
+    "SIG",
+    "EXAx",
+    "PR-5"
+   ],
+   "labels": [
+    "Preamble Parties and recitals (part 1/2)",
+    "Press release (1/10)",
+    "Signatures",
+    "Exhibit A (part 1/5)",
+    "Press release (5/10)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date",
+   "hits": [
+    "8.5-p3",
+    "8.4",
+    "8.5",
+    "8.5-p2",
+    "8.1",
+    "8.3",
+    "6.5",
+    "3.6"
+   ],
+   "labels": [
+    "Section 8.5 Effect of Termination and Abandonment (part 3/3)",
+    "Section 8.4 Termination by the Company",
+    "Section 8.5 Effect of Termination and Abandonment (part 1/3)",
+    "Section 8.5 Effect of Termination and Abandonment (part 2/3)",
+    "Section 8.1 Termination by Mutual Written Consent",
+    "Section 8.3 Termination by Parent",
+    "Section 6.5 Stockholders Meeting",
+    "Section 3.6 Termination of Exchange Fund"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Exchange Ratio Merger Consideration per share cash",
+   "hits": [
+    "2.1",
+    "2.2",
+    "3.1",
+    "3.5",
+    "2.4",
+    "4.3-p2",
+    "3.4",
+    "3.6"
+   ],
+   "labels": [
+    "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+    "Section 2.2 Conversion of Shares of Company Common Stock",
+    "Section 3.1 Exchange Agent",
+    "Section 3.5 Fractional Shares",
+    "Section 2.4 Merger Sub",
+    "Section 4.3 Authority; No Violations; Consents and Approvals (part 2/2)",
+    "Section 3.4 Transfers",
+    "Section 3.6 Termination of Exchange Fund"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-1",
+   "label": "Press release (1/10)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.1",
+   "label": "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.5",
+   "label": "Section 8.5 Effect of Termination and Abandonment (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.3",
+   "label": "Section 8.3 Termination by Parent"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.5-p3",
+   "label": "Section 8.5 Effect of Termination and Abandonment (part 3/3)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "8.2",
+   "label": "(not found)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Parent Expense Reimbursement Parent Expense Amount regulatory termination fee",
+   "hits": [
+    "EXA-p10",
+    "8.5-p3",
+    "8.5-p2",
+    "8.5",
+    "8.4",
+    "8.3",
+    "3.6",
+    "8.1"
+   ],
+   "labels": [
+    "Annex A (definition of \u201cParent Expense Reimbursement\u201d) (part 10/18)",
+    "Section 8.5 Effect of Termination and Abandonment (part 3/3)",
+    "Section 8.5 Effect of Termination and Abandonment (part 2/3)",
+    "Section 8.5 Effect of Termination and Abandonment (part 1/3)",
+    "Section 8.4 Termination by the Company",
+    "Section 8.3 Termination by Parent",
+    "Section 3.6 Termination of Exchange Fund",
+    "Section 8.1 Termination by Mutual Written Consent"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "HSR Act waiting period expiration condition to Closing antitrust approvals",
+   "hits": [
+    "6.7",
+    "4.4",
+    "6.7-p3",
+    "6.7-p2",
+    "7.1",
+    "5.4",
+    "6.7-p4",
+    "8.1"
+   ],
+   "labels": [
+    "Section 6.7 HSR, FPA and Other Approvals (part 1/4)",
+    "Section 4.4 Consents",
+    "Section 6.7 HSR, FPA and Other Approvals (part 3/4)",
+    "Section 6.7 HSR, FPA and Other Approvals (part 2/4)",
+    "Section 7.1 Conditions to Obligation of Each Party",
+    "Section 5.4 Consents",
+    "Section 6.7 HSR, FPA and Other Approvals (part 4/4)",
+    "Section 8.1 Termination by Mutual Written Consent"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Conditions to Obligations of Parent and Merger Sub Regulatory Approvals CPUC CFIUS",
+   "hits": [
+    "5.3",
+    "7.3",
+    "7.2",
+    "5.4",
+    "7.1",
+    "5.14",
+    "4.3",
+    "8.1"
+   ],
+   "labels": [
+    "Section 5.3 Authority; No Violations; Consents and Approvals (part 1/2)",
+    "Section 7.3 Conditions to Obligation of the Company (part 1/2)",
+    "Section 7.2 Conditions to Obligation of Parent and Merger Sub",
+    "Section 5.4 Consents",
+    "Section 7.1 Conditions to Obligation of Each Party",
+    "Section 5.14 No Additional Representations",
+    "Section 4.3 Authority; No Violations; Consents and Approvals (part 1/2)",
+    "Section 8.1 Termination by Mutual Written Consent"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "specific performance equitable relief Willful Breach",
+   "hits": [
+    "9.5",
+    "9.8",
+    "2.5-p2",
+    "8.5-p3",
+    "2.5",
+    "8.5"
+   ],
+   "labels": [
+    "Section 9.5 Specific Performance",
+    "Section 9.8 Third Party Beneficiaries (part 1/2)",
+    "Section 2.5 Treatment of Equity Awards (part 2/3)",
+    "Section 8.5 Effect of Termination and Abandonment (part 3/3)",
+    "Section 2.5 Treatment of Equity Awards (part 1/3)",
+    "Section 8.5 Effect of Termination and Abandonment (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Go-Shop Period no-shop Acquisition Proposal solicitation",
+   "hits": [
+    "6.3",
+    "6.3-p3",
+    "6.3-p2",
+    "6.3-p4",
+    "6.5",
+    "EXA-p17"
+   ],
+   "labels": [
+    "Section 6.3 Acquisition Proposals; Change in Recommendation (part 1/4)",
+    "Section 6.3 Acquisition Proposals; Change in Recommendation (part 3/4)",
+    "Section 6.3 Acquisition Proposals; Change in Recommendation (part 2/4)",
+    "Section 6.3 Acquisition Proposals; Change in Recommendation (part 4/4)",
+    "Section 6.5 Stockholders Meeting",
+    "Annex A (definitions \u201cSoftware\u201d to \u201cSuperior Proposal\u201d) (part 17/18)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Termination by Either Parent or the Company Outside Date Requisite Company Vote",
+   "hits": [
+    "8.3",
+    "8.4",
+    "8.1",
+    "6.5",
+    "8.5-p2",
+    "4.3"
+   ],
+   "labels": [
+    "Section 8.3 Termination by Parent",
+    "Section 8.4 Termination by the Company",
+    "Section 8.1 Termination by Mutual Written Consent",
+    "Section 6.5 Stockholders Meeting",
+    "Section 8.5 Effect of Termination and Abandonment (part 2/3)",
+    "Section 4.3 Authority; No Violations; Consents and Approvals (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.1",
+   "label": "Section 7.1 Conditions to Obligation of Each Party"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.2",
+   "label": "Section 7.2 Conditions to Obligation of Parent and Merger Sub"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.4",
+   "label": "Section 8.4 Termination by the Company"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.5",
+   "label": "Section 9.5 Specific Performance"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "6.7-p2",
+   "label": "Section 6.7 HSR, FPA and Other Approvals (part 2/4)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Outside Date means",
+   "hits": [
+    "8.1",
+    "EXA-p8",
+    "5.6",
+    "EXA-p9",
+    "8.4",
+    "EXA-p13",
+    "8.3",
+    "4.6"
+   ],
+   "labels": [
+    "Section 8.1 Termination by Mutual Written Consent",
+    "Annex A (definitions \u201cIntervening Event\u201d to \u201cOil and Gas Leases\u201d) (part 8/18)",
+    "Section 5.6 Absence of Certain Changes or Events",
+    "Annex A (definitions \u201cOil and Gas Properties\u201d to \u201cParent Expense Amount\u201d) (part 9/18)",
+    "Section 8.4 Termination by the Company",
+    "Annex A (definitions \u201cParent Stock Price\u201d to \u201cPATRIOT Act\u201d) (part 13/18)",
+    "Section 8.3 Termination by Parent",
+    "Section 4.6 Absence of Certain Changes or Events"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Parent Expense Amount $ payable by Parent upon termination regulatory failure",
+   "hits": [
+    "8.5-p3",
+    "EXA-p10",
+    "8.5-p2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "3.6",
+    "EXAx-p4"
+   ],
+   "labels": [
+    "Section 8.5 Effect of Termination and Abandonment (part 3/3)",
+    "Annex A (definition of \u201cParent Expense Reimbursement\u201d) (part 10/18)",
+    "Section 8.5 Effect of Termination and Abandonment (part 2/3)",
+    "Section 8.3 Termination by Parent",
+    "Section 8.4 Termination by the Company",
+    "Section 8.5 Effect of Termination and Abandonment (part 1/3)",
+    "Section 3.6 Termination of Exchange Fund",
+    "Exhibit A (part 4/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "CFIUS foreign investment non-U.S. antitrust approval closing condition",
+   "hits": [
+    "6.7-p3",
+    "6.7",
+    "8.1",
+    "6.2-p2",
+    "6.7-p4",
+    "7.1"
+   ],
+   "labels": [
+    "Section 6.7 HSR, FPA and Other Approvals (part 3/4)",
+    "Section 6.7 HSR, FPA and Other Approvals (part 1/4)",
+    "Section 8.1 Termination by Mutual Written Consent",
+    "Section 6.2 Conduct of Parent Business Pending the Merger (part 2/2)",
+    "Section 6.7 HSR, FPA and Other Approvals (part 4/4)",
+    "Section 7.1 Conditions to Obligation of Each Party"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "financing condition Parent financing commitment not a condition",
+   "hits": [
+    "6.20-p4",
+    "6.20",
+    "6.20-p3",
+    "6.20-p2",
+    "EXA-p10",
+    "6.13"
+   ],
+   "labels": [
+    "Section 6.20 Financing Cooperation (part 4/4)",
+    "Section 6.20 Financing Cooperation (part 1/4)",
+    "Section 6.20 Financing Cooperation (part 3/4)",
+    "Section 6.20 Financing Cooperation (part 2/4)",
+    "Annex A (definition of \u201cParent Expense Reimbursement\u201d) (part 10/18)",
+    "Section 6.13 Taxation (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "6.7-p3",
+   "label": "Section 6.7 HSR, FPA and Other Approvals (part 3/4)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "PR-2",
+   "label": "Press release (2/10)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.7-p4",
+   "label": "Section 6.7 HSR, FPA and Other Approvals (part 4/4)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "8.1",
+   "label": "Section 8.1 Termination by Mutual Written Consent"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "EXA-p10",
+   "label": "Annex A (definition of \u201cParent Expense Reimbursement\u201d) (part 10/18)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Outside Date Section 8.2 Termination by Either Party Requisite Company Vote not obtained",
+   "hits": [
+    "8.3",
+    "8.4",
+    "8.1",
+    "6.5",
+    "8.5",
+    "8.5-p2",
+    "4.3",
+    "6.3-p3"
+   ],
+   "labels": [
+    "Section 8.3 Termination by Parent",
+    "Section 8.4 Termination by the Company",
+    "Section 8.1 Termination by Mutual Written Consent",
+    "Section 6.5 Stockholders Meeting",
+    "Section 8.5 Effect of Termination and Abandonment (part 1/3)",
+    "Section 8.5 Effect of Termination and Abandonment (part 2/3)",
+    "Section 4.3 Authority; No Violations; Consents and Approvals (part 1/2)",
+    "Section 6.3 Acquisition Proposals; Change in Recommendation (part 3/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "premium unaffected closing price per share Berry expected to close",
+   "hits": [
+    "PR-3",
+    "PR-4",
+    "PR-1",
+    "PR-8",
+    "PR-9",
+    "PR-6",
+    "PR-2",
+    "2.3"
+   ],
+   "labels": [
+    "Press release (3/10)",
+    "Press release (4/10)",
+    "Press release (1/10)",
+    "Press release (8/10)",
+    "Press release (9/10)",
+    "Press release (6/10)",
+    "Press release (2/10)",
+    "Section 2.3 Cancellation of Excluded Shares"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "EXA-p9",
+   "label": "Annex A (definitions \u201cOil and Gas Properties\u201d to \u201cParent Expense Amount\u201d) (part 9/18)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "8.5-p2",
+   "label": "Section 8.5 Effect of Termination and Abandonment (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "PR-4",
+   "label": "Press release (4/10)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "PR-1",
+   "label": "Press release (1/10)"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Parent stockholder approval not required issuance of Parent Common Stock NYSE listing",
+   "hits": [
+    "6.10",
+    "7.1",
+    "5.2",
+    "6.17",
+    "3.5",
+    "2.5-p3"
+   ],
+   "labels": [
+    "Section 6.10 Stock Exchange Listing and Delisting",
+    "Section 7.1 Conditions to Obligation of Each Party",
+    "Section 5.2 Capital Structure (part 1/2)",
+    "Section 6.17 Dividends",
+    "Section 3.5 Fractional Shares",
+    "Section 2.5 Treatment of Equity Awards (part 3/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "expected to close premium to Berry unaffected share price per share implied value",
+   "hits": [
+    "PR-3",
+    "PR-4",
+    "PR-8",
+    "PR-1",
+    "2.3",
+    "2.4",
+    "PR-6",
+    "6.1-p5"
+   ],
+   "labels": [
+    "Press release (3/10)",
+    "Press release (4/10)",
+    "Press release (8/10)",
+    "Press release (1/10)",
+    "Section 2.3 Cancellation of Excluded Shares",
+    "Section 2.4 Merger Sub",
+    "Press release (6/10)",
+    "Section 6.1 Conduct of Company Business Pending the Merger (part 5/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "5.3",
+   "label": "Section 5.3 Authority; No Violations; Consents and Approvals (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "7.3",
+   "label": "Section 7.3 Conditions to Obligation of the Company (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "PR-3",
+   "label": "Press release (3/10)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "PR-5",
+   "label": "Press release (5/10)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "\"FERC Approval\" means \"Antitrust Laws\" means \"HSR Act\" means",
+   "hits": [
+    "6.7",
+    "6.7-p2",
+    "4.4",
+    "6.7-p3",
+    "5.4",
+    "EXA-p6",
+    "EXA",
+    "7.1"
+   ],
+   "labels": [
+    "Section 6.7 HSR, FPA and Other Approvals (part 1/4)",
+    "Section 6.7 HSR, FPA and Other Approvals (part 2/4)",
+    "Section 4.4 Consents",
+    "Section 6.7 HSR, FPA and Other Approvals (part 3/4)",
+    "Section 5.4 Consents",
+    "Annex A (definitions \u201cExcluded Shares\u201d to \u201cHedging Transaction\u201d) (part 6/18)",
+    "Annex A (definitions \u201cAcceptable Confidentiality Agreement\u201d to \u201cAntitrust Law\u201d) (part 1/18)",
+    "Section 7.1 Conditions to Obligation of Each Party"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Company Stockholders Meeting Requisite Company Vote majority of outstanding Company Common Stock",
+   "hits": [
+    "4.3",
+    "6.5",
+    "2.1",
+    "6.4-p2",
+    "9.8-p2",
+    "4.2"
+   ],
+   "labels": [
+    "Section 4.3 Authority; No Violations; Consents and Approvals (part 1/2)",
+    "Section 6.5 Stockholders Meeting",
+    "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+    "Section 6.4 Prospectus/Proxy Filing; Information Supplied (part 2/2)",
+    "Section 9.8 Third Party Beneficiaries (part 2/2)",
+    "Section 4.2 Capital Structure (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Business Day closing of Merger Effective Time Closing Date third Business Day conditions satisfied",
+   "hits": [
+    "1.2",
+    "1.3",
+    "7.3",
+    "8.1",
+    "7.2",
+    "8.3"
+   ],
+   "labels": [
+    "Section 1.2 Closing",
+    "Section 1.3 Effective Time",
+    "Section 7.3 Conditions to Obligation of the Company (part 1/2)",
+    "Section 8.1 Termination by Mutual Written Consent",
+    "Section 7.2 Conditions to Obligation of Parent and Merger Sub",
+    "Section 8.3 Termination by Parent"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Company Stockholder Approval not required Section 271 sale of assets; Berry closing price September 12, 2025",
+   "hits": [
+    "PR-3",
+    "PR-4",
+    "4.2",
+    "5.2",
+    "PR-5",
+    "PR-1"
+   ],
+   "labels": [
+    "Press release (3/10)",
+    "Press release (4/10)",
+    "Section 4.2 Capital Structure (part 1/2)",
+    "Section 5.2 Capital Structure (part 1/2)",
+    "Press release (5/10)",
+    "Press release (1/10)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "6.7",
+   "label": "Section 6.7 HSR, FPA and Other Approvals (part 1/4)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "1.2",
+   "label": "Section 1.2 Closing"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "EXA",
+   "label": "Annex A (definitions \u201cAcceptable Confidentiality Agreement\u201d to \u201cAntitrust Law\u201d) (part 1/18)"
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Requisite Company Vote means the affirmative vote of holders of a majority",
+   "hits": [
+    "4.3",
+    "6.5",
+    "7.1",
+    "EXAx",
+    "5.3",
+    "EXA-p17"
+   ],
+   "labels": [
+    "Section 4.3 Authority; No Violations; Consents and Approvals (part 1/2)",
+    "Section 6.5 Stockholders Meeting",
+    "Section 7.1 Conditions to Obligation of Each Party",
+    "Exhibit A (part 1/5)",
+    "Section 5.3 Authority; No Violations; Consents and Approvals (part 1/2)",
+    "Annex A (definitions \u201cSoftware\u201d to \u201cSuperior Proposal\u201d) (part 17/18)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Termination Fee Parent Termination Fee Company Termination Fee $ regulatory reverse fee $",
+   "hits": [
+    "8.5-p3",
+    "8.4",
+    "8.5-p2",
+    "8.5",
+    "8.3"
+   ],
+   "labels": [
+    "Section 8.5 Effect of Termination and Abandonment (part 3/3)",
+    "Section 8.4 Termination by the Company",
+    "Section 8.5 Effect of Termination and Abandonment (part 2/3)",
+    "Section 8.5 Effect of Termination and Abandonment (part 1/3)",
+    "Section 8.3 Termination by Parent"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Parent shall have obtained debt financing; Parent financing sources; not conditioned on receipt of financing",
+   "hits": [
+    "6.20",
+    "6.20-p2",
+    "6.20-p4",
+    "6.20-p3",
+    "EXA-p10",
+    "6.2"
+   ],
+   "labels": [
+    "Section 6.20 Financing Cooperation (part 1/4)",
+    "Section 6.20 Financing Cooperation (part 2/4)",
+    "Section 6.20 Financing Cooperation (part 4/4)",
+    "Section 6.20 Financing Cooperation (part 3/4)",
+    "Annex A (definition of \u201cParent Expense Reimbursement\u201d) (part 10/18)",
+    "Section 6.2 Conduct of Parent Business Pending the Merger (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "5.4",
+   "label": "Section 5.4 Consents"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "6.20",
+   "label": "Section 6.20 Financing Cooperation (part 1/4)"
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Specified Effects means",
+   "hits": [
+    "EXA-p3",
+    "EXA-p11",
+    "8.5-p2",
+    "EXA-p12",
+    "EXA-p4",
+    "EXA-p8"
+   ],
+   "labels": [
+    "Annex A Company Material Adverse Effect (part 3/18)",
+    "Annex A Parent Material Adverse Effect (part 11/18)",
+    "Section 8.5 Effect of Termination and Abandonment (part 2/3)",
+    "Annex A Parent Material Adverse Effect (part 12/18)",
+    "Annex A Company Material Adverse Effect (part 4/18)",
+    "Annex A (definitions \u201cIntervening Event\u201d to \u201cOil and Gas Leases\u201d) (part 8/18)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "closing price of Berry common stock on September 12, 2025 premium per share $",
+   "hits": [
+    "PR-4",
+    "PR-3",
+    "PR-5",
+    "5.2",
+    "4.2",
+    "PR-1"
+   ],
+   "labels": [
+    "Press release (4/10)",
+    "Press release (3/10)",
+    "Press release (5/10)",
+    "Section 5.2 Capital Structure (part 1/2)",
+    "Section 4.2 Capital Structure (part 1/2)",
+    "Press release (1/10)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Financing condition Closing not conditioned upon Parent obtaining financing",
+   "hits": [
+    "6.20",
+    "6.20-p2",
+    "6.20-p3",
+    "6.20-p4",
+    "6.13",
+    "6.2"
+   ],
+   "labels": [
+    "Section 6.20 Financing Cooperation (part 1/4)",
+    "Section 6.20 Financing Cooperation (part 2/4)",
+    "Section 6.20 Financing Cooperation (part 3/4)",
+    "Section 6.20 Financing Cooperation (part 4/4)",
+    "Section 6.13 Taxation (part 1/2)",
+    "Section 6.2 Conduct of Parent Business Pending the Merger (part 1/2)"
+   ]
+  },
+  {
+   "step": "submit",
+   "turn": 12,
+   "n": 1,
+   "pass": 14,
+   "fail": [
+    "cash_per_share"
+   ],
+   "not_stated": 11
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 12,
+   "text": "The verifier rejected these fields:\n- cash_per_share: value has 0 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 13,
+   "n": 2,
+   "pass": 15,
+   "fail": [
+    "cash_per_share"
+   ],
+   "not_stated": 10
+  }
+ ]
+}

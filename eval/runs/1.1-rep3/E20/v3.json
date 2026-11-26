@@ -1,0 +1,1043 @@
+{
+ "pipeline": "1.1-rep3",
+ "code_version": "1.2",
+ "fresh_cache": true,
+ "deal_id": "E20",
+ "company": "HERITAGE COMMERCE CORP",
+ "cik": "0001053352",
+ "announce_date": "2025-12-23",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 14,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 11,
+  "given": 15,
+  "pass_rate": 0.933
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "CVB Financial Corp.",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "entered into by and among CVB Financial Corp., a California corporation (\u201cParent\u201d) and Heritage Commerce Corp, a California corporation"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-12-17",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "AND PLAN OF REORGANIZATION AND MERGER, dated as of December 17, 2025 (this \u201cAgreement\u201d)"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.65,
+   "section": "3.01",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect on Capital Stock",
+   "quote": "shall be converted into the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "3.01",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect on Capital Stock",
+   "quote": "shall be converted into the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "6.07",
+   "section_id": "6.07",
+   "section_label": "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval",
+   "quote": "Parent and the Company shall call the Parent Special Meeting and the Company Special Meeting, respectively"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+   "quote": "The Company Shareholder Approval and Parent Shareholder Approval shall have been obtained."
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+   "quote": "The Company Shareholder Approval and Parent Shareholder Approval shall have been obtained."
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+   "quote": "All Requisite Regulatory Approvals shall have been obtained and shall remain in full force and effect"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "5.04",
+   "section_id": null,
+   "section_label": null,
+   "quote": "no consents or approvals of, or filings or registrations with, any Governmental Authority, are necessary in connection with the consummation of the Mergers"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+   "quote": "All Requisite Regulatory Approvals shall have been obtained and shall remain in full force and effect"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "Federal Reserve",
+    "OCC"
+   ],
+   "section": "1.01-p12",
+   "section_id": "1.01-p12",
+   "section_label": "Section 1.01 Certain Definitions (definition of \u201cRequisite Regulatory Approvals\u201d)",
+   "quote": "means the approvals of the Federal Reserve and OCC that are required to consummate the Merger and the Bank Merger."
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32450000.0,
+   "section": "8.02",
+   "section_id": "8.02",
+   "section_label": "Section 8.02 Effect of Termination",
+   "quote": "a fee equal to $32,450,000 (the \u201cTermination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "fail",
+   "reasons": [
+    "value has 32450000 but the quote does not"
+   ],
+   "value": 32450000.0,
+   "section": "8.02-p2",
+   "section_id": "8.02-p2",
+   "section_label": "Section 8.02 Effect of Termination",
+   "quote": "In the event that this Agreement is terminated by the Company pursuant to Section 8.01(e), then Parent shall pay the Company"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Termination by the Company under Section 8.01(e): Parent Recommendation Change or material breach of Section 6.07 or 6.09 before Parent Shareholder Approval. Not a regulatory or financing trigger.",
+   "section": "8.02-p2",
+   "section_id": "8.02-p2",
+   "section_label": "Section 8.02 Effect of Termination",
+   "quote": "In the event that this Agreement is terminated by the Company pursuant to Section 8.01(e), then Parent shall pay the Company"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2027-01-15",
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "in the event that the Merger is not consummated by January 15, 2027 (the \u201cOutside Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.11",
+   "section_id": "9.11",
+   "section_label": "Section 9.11 Enforcement of the Agreement",
+   "quote": "to enforce specifically the terms and provisions hereof (including the Parties\u2019 obligations to consummate the Mergers)"
+  }
+ },
+ "usage": {
+  "llm_calls": 15,
+  "input_tokens": 478429,
+  "output_tokens": 15034,
+  "cache_read_tokens": 429211,
+  "cost_usd": 0.017961,
+  "llm_seconds": 85.08,
+  "cached_calls": 0,
+  "wall_seconds": 85.51
+ },
+ "timing": {
+  "days": 172.4,
+  "date": "2026-06-13",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 105.8,
+  "hi_days": 299.6,
+  "lo_date": "2026-04-08",
+  "hi_date": "2026-10-19",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 13,
+  "fail": 3,
+  "missing": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 0.812
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Agreement dated as of consideration per share Exchange Ratio",
+   "hits": [
+    "3.02-p4",
+    "6.08",
+    "5.14",
+    "EXA1-p3",
+    "EXA2-p3",
+    "6.24",
+    "3.02-p3",
+    "EXA1"
+   ],
+   "labels": [
+    "Section 3.02 Exchange Procedures (part 4/4)",
+    "Section 6.08 Change in Structure",
+    "Section 5.14 Opinion",
+    "Exhibit A-1 (part 3/7)",
+    "Exhibit A-2 (part 3/7)",
+    "Section 6.24 Restructuring Efforts",
+    "Section 3.02 Exchange Procedures (part 3/4)",
+    "Exhibit A-1 (part 1/7)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Termination Fee End Date Outside Date",
+   "hits": [
+    "8.01",
+    "8.02-p2",
+    "8.02",
+    "6.01-p5",
+    "6.01-p4",
+    "2.02",
+    "6.13-p3",
+    "EXB2x-p5"
+   ],
+   "labels": [
+    "Section 8.01 Termination",
+    "Section 8.02 Effect of Termination (part 2/2)",
+    "Section 8.02 Effect of Termination (part 1/2)",
+    "Section 6.01 Interim Operations (part 5/7)",
+    "Section 6.01 Interim Operations (part 4/7)",
+    "Section 2.02 Effective Time; Closing Date",
+    "Section 6.13 Employee Benefit Plans (part 3/4)",
+    "Exhibit B-2 Trade Secrets (part 5/11)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "HSR Act waiting period condition CFIUS regulatory approval",
+   "hits": [
+    "5.09-p4",
+    "7.01",
+    "4.09-p4",
+    "6.05",
+    "4.05",
+    "4.26-p3",
+    "4.12",
+    "5.05"
+   ],
+   "labels": [
+    "Section 5.09 Compliance with Applicable Law (part 4/5)",
+    "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+    "Section 4.09 Compliance with Applicable Law (part 4/5)",
+    "Section 6.05 Regulatory Matters (part 1/2)",
+    "Section 4.05 Reports (part 1/2)",
+    "Section 4.26 Loan Matters (part 3/3)",
+    "Section 4.12 Approvals",
+    "Section 5.05 Reports (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-1",
+   "label": "(not found)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "7.01",
+   "label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01",
+   "label": "Section 8.01 Termination"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.02",
+   "label": "Section 8.02 Effect of Termination (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "3.02-p3",
+   "label": "Section 3.02 Exchange Procedures (part 3/4)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Merger Consideration Exchange Ratio Parent Common Stock Share Parent Average Closing Price",
+   "hits": [
+    "3.02-p4",
+    "3.02-p3",
+    "3.01",
+    "5.14",
+    "6.16",
+    "3.02-p2",
+    "6.08",
+    "5.02"
+   ],
+   "labels": [
+    "Section 3.02 Exchange Procedures (part 4/4)",
+    "Section 3.02 Exchange Procedures (part 3/4)",
+    "Section 3.01 Effect on Capital Stock",
+    "Section 5.14 Opinion",
+    "Section 6.16 Nasdaq Listing",
+    "Section 3.02 Exchange Procedures (part 2/4)",
+    "Section 6.08 Change in Structure",
+    "Section 5.02 Capitalization (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Agreement and Plan of Merger dated as of by and between Parent and Company",
+   "hits": [
+    "6.07-p3",
+    "8.01",
+    "EXB2x",
+    "EXA2",
+    "6.07",
+    "PRE"
+   ],
+   "labels": [
+    "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 3/3)",
+    "Section 8.01 Termination",
+    "Exhibit B-2 (part 1/11)",
+    "Exhibit A-2 (part 1/7)",
+    "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 1/3)",
+    "Preamble Parties and recitals (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Reverse Termination Fee Parent Termination Fee regulatory failure",
+   "hits": [
+    "8.02-p2",
+    "8.01",
+    "5.05",
+    "8.02",
+    "5.03",
+    "5.09-p4"
+   ],
+   "labels": [
+    "Section 8.02 Effect of Termination (part 2/2)",
+    "Section 8.01 Termination",
+    "Section 5.05 Reports (part 1/2)",
+    "Section 8.02 Effect of Termination (part 1/2)",
+    "Section 5.03 Authority; No Violation",
+    "Section 5.09 Compliance with Applicable Law (part 4/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Company Shareholder Approval Parent Shareholder Approval vote Parent Common Stock issuance Nasdaq",
+   "hits": [
+    "6.07",
+    "6.07-p3",
+    "6.16",
+    "6.07-p2",
+    "EXA2-p2",
+    "7.01"
+   ],
+   "labels": [
+    "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 1/3)",
+    "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 3/3)",
+    "Section 6.16 Nasdaq Listing",
+    "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 2/3)",
+    "Exhibit A-2 (part 2/7)",
+    "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Specific performance equitable relief enforce",
+   "hits": [
+    "9.11",
+    "EXA2-p5",
+    "EXB2x-p9",
+    "EXA1-p5",
+    "6.13-p3",
+    "7.02"
+   ],
+   "labels": [
+    "Section 9.11 Enforcement of the Agreement",
+    "Exhibit A-2 (part 5/7)",
+    "Exhibit B-2 Trade Secrets (part 9/11)",
+    "Exhibit A-1 (part 5/7)",
+    "Section 6.13 Employee Benefit Plans (part 3/4)",
+    "Section 7.02 Conditions to Obligation of Company (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "3.01",
+   "label": "Section 3.01 Effect on Capital Stock"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.02-p2",
+   "label": "Section 8.02 Effect of Termination (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.11",
+   "label": "Section 9.11 Enforcement of the Agreement"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.02",
+   "label": "Section 7.02 Conditions to Obligation of Company (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "6.05",
+   "label": "Section 6.05 Regulatory Matters (part 1/2)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Requisite Regulatory Approvals definition Federal Reserve OCC DFPI Bank Merger Act",
+   "hits": [
+    "5.04",
+    "1.01-p12",
+    "4.04",
+    "6.05",
+    "4.05",
+    "EXD-p3"
+   ],
+   "labels": [
+    "Section 5.04 Consents and Approvals",
+    "Section 1.01 Certain Definitions (definitions \u201cRequisite Regulatory Approvals\u201d to \u201cTotal Deposits Benchmark\u201d) (part 12/13)",
+    "Section 4.04 Consents and Approvals",
+    "Section 6.05 Regulatory Matters (part 1/2)",
+    "Section 4.05 Reports (part 1/2)",
+    "Exhibit D (part 3/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "CVB Financial Heritage Commerce announce merger expected to close premium per share closing price",
+   "hits": [
+    "SIG",
+    "EXD",
+    "EXA2",
+    "EXA1",
+    "EXC-p4",
+    "EXC"
+   ],
+   "labels": [
+    "Signatures",
+    "Exhibit D (part 1/5)",
+    "Exhibit A-2 (part 1/7)",
+    "Exhibit A-1 (part 1/7)",
+    "Exhibit C (part 4/4)",
+    "Exhibit C (part 1/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "financing obligations not subject to any condition Parent financing",
+   "hits": [
+    "5.23",
+    "5.09",
+    "5.09-p4",
+    "7.03",
+    "6.11",
+    "7.02"
+   ],
+   "labels": [
+    "Section 5.23 Loan Matters",
+    "Section 5.09 Compliance with Applicable Law (part 1/5)",
+    "Section 5.09 Compliance with Applicable Law (part 4/5)",
+    "Section 7.03 Conditions to Obligation of Parent (part 1/2)",
+    "Section 6.11 Certain Policies",
+    "Section 7.02 Conditions to Obligation of Company (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Go-Shop Period solicit Acquisition Proposals after date of this Agreement",
+   "hits": [
+    "6.09-p2",
+    "6.09",
+    "EXB2x-p5",
+    "EXA1-p4",
+    "EXB1x-p4",
+    "6.07-p2"
+   ],
+   "labels": [
+    "Section 6.09 Acquisition Proposals (part 2/2)",
+    "Section 6.09 Acquisition Proposals (part 1/2)",
+    "Exhibit B-2 Trade Secrets (part 5/11)",
+    "Exhibit A-1 (part 4/7)",
+    "Exhibit B-1 Trade Secrets (part 4/7)",
+    "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "HSR Act Hart-Scott-Rodino waiting period expiration",
+   "hits": [
+    "EXA1-p7",
+    "EXA2-p7",
+    "EXB2x-p5",
+    "EXD-p3",
+    "7.01",
+    "6.13-p2"
+   ],
+   "labels": [
+    "Exhibit A-1 (part 7/7)",
+    "Exhibit A-2 (part 7/7)",
+    "Exhibit B-2 Trade Secrets (part 5/11)",
+    "Exhibit D (part 3/5)",
+    "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+    "Section 6.13 Employee Benefit Plans (part 2/4)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "7.03",
+   "label": "Section 7.03 Conditions to Obligation of Parent (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "7.02-p2",
+   "label": "Section 7.02 Conditions to Obligation of Company (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "5.04",
+   "label": "Section 5.04 Consents and Approvals"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "1.01-p12",
+   "label": "Section 1.01 Certain Definitions (definitions \u201cRequisite Regulatory Approvals\u201d to \u201cTotal Deposits Benchmark\u201d) (part 12/13)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "press release announced today CVB Financial Heritage Commerce per share value unaffected",
+   "hits": [
+    "EXB2x",
+    "EXD",
+    "SIG",
+    "EXA1",
+    "EXB1x",
+    "EXA2"
+   ],
+   "labels": [
+    "Exhibit B-2 (part 1/11)",
+    "Exhibit D (part 1/5)",
+    "Signatures",
+    "Exhibit A-1 (part 1/7)",
+    "Exhibit B-1 (part 1/7)",
+    "Exhibit A-2 (part 1/7)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "7.03-p2",
+   "label": "Section 7.03 Conditions to Obligation of Parent (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "6.07",
+   "label": "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 1/3)"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "expected to close second quarter 2026 regulatory approvals shareholder approval closing",
+   "hits": [
+    "6.07-p2",
+    "6.07",
+    "2.02",
+    "6.07-p3",
+    "6.05",
+    "9.02"
+   ],
+   "labels": [
+    "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 2/3)",
+    "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 1/3)",
+    "Section 2.02 Effective Time; Closing Date",
+    "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 3/3)",
+    "Section 6.05 Regulatory Matters (part 1/2)",
+    "Section 9.02 Amendment"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Parent Average Closing Price Exchange Ratio adjustment collar stock price decline",
+   "hits": [
+    "3.02-p4",
+    "3.02-p3",
+    "3.03",
+    "6.08",
+    "1.01-p8",
+    "3.01"
+   ],
+   "labels": [
+    "Section 3.02 Exchange Procedures (part 4/4)",
+    "Section 3.02 Exchange Procedures (part 3/4)",
+    "Section 3.03 Treatment of Company Outstanding Equity Awards (part 1/2)",
+    "Section 6.08 Change in Structure",
+    "Section 1.01 Certain Definitions (definitions \u201cOperating Loss\u201d to \u201cParent Capitalization Date\u201d) (part 8/13)",
+    "Section 3.01 Effect on Capital Stock"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "6.07-p3",
+   "label": "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval (part 3/3)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "2.02",
+   "label": "Section 2.02 Effective Time; Closing Date"
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "\"Parent Average Closing Price\" means",
+   "hits": [
+    "1.01-p8",
+    "1.01-p11",
+    "6.23",
+    "1.01-p13",
+    "3.02-p3"
+   ],
+   "labels": [
+    "Section 1.01 Certain Definitions (definitions \u201cOperating Loss\u201d to \u201cParent Capitalization Date\u201d) (part 8/13)",
+    "Section 1.01 Certain Definitions (definitions \u201cParent Preferred Stock\u201d to \u201cProspectus/Joint Proxy Statement\u201d) (part 11/13)",
+    "Section 6.23 Transaction Costs",
+    "Section 1.01 Certain Definitions (definitions \u201cTotal Loans\u201d to \u201cWachtell\u201d) (part 13/13)",
+    "Section 3.02 Exchange Procedures (part 3/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "press release Heritage Commerce Corp CVB Financial Corp. announce definitive agreement all-stock transaction",
+   "hits": [
+    "EXC-p4",
+    "SIG",
+    "EXC",
+    "EXA2",
+    "EXA1"
+   ],
+   "labels": [
+    "Exhibit C (part 4/4)",
+    "Signatures",
+    "Exhibit C (part 1/4)",
+    "Exhibit A-2 (part 1/7)",
+    "Exhibit A-1 (part 1/7)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "6.08",
+   "label": "Section 6.08 Change in Structure"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "1.01-p8",
+   "label": "Section 1.01 Certain Definitions (definitions \u201cOperating Loss\u201d to \u201cParent Capitalization Date\u201d) (part 8/13)"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "6.05-p2",
+   "label": "Section 6.05 Regulatory Matters (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "PR-2",
+   "label": "(not found)"
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Heritage Commerce Corp CVB Financial Corp. press release December 2025 merger expected to close",
+   "hits": [
+    "EXB2x",
+    "SIG",
+    "EXB1x",
+    "EXC",
+    "EXA2",
+    "EXC-p4"
+   ],
+   "labels": [
+    "Exhibit B-2 (part 1/11)",
+    "Signatures",
+    "Exhibit B-1 (part 1/7)",
+    "Exhibit C (part 1/4)",
+    "Exhibit A-2 (part 1/7)",
+    "Exhibit C (part 4/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Parent Share Issuance Nasdaq listing Parent Common Stock Determination Date",
+   "hits": [
+    "6.16",
+    "1.01-p11",
+    "5.02",
+    "1.01-p8"
+   ],
+   "labels": [
+    "Section 6.16 Nasdaq Listing",
+    "Section 1.01 Certain Definitions (definitions \u201cParent Preferred Stock\u201d to \u201cProspectus/Joint Proxy Statement\u201d) (part 11/13)",
+    "Section 5.02 Capitalization (part 1/2)",
+    "Section 1.01 Certain Definitions (definitions \u201cOperating Loss\u201d to \u201cParent Capitalization Date\u201d) (part 8/13)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Reverse termination fee payable by Parent upon failure to obtain Requisite Regulatory Approvals",
+   "hits": [
+    "8.02-p2",
+    "5.09-p4",
+    "8.01",
+    "5.05"
+   ],
+   "labels": [
+    "Section 8.02 Effect of Termination (part 2/2)",
+    "Section 5.09 Compliance with Applicable Law (part 4/5)",
+    "Section 8.01 Termination",
+    "Section 5.05 Reports (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "news release investors per share implied value transaction value billion premium",
+   "hits": [
+    "6.23",
+    "3.01",
+    "6.01-p2",
+    "4.02-p2",
+    "EXB2x-p6",
+    "EXC-p2",
+    "EXB2x-p8",
+    "EXD"
+   ],
+   "labels": [
+    "Section 6.23 Transaction Costs",
+    "Section 3.01 Effect on Capital Stock",
+    "Section 6.01 Interim Operations (part 2/7)",
+    "Section 4.02 Capitalization (part 2/2)",
+    "Exhibit B-2 Trade Secrets (part 6/11)",
+    "Exhibit C (part 2/4)",
+    "Exhibit B-2 Trade Secrets (part 8/11)",
+    "Exhibit D (part 1/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Outside Date extension regulatory approvals pending automatically extended",
+   "hits": [
+    "4.12",
+    "5.13",
+    "9.04",
+    "6.05"
+   ],
+   "labels": [
+    "Section 4.12 Approvals",
+    "Section 5.13 Approvals",
+    "Section 9.04 Extension; Waiver",
+    "Section 6.05 Regulatory Matters (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "8.01",
+   "label": "Section 8.01 Termination"
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "collar Exchange Ratio adjusted if Parent Average Closing Price exceeds or falls below",
+   "hits": [
+    "3.02-p4",
+    "3.02-p3",
+    "5.14",
+    "6.08"
+   ],
+   "labels": [
+    "Section 3.02 Exchange Procedures (part 4/4)",
+    "Section 3.02 Exchange Procedures (part 3/4)",
+    "Section 5.14 Opinion",
+    "Section 6.08 Change in Structure"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "closing of the Merger expected in 2026 target closing timing",
+   "hits": [
+    "2.02",
+    "6.13-p3",
+    "8.01",
+    "6.13"
+   ],
+   "labels": [
+    "Section 2.02 Effective Time; Closing Date",
+    "Section 6.13 Employee Benefit Plans (part 3/4)",
+    "Section 8.01 Termination",
+    "Section 6.13 Employee Benefit Plans (part 1/4)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "3.02-p4",
+   "label": "Section 3.02 Exchange Procedures (part 4/4)"
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "PR",
+   "label": "(not found)"
+  },
+  {
+   "step": "search",
+   "turn": 12,
+   "query": "Determination Date Parent Average Closing Price 20 trading days Nasdaq",
+   "hits": [
+    "6.16",
+    "1.01-p8",
+    "6.23",
+    "3.02-p3"
+   ],
+   "labels": [
+    "Section 6.16 Nasdaq Listing",
+    "Section 1.01 Certain Definitions (definitions \u201cOperating Loss\u201d to \u201cParent Capitalization Date\u201d) (part 8/13)",
+    "Section 6.23 Transaction Costs",
+    "Section 3.02 Exchange Procedures (part 3/4)"
+   ]
+  },
+  {
+   "step": "submit",
+   "turn": 13,
+   "n": 1,
+   "pass": 13,
+   "fail": [
+    "cash_per_share",
+    "reverse_termination_fee_usd",
+    "reverse_fee_trigger"
+   ],
+   "not_stated": 10
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 13,
+   "text": "The verifier rejected these fields:\n- cash_per_share: value has 0 but the quote does not\n- reverse_termination_fee_usd: quote not found verbatim in Section 8.02 Effect of Termination\n- reverse_fee_trigger: quote not found verbatim in Section 8.02 Effect of Termination\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 14,
+   "n": 2,
+   "pass": 14,
+   "fail": [
+    "reverse_termination_fee_usd"
+   ],
+   "not_stated": 11
+  }
+ ]
+}

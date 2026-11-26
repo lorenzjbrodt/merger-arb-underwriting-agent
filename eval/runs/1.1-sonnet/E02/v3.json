@@ -1,0 +1,718 @@
+{
+ "pipeline": "1.1-sonnet",
+ "code_version": "1.2",
+ "fresh_cache": false,
+ "deal_id": "E02",
+ "company": "AssetMark Financial Holdings, Inc.",
+ "cik": "0001591587",
+ "announce_date": "2024-04-25",
+ "version": "v3",
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 16,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "GTCR Everest Borrower, LLC",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "GTCR Everest Borrower, LLC, a Delaware limited liability company (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-04-25",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of April 25, 2024"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 35.25,
+   "section": "2.02",
+   "section_id": "2.02",
+   "section_label": "Section 2.02 Conversion of Shares",
+   "quote": "receive $35.25 in cash, without interest"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 35.25,
+   "section": "2.02",
+   "section_id": "2.02",
+   "section_label": "Section 2.02 Conversion of Shares",
+   "quote": "receive $35.25 in cash, without interest"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "2.02",
+   "section_id": "2.02",
+   "section_label": "Section 2.02 Conversion of Shares",
+   "quote": "receive $35.25 in cash, without interest"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Parent would acquire the Company by means of a merger of Merger Sub with and into the Company"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.01",
+   "section_id": "9.01",
+   "section_label": "Section 9.01 Conditions to the Obligations of Each Party",
+   "quote": "the Company Stockholder Approval shall have been obtained and, if obtained by Written Consent"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.01",
+   "section_id": "9.01",
+   "section_label": "Section 9.01 Conditions to the Obligations of Each Party",
+   "quote": "any applicable waiting period (and any extension thereof) under the HSR Act relating to the Merger shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.08-p2",
+   "section_id": "5.08-p2",
+   "section_label": "Section 5.08 Financing",
+   "quote": "shall not be a condition to the obligation of Parent and Merger Sub to consummate the Merger"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 80760870.0,
+   "section": "11.04",
+   "section_id": "11.04",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "$80,760,870 (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 161521740.0,
+   "section": "11.04",
+   "section_id": "11.04",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "$161,521,740\n(the \u201cParent Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Payable if the Company terminates for Parent/Merger Sub uncured breach (10.01(d)(ii)) or for Parent's failure to close when conditions satisfied (10.01(d)(iii))",
+   "section": "11.04",
+   "section_id": "11.04",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "terminated by the Company pursuant to \u200eSection\n10.01(d)(ii) or \u200eSection\n10.01(d)(iii)"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-05-01",
+   "section": "10.01",
+   "section_id": "10.01",
+   "section_label": "Section 10.01 Termination",
+   "quote": "the Merger has not been consummated on or before May 1, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "May be extended pursuant to Section 11.03 or by written agreement of the Parties; no automatic extension",
+   "section": "10.01",
+   "section_id": "10.01",
+   "section_label": "Section 10.01 Termination",
+   "quote": "(as such date may be extended pursuant to \u200eSection 11.03\nor the written agreement of the Parties)"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "Q4 2024",
+   "section": "PR-2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "is expected to close in Q4 2024"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "11.13",
+   "section_id": "11.13",
+   "section_label": "Section 11.13 Specific Performance",
+   "quote": "the Parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 10,
+  "input_tokens": 200483,
+  "output_tokens": 5380,
+  "cache_read_tokens": 172596,
+  "cost_usd": 0.158026,
+  "llm_seconds": 42.73,
+  "cached_calls": 0,
+  "wall_seconds": 43.47
+ },
+ "timing": {
+  "days": 175.6,
+  "date": "2024-10-18",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 111.5,
+  "hi_days": 283.5,
+  "lo_date": "2024-08-14",
+  "hi_date": "2025-02-03",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2024-10-01",
+  "hi": "2024-12-31",
+  "mid": "2024-11-15",
+  "lo_days": 159,
+  "hi_days": 250,
+  "days": 204,
+  "text": "Q4 2024"
+ },
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 16,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 0.941
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Agreement and Plan of Merger dated as of Parent Merger Sub",
+   "hits": [
+    "PRE",
+    "7.02",
+    "5.01",
+    "5.02",
+    "9.02"
+   ],
+   "labels": [
+    "Preamble Parties and recitals",
+    "Section 7.02 Obligations of Merger Sub",
+    "Section 5.01 Corporate Existence and Power",
+    "Section 5.02 Corporate Authorization",
+    "Section 9.02 Conditions to the Obligations of Parent and Merger Sub"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Consideration per share in cash",
+   "hits": [
+    "2.05",
+    "2.03",
+    "2.02",
+    "2.03-p2",
+    "4.27"
+   ],
+   "labels": [
+    "Section 2.05 Treatment of Equity and Long-Term Incentive Awards (part 1/2)",
+    "Section 2.03 Surrender and Payment (part 1/2)",
+    "Section 2.02 Conversion of Shares",
+    "Section 2.03 Surrender and Payment (part 2/2)",
+    "Section 4.27 Opinion of Financial Advisor"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Termination Fee",
+   "hits": [
+    "11.04",
+    "11.04-p2",
+    "10.01",
+    "11.04-p4",
+    "11.04-p3"
+   ],
+   "labels": [
+    "Section 11.04 Expenses (part 1/4)",
+    "Section 11.04 Expenses (part 2/4)",
+    "Section 10.01 Termination (part 1/2)",
+    "Section 11.04 Expenses (part 4/4)",
+    "Section 11.04 Expenses (part 3/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "End Date outside date",
+   "hits": [
+    "10.01-p2",
+    "10.01",
+    "4.10",
+    "6.04-p4",
+    "6.04-p3"
+   ],
+   "labels": [
+    "Section 10.01 Termination (part 2/2)",
+    "Section 10.01 Termination (part 1/2)",
+    "Section 4.10 Absence of Certain Changes",
+    "Section 6.04 No Solicitation; Other Offers (part 4/5)",
+    "Section 6.04 No Solicitation; Other Offers (part 3/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "premium unaffected closing price press release",
+   "hits": [
+    "PR-5",
+    "PR-6",
+    "8.05",
+    "11.13-p2",
+    "6.06-p2"
+   ],
+   "labels": [
+    "Press release (5/6)",
+    "Press release (6/6)",
+    "Section 8.05 Public Announcements",
+    "Section 11.13 Specific Performance (part 2/2)",
+    "Section 6.06 Cooperation in Respect of the Debt Financing (part 2/4)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.02",
+   "label": "Section 2.02 Conversion of Shares"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "10.01",
+   "label": "Section 10.01 Termination (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "10.01-p2",
+   "label": "Section 10.01 Termination (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "11.04",
+   "label": "Section 11.04 Expenses (part 1/4)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "11.04-p2",
+   "label": "Section 11.04 Expenses (part 2/4)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "9.02",
+   "label": "Section 9.02 Conditions to the Obligations of Parent and Merger Sub"
+  },
+  {
+   "step": "search",
+   "turn": 1,
+   "query": "press release AssetMark Huatai premium per share cash expected to close",
+   "hits": [
+    "PR-2",
+    "PR-1",
+    "PR-3",
+    "PR-6",
+    "2.03-p2"
+   ],
+   "labels": [
+    "Press release (2/6)",
+    "Press release (1/6)",
+    "Press release (3/6)",
+    "Press release (6/6)",
+    "Section 2.03 Surrender and Payment (part 2/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PR-1",
+   "label": "Press release (1/6)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Section 9.01 Conditions to the Obligations of Each Party HSR Act waiting period",
+   "hits": [
+    "9.01",
+    "9.03",
+    "8.01-p2",
+    "9.02",
+    "8.01-p4"
+   ],
+   "labels": [
+    "Section 9.01 Conditions to the Obligations of Each Party",
+    "Section 9.03 Conditions to the Obligations of the Company",
+    "Section 8.01 Regulatory Undertakings (part 2/5)",
+    "Section 9.02 Conditions to the Obligations of Parent and Merger Sub",
+    "Section 8.01 Regulatory Undertakings (part 4/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "financing condition; Parent obligations not subject to financing",
+   "hits": [
+    "5.08-p2",
+    "11.13-p2",
+    "8.03-p2",
+    "6.06-p3",
+    "8.03"
+   ],
+   "labels": [
+    "Section 5.08 Financing (part 2/2)",
+    "Section 11.13 Specific Performance (part 2/2)",
+    "Section 8.03 Financing (part 2/2)",
+    "Section 6.06 Cooperation in Respect of the Debt Financing (part 3/4)",
+    "Section 8.03 Financing (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "11.13-p2",
+   "label": "Section 11.13 Specific Performance (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.01",
+   "label": "Section 9.01 Conditions to the Obligations of Each Party"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.03",
+   "label": "Section 9.03 Conditions to the Obligations of the Company"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "PR-2",
+   "label": "Press release (2/6)"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "not conditioned on receipt of financing; no financing condition",
+   "hits": [
+    "5.08-p2",
+    "8.03-p2",
+    "11.13-p2",
+    "6.06-p3",
+    "5.08"
+   ],
+   "labels": [
+    "Section 5.08 Financing (part 2/2)",
+    "Section 8.03 Financing (part 2/2)",
+    "Section 11.13 Specific Performance (part 2/2)",
+    "Section 6.06 Cooperation in Respect of the Debt Financing (part 3/4)",
+    "Section 5.08 Financing (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Company Stockholder Approval Written Consent Information Statement",
+   "hits": [
+    "6.02",
+    "8.04",
+    "4.09",
+    "6.05",
+    "8.04-p2"
+   ],
+   "labels": [
+    "Section 6.02 Company Stockholder Meeting",
+    "Section 8.04 Certain Filings (part 1/2)",
+    "Section 4.09 Disclosure Documents",
+    "Section 6.05 Written Consent",
+    "Section 8.04 Certain Filings (part 2/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "8.01",
+   "label": "Section 8.01 Regulatory Undertakings (part 1/5)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "11.13",
+   "label": "Section 11.13 Specific Performance (part 1/2)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Required Statutory Approvals FINRA foreign antitrust investment approval",
+   "hits": [
+    "8.01-p4",
+    "4.03",
+    "8.01-p3",
+    "4.21-p2",
+    "4.21"
+   ],
+   "labels": [
+    "Section 8.01 Regulatory Undertakings (part 4/5)",
+    "Section 4.03 Governmental Authorization",
+    "Section 8.01 Regulatory Undertakings (part 3/5)",
+    "Section 4.21 Broker-Dealer Matters (part 2/2)",
+    "Section 4.21 Broker-Dealer Matters (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Parent obligations not conditioned upon financing",
+   "hits": [
+    "5.08-p2",
+    "11.13-p2",
+    "8.03-p2",
+    "6.06-p3",
+    "5.09"
+   ],
+   "labels": [
+    "Section 5.08 Financing (part 2/2)",
+    "Section 11.13 Specific Performance (part 2/2)",
+    "Section 8.03 Financing (part 2/2)",
+    "Section 6.06 Cooperation in Respect of the Debt Financing (part 3/4)",
+    "Section 5.09 Solvency"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "4.03",
+   "label": "Section 4.03 Governmental Authorization"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "5.08-p2",
+   "label": "Section 5.08 Financing (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.05",
+   "label": "Section 6.05 Written Consent"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "FINRA Approval condition to Closing Required Statutory Approvals Schedule 9.01(d)",
+   "hits": [
+    "8.01-p4",
+    "9.01",
+    "4.03",
+    "8.01-p3",
+    "4.21-p2"
+   ],
+   "labels": [
+    "Section 8.01 Regulatory Undertakings (part 4/5)",
+    "Section 9.01 Conditions to the Obligations of Each Party",
+    "Section 4.03 Governmental Authorization",
+    "Section 8.01 Regulatory Undertakings (part 3/5)",
+    "Section 4.21 Broker-Dealer Matters (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "premium to closing price unaffected",
+   "hits": [
+    "11.13-p2",
+    "11.04-p4",
+    "5.08-p2"
+   ],
+   "labels": [
+    "Section 11.13 Specific Performance (part 2/2)",
+    "Section 11.04 Expenses (part 4/4)",
+    "Section 5.08 Financing (part 2/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "8.01-p4",
+   "label": "Section 8.01 Regulatory Undertakings (part 4/5)"
+  },
+  {
+   "step": "submit",
+   "turn": 8,
+   "n": 1,
+   "pass": 16,
+   "fail": [
+    "cfius_required"
+   ],
+   "not_stated": 9
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 8,
+   "text": "The verifier rejected these fields:\n- cfius_required: no quote or no section given\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 9,
+   "n": 2,
+   "pass": 16,
+   "fail": [],
+   "not_stated": 10
+  }
+ ]
+}

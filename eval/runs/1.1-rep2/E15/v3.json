@@ -1,0 +1,1144 @@
+{
+ "pipeline": "1.1-rep2",
+ "code_version": "1.2",
+ "fresh_cache": true,
+ "deal_id": "E15",
+ "company": "Core Scientific, Inc./tx",
+ "cik": "0001839341",
+ "announce_date": "2025-07-07",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 15,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 0.938
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "CoreWeave, Inc.",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "CoreWeave, Inc. (\u201cParent\u201d), a Delaware corporation, Miami Merger Sub I, Inc."
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-07-07",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "is made and entered into as of July 7, 2025"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 20.4,
+   "section": "PR-2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "This represents a $20.40 per share value based on the closing price of CoreWeave Class A common stock as of July 3, 2025"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "stockholders will receive 0.1235 newly issued shares of CoreWeave Class A common stock"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.1235,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Core Scientific stockholders will receive 0.1235 newly issued shares of CoreWeave Class A common stock for each share"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "CoreWeave will acquire Core Scientific in an all-stock transaction"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "pass",
+   "reasons": [],
+   "value": 12.3,
+   "section": "PR-2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "a premium of approximately 66% to the unaffected Core Scientific closing share price of $12.30 on June 25, 2025"
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub will merge with and into the Company, with the Company surviving as a wholly owned Subsidiary of Parent"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Conditions to All Parties\u2019 Obligations",
+   "quote": "The Company Stockholder Approval shall have been obtained;"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Conditions to All Parties\u2019 Obligations",
+   "quote": "under the HSR Act shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Conditions to All Parties\u2019 Obligations",
+   "quote": "(d) There shall be no Order (whether temporary, preliminary or permanent) enacted, promulgated, issued or entered by any Governmental Body"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.22-p3",
+   "section_id": "7.22-p3",
+   "section_label": "Section 7.22 Financing",
+   "quote": "In no event shall the receipt or availability of any funds or financing by Parent, any of its Affiliates or any other financing or other transactions be a condition to any of Parent\u2019s obligations"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 270000000.0,
+   "section": "9.03-p2",
+   "section_id": "9.03-p2",
+   "section_label": "Section 9.03 Termination Fees",
+   "quote": "\u201cTermination Fee\u201d shall mean (a) $270,000,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-04-07",
+   "section": "9.01",
+   "section_id": "9.01",
+   "section_label": "Section 9.01 Termination",
+   "quote": "has not been consummated by 5:00 p.m., New York time on April 7, 2026 (the \u201cEnd Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2025",
+   "section": "PR-2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "The transaction is expected to close in the fourth quarter of 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.03-p2",
+   "section_id": "9.03-p2",
+   "section_label": "Section 9.03 Termination Fees",
+   "quote": "Parent may seek specific performance to cause the Company to consummate the Contemplated Transactions"
+  }
+ },
+ "usage": {
+  "llm_calls": 14,
+  "input_tokens": 434162,
+  "output_tokens": 11997,
+  "cache_read_tokens": 384605,
+  "cost_usd": 0.016039,
+  "llm_seconds": 72.41,
+  "cached_calls": 0,
+  "wall_seconds": 73.39
+ },
+ "timing": {
+  "days": 158.5,
+  "date": "2025-12-12",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 115.0,
+  "hi_days": 217.8,
+  "lo_date": "2025-10-30",
+  "hi_date": "2026-02-10",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-10-01",
+  "hi": "2025-12-31",
+  "mid": "2025-11-15",
+  "lo_days": 86,
+  "hi_days": 177,
+  "days": 131,
+  "text": "in the fourth quarter of 2025"
+ },
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 15,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 0.938
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "merger agreement dated as of Parent Company Merger Sub",
+   "hits": [
+    "7.19",
+    "7.17",
+    "5.16",
+    "PRE",
+    "8.02"
+   ],
+   "labels": [
+    "Section 7.19 Obligations of Merger Sub",
+    "Section 7.17 Merger Sub Consent",
+    "Section 5.16 Merger Sub",
+    "Preamble Parties and recitals (part 1/2)",
+    "Section 8.02 Conditions to Parent\u2019s and Merger Sub\u2019s Obligations"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date HSR Act",
+   "hits": [
+    "9.03",
+    "9.03-p2",
+    "9.01",
+    "10.01",
+    "7.05",
+    "8.01",
+    "7.03-p2",
+    "9.02"
+   ],
+   "labels": [
+    "Section 9.03 Termination Fees (part 1/2)",
+    "Section 9.03 Termination Fees (part 2/2)",
+    "Section 9.01 Termination (part 1/2)",
+    "Section 10.01 Expenses",
+    "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 1/4)",
+    "Section 8.01 Conditions to All Parties\u2019 Obligations",
+    "Section 7.03 Company Stockholders\u2019 Meeting (part 2/2)",
+    "Section 9.02 Effect of Termination"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Exchange Ratio Per Share Merger Consideration press release",
+   "hits": [
+    "7.08",
+    "3.04",
+    "3.02-p2",
+    "3.01",
+    "4.28",
+    "3.04-p2",
+    "7.11",
+    "7.15"
+   ],
+   "labels": [
+    "Section 7.08 Public Disclosure",
+    "Section 3.04 Exchange Fund; Exchange of Certificates; Cancellation of Book-Entry Positions (part 1/3)",
+    "Section 3.02 Treatment of Company Equity Awards (part 2/2)",
+    "Section 3.01 Effect on Capital Stock in the Merger",
+    "Section 4.28 Fairness Opinion",
+    "Section 3.04 Exchange Fund; Exchange of Certificates; Cancellation of Book-Entry Positions (part 2/3)",
+    "Section 7.11 Section 16 Matters",
+    "Section 7.15 Company Warrants"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "3.01",
+   "label": "Section 3.01 Effect on Capital Stock in the Merger"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "9.03",
+   "label": "Section 9.03 Termination Fees (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "9.01",
+   "label": "Section 9.01 Termination (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01",
+   "label": "Section 8.01 Conditions to All Parties\u2019 Obligations"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.02",
+   "label": "Section 8.02 Conditions to Parent\u2019s and Merger Sub\u2019s Obligations"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "9.03-p2",
+   "label": "Section 9.03 Termination Fees (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "9.01-p2",
+   "label": "Section 9.01 Termination (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "PRE-p2",
+   "label": "Preamble Parties and recitals (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "7.05",
+   "label": "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 1/4)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Exchange Ratio means VWAP Parent Class A Common Stock collar",
+   "hits": [
+    "3.02-p2",
+    "1.01-p12",
+    "3.02",
+    "5.03",
+    "3.05",
+    "4.28",
+    "7.09",
+    "1.01-p15"
+   ],
+   "labels": [
+    "Section 3.02 Treatment of Company Equity Awards (part 2/2)",
+    "Section 1.01 Certain Definitions (definitions \u201cNew Tranche 2 Warrants\u201d to \u201cParent Equity Award\u201d) (part 12/20)",
+    "Section 3.02 Treatment of Company Equity Awards (part 1/2)",
+    "Section 5.03 Parent Capital Stock (part 1/2)",
+    "Section 3.05 No Fractional Shares; Certain Calculations; No Appraisal Rights",
+    "Section 4.28 Fairness Opinion",
+    "Section 7.09 NASDAQ Listing",
+    "Section 1.01 Certain Definitions (definitions \u201cParent 2021 Note Purchase Agreement\u201d to \u201cPermits\u201d) (part 15/20)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "specific performance financing Parent Termination Fee CFIUS Go-Shop",
+   "hits": [
+    "9.03-p2",
+    "9.03",
+    "7.22",
+    "7.22-p2",
+    "7.22-p3",
+    "3.02-p2",
+    "7.01-p3",
+    "9.02"
+   ],
+   "labels": [
+    "Section 9.03 Termination Fees (part 2/2)",
+    "Section 9.03 Termination Fees (part 1/2)",
+    "Section 7.22 Financing (part 1/3)",
+    "Section 7.22 Financing (part 2/3)",
+    "Section 7.22 Financing (part 3/3)",
+    "Section 3.02 Treatment of Company Equity Awards (part 2/2)",
+    "Section 7.01 Investigation (part 3/3)",
+    "Section 9.02 Effect of Termination"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "\"Exchange Ratio\" means the quotient Parent Class A Common Stock VWAP Measurement Period",
+   "hits": [
+    "3.02-p2",
+    "1.01-p12",
+    "5.03",
+    "3.05",
+    "3.02",
+    "7.09",
+    "1.01-p15",
+    "4.28"
+   ],
+   "labels": [
+    "Section 3.02 Treatment of Company Equity Awards (part 2/2)",
+    "Section 1.01 Certain Definitions (definitions \u201cNew Tranche 2 Warrants\u201d to \u201cParent Equity Award\u201d) (part 12/20)",
+    "Section 5.03 Parent Capital Stock (part 1/2)",
+    "Section 3.05 No Fractional Shares; Certain Calculations; No Appraisal Rights",
+    "Section 3.02 Treatment of Company Equity Awards (part 1/2)",
+    "Section 7.09 NASDAQ Listing",
+    "Section 1.01 Certain Definitions (definitions \u201cParent 2021 Note Purchase Agreement\u201d to \u201cPermits\u201d) (part 15/20)",
+    "Section 4.28 Fairness Opinion"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Parent Termination Fee regulatory failure reverse termination fee Antitrust",
+   "hits": [
+    "9.03-p2",
+    "9.03",
+    "9.01-p2",
+    "9.01",
+    "7.05",
+    "7.04-p4",
+    "5.06",
+    "9.02"
+   ],
+   "labels": [
+    "Section 9.03 Termination Fees (part 2/2)",
+    "Section 9.03 Termination Fees (part 1/2)",
+    "Section 9.01 Termination (part 2/2)",
+    "Section 9.01 Termination (part 1/2)",
+    "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 1/4)",
+    "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 4/5)",
+    "Section 5.06 Consents, etc",
+    "Section 9.02 Effect of Termination"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "press release premium unaffected closing price expected to close",
+   "hits": [
+    "7.08",
+    "2.02",
+    "PR-6",
+    "8.03",
+    "PR-2",
+    "PR-8",
+    "8.02",
+    "7.07-p3"
+   ],
+   "labels": [
+    "Section 7.08 Public Disclosure",
+    "Section 2.02 Closing",
+    "Press release (6/9)",
+    "Section 8.03 Conditions to the Company\u2019s Obligations",
+    "Press release (2/9)",
+    "Press release (8/9)",
+    "Section 8.02 Conditions to Parent\u2019s and Merger Sub\u2019s Obligations",
+    "Section 7.07 Indemnification of Officers and Directors (part 3/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.02",
+   "label": "Section 9.02 Effect of Termination"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Section 10.12 Specific Performance",
+   "hits": [
+    "10.11",
+    "9.02",
+    "10.04",
+    "5.12",
+    "10.03",
+    "7.05-p4"
+   ],
+   "labels": [
+    "Section 10.11 Severability",
+    "Section 9.02 Effect of Termination",
+    "Section 10.04 No Survival of Representations and Warranties",
+    "Section 5.12 Litigation",
+    "Section 10.03 Waiver",
+    "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 4/4)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "PR-1",
+   "label": "Press release (1/9)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.05-p2",
+   "label": "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 2/4)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.05-p4",
+   "label": "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 4/4)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "8.03",
+   "label": "Section 8.03 Conditions to the Company\u2019s Obligations"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.22",
+   "label": "Section 7.22 Financing (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "3.05",
+   "label": "Section 3.05 No Fractional Shares; Certain Calculations; No Appraisal Rights"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "PR-2",
+   "label": "Press release (2/9)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Exchange Ratio 0.1235 Parent Class A Common Stock",
+   "hits": [
+    "3.05",
+    "5.03",
+    "3.02-p2",
+    "7.09",
+    "3.04-p2",
+    "3.04",
+    "3.01",
+    "1.01-p12"
+   ],
+   "labels": [
+    "Section 3.05 No Fractional Shares; Certain Calculations; No Appraisal Rights",
+    "Section 5.03 Parent Capital Stock (part 1/2)",
+    "Section 3.02 Treatment of Company Equity Awards (part 2/2)",
+    "Section 7.09 NASDAQ Listing",
+    "Section 3.04 Exchange Fund; Exchange of Certificates; Cancellation of Book-Entry Positions (part 2/3)",
+    "Section 3.04 Exchange Fund; Exchange of Certificates; Cancellation of Book-Entry Positions (part 1/3)",
+    "Section 3.01 Effect on Capital Stock in the Merger",
+    "Section 1.01 Certain Definitions (definitions \u201cNew Tranche 2 Warrants\u201d to \u201cParent Equity Award\u201d) (part 12/20)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Parent stockholder approval Nasdaq issuance Parent Stockholder Approval not required",
+   "hits": [
+    "10.02",
+    "7.03",
+    "10.03",
+    "7.09",
+    "7.03-p2",
+    "4.02",
+    "5.02",
+    "8.01"
+   ],
+   "labels": [
+    "Section 10.02 Amendment",
+    "Section 7.03 Company Stockholders\u2019 Meeting (part 1/2)",
+    "Section 10.03 Waiver",
+    "Section 7.09 NASDAQ Listing",
+    "Section 7.03 Company Stockholders\u2019 Meeting (part 2/2)",
+    "Section 4.02 Authorization; Valid and Binding Agreement",
+    "Section 5.02 Authorization; Valid and Binding Agreement",
+    "Section 8.01 Conditions to All Parties\u2019 Obligations"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "foreign investment approval CFIUS Governmental Body Antitrust Law jurisdictions Merger approvals",
+   "hits": [
+    "7.05",
+    "7.05-p3",
+    "7.05-p2",
+    "4.06",
+    "5.06",
+    "5.02",
+    "4.10-p2",
+    "4.02"
+   ],
+   "labels": [
+    "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 1/4)",
+    "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 3/4)",
+    "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 2/4)",
+    "Section 4.06 Consents, etc",
+    "Section 5.06 Consents, etc",
+    "Section 5.02 Authorization; Valid and Binding Agreement",
+    "Section 4.10 Compliance with Laws (part 2/3)",
+    "Section 4.02 Authorization; Valid and Binding Agreement"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "go-shop window solicit Acquisition Proposals",
+   "hits": [
+    "7.04-p5",
+    "7.04",
+    "7.04-p2",
+    "7.04-p3",
+    "7.04-p4",
+    "1.01"
+   ],
+   "labels": [
+    "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 5/5)",
+    "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 1/5)",
+    "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 2/5)",
+    "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 3/5)",
+    "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 4/5)",
+    "Section 1.01 Certain Definitions (definitions \u201cAcceptable Confidentiality Agreement\u201d to \u201cAcquisition Proposal\u201d) (part 1/20)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "7.04-p2",
+   "label": "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 2/5)"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "\"Exchange Ratio\" shall mean definition 1.01 Parent Common Stock price",
+   "hits": [
+    "1.01-p12",
+    "3.07",
+    "3.01",
+    "4.28",
+    "7.18",
+    "3.02-p2",
+    "1.01-p11",
+    "3.05"
+   ],
+   "labels": [
+    "Section 1.01 Certain Definitions (definitions \u201cNew Tranche 2 Warrants\u201d to \u201cParent Equity Award\u201d) (part 12/20)",
+    "Section 3.07 Adjustments to Prevent Dilution",
+    "Section 3.01 Effect on Capital Stock in the Merger",
+    "Section 4.28 Fairness Opinion",
+    "Section 7.18 Stock Exchange Delisting; Deregistration",
+    "Section 3.02 Treatment of Company Equity Awards (part 2/2)",
+    "Section 1.01 Certain Definitions (definitions \u201cIntervening Event\u201d to \u201cNew Tranche 1 Warrants\u201d) (part 11/20)",
+    "Section 3.05 No Fractional Shares; Certain Calculations; No Appraisal Rights"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Parent Stockholder Approval stockholders of Parent vote issuance Parent Class A Common Stock Section 312 NASDAQ Rule 5635",
+   "hits": [
+    "5.03",
+    "7.09",
+    "6.02-p2",
+    "3.05",
+    "1.01-p12",
+    "10.02"
+   ],
+   "labels": [
+    "Section 5.03 Parent Capital Stock (part 1/2)",
+    "Section 7.09 NASDAQ Listing",
+    "Section 6.02 Covenants of Parent (part 2/2)",
+    "Section 3.05 No Fractional Shares; Certain Calculations; No Appraisal Rights",
+    "Section 1.01 Certain Definitions (definitions \u201cNew Tranche 2 Warrants\u201d to \u201cParent Equity Award\u201d) (part 12/20)",
+    "Section 10.02 Amendment"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Financing Parent shall have obtained debt financing conditions to Closing financing not a condition",
+   "hits": [
+    "7.22-p3",
+    "7.22",
+    "7.22-p2",
+    "8.03",
+    "8.01",
+    "8.02"
+   ],
+   "labels": [
+    "Section 7.22 Financing (part 3/3)",
+    "Section 7.22 Financing (part 1/3)",
+    "Section 7.22 Financing (part 2/3)",
+    "Section 8.03 Conditions to the Company\u2019s Obligations",
+    "Section 8.01 Conditions to All Parties\u2019 Obligations",
+    "Section 8.02 Conditions to Parent\u2019s and Merger Sub\u2019s Obligations"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "7.22-p3",
+   "label": "Section 7.22 Financing (part 3/3)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "7.09",
+   "label": "Section 7.09 NASDAQ Listing"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "7.05-p3",
+   "label": "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 3/4)"
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "Parent Stockholder Approval required vote of holders of Parent Class A Common Stock",
+   "hits": [
+    "5.03",
+    "3.05",
+    "7.09",
+    "3.04-p2",
+    "1.01-p12",
+    "7.02-p2"
+   ],
+   "labels": [
+    "Section 5.03 Parent Capital Stock (part 1/2)",
+    "Section 3.05 No Fractional Shares; Certain Calculations; No Appraisal Rights",
+    "Section 7.09 NASDAQ Listing",
+    "Section 3.04 Exchange Fund; Exchange of Certificates; Cancellation of Book-Entry Positions (part 2/3)",
+    "Section 1.01 Certain Definitions (definitions \u201cNew Tranche 2 Warrants\u201d to \u201cParent Equity Award\u201d) (part 12/20)",
+    "Section 7.02 Registration Statement; Proxy Statement (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Parent Termination Fee payable by Parent to the Company",
+   "hits": [
+    "9.03-p2",
+    "9.03",
+    "9.01",
+    "3.06",
+    "4.18-p2",
+    "9.02",
+    "7.06-p2",
+    "7.23"
+   ],
+   "labels": [
+    "Section 9.03 Termination Fees (part 2/2)",
+    "Section 9.03 Termination Fees (part 1/2)",
+    "Section 9.01 Termination (part 1/2)",
+    "Section 3.06 Withholding",
+    "Section 4.18 Employee Benefit Plans (part 2/2)",
+    "Section 9.02 Effect of Termination",
+    "Section 7.06 Employment and Labor Matters (part 2/2)",
+    "Section 7.23 Third Party Consents"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Parent Stockholder Approval definition Parent Stockholders Meeting",
+   "hits": [
+    "7.03-p2",
+    "7.03",
+    "PRE",
+    "9.01-p2",
+    "5.03-p2",
+    "5.02"
+   ],
+   "labels": [
+    "Section 7.03 Company Stockholders\u2019 Meeting (part 2/2)",
+    "Section 7.03 Company Stockholders\u2019 Meeting (part 1/2)",
+    "Preamble Parties and recitals (part 1/2)",
+    "Section 9.01 Termination (part 2/2)",
+    "Section 5.03 Parent Capital Stock (part 2/2)",
+    "Section 5.02 Authorization; Valid and Binding Agreement"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Exchange Ratio definition Parent VWAP 5-day trading days collar adjustment",
+   "hits": [
+    "3.02",
+    "1.01-p13",
+    "4.28",
+    "3.02-p2",
+    "3.07",
+    "7.15"
+   ],
+   "labels": [
+    "Section 3.02 Treatment of Company Equity Awards (part 1/2)",
+    "Section 1.01 Certain Definitions: Parent Material Adverse Effect (part 13/20)",
+    "Section 4.28 Fairness Opinion",
+    "Section 3.02 Treatment of Company Equity Awards (part 2/2)",
+    "Section 3.07 Adjustments to Prevent Dilution",
+    "Section 7.15 Company Warrants"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "PR-6",
+   "label": "Press release (6/9)"
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "\u201cExchange Ratio\u201d means 0.1235 Parent Class A Common Stock Company Common Stock definitions",
+   "hits": [
+    "1.01-p12",
+    "3.05",
+    "3.02-p2",
+    "5.03",
+    "3.02",
+    "1.01-p15",
+    "3.04-p2",
+    "3.01"
+   ],
+   "labels": [
+    "Section 1.01 Certain Definitions (definitions \u201cNew Tranche 2 Warrants\u201d to \u201cParent Equity Award\u201d) (part 12/20)",
+    "Section 3.05 No Fractional Shares; Certain Calculations; No Appraisal Rights",
+    "Section 3.02 Treatment of Company Equity Awards (part 2/2)",
+    "Section 5.03 Parent Capital Stock (part 1/2)",
+    "Section 3.02 Treatment of Company Equity Awards (part 1/2)",
+    "Section 1.01 Certain Definitions (definitions \u201cParent 2021 Note Purchase Agreement\u201d to \u201cPermits\u201d) (part 15/20)",
+    "Section 3.04 Exchange Fund; Exchange of Certificates; Cancellation of Book-Entry Positions (part 2/3)",
+    "Section 3.01 Effect on Capital Stock in the Merger"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Outside Date End Date extension regulatory conditions automatically extended",
+   "hits": [
+    "8.01",
+    "7.03-p2",
+    "8.03",
+    "8.02",
+    "7.05-p3",
+    "7.04-p3"
+   ],
+   "labels": [
+    "Section 8.01 Conditions to All Parties\u2019 Obligations",
+    "Section 7.03 Company Stockholders\u2019 Meeting (part 2/2)",
+    "Section 8.03 Conditions to the Company\u2019s Obligations",
+    "Section 8.02 Conditions to Parent\u2019s and Merger Sub\u2019s Obligations",
+    "Section 7.05 Regulatory Approvals; Additional Agreements; Performance of Merger Sub (part 3/4)",
+    "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 3/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Expected to close fourth quarter 2025 closing timing press release Core Scientific",
+   "hits": [
+    "PR-2",
+    "PR-8",
+    "PR-4",
+    "PR-9",
+    "PR-5",
+    "PR-6"
+   ],
+   "labels": [
+    "Press release (2/9)",
+    "Press release (8/9)",
+    "Press release (4/9)",
+    "Press release (9/9)",
+    "Press release (5/9)",
+    "Press release (6/9)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "10.12",
+   "label": "(not found)"
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Specific Performance Parent entitled to an injunction equitable relief",
+   "hits": [
+    "10.11",
+    "9.03-p2",
+    "9.02",
+    "5.02",
+    "1.01-p12",
+    "7.07-p3"
+   ],
+   "labels": [
+    "Section 10.11 Severability",
+    "Section 9.03 Termination Fees (part 2/2)",
+    "Section 9.02 Effect of Termination",
+    "Section 5.02 Authorization; Valid and Binding Agreement",
+    "Section 1.01 Certain Definitions (definitions \u201cNew Tranche 2 Warrants\u201d to \u201cParent Equity Award\u201d) (part 12/20)",
+    "Section 7.07 Indemnification of Officers and Directors (part 3/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Company Stockholder Approval means adoption of this Agreement by majority of outstanding Company Common Stock",
+   "hits": [
+    "4.02",
+    "4.03",
+    "7.03",
+    "5.02",
+    "10.02",
+    "PRE"
+   ],
+   "labels": [
+    "Section 4.02 Authorization; Valid and Binding Agreement",
+    "Section 4.03 Company Capital Stock (part 1/3)",
+    "Section 7.03 Company Stockholders\u2019 Meeting (part 1/2)",
+    "Section 5.02 Authorization; Valid and Binding Agreement",
+    "Section 10.02 Amendment",
+    "Preamble Parties and recitals (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "go-shop Superior Proposal period new Parent Warrants Tranche Exchange Ratio fixed",
+   "hits": [
+    "7.15",
+    "7.04-p3",
+    "7.09",
+    "7.18",
+    "7.04-p4",
+    "7.02-p2"
+   ],
+   "labels": [
+    "Section 7.15 Company Warrants",
+    "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 3/5)",
+    "Section 7.09 NASDAQ Listing",
+    "Section 7.18 Stock Exchange Delisting; Deregistration",
+    "Section 7.04 Non-Solicitation by Company; Company Board Recommendation (part 4/5)",
+    "Section 7.02 Registration Statement; Proxy Statement (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Section 10.12 Specific Performance entitled to specific performance prior to termination",
+   "hits": [
+    "9.02",
+    "10.11",
+    "9.03-p2",
+    "9.03",
+    "10.04",
+    "10.02",
+    "10.03",
+    "5.12"
+   ],
+   "labels": [
+    "Section 9.02 Effect of Termination",
+    "Section 10.11 Severability",
+    "Section 9.03 Termination Fees (part 2/2)",
+    "Section 9.03 Termination Fees (part 1/2)",
+    "Section 10.04 No Survival of Representations and Warranties",
+    "Section 10.02 Amendment",
+    "Section 10.03 Waiver",
+    "Section 5.12 Litigation"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Parent Class A Common Stock issuance requires approval of Parent stockholders Parent Stockholder Approval",
+   "hits": [
+    "5.03",
+    "7.09",
+    "6.02-p2",
+    "5.02",
+    "3.05",
+    "8.01"
+   ],
+   "labels": [
+    "Section 5.03 Parent Capital Stock (part 1/2)",
+    "Section 7.09 NASDAQ Listing",
+    "Section 6.02 Covenants of Parent (part 2/2)",
+    "Section 5.02 Authorization; Valid and Binding Agreement",
+    "Section 3.05 No Fractional Shares; Certain Calculations; No Appraisal Rights",
+    "Section 8.01 Conditions to All Parties\u2019 Obligations"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "9.01-p2",
+   "label": "Section 9.01 Termination (part 2/2)"
+  },
+  {
+   "step": "submit",
+   "turn": 12,
+   "n": 1,
+   "pass": 15,
+   "fail": [
+    "cash_per_share"
+   ],
+   "not_stated": 10
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 12,
+   "text": "The verifier rejected these fields:\n- cash_per_share: value has 0 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 13,
+   "n": 2,
+   "pass": 15,
+   "fail": [
+    "cash_per_share"
+   ],
+   "not_stated": 10
+  }
+ ]
+}

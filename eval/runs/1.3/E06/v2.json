@@ -1,0 +1,311 @@
+{
+ "pipeline": "1.3",
+ "code_version": "1.3",
+ "fresh_cache": false,
+ "deal_id": "E06",
+ "company": "Shutterstock, Inc.",
+ "cik": "0001549346",
+ "announce_date": "2025-01-07",
+ "version": "v2",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 15,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 0.938
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Getty Images Holdings, Inc.",
+   "section": "S5",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Getty Images Holdings, Inc., a Delaware corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-01-06",
+   "section": "S5",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of January 6, 2025, is by and among Shutterstock, Inc."
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 28.8487,
+   "section": "S8",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "$28.84870 per share in cash for each share of Shutterstock common stock they own"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 9.5,
+   "section": "S8",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "to ensure that the aggregate consideration payable by Getty Images consist of $9.50 in cash per Shutterstock share"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 9.17,
+   "section": "S6",
+   "section_id": "2.1-p3",
+   "section_label": "Section 2.1 Effect on Capital Stock (definition of \u201cMixed Election Exchange Ratio\u201d)",
+   "quote": "\u201cMixed Election Exchange Ratio\u201d means 9.17."
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "mixed",
+   "section": "S8",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "a mixed consideration of 9.17 shares of Getty Images common stock plus $9.50 in cash for each share of Shutterstock common stock they own"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S21",
+   "section_id": "3.1-p2",
+   "section_label": "Section 3.1 Organization; Authority; Enforceability",
+   "quote": "The affirmative vote of the holders of a majority of the issued and outstanding shares of Company Common Stock in favor of the adoption of this Agreement"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S21",
+   "section_id": "3.1-p2",
+   "section_label": "Section 3.1 Organization; Authority; Enforceability",
+   "quote": "The affirmative vote of the holders of a majority of the issued and outstanding shares of Company Common Stock in favor of the adoption of this Agreement"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S3",
+   "section_id": "PRE-p2",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "resolved to submit the Parent Share Issuance to the stockholders of the Parent"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S26",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "Any waiting period applicable to the Transactions under the HSR Act shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S17",
+   "section_id": "PR-4",
+   "section_label": "Press release",
+   "quote": "the extension or refinancing of Getty Images\u2019 existing debt obligations."
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32700000.0,
+   "section": "S35",
+   "section_id": "7.3",
+   "section_label": "Section 7.3 Company Termination Fee",
+   "quote": "\u201cCompany Termination Fee\u201d means thirty two million seven hundred thousand dollars ($32,700,000)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32700000.0,
+   "section": "S36",
+   "section_id": "7.4-p2",
+   "section_label": "Section 7.4 Parent Termination Fee",
+   "quote": "\u201cParent Termination Fee\u201d means thirty two million seven hundred thousand dollars ($32,700,000), in cash."
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Parent Termination Fee is payable on a Parent Superior Proposal or Parent Adverse Recommendation Change (Sections 7.1(g)(ii), 7.1(h)(ii)); a separate $40,000,000 Parent Additional Termination Fee is payable if the Company terminates under Section 7.1(i) (Existing Debt Modification failure or insufficient funds).",
+   "section": "S36",
+   "section_id": "7.4-p2",
+   "section_label": "Section 7.4 Parent Termination Fee",
+   "quote": "\u201cParent Additional Termination Fee\u201d means forty million dollars ($40,000,000), in cash."
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-01-06",
+   "section": "S38",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination or Abandonment",
+   "quote": "on January 6, 2026 (the \u201cInitial End Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "value has 6.1, 6.1, 2026-04-06, 2026-07-06 but the quote does not"
+   ],
+   "value": "Automatically extended to April 6, 2026 and then July 6, 2026 if all conditions other than the Regulatory Law condition in 6.1(c) or the regulatory condition in 6.1(d) are satisfied or waived; extended to October 6, 2026 (Outside End Date) if a Proceeding under a Regulatory Law is pending.",
+   "section": "S38",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination or Abandonment",
+   "quote": "the Second Extended End Date will automatically be extended to 11:59 p.m., Eastern Time, on October 6, 2026"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 36138,
+  "output_tokens": 4857,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.006759,
+  "llm_seconds": 24.58,
+  "cached_calls": 1,
+  "wall_seconds": 0.4
+ },
+ "timing": {
+  "days": 148.7,
+  "date": "2025-06-05",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 89.3,
+  "hi_days": 215.0,
+  "lo_date": "2025-04-06",
+  "hi_date": "2025-08-10",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

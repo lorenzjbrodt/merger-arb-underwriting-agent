@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "pipeline_version": "1.2",
- "created": "2026-11-25T20:54:52",
+ "pipeline_version": "1.3",
+ "created": "2026-11-25T21:39:26",
  "as_of": "2026-11-25",
  "deal": {
   "cik": "0000857005",
@@ -390,8 +390,8 @@
     "cache_read_tokens": 1308,
     "cost_usd": 0.000436,
     "llm_seconds": 6.04,
-    "cached_calls": 0,
-    "wall_seconds": 6.58
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "calls": [
     {
@@ -403,7 +403,7 @@
      "cache_creation_input_tokens": 46,
      "cost_usd": 0.000436,
      "seconds": 6.04,
-     "cached": false,
+     "cached": true,
      "stop_reason": "end_turn"
     }
    ]
@@ -1019,8 +1019,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.102018,
     "llm_seconds": 39.13,
-    "cached_calls": 0,
-    "wall_seconds": 39.13
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "calls": [
     {
@@ -1032,7 +1032,7 @@
      "cache_creation_input_tokens": 142647,
      "cost_usd": 0.102018,
      "seconds": 39.13,
-     "cached": false,
+     "cached": true,
      "stop_reason": "end_turn"
     }
    ]
@@ -2646,8 +2646,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.006186,
     "llm_seconds": 18.35,
-    "cached_calls": 0,
-    "wall_seconds": 18.49
+    "cached_calls": 1,
+    "wall_seconds": 0.13
    },
    "calls": [
     {
@@ -2659,7 +2659,7 @@
      "cache_creation_input_tokens": 35741,
      "cost_usd": 0.006186,
      "seconds": 18.35,
-     "cached": false,
+     "cached": true,
      "stop_reason": "end_turn"
     }
    ]
@@ -4155,8 +4155,8 @@
     "cache_read_tokens": 885864,
     "cost_usd": 0.02606,
     "llm_seconds": 114.32,
-    "cached_calls": 0,
-    "wall_seconds": 114.78
+    "cached_calls": 23,
+    "wall_seconds": 0.25
    },
    "calls": [
     {
@@ -4168,7 +4168,7 @@
      "cache_creation_input_tokens": 125,
      "cost_usd": 0.000178,
      "seconds": 2.63,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4180,7 +4180,7 @@
      "cache_creation_input_tokens": 2517,
      "cost_usd": 0.000461,
      "seconds": 2.34,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4192,7 +4192,7 @@
      "cache_creation_input_tokens": 4605,
      "cost_usd": 0.000948,
      "seconds": 3.96,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4204,7 +4204,7 @@
      "cache_creation_input_tokens": 5133,
      "cost_usd": 0.000956,
      "seconds": 3.46,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4216,7 +4216,7 @@
      "cache_creation_input_tokens": 7830,
      "cost_usd": 0.001437,
      "seconds": 4.21,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4228,7 +4228,7 @@
      "cache_creation_input_tokens": 3320,
      "cost_usd": 0.000961,
      "seconds": 4.54,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4240,7 +4240,7 @@
      "cache_creation_input_tokens": 3871,
      "cost_usd": 0.000984,
      "seconds": 4.0,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4252,7 +4252,7 @@
      "cache_creation_input_tokens": 3699,
      "cost_usd": 0.001107,
      "seconds": 5.09,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4264,7 +4264,7 @@
      "cache_creation_input_tokens": 2873,
      "cost_usd": 0.000981,
      "seconds": 4.21,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4276,7 +4276,7 @@
      "cache_creation_input_tokens": 2965,
      "cost_usd": 0.000986,
      "seconds": 4.24,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4288,7 +4288,7 @@
      "cache_creation_input_tokens": 2783,
      "cost_usd": 0.000925,
      "seconds": 3.67,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4300,7 +4300,7 @@
      "cache_creation_input_tokens": 1731,
      "cost_usd": 0.000832,
      "seconds": 3.76,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4312,7 +4312,7 @@
      "cache_creation_input_tokens": 2309,
      "cost_usd": 0.001143,
      "seconds": 5.82,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4324,7 +4324,7 @@
      "cache_creation_input_tokens": 1644,
      "cost_usd": 0.000856,
      "seconds": 3.66,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4336,7 +4336,7 @@
      "cache_creation_input_tokens": 3206,
      "cost_usd": 0.001121,
      "seconds": 4.49,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4348,7 +4348,7 @@
      "cache_creation_input_tokens": 3296,
      "cost_usd": 0.00115,
      "seconds": 3.72,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4360,7 +4360,7 @@
      "cache_creation_input_tokens": 3449,
      "cost_usd": 0.001187,
      "seconds": 3.88,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4372,7 +4372,7 @@
      "cache_creation_input_tokens": 1781,
      "cost_usd": 0.001276,
      "seconds": 6.32,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4384,7 +4384,7 @@
      "cache_creation_input_tokens": 1584,
      "cost_usd": 0.001083,
      "seconds": 4.59,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4396,7 +4396,7 @@
      "cache_creation_input_tokens": 2338,
      "cost_usd": 0.001102,
      "seconds": 3.83,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4408,7 +4408,7 @@
      "cache_creation_input_tokens": 3330,
      "cost_usd": 0.001295,
      "seconds": 4.09,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4420,7 +4420,7 @@
      "cache_creation_input_tokens": 1669,
      "cost_usd": 0.002891,
      "seconds": 16.67,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     },
     {
@@ -4432,7 +4432,7 @@
      "cache_creation_input_tokens": 1556,
      "cost_usd": 0.0022,
      "seconds": 11.14,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     }
    ]
@@ -4903,7 +4903,7 @@
   "acquirer_ticker": null,
   "offer_basis": "cash per share",
   "price": 196.0,
-  "price_source": "yfinance close of PTC on 2026-11-24",
+  "price_source": "yfinance close of PTC on 2026-11-25",
   "unaffected_source": "yfinance close of PTC before the announcement",
   "shares_outstanding": 108506261.0,
   "shares_source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (10-Q, as of 2026-07-29)",
@@ -5151,7 +5151,7 @@
    },
    "market": {
     "price": "$196.00",
-    "price_source": "yfinance close of PTC on 2026-11-24",
+    "price_source": "yfinance close of PTC on 2026-11-25",
     "offer_value": "$205.00",
     "offer_basis": "cash per share",
     "unaffected_price": "$144.03",
@@ -5169,6 +5169,16 @@
     "expected_annualized_return": "7.3%",
     "break_even_p_break": "12.8%",
     "p_topped": "1.41%"
+   },
+   "break_risk": {
+    "p_break": "2.6%",
+    "p_break_kind": "calibrated break probability",
+    "p_break_source": "P1 day-1 market logistic (p_mkt and spread)",
+    "break_even": "12.8%",
+    "gap": "10.2 percentage points",
+    "verdict": "P1's calibrated break probability (2.6%) is below the break-even (12.8%) by 10.2 percentage points: the spread pays for the modelled break risk.",
+    "raw_market_implied": "14.8%",
+    "raw_market_implied_note": "The raw market-implied probability (14.8%) assumes that a break sends the price back to the unaffected $144.03 (a 26.5% fall); P1's day-1 market logistic, fitted on 2001-2018 deals, turns it into the calibrated 2.6%."
    },
    "candidate_dates": [
     {
@@ -5205,87 +5215,83 @@
    ]
   },
   "prose": {
-   "summary": "Schneider Electric SE is buying PTC INC. for $205.00 per share in cash (deal value $22.24 billion). At $196.00 the spread is 4.59% (8.9% annualized), and the expected return is 3.87% (7.3% annualized) over an expected 192 days. The market-implied break probability of 14.8% is above the 12.8% break-even, so the spread pays for the risk only thinly. The main risk is regulatory timing and outcome: HSR and CFIUS are both closing conditions, and the outside date can roll forward automatically.",
+   "summary": "Schneider Electric SE is acquiring PTC INC. for $205.00 per share in cash (deal value $22.24 billion), and the stock trades at $196.00 for a 4.59% spread. P1's calibrated break probability (2.6%) is below the break-even (12.8%) by 10.2 percentage points, so the spread pays for the modelled break risk. The main risk is timing: HSR and CFIUS clearances are closing conditions, and the outside date of 2027-04-04 falls before the model's forecast close of 2027-06-02.",
    "risks": [
     {
+     "title": "Outside date falls before the forecast close",
+     "why": "The outside date is 2027-04-04, but the model forecasts closing on 2027-06-02 and the 80% interval runs to 2027-08-12. Closing depends on the automatic extension, which applies only while the antitrust, CFIUS or Foreign Investment Law conditions remain unsatisfied.",
+     "sections": [
+      "7.1"
+     ]
+    },
+    {
      "title": "Regulatory approvals: HSR and CFIUS",
-     "why": "Both HSR clearance and CFIUS are conditions to closing. The market implies a 14.8% chance of a break, above the 12.8% break-even, and a break would cost 31.21% (downside price $134.82).",
+     "why": "HSR clearance and CFIUS are conditions to each party's obligation to close. A delay or a remedy demand in either review would push out the close and cut the annualized return.",
      "sections": [
       "6.1"
      ]
     },
     {
-     "title": "Timing slippage and outside-date extension",
-     "why": "The model forecasts closing on 2027-06-02 (240 days), with an 80% interval ending 2027-08-12. The outside date of 2027-04-04 extends automatically by three months, and again if antitrust, CFIUS or Foreign Investment Law conditions are still open. Each month of delay lowers the annualized return from the 8.9% spread.",
-     "sections": [
-      "7.1",
-      "PR-6"
-     ]
-    },
-    {
-     "title": "Shareholder vote and limited deal-protection data",
-     "why": "A target shareholder vote is required. The $700.0 million target termination fee is the only fee found; a reverse termination fee and its trigger were not found. Specific performance is available, which supports completion if the buyer balks. There is no financing condition.",
+     "title": "Target shareholder vote",
+     "why": "The one-step merger needs a PTC shareholder vote. A failed vote would send the price toward the $134.82 downside, a 31.21% loss. Other approvals, such as other antitrust or foreign filings, were not found in the agreement text and need review.",
      "sections": [
       "2.22",
-      "7.3",
-      "8.11",
-      "5.15-p7"
+      "6.1"
      ]
     }
    ],
    "thesis_breakers": [
-    "CFIUS or HSR review is extended or escalated (for example a second request or a mitigation demand), pushing closing past the 2027-04-04 outside date and into the automatic extension.",
-    "The spread widens well beyond the 12.8% break-even break probability, signalling the market sees a materially higher chance of the deal failing.",
-    "A competing bid emerges or the target board changes its recommendation; the model puts the topping probability at only 1.41%.",
-    "Schneider Electric signals it will not close or seeks to renegotiate, which would force reliance on specific performance."
+    "HSR or CFIUS review is extended or draws a challenge, so the close slips beyond the 80% interval ending 2027-08-12.",
+    "The outside date is reached and the extension is disputed, for example because a party's own breach is alleged.",
+    "A competing bid emerges or the PTC shareholder vote looks at risk, which would change the break and topping odds (P1's topping probability is currently 1.41%)."
    ],
    "monitoring": [
     {
      "date": null,
-     "trigger": "HSR and CFIUS filing, clearance or second-request news, and any other foreign approvals disclosed"
+     "trigger": "HSR clearance and CFIUS decision announcements"
     },
     {
      "date": null,
-     "trigger": "PTC shareholder meeting date and vote result"
+     "trigger": "PTC shareholder meeting and vote result"
     },
     {
      "date": "2027-04-04",
-     "trigger": "Outside date before extensions; check whether the automatic three-month extension applies"
+     "trigger": "Outside date before extensions: watch for an automatic extension if the antitrust, CFIUS or Foreign Investment Law conditions are unsatisfied"
     },
     {
      "date": "2027-06-02",
-     "trigger": "Model-forecast closing date; if the deal is still open, reassess the annualized return"
+     "trigger": "Model forecast of the closing date: check whether closing is on track"
     },
     {
      "date": "2027-07-01",
-     "trigger": "Start of the stated closing window (by Q3 2027); look for company confirmation of the timeline"
+     "trigger": "Start of the stated closing window (by Q3 2027)"
     },
     {
      "date": "2027-08-12",
-     "trigger": "Upper end of the 80% closing interval; a deal still pending signals meaningful delay"
+     "trigger": "Upper end of the 80% closing interval: a close after this date means the deal is later than the model expects"
     }
    ]
   },
   "gate": "ship",
   "problems": [],
-  "markdown": "# PTC INC. (PTC): merger arbitrage underwriting memo\n\nAnnounced 2026-10-05 \u00b7 acquirer Schneider Electric SE \u00b7 as of 2026-11-25 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Schneider Electric SE is buying PTC INC. for $205.00 per share in cash (deal value $22.24 billion). At $196.00 the spread is 4.59% (8.9% annualized), and the expected return is 3.87% (7.3% annualized) over an expected 192 days. The market-implied break probability of 14.8% is above the 12.8% break-even, so the spread pays for the risk only thinly. The main risk is regulatory timing and outcome: HSR and CFIUS are both closing conditions, and the outside date can roll forward automatically.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $205.00 (cash per share) |\n| Target price | $196.00 (yfinance close of PTC on 2026-11-24) |\n| Spread \u00b7 annualized | 4.59% \u00b7 8.9% |\n| Deal value | $22.24 billion |\n| Industry | Services-Prepackaged Software |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $205.00 | Section 1.5 Conversion of Shares | \u2713 |\n| Cash per share | $205.00 | Section 1.5 Conversion of Shares | \u2713 |\n| Consideration | cash | Section 1.5 Conversion of Shares | \u2713 |\n| Structure | one step merger | Section 6.1 Conditions to Obligations of Each Party | \u2713 |\n| Target shareholder vote | yes | Section 2.22 Vote Required | \u2713 |\n| HSR clearance | yes | Section 6.1 Conditions to Obligations of Each Party | \u2713 |\n| CFIUS | yes | Section 6.1 Conditions to Obligations of Each Party | \u2713 |\n| Financing condition | no | Section 5.15 Financing | \u2713 |\n| Target termination fee | $700.0 million | Section 7.3 Expenses; Termination Fees | \u2713 |\n| Outside date | 2027-04-04 | Section 7.1 Termination | \u2713 |\n| Outside date extension | Automatic extension of three months (and further automatic extensions) if the antitrust, CFIUS or Foreign Investment Law conditions remain unsatisfied at the En | Section 7.1 Termination | \u2713 |\n| Stated expected closing | by Q3 2027 | Press release | \u2713 |\n| Specific performance | yes | Section 8.11 Remedies | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2027-06-02 (240 days); 80% interval 2027-01-17 to 2027-08-12 |\n| Stated expected closing | by Q3 2027 (2027-07-01 to 2027-09-30) |\n| Outside date | 2027-04-04 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| Market-implied p_mkt | 14.8% (unaffected price $144.03) |\n| P(adverse break) | 2.6% (P1 day-1 market logistic (p_mkt and spread)) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $134.82 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 3.87% \u00b7 192 |\n| **Expected annualized return** | **7.3%** |\n| Break-even break probability (spread / (spread + loss)) | 12.8% vs model 2.6% |\n\n## Top 3 risks\n\n1. **Regulatory approvals: HSR and CFIUS** Both HSR clearance and CFIUS are conditions to closing. The market implies a 14.8% chance of a break, above the 12.8% break-even, and a break would cost 31.21% (downside price $134.82). (6.1)\n2. **Timing slippage and outside-date extension** The model forecasts closing on 2027-06-02 (240 days), with an 80% interval ending 2027-08-12. The outside date of 2027-04-04 extends automatically by three months, and again if antitrust, CFIUS or Foreign Investment Law conditions are still open. Each month of delay lowers the annualized return from the 8.9% spread. (7.1; press release)\n3. **Shareholder vote and limited deal-protection data** A target shareholder vote is required. The $700.0 million target termination fee is the only fee found; a reverse termination fee and its trigger were not found. Specific performance is available, which supports completion if the buyer balks. There is no financing condition. (2.22; 5.15; 7.3; 8.11)\n\n## What would break the thesis\n\n- CFIUS or HSR review is extended or escalated (for example a second request or a mitigation demand), pushing closing past the 2027-04-04 outside date and into the automatic extension.\n- The spread widens well beyond the 12.8% break-even break probability, signalling the market sees a materially higher chance of the deal failing.\n- A competing bid emerges or the target board changes its recommendation; the model puts the topping probability at only 1.41%.\n- Schneider Electric signals it will not close or seeks to renegotiate, which would force reliance on specific performance.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| no date | HSR and CFIUS filing, clearance or second-request news, and any other foreign approvals disclosed |\n| no date | PTC shareholder meeting date and vote result |\n| 2027-04-04 | Outside date before extensions; check whether the automatic three-month extension applies |\n| 2027-06-02 | Model-forecast closing date; if the deal is still open, reassess the annualized return |\n| 2027-07-01 | Start of the stated closing window (by Q3 2027); look for company confirmation of the timeline |\n| 2027-08-12 | Upper end of the 80% closing interval; a deal still pending signals meaningful delay |\n\n## Not found or needing review\n\n- Exchange ratio (not stated)\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Acquirer shareholder vote (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Reverse termination fee (not stated)\n- Reverse fee trigger (not stated)\n- Go-shop (not stated)\n",
+  "markdown": "# PTC INC. (PTC): merger arbitrage underwriting memo\n\nAnnounced 2026-10-05 \u00b7 acquirer Schneider Electric SE \u00b7 as of 2026-11-25 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Schneider Electric SE is acquiring PTC INC. for $205.00 per share in cash (deal value $22.24 billion), and the stock trades at $196.00 for a 4.59% spread. P1's calibrated break probability (2.6%) is below the break-even (12.8%) by 10.2 percentage points, so the spread pays for the modelled break risk. The main risk is timing: HSR and CFIUS clearances are closing conditions, and the outside date of 2027-04-04 falls before the model's forecast close of 2027-06-02.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $205.00 (cash per share) |\n| Target price | $196.00 (yfinance close of PTC on 2026-11-25) |\n| Spread \u00b7 annualized | 4.59% \u00b7 8.9% |\n| Deal value | $22.24 billion |\n| Industry | Services-Prepackaged Software |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $205.00 | Section 1.5 Conversion of Shares | \u2713 |\n| Cash per share | $205.00 | Section 1.5 Conversion of Shares | \u2713 |\n| Consideration | cash | Section 1.5 Conversion of Shares | \u2713 |\n| Structure | one step merger | Section 6.1 Conditions to Obligations of Each Party | \u2713 |\n| Target shareholder vote | yes | Section 2.22 Vote Required | \u2713 |\n| HSR clearance | yes | Section 6.1 Conditions to Obligations of Each Party | \u2713 |\n| CFIUS | yes | Section 6.1 Conditions to Obligations of Each Party | \u2713 |\n| Financing condition | no | Section 5.15 Financing | \u2713 |\n| Target termination fee | $700.0 million | Section 7.3 Expenses; Termination Fees | \u2713 |\n| Outside date | 2027-04-04 | Section 7.1 Termination | \u2713 |\n| Outside date extension | Automatic extension of three months (and further automatic extensions) if the antitrust, CFIUS or Foreign Investment Law conditions remain unsatisfied at the En | Section 7.1 Termination | \u2713 |\n| Stated expected closing | by Q3 2027 | Press release | \u2713 |\n| Specific performance | yes | Section 8.11 Remedies | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2027-06-02 (240 days); 80% interval 2027-01-17 to 2027-08-12 |\n| Stated expected closing | by Q3 2027 (2027-07-01 to 2027-09-30) |\n| Outside date | 2027-04-04 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| P(adverse break), P1 | 2.6% (P1 day-1 market logistic (p_mkt and spread)) |\n| Raw market-implied probability | 14.8% (if a break sent the price back to the unaffected $144.03; not P1's estimate) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $134.82 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 3.87% \u00b7 192 |\n| **Expected annualized return** | **7.3%** |\n| Break-even break probability (spread / (spread + loss)) | 12.8% vs P1's 2.6% |\n| Verdict (computed) | P1's calibrated break probability (2.6%) is below the break-even (12.8%) by 10.2 percentage points: the spread pays for the modelled break risk. |\n\n## Top 3 risks\n\n1. **Outside date falls before the forecast close** The outside date is 2027-04-04, but the model forecasts closing on 2027-06-02 and the 80% interval runs to 2027-08-12. Closing depends on the automatic extension, which applies only while the antitrust, CFIUS or Foreign Investment Law conditions remain unsatisfied. (7.1)\n2. **Regulatory approvals: HSR and CFIUS** HSR clearance and CFIUS are conditions to each party's obligation to close. A delay or a remedy demand in either review would push out the close and cut the annualized return. (6.1)\n3. **Target shareholder vote** The one-step merger needs a PTC shareholder vote. A failed vote would send the price toward the $134.82 downside, a 31.21% loss. Other approvals, such as other antitrust or foreign filings, were not found in the agreement text and need review. (2.22; 6.1)\n\n## What would break the thesis\n\n- HSR or CFIUS review is extended or draws a challenge, so the close slips beyond the 80% interval ending 2027-08-12.\n- The outside date is reached and the extension is disputed, for example because a party's own breach is alleged.\n- A competing bid emerges or the PTC shareholder vote looks at risk, which would change the break and topping odds (P1's topping probability is currently 1.41%).\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| no date | HSR clearance and CFIUS decision announcements |\n| no date | PTC shareholder meeting and vote result |\n| 2027-04-04 | Outside date before extensions: watch for an automatic extension if the antitrust, CFIUS or Foreign Investment Law conditions are unsatisfied |\n| 2027-06-02 | Model forecast of the closing date: check whether closing is on track |\n| 2027-07-01 | Start of the stated closing window (by Q3 2027) |\n| 2027-08-12 | Upper end of the 80% closing interval: a close after this date means the deal is later than the model expects |\n\n## Not found or needing review\n\n- Exchange ratio (not stated)\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Acquirer shareholder vote (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Reverse termination fee (not stated)\n- Reverse fee trigger (not stated)\n- Go-shop (not stated)\n",
   "calls": [
    {
     "tag": "memo:1",
     "model": "claude-sonnet-5-5",
     "input_tokens": 4,
-    "output_tokens": 1070,
-    "cache_read_input_tokens": 0,
-    "cache_creation_input_tokens": 2451,
-    "cost_usd": 0.016835,
-    "seconds": 9.01,
+    "output_tokens": 956,
+    "cache_read_input_tokens": 605,
+    "cache_creation_input_tokens": 2250,
+    "cost_usd": 0.015314,
+    "seconds": 8.07,
     "cached": false,
     "stop_reason": "end_turn"
    }
   ],
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.016835,
-  "seconds": 9.01
+  "cost_usd": 0.015314,
+  "seconds": 8.07
  },
  "sections": {
   "1.1": {
@@ -5526,8 +5532,8 @@
     "cache_read_tokens": 1308,
     "cost_usd": 0.000436,
     "llm_seconds": 6.04,
-    "cached_calls": 0,
-    "wall_seconds": 6.58
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "v1": {
     "llm_calls": 1,
@@ -5536,8 +5542,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.102018,
     "llm_seconds": 39.13,
-    "cached_calls": 0,
-    "wall_seconds": 39.13
+    "cached_calls": 1,
+    "wall_seconds": 0.0
    },
    "v2": {
     "llm_calls": 1,
@@ -5546,8 +5552,8 @@
     "cache_read_tokens": 1626,
     "cost_usd": 0.006186,
     "llm_seconds": 18.35,
-    "cached_calls": 0,
-    "wall_seconds": 18.49
+    "cached_calls": 1,
+    "wall_seconds": 0.13
    },
    "v3": {
     "llm_calls": 23,
@@ -5556,16 +5562,16 @@
     "cache_read_tokens": 885864,
     "cost_usd": 0.02606,
     "llm_seconds": 114.32,
-    "cached_calls": 0,
-    "wall_seconds": 114.78
+    "cached_calls": 23,
+    "wall_seconds": 0.25
    }
   },
   "memo": {
-   "cost_usd": 0.016835,
-   "seconds": 9.01
+   "cost_usd": 0.015314,
+   "seconds": 8.07
   },
-  "wall_seconds": 205.5,
-  "ledger_total_usd": 3.4546
+  "wall_seconds": 10.3,
+  "ledger_total_usd": 6.9044
  },
  "slug": "PTC_2026-10-05"
 }

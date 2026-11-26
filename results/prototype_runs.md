@@ -6,7 +6,7 @@ Each deal was run through every extraction version on the same documents (the an
 
 ## Cidara Therapeutics, Inc. (CDTX), announced 2025-11-14
 
-Agreement `d59851dex21.htm` (153 passages after chunking). EDGAR shows the deal closed on 2026-01-07; the timing tool forecast 2026-01-14 (61 days, 80% interval 2025-12-30 to 2026-03-02). Target price 218.88 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)); pipeline 1.1. Memo gate: **ship**.
+Agreement `d59851dex21.htm` (153 passages after chunking). EDGAR shows the deal closed on 2026-01-07; the timing tool forecast 2026-01-14 (61 days, 80% interval 2025-12-30 to 2026-03-02). Target price 218.88 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)); pipeline 1.3. Memo gate: **ship**.
 
 | Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -14,11 +14,11 @@ Agreement `d59851dex21.htm` (153 passages after chunking). EDGAR shows the deal 
 | v1 long context | 15 | 15 | 0 | 11 | 0 | 100% | 1 | 114,704 | 4,492 | $0.0820 | 35 |
 | v2 retrieval | 13 | 13 | 0 | 13 | 0 | 100% | 1 | 42,118 | 4,310 | $0.0072 | 23 |
 | v3 agent | 15 | 15 | 0 | 11 | 0 | 100% | 22 | 852,190 | 13,881 | $0.0226 | 107 |
-| memo (claude-sonnet-5-5) | | | | | | | 1 | 2,653 | 1,756 | $0.0242 | 14 |
+| memo (claude-sonnet-5-5) | | | | | | | 1 | 2,941 | 2,081 | $0.0268 | 16 |
 
 ## ELECTRONIC ARTS INC. (EA), announced 2025-09-29
 
-Agreement `ef20056167_ex2-1.htm` (140 passages after chunking). EDGAR shows the deal closed on 2026-08-04; the timing tool forecast 2026-05-20 (233 days, 80% interval 2026-02-11 to 2026-07-09). Target price 207.52 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)); pipeline 1.1. Memo gate: **ship**.
+Agreement `ef20056167_ex2-1.htm` (140 passages after chunking). EDGAR shows the deal closed on 2026-08-04; the timing tool forecast 2026-05-20 (233 days, 80% interval 2026-02-11 to 2026-07-09). Target price 207.52 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)); pipeline 1.3. Memo gate: **ship after rewrite**.
 
 | Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -26,11 +26,11 @@ Agreement `ef20056167_ex2-1.htm` (140 passages after chunking). EDGAR shows the 
 | v1 long context | 21 | 18 | 3 | 5 | 0 | 86% | 1 | 123,822 | 5,604 | $0.0905 | 39 |
 | v2 retrieval | 20 | 18 | 2 | 6 | 0 | 90% | 1 | 40,373 | 4,374 | $0.0070 | 22 |
 | v3 agent | 18 | 18 | 0 | 8 | 0 | 100% | 10 | 221,943 | 14,326 | $0.0135 | 78 |
-| memo (claude-sonnet-5-5) | | | | | | | 1 | 2,750 | 1,142 | $0.0183 | 11 |
+| memo (claude-sonnet-5-5) | | | | | | | 2 | 7,459 | 2,634 | $0.0363 | 18 |
 
 ## Kenvue Inc. (KVUE), announced 2025-11-03
 
-Agreement `tm2529895d1_ex2-1.htm` (217 passages after chunking). EDGAR shows the deal closed on 2026-11-01; the timing tool forecast 2026-09-22 (323 days, 80% interval 2026-04-14 to 2027-01-27). Target price 18.0 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)); pipeline 1.1. Memo gate: **ship**.
+Agreement `tm2529895d1_ex2-1.htm` (217 passages after chunking). EDGAR shows the deal closed on 2026-11-01; the timing tool forecast 2026-09-22 (323 days, 80% interval 2026-04-14 to 2027-01-27). Target price 18.0 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)); pipeline 1.3. Memo gate: **ship**.
 
 | Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -38,11 +38,11 @@ Agreement `tm2529895d1_ex2-1.htm` (217 passages after chunking). EDGAR shows the
 | v1 long context | 19 | 19 | 0 | 7 | 0 | 100% | 1 | 188,943 | 5,007 | $0.1297 | 46 |
 | v2 retrieval | 14 | 13 | 1 | 12 | 0 | 93% | 1 | 40,903 | 4,573 | $0.0072 | 23 |
 | v3 agent | 19 | 19 | 0 | 7 | 0 | 100% | 20 | 992,783 | 20,042 | $0.0293 | 132 |
-| memo (claude-sonnet-5-5) | | | | | | | 1 | 2,949 | 1,647 | $0.0238 | 12 |
+| memo (claude-sonnet-5-5) | | | | | | | 1 | 3,237 | 1,804 | $0.0247 | 13 |
 
 ## PTC INC. (PTC), announced 2026-10-05
 
-Agreement `d174191dex21.htm` (177 passages after chunking). Still pending on EDGAR on 2026-11-25; the timing tool forecast 2027-06-02 (240 days, 80% interval 2027-01-17 to 2027-08-12). Target price 196.0 (yfinance close of PTC on 2026-11-24); pipeline 1.2. Memo gate: **ship**.
+Agreement `d174191dex21.htm` (177 passages after chunking). Still pending on EDGAR on 2026-11-25; the timing tool forecast 2027-06-02 (240 days, 80% interval 2027-01-17 to 2027-08-12). Target price 196.0 (yfinance close of PTC on 2026-11-25); pipeline 1.3. Memo gate: **ship**.
 
 | Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -50,7 +50,7 @@ Agreement `d174191dex21.htm` (177 passages after chunking). Still pending on EDG
 | v1 long context | 17 | 16 | 1 | 9 | 0 | 94% | 1 | 144,277 | 5,112 | $0.1020 | 39 |
 | v2 retrieval | 14 | 14 | 0 | 12 | 0 | 100% | 1 | 37,371 | 3,404 | $0.0062 | 18 |
 | v3 agent | 15 | 15 | 0 | 11 | 0 | 100% | 23 | 953,526 | 17,494 | $0.0261 | 114 |
-| memo (claude-sonnet-5-5) | | | | | | | 1 | 2,455 | 1,070 | $0.0168 | 9 |
+| memo (claude-sonnet-5-5) | | | | | | | 1 | 2,859 | 956 | $0.0153 | 8 |
 
 ## All recorded deals
 

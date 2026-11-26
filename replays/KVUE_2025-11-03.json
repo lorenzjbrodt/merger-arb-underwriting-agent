@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "pipeline_version": "1.1",
- "created": "2026-11-25T20:34:53",
+ "pipeline_version": "1.3",
+ "created": "2026-11-25T21:39:44",
  "as_of": "2025-11-04",
  "deal": {
   "cik": "0001944048",
@@ -2689,7 +2689,7 @@
     "cost_usd": 0.007212,
     "llm_seconds": 23.48,
     "cached_calls": 1,
-    "wall_seconds": 0.17
+    "wall_seconds": 0.13
    },
    "calls": [
     {
@@ -4212,8 +4212,8 @@
     "cache_read_tokens": 911865,
     "cost_usd": 0.029253,
     "llm_seconds": 131.72,
-    "cached_calls": 19,
-    "wall_seconds": 18.25
+    "cached_calls": 20,
+    "wall_seconds": 0.27
    },
    "calls": [
     {
@@ -4453,7 +4453,7 @@
      "cache_creation_input_tokens": 1951,
      "cost_usd": 0.002901,
      "seconds": 16.84,
-     "cached": false,
+     "cached": true,
      "stop_reason": "tool_use"
     }
    ]
@@ -5224,6 +5224,14 @@
     "break_even_p_break": "3.7%",
     "p_topped": "1.41%"
    },
+   "break_risk": {
+    "p_break": "3.2%",
+    "p_break_kind": "historical break probability",
+    "p_break_source": "P1 historical adverse-break rate (no unaffected price, so no market-implied probability)",
+    "break_even": "3.7%",
+    "gap": "0.5 percentage points",
+    "verdict": "P1's historical break probability (3.2%) is below the break-even (3.7%) by 0.5 percentage points: the spread pays for the modelled break risk."
+   },
    "candidate_dates": [
     {
      "date": "2026-07-01",
@@ -5255,28 +5263,29 @@
    ]
   },
   "prose": {
-   "summary": "Kimberly-Clark agrees to buy Kenvue (KVUE) for $3.50 cash plus 0.14625 Kimberly-Clark shares per share, headline $21.01 per share, which is $18.22 at the current acquirer price of $100.64. The $18.00 target price is illustrative, set to a 1.20% spread (1.4% annualized), so the expected return is only 0.39% (0.4% annualized) over 320 days. The 3.2% historical break rate sits just under the 3.7% break-even, and a break would cost 31.21%, so the spread pays little for the main risk, a long timeline with exposure to acquirer stock.",
+   "summary": "Kimberly-Clark is acquiring Kenvue for a headline $21.01 per share, paid as $3.50 cash plus 0.14625 Kimberly-Clark shares (Sections 3.01, PR-4). P1's historical break probability (3.2%) is below the break-even (3.7%) by 0.5 percentage points, so the spread pays for the modelled break risk, but only just: expected return is 0.39% (0.4% annualized). The main risk is that the cushion is thin and the stock leg moves with the acquirer's price. The $18.00 price used here is illustrative, not a market quote.",
    "risks": [
     {
-     "title": "Fixed exchange ratio, no collar stated",
-     "why": "Most of the value is 0.14625 acquirer shares, so the offer value moves with the Kimberly-Clark price. The $18.22 offer value is well below the $21.01 headline, and no collar was found in the agreement.",
+     "title": "Thin margin on a floating stock leg",
+     "why": "Most of the consideration is acquirer stock, and FACTS shows no collar, so the $18.22 offer value moves with Kimberly-Clark's share price (100.64 used). A break would take the price to $12.38, a 31.21% loss, against an expected return of 0.39%.",
      "sections": [
       "3.01",
       "PR-4"
      ]
     },
     {
-     "title": "Two shareholder votes and the reverse fee",
-     "why": "Both Kenvue and Kimberly-Clark holders must approve. A Kimberly-Clark vote failure or adverse recommendation change can trigger the $1.14 billion reverse fee, but the fee goes to Kenvue, not to us, and the deal would still be broken.",
+     "title": "Two shareholder votes and a reverse fee",
+     "why": "Both Kenvue and Kimberly-Clark holders must approve. A Kimberly-Clark adverse recommendation change, a failed vote, or a terminable breach followed by a takeover proposal within the tail period triggers the $1.14 billion reverse termination fee. Specific performance is available.",
      "sections": [
       "8.01",
       "9.03",
-      "1.01-p9"
+      "1.01-p9",
+      "10.08"
      ]
     },
     {
-     "title": "Antitrust clearance and timing",
-     "why": "HSR clearance is required, and the model's 80% closing interval runs to 2027-01-27, past the 2026-11-02 outside date. That date extends automatically to May 3, 2027 if only antitrust, foreign investment or legal restraint conditions remain open, which lengthens the hold at a 0.4% annualized expected return.",
+     "title": "Timing and antitrust slippage",
+     "why": "HSR clearance is a condition. The model forecasts closing on 2026-09-22, but the 80% interval runs to 2027-01-27, beyond the 2026-11-02 outside date. That date extends automatically to May 3, 2027 if only antitrust, foreign investment or legal restraint conditions remain open, which would stretch the holding period against a 0.4% annualized return.",
      "sections": [
       "1.01-p13",
       "9.01"
@@ -5284,58 +5293,58 @@
     }
    ],
    "thesis_breakers": [
-    "A sharp fall in the Kimberly-Clark share price, since no collar protects the exchange ratio.",
-    "A Kimberly-Clark adverse recommendation change or a failed shareholder vote on either side.",
-    "An antitrust process that pushes closing past the 2026-11-02 outside date into the extension to May 3, 2027.",
-    "A competing bid or other development that moves the break probability above the 3.7% break-even."
+    "A longer antitrust review that pushes closing past the 2026-11-02 outside date and into the extension to May 3, 2027.",
+    "A failed Kenvue or Kimberly-Clark shareholder vote, or a Kimberly-Clark adverse recommendation change.",
+    "A fall in Kimberly-Clark's share price that cuts the offer value below the $18.22 used here and removes the 1.20% spread.",
+    "A competing takeover proposal or terminable breach that changes the deal's path."
    ],
    "monitoring": [
     {
      "date": null,
-     "trigger": "Kenvue and Kimberly-Clark shareholder meeting dates and vote results"
-    },
-    {
-     "date": null,
-     "trigger": "HSR status, including any second request, and any other antitrust or foreign approvals"
+     "trigger": "Kenvue and Kimberly-Clark shareholder meeting dates and vote outcomes (no dates in FACTS)"
     },
     {
      "date": "2026-07-01",
-     "trigger": "Start of the stated closing window (second half of 2026)"
+     "trigger": "Start of the stated closing window: check HSR status and any regulatory requests"
     },
     {
      "date": "2026-09-22",
-     "trigger": "Model forecast closing date; check whether the remaining conditions are on track"
+     "trigger": "Model forecast closing date: confirm whether closing is on track"
     },
     {
      "date": "2026-11-02",
-     "trigger": "Outside date; confirm whether the automatic extension to May 3, 2027 applies"
+     "trigger": "Outside date before extensions: watch for the automatic extension to May 3, 2027"
+    },
+    {
+     "date": "2026-12-31",
+     "trigger": "End of the stated closing window: a miss means the company guidance has slipped"
     },
     {
      "date": "2027-01-27",
-     "trigger": "Upper end of the 80% closing interval"
+     "trigger": "Upper end of the 80% closing interval: reassess the annualized return if still open"
     }
    ]
   },
   "gate": "ship",
   "problems": [],
-  "markdown": "# Kenvue Inc. (KVUE): merger arbitrage underwriting memo\n\nAnnounced 2025-11-03 \u00b7 acquirer Kimberly-Clark Corporation \u00b7 as of 2025-11-04 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Kimberly-Clark agrees to buy Kenvue (KVUE) for $3.50 cash plus 0.14625 Kimberly-Clark shares per share, headline $21.01 per share, which is $18.22 at the current acquirer price of $100.64. The $18.00 target price is illustrative, set to a 1.20% spread (1.4% annualized), so the expected return is only 0.39% (0.4% annualized) over 320 days. The 3.2% historical break rate sits just under the 3.7% break-even, and a break would cost 31.21%, so the spread pays little for the main risk, a long timeline with exposure to acquirer stock.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $18.22 (3.50 cash + 0.14625 x acquirer price 100.64) |\n| Target price | $18.00 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 1.4% |\n| Deal value | $34.90 billion |\n| Industry | Perfumes, Cosmetics & Other Toilet Preparations |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $21.01 | Press release | \u2713 |\n| Cash per share | $3.50 | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Exchange ratio | 0.14625 acquirer shares per share | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Consideration | mixed | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Structure | one step merger | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Target shareholder vote | yes | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Acquirer shareholder vote | yes | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| HSR clearance | yes | Section 1.01 Definitions (definition of \u201cRegulatory Approvals\u201d) | \u2713 |\n| CFIUS | no | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Financing condition | no | Section 7.07 Financing | \u2713 |\n| Target termination fee | $1.14 billion | Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d) | \u2713 |\n| Reverse termination fee | $1.14 billion | Section 1.01 Definitions (definition of \u201cKimberly-Clark Termination Fee\u201d) | \u2713 |\n| Reverse fee trigger | Kimberly-Clark adverse recommendation change, or outside date, stockholder vote failure or terminable breach followed by a takeover proposal and deal within the | Section 9.03 Fees and Expenses | \u2713 |\n| Outside date | 2026-11-02 | Section 9.01 Termination | \u2713 |\n| Outside date extension | Automatically extended to May 3, 2027 if on the Outside Date only antitrust, foreign investment or legal restraint conditions remain unsatisfied | Section 9.01 Termination | \u2713 |\n| Stated expected closing | in the second half of 2026 | Press release | \u2713 |\n| Specific performance | yes | Section 10.08 Specific Performance | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-09-22 (323 days); 80% interval 2026-04-14 to 2027-01-27 |\n| Stated expected closing | in the second half of 2026 (2026-07-01 to 2026-12-31) |\n| Outside date | 2026-11-02 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| Market-implied p_mkt | n/a (unaffected price n/a) |\n| P(adverse break) | 3.2% (P1 historical adverse-break rate (no unaffected price, so no market-implied probability)) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $12.38 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.39% \u00b7 320 |\n| **Expected annualized return** | **0.4%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs model 3.2% |\n\n## Top 3 risks\n\n1. **Fixed exchange ratio, no collar stated** Most of the value is 0.14625 acquirer shares, so the offer value moves with the Kimberly-Clark price. The $18.22 offer value is well below the $21.01 headline, and no collar was found in the agreement. (3.01; press release)\n2. **Two shareholder votes and the reverse fee** Both Kenvue and Kimberly-Clark holders must approve. A Kimberly-Clark vote failure or adverse recommendation change can trigger the $1.14 billion reverse fee, but the fee goes to Kenvue, not to us, and the deal would still be broken. (1.01; 8.01; 9.03)\n3. **Antitrust clearance and timing** HSR clearance is required, and the model's 80% closing interval runs to 2027-01-27, past the 2026-11-02 outside date. That date extends automatically to May 3, 2027 if only antitrust, foreign investment or legal restraint conditions remain open, which lengthens the hold at a 0.4% annualized expected return. (1.01; 9.01)\n\n## What would break the thesis\n\n- A sharp fall in the Kimberly-Clark share price, since no collar protects the exchange ratio.\n- A Kimberly-Clark adverse recommendation change or a failed shareholder vote on either side.\n- An antitrust process that pushes closing past the 2026-11-02 outside date into the extension to May 3, 2027.\n- A competing bid or other development that moves the break probability above the 3.7% break-even.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| no date | Kenvue and Kimberly-Clark shareholder meeting dates and vote results |\n| no date | HSR status, including any second request, and any other antitrust or foreign approvals |\n| 2026-07-01 | Start of the stated closing window (second half of 2026) |\n| 2026-09-22 | Model forecast closing date; check whether the remaining conditions are on track |\n| 2026-11-02 | Outside date; confirm whether the automatic extension to May 3, 2027 applies |\n| 2027-01-27 | Upper end of the 80% closing interval |\n\n## Not found or needing review\n\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Go-shop (not stated)\n",
+  "markdown": "# Kenvue Inc. (KVUE): merger arbitrage underwriting memo\n\nAnnounced 2025-11-03 \u00b7 acquirer Kimberly-Clark Corporation \u00b7 as of 2025-11-04 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Kimberly-Clark is acquiring Kenvue for a headline $21.01 per share, paid as $3.50 cash plus 0.14625 Kimberly-Clark shares (Sections 3.01, PR-4). P1's historical break probability (3.2%) is below the break-even (3.7%) by 0.5 percentage points, so the spread pays for the modelled break risk, but only just: expected return is 0.39% (0.4% annualized). The main risk is that the cushion is thin and the stock leg moves with the acquirer's price. The $18.00 price used here is illustrative, not a market quote.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $18.22 (3.50 cash + 0.14625 x acquirer price 100.64) |\n| Target price | $18.00 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)) |\n| Spread \u00b7 annualized | 1.20% \u00b7 1.4% |\n| Deal value | $34.90 billion |\n| Industry | Perfumes, Cosmetics & Other Toilet Preparations |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $21.01 | Press release | \u2713 |\n| Cash per share | $3.50 | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Exchange ratio | 0.14625 acquirer shares per share | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Consideration | mixed | Section 3.01 Effect on Capital Stock of the Mergers | \u2713 |\n| Structure | one step merger | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Target shareholder vote | yes | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Acquirer shareholder vote | yes | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| HSR clearance | yes | Section 1.01 Definitions (definition of \u201cRegulatory Approvals\u201d) | \u2713 |\n| CFIUS | no | Section 8.01 Conditions to Each Party\u2019s Obligations to Effect the Mergers | \u2713 |\n| Financing condition | no | Section 7.07 Financing | \u2713 |\n| Target termination fee | $1.14 billion | Section 1.01 Definitions (definition of \u201cKenvue Termination Fee\u201d) | \u2713 |\n| Reverse termination fee | $1.14 billion | Section 1.01 Definitions (definition of \u201cKimberly-Clark Termination Fee\u201d) | \u2713 |\n| Reverse fee trigger | Kimberly-Clark adverse recommendation change, or outside date, stockholder vote failure or terminable breach followed by a takeover proposal and deal within the | Section 9.03 Fees and Expenses | \u2713 |\n| Outside date | 2026-11-02 | Section 9.01 Termination | \u2713 |\n| Outside date extension | Automatically extended to May 3, 2027 if on the Outside Date only antitrust, foreign investment or legal restraint conditions remain unsatisfied | Section 9.01 Termination | \u2713 |\n| Stated expected closing | in the second half of 2026 | Press release | \u2713 |\n| Specific performance | yes | Section 10.08 Specific Performance | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2026-09-22 (323 days); 80% interval 2026-04-14 to 2027-01-27 |\n| Stated expected closing | in the second half of 2026 (2026-07-01 to 2026-12-31) |\n| Outside date | 2026-11-02 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| P(adverse break), P1 | 3.2% (P1 historical adverse-break rate (no unaffected price, so no market-implied probability)) |\n| Raw market-implied probability | n/a (if a break sent the price back to the unaffected n/a; not P1's estimate) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $12.38 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 0.39% \u00b7 320 |\n| **Expected annualized return** | **0.4%** |\n| Break-even break probability (spread / (spread + loss)) | 3.7% vs P1's 3.2% |\n| Verdict (computed) | P1's historical break probability (3.2%) is below the break-even (3.7%) by 0.5 percentage points: the spread pays for the modelled break risk. |\n\n## Top 3 risks\n\n1. **Thin margin on a floating stock leg** Most of the consideration is acquirer stock, and FACTS shows no collar, so the $18.22 offer value moves with Kimberly-Clark's share price (100.64 used). A break would take the price to $12.38, a 31.21% loss, against an expected return of 0.39%. (3.01; press release)\n2. **Two shareholder votes and a reverse fee** Both Kenvue and Kimberly-Clark holders must approve. A Kimberly-Clark adverse recommendation change, a failed vote, or a terminable breach followed by a takeover proposal within the tail period triggers the $1.14 billion reverse termination fee. Specific performance is available. (1.01; 10.08; 8.01; 9.03)\n3. **Timing and antitrust slippage** HSR clearance is a condition. The model forecasts closing on 2026-09-22, but the 80% interval runs to 2027-01-27, beyond the 2026-11-02 outside date. That date extends automatically to May 3, 2027 if only antitrust, foreign investment or legal restraint conditions remain open, which would stretch the holding period against a 0.4% annualized return. (1.01; 9.01)\n\n## What would break the thesis\n\n- A longer antitrust review that pushes closing past the 2026-11-02 outside date and into the extension to May 3, 2027.\n- A failed Kenvue or Kimberly-Clark shareholder vote, or a Kimberly-Clark adverse recommendation change.\n- A fall in Kimberly-Clark's share price that cuts the offer value below the $18.22 used here and removes the 1.20% spread.\n- A competing takeover proposal or terminable breach that changes the deal's path.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| no date | Kenvue and Kimberly-Clark shareholder meeting dates and vote outcomes (no dates in FACTS) |\n| 2026-07-01 | Start of the stated closing window: check HSR status and any regulatory requests |\n| 2026-09-22 | Model forecast closing date: confirm whether closing is on track |\n| 2026-11-02 | Outside date before extensions: watch for the automatic extension to May 3, 2027 |\n| 2026-12-31 | End of the stated closing window: a miss means the company guidance has slipped |\n| 2027-01-27 | Upper end of the 80% closing interval: reassess the annualized return if still open |\n\n## Not found or needing review\n\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Go-shop (not stated)\n",
   "calls": [
    {
     "tag": "memo:1",
     "model": "claude-sonnet-5-5",
     "input_tokens": 4,
-    "output_tokens": 1647,
-    "cache_read_input_tokens": 0,
-    "cache_creation_input_tokens": 2945,
-    "cost_usd": 0.023841,
-    "seconds": 11.97,
-    "cached": false,
+    "output_tokens": 1804,
+    "cache_read_input_tokens": 605,
+    "cache_creation_input_tokens": 2628,
+    "cost_usd": 0.024739,
+    "seconds": 13.03,
+    "cached": true,
     "stop_reason": "end_turn"
    }
   ],
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.023841,
-  "seconds": 11.97
+  "cost_usd": 0.024739,
+  "seconds": 13.03
  },
  "sections": {
   "1.01-p13": {
@@ -5605,7 +5614,7 @@
     "cost_usd": 0.007212,
     "llm_seconds": 23.48,
     "cached_calls": 1,
-    "wall_seconds": 0.17
+    "wall_seconds": 0.13
    },
    "v3": {
     "llm_calls": 20,
@@ -5614,16 +5623,16 @@
     "cache_read_tokens": 911865,
     "cost_usd": 0.029253,
     "llm_seconds": 131.72,
-    "cached_calls": 19,
-    "wall_seconds": 18.25
+    "cached_calls": 20,
+    "wall_seconds": 0.27
    }
   },
   "memo": {
-   "cost_usd": 0.023841,
-   "seconds": 11.97
+   "cost_usd": 0.024739,
+   "seconds": 13.03
   },
-  "wall_seconds": 32.5,
-  "ledger_total_usd": 3.0771
+  "wall_seconds": 2.3,
+  "ledger_total_usd": 7.0238
  },
  "slug": "KVUE_2025-11-03"
 }

@@ -1,0 +1,1374 @@
+{
+ "pipeline": "1.1-rep3",
+ "code_version": "1.2",
+ "fresh_cache": true,
+ "deal_id": "E07",
+ "company": "Enfusion, Inc.",
+ "cik": "0001868912",
+ "announce_date": "2025-01-13",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 14,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 12,
+  "given": 14,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Clearwater Analytics Holdings, Inc.",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Clearwater Analytics Holdings, Inc., a Delaware corporation (\u201cParent\u201d), Poseidon Acquirer, Inc., a Delaware corporation and a direct, wholly-owned subsidiary of Parent"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-01-10",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated January 10, 2025, is entered into by and among Enfusion, Inc."
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 5.85,
+   "section": "2.03",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares and Units",
+   "quote": "\u201cPer Share Mixed Consideration\u201d means (i) cash in an amount equal to $5.85 and (ii) a number of shares of Parent Class A Common Stock"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "mixed",
+   "section": "2.03",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares and Units",
+   "quote": "to receive either (i) the Per Share Mixed Consideration, (ii) the Per Share Stock Consideration or (iii) the Per Share Cash Consideration"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "pass",
+   "reasons": [],
+   "value": "Per Share Parent Stock Amount deemed 0.2159 if Final Parent Stock Price is less than or equal to $25.0133",
+   "section": "2.03",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares and Units",
+   "quote": "provided that (x) if the Final Parent Stock Price is less than or equal to $25.0133, then the Per Share Parent Stock Amount shall be deemed to be 0.2159"
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "providing for the merger of Merger Sub with and into the Company (the \u201cMerger\u201d)"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "(a) the Stockholder Approval shall have been obtained;"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.06",
+   "section_id": "5.06",
+   "section_label": "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+   "quote": "No vote or consent of the holders of any class or series of capital stock of Parent or the holders of any other securities of Parent (equity or otherwise) is necessary to adopt this Agreement"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "the applicable waiting period (and any extension thereof) applicable to the Mergers under the HSR Act, and any agreement with any Governmental Authority not to consummate the Merger, shall have expired"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.15",
+   "section_id": "5.15",
+   "section_label": "Section 5.15 Foreign Person",
+   "quote": "None of Parent, Acquirer, Merger Sub, or Merger Sub II is a foreign person, as defined in 31 C.F.R. \u00a7 800.224"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.10-p2",
+   "section_id": "5.10-p2",
+   "section_label": "Section 5.10 Available Funds; Financing",
+   "quote": "In no event shall the receipt or availability of any funds or financing (including the Debt Financing) by Parent or any of its Affiliates or any other financing or other transactions be a condition"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 52325000.0,
+   "section": "1.01-p7",
+   "section_id": "1.01-p7",
+   "section_label": "Section 1.01 Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $52,325,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-07-09",
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "if the Closing has not occurred on or before 11:59 p.m., New York City time, on July 9, 2025 (such time, the \u201cEnd Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.09",
+   "section_id": "9.09",
+   "section_label": "Section 9.09 Specific Performance",
+   "quote": "the parties hereto shall be entitled to seek an injunction or injunctions, specific performance and other equitable relief from a court of competent jurisdiction"
+  }
+ },
+ "usage": {
+  "llm_calls": 19,
+  "input_tokens": 865809,
+  "output_tokens": 19893,
+  "cache_read_tokens": 787338,
+  "cost_usd": 0.027626,
+  "llm_seconds": 115.66,
+  "cached_calls": 0,
+  "wall_seconds": 116.14
+ },
+ "timing": {
+  "days": 84.2,
+  "date": "2025-04-07",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 63.7,
+  "hi_days": 171.3,
+  "lo_date": "2025-03-18",
+  "hi_date": "2025-07-03",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 13,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 12,
+  "given": 14,
+  "pass_rate": 0.929
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "dated as of Agreement and Plan of Merger parties",
+   "hits": [
+    "PRE",
+    "PRE-p2",
+    "PR-15",
+    "9.05",
+    "PR-2"
+   ],
+   "labels": [
+    "Preamble Parties and recitals (part 1/2)",
+    "Preamble Parties and recitals (part 2/2)",
+    "Press release (15/17)",
+    "Section 9.05 Assignment; Benefit",
+    "Press release (2/17)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Consideration per share cash Parent Common Stock exchange ratio",
+   "hits": [
+    "2.03",
+    "2.04-p4",
+    "2.05",
+    "2.04-p3",
+    "2.06"
+   ],
+   "labels": [
+    "Section 2.03 Conversion of Shares and Units (part 1/3)",
+    "Section 2.04 Election Procedures; Allocation of Merger Consideration (part 4/4)",
+    "Section 2.05 Exchange of Eligible Shares and Delivery of Merger Consideration (part 1/4)",
+    "Section 2.04 Election Procedures; Allocation of Merger Consideration (part 3/4)",
+    "Section 2.06 Company Equity Awards; ESPP (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date Parent Termination Fee",
+   "hits": [
+    "9.04-p2",
+    "9.04",
+    "8.01-p2",
+    "8.01",
+    "6.17-p2"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 8.01 Termination (part 1/2)",
+    "Section 6.17 Parent Financing (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "HSR Act waiting period condition CFIUS foreign antitrust approval",
+   "hits": [
+    "6.10-p2",
+    "7.01",
+    "4.03",
+    "5.03",
+    "6.10-p4"
+   ],
+   "labels": [
+    "Section 6.10 Reasonable Best Efforts (part 2/4)",
+    "Section 7.01 Conditions to the Obligations of Each Party",
+    "Section 4.03 Governmental Authorization",
+    "Section 5.03 Governmental Authorization",
+    "Section 6.10 Reasonable Best Efforts (part 4/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "press release announced merger per share premium unaffected",
+   "hits": [
+    "PR-8",
+    "PR-10",
+    "PR-2",
+    "PR-1",
+    "PR-15"
+   ],
+   "labels": [
+    "Press release (8/17)",
+    "Press release (10/17)",
+    "Press release (2/17)",
+    "Press release (1/17)",
+    "Press release (15/17)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.03",
+   "label": "Section 2.03 Conversion of Shares and Units (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01",
+   "label": "Section 8.01 Termination (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01-p2",
+   "label": "Section 8.01 Termination (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-1",
+   "label": "Press release (1/17)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "2.03-p2",
+   "label": "Section 2.03 Conversion of Shares and Units (part 2/3)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Enfusion stockholders per share premium closing price unaffected Clearwater",
+   "hits": [
+    "PR-1",
+    "5.06",
+    "SIG",
+    "PRE",
+    "5.10-p2",
+    "2.06"
+   ],
+   "labels": [
+    "Press release (1/17)",
+    "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+    "Signatures and exhibits",
+    "Preamble Parties and recitals (part 1/2)",
+    "Section 5.10 Available Funds; Financing (part 2/2)",
+    "Section 2.06 Company Equity Awards; ESPP (part 1/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "9.04",
+   "label": "Section 9.04 Fees and Expenses (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "9.04-p2",
+   "label": "Section 9.04 Fees and Expenses (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "7.01",
+   "label": "Section 7.01 Conditions to the Obligations of Each Party"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Company Termination Fee shall mean amount equal to",
+   "hits": [
+    "9.04-p2",
+    "9.04",
+    "8.01-p2",
+    "8.02",
+    "PR-14",
+    "2.03"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 8.02 Effect of Termination",
+    "Press release (14/17)",
+    "Section 2.03 Conversion of Shares and Units (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Parent Termination Fee reverse termination fee regulatory failure Debt Financing",
+   "hits": [
+    "9.04-p2",
+    "6.17-p2",
+    "8.01-p2",
+    "9.04",
+    "5.10-p2",
+    "6.17"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 6.17 Parent Financing (part 2/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 5.10 Available Funds; Financing (part 2/2)",
+    "Section 6.17 Parent Financing (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Specific performance equitable remedies Parent Enforcement",
+   "hits": [
+    "9.09",
+    "PR-13",
+    "9.09-p2",
+    "PR-6",
+    "9.11",
+    "1.01-p14"
+   ],
+   "labels": [
+    "Section 9.09 Specific Performance (part 1/2)",
+    "Press release (13/17)",
+    "Section 9.09 Specific Performance (part 2/2)",
+    "Press release (6/17)",
+    "Section 9.11 Parent Guarantee",
+    "Section 1.01 Definitions: Parent Material Adverse Effect (part 14/21)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Enfusion stockholders will receive $11.25 per share in cash and stock election premium",
+   "hits": [
+    "PR-1",
+    "2.06",
+    "2.04-p4",
+    "PRE",
+    "2.04",
+    "2.03"
+   ],
+   "labels": [
+    "Press release (1/17)",
+    "Section 2.06 Company Equity Awards; ESPP (part 1/3)",
+    "Section 2.04 Election Procedures; Allocation of Merger Consideration (part 4/4)",
+    "Preamble Parties and recitals (part 1/2)",
+    "Section 2.04 Election Procedures; Allocation of Merger Consideration (part 1/4)",
+    "Section 2.03 Conversion of Shares and Units (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "expected to close transaction expected close quarter 2025 Enfusion",
+   "hits": [
+    "PR-1",
+    "PRE",
+    "PR-8",
+    "SIG",
+    "6.18-p4",
+    "4.05"
+   ],
+   "labels": [
+    "Press release (1/17)",
+    "Preamble Parties and recitals (part 1/2)",
+    "Press release (8/17)",
+    "Signatures and exhibits",
+    "Section 6.18 Financing Cooperation (part 4/4)",
+    "Section 4.05 Capitalization (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Section 1.01 Definitions Company Termination Fee means $",
+   "hits": [
+    "9.04",
+    "8.01-p2",
+    "9.04-p2",
+    "1.01-p16",
+    "1.01-p3",
+    "1.01-p5",
+    "1.01-p19",
+    "8.01"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 1.01 Definitions (definitions \u201cParent Related Parties\u201d to \u201cPayoff Letter\u201d) (part 16/21)",
+    "Section 1.01 Definitions (definitions \u201cBurdensome Condition\u201d to \u201cCompany Credit Agreement\u201d) (part 3/21)",
+    "Section 1.01 Definitions: Company Material Adverse Effect (part 5/21)",
+    "Section 1.01 Definitions (definitions \u201cSecond Merger Conditions\u201d to \u201cSpecial Committee Financial Advisor\u201d) (part 19/21)",
+    "Section 8.01 Termination (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "8.02",
+   "label": "Section 8.02 Effect of Termination"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "6.17",
+   "label": "Section 6.17 Parent Financing (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "PR-2",
+   "label": "Press release (2/17)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "9.09",
+   "label": "Section 9.09 Specific Performance (part 1/2)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Company Termination Fee $ million Acquisition Proposal definition",
+   "hits": [
+    "9.04",
+    "9.04-p2",
+    "8.01-p2",
+    "1.01-p20",
+    "6.02",
+    "6.02-p2",
+    "PR-8",
+    "PR-9"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 1.01 Definitions (definitions \u201cSuperior Proposal\u201d to \u201cTransaction Litigation\u201d) (part 20/21)",
+    "Section 6.02 Acquisition Proposals (part 1/3)",
+    "Section 6.02 Acquisition Proposals (part 2/3)",
+    "Press release (8/17)",
+    "Press release (9/17)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Regulatory Termination Fee Parent shall pay Company antitrust failure",
+   "hits": [
+    "8.01-p2",
+    "9.04-p2",
+    "9.04",
+    "2.09",
+    "9.09",
+    "6.17-p2",
+    "8.01",
+    "7.02"
+   ],
+   "labels": [
+    "Section 8.01 Termination (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 2.09 Payoff",
+    "Section 9.09 Specific Performance (part 1/2)",
+    "Section 6.17 Parent Financing (part 2/2)",
+    "Section 8.01 Termination (part 1/2)",
+    "Section 7.02 Conditions to the Obligations of Parent, Acquirer, Merger Sub and Merger Sub II (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "CFIUS foreign investment non-U.S. antitrust approval Competition Act Germany UK",
+   "hits": [
+    "6.10-p2",
+    "1.01-p8",
+    "5.15",
+    "PR-9",
+    "5.03",
+    "1.02",
+    "4.16-p3",
+    "5.06"
+   ],
+   "labels": [
+    "Section 6.10 Reasonable Best Efforts (part 2/4)",
+    "Section 1.01 Definitions (definitions \u201cESPP\u201d to \u201cIn-the-Money Company Stock Option\u201d) (part 8/21)",
+    "Section 5.15 Foreign Person",
+    "Press release (9/17)",
+    "Section 5.03 Governmental Authorization",
+    "Section 1.02 Other Defined Terms (part 1/2)",
+    "Section 4.16 Employee Benefit Plans (part 3/3)",
+    "Section 5.06 No Vote of Parent Stockholders; Required Approval"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Enfusion closing unaffected closing price premium stock price before announcement",
+   "hits": [
+    "PR-1",
+    "2.06-p3",
+    "PR-10",
+    "6.12",
+    "2.01",
+    "2.06",
+    "2.03",
+    "6.15"
+   ],
+   "labels": [
+    "Press release (1/17)",
+    "Section 2.06 Company Equity Awards; ESPP (part 3/3)",
+    "Press release (10/17)",
+    "Section 6.12 Public Announcements",
+    "Section 2.01 The Closing",
+    "Section 2.06 Company Equity Awards; ESPP (part 1/3)",
+    "Section 2.03 Conversion of Shares and Units (part 1/3)",
+    "Section 6.15 Listing Matters"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Section 1.01 Outside Date Termination Date extension automatically extended",
+   "hits": [
+    "8.01",
+    "8.01-p2",
+    "4.09",
+    "9.04",
+    "8.02",
+    "6.03-p2"
+   ],
+   "labels": [
+    "Section 8.01 Termination (part 1/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 4.09 Absence of Certain Changes",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 8.02 Effect of Termination",
+    "Section 6.03 Company Recommendation (part 2/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "2.01",
+   "label": "Section 2.01 The Closing"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "7.02",
+   "label": "Section 7.02 Conditions to the Obligations of Parent, Acquirer, Merger Sub and Merger Sub II (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "6.10-p2",
+   "label": "Section 6.10 Reasonable Best Efforts (part 2/4)"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Definitions Company Termination Fee Parent Termination Fee Regulatory Termination Fee means",
+   "hits": [
+    "9.04-p2",
+    "8.01-p2",
+    "9.04",
+    "PR-10",
+    "1.01-p16",
+    "5.14",
+    "1.01-p8",
+    "1.01-p3"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Press release (10/17)",
+    "Section 1.01 Definitions (definitions \u201cParent Related Parties\u201d to \u201cPayoff Letter\u201d) (part 16/21)",
+    "Section 5.14 Brokers\u2019 Fees",
+    "Section 1.01 Definitions (definitions \u201cESPP\u201d to \u201cIn-the-Money Company Stock Option\u201d) (part 8/21)",
+    "Section 1.01 Definitions (definitions \u201cBurdensome Condition\u201d to \u201cCompany Credit Agreement\u201d) (part 3/21)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "5.10-p2",
+   "label": "Section 5.10 Available Funds; Financing (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "7.02-p2",
+   "label": "Section 7.02 Conditions to the Obligations of Parent, Acquirer, Merger Sub and Merger Sub II (part 2/2)"
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "Parent Termination Fee payable by Parent to the Company",
+   "hits": [
+    "9.04-p2",
+    "9.04",
+    "8.01-p2",
+    "PR-10",
+    "6.17-p2",
+    "8.01",
+    "8.02",
+    "9.09"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Press release (10/17)",
+    "Section 6.17 Parent Financing (part 2/2)",
+    "Section 8.01 Termination (part 1/2)",
+    "Section 8.02 Effect of Termination",
+    "Section 9.09 Specific Performance (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "premium to Enfusion closing price on January 10, 2025 per share value",
+   "hits": [
+    "PR-1",
+    "PRE",
+    "4.05",
+    "5.05",
+    "2.03-p2",
+    "2.03",
+    "6.18-p4",
+    "2.06"
+   ],
+   "labels": [
+    "Press release (1/17)",
+    "Preamble Parties and recitals (part 1/2)",
+    "Section 4.05 Capitalization (part 1/3)",
+    "Section 5.05 Capitalization and Operation of Parent, Acquirer, Merger Sub and Merger Sub II",
+    "Section 2.03 Conversion of Shares and Units (part 2/3)",
+    "Section 2.03 Conversion of Shares and Units (part 1/3)",
+    "Section 6.18 Financing Cooperation (part 4/4)",
+    "Section 2.06 Company Equity Awards; ESPP (part 1/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "5.06",
+   "label": "Section 5.06 No Vote of Parent Stockholders; Required Approval"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "6.10-p4",
+   "label": "Section 6.10 Reasonable Best Efforts (part 4/4)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "$5.85 cash per share Clearwater Enfusion announce definitive agreement",
+   "hits": [
+    "PR-1",
+    "SIG",
+    "PRE",
+    "5.10-p2",
+    "6.17",
+    "5.06",
+    "6.08",
+    "5.10"
+   ],
+   "labels": [
+    "Press release (1/17)",
+    "Signatures and exhibits",
+    "Preamble Parties and recitals (part 1/2)",
+    "Section 5.10 Available Funds; Financing (part 2/2)",
+    "Section 6.17 Parent Financing (part 1/2)",
+    "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+    "Section 6.08 Obligations of Acquirer, Merger Sub and Merger Sub II",
+    "Section 5.10 Available Funds; Financing (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "termination fee $ million Enfusion Clearwater go-shop",
+   "hits": [
+    "9.04",
+    "9.04-p2",
+    "PR-1",
+    "SIG",
+    "8.01-p2",
+    "PRE",
+    "5.10-p2",
+    "6.17"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Press release (1/17)",
+    "Signatures and exhibits",
+    "Section 8.01 Termination (part 2/2)",
+    "Preamble Parties and recitals (part 1/2)",
+    "Section 5.10 Available Funds; Financing (part 2/2)",
+    "Section 6.17 Parent Financing (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Section 1.01 Definitions Company Termination Fee Parent Termination Fee",
+   "hits": [
+    "8.01-p2",
+    "9.04-p2",
+    "9.04",
+    "1.01-p16",
+    "8.01",
+    "8.02",
+    "9.09",
+    "5.14"
+   ],
+   "labels": [
+    "Section 8.01 Termination (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 1.01 Definitions (definitions \u201cParent Related Parties\u201d to \u201cPayoff Letter\u201d) (part 16/21)",
+    "Section 8.01 Termination (part 1/2)",
+    "Section 8.02 Effect of Termination",
+    "Section 9.09 Specific Performance (part 1/2)",
+    "Section 5.14 Brokers\u2019 Fees"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "1.01-p16",
+   "label": "Section 1.01 Definitions (definitions \u201cParent Related Parties\u201d to \u201cPayoff Letter\u201d) (part 16/21)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "1.01-p4",
+   "label": "Section 1.01 Definitions (definitions \u201cCompany Employee Plan\u201d to \u201cCompany Licensed Intellectual Property\u201d) (part 4/21)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "1.01-p15",
+   "label": "Section 1.01 Definitions: Parent Material Adverse Effect (part 15/21)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "PR-3",
+   "label": "Press release (3/17)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "PR-4",
+   "label": "Press release (4/17)"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "1.01-p6",
+   "label": "Section 1.01 Definitions: Company Material Adverse Effect (part 6/21)"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "1.01-p5",
+   "label": "Section 1.01 Definitions: Company Material Adverse Effect (part 5/21)"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "2.03-p3",
+   "label": "Section 2.03 Conversion of Shares and Units (part 3/3)"
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Company Termination Fee means",
+   "hits": [
+    "9.04-p2",
+    "9.04",
+    "8.01-p2",
+    "1.01-p3",
+    "5.14",
+    "9.09",
+    "4.24",
+    "1.01-p16"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 1.01 Definitions (definitions \u201cBurdensome Condition\u201d to \u201cCompany Credit Agreement\u201d) (part 3/21)",
+    "Section 5.14 Brokers\u2019 Fees",
+    "Section 9.09 Specific Performance (part 1/2)",
+    "Section 4.24 Brokers\u2019 Fees",
+    "Section 1.01 Definitions (definitions \u201cParent Related Parties\u201d to \u201cPayoff Letter\u201d) (part 16/21)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Foreign Investment Laws approval obtained required jurisdictions listed Antitrust Laws definition",
+   "hits": [
+    "1.01-p8",
+    "6.10-p2",
+    "1.01-p2",
+    "5.03",
+    "4.03",
+    "5.15",
+    "5.01",
+    "1.02"
+   ],
+   "labels": [
+    "Section 1.01 Definitions (definitions \u201cESPP\u201d to \u201cIn-the-Money Company Stock Option\u201d) (part 8/21)",
+    "Section 6.10 Reasonable Best Efforts (part 2/4)",
+    "Section 1.01 Definitions (definitions \u201cAffiliate\u201d to \u201cApplicable Law\u201d) (part 2/21)",
+    "Section 5.03 Governmental Authorization",
+    "Section 4.03 Governmental Authorization",
+    "Section 5.15 Foreign Person",
+    "Section 5.01 Corporate Existence and Power",
+    "Section 1.02 Other Defined Terms (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Second Merger Conditions Parent shall have received opinion tax Intended Tax Treatment closing",
+   "hits": [
+    "1.01-p19",
+    "6.16-p2",
+    "6.16",
+    "5.22",
+    "2.02",
+    "PR-10",
+    "7.02",
+    "6.06-p2"
+   ],
+   "labels": [
+    "Section 1.01 Definitions (definitions \u201cSecond Merger Conditions\u201d to \u201cSpecial Committee Financial Advisor\u201d) (part 19/21)",
+    "Section 6.16 Tax Matters (part 2/2)",
+    "Section 6.16 Tax Matters (part 1/2)",
+    "Section 5.22 Ownership and Tax Classification of Acquirer, Merger Sub, and Merger Sub II",
+    "Section 2.02 The Mergers (part 1/2)",
+    "Press release (10/17)",
+    "Section 7.02 Conditions to the Obligations of Parent, Acquirer, Merger Sub and Merger Sub II (part 1/2)",
+    "Section 6.06 Employee Matters (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Enfusion Clearwater transaction expected to close first half 2025 closing timing",
+   "hits": [
+    "PR-1",
+    "PRE",
+    "SIG",
+    "5.10-p2",
+    "6.17",
+    "2.01",
+    "6.08",
+    "6.14"
+   ],
+   "labels": [
+    "Press release (1/17)",
+    "Preamble Parties and recitals (part 1/2)",
+    "Signatures and exhibits",
+    "Section 5.10 Available Funds; Financing (part 2/2)",
+    "Section 6.17 Parent Financing (part 1/2)",
+    "Section 2.01 The Closing",
+    "Section 6.08 Obligations of Acquirer, Merger Sub and Merger Sub II",
+    "Section 6.14 Confidentiality"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "1.01-p7",
+   "label": "Section 1.01 Definitions (definitions \u201cCompany Owned Intellectual Property\u201d to \u201cDLLCA\u201d) (part 7/21)"
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "1.01-p17",
+   "label": "Section 1.01 Definitions (definitions \u201cPermitted Liens\u201d to \u201cPrivacy Obligations\u201d) (part 17/21)"
+  },
+  {
+   "step": "search",
+   "turn": 12,
+   "query": "Parent shall pay to the Company a fee if Agreement terminated Parent failure Regulatory Approval End Date",
+   "hits": [
+    "8.01-p2",
+    "9.04",
+    "2.09",
+    "9.04-p2",
+    "8.01",
+    "6.17-p2"
+   ],
+   "labels": [
+    "Section 8.01 Termination (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 2.09 Payoff",
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 8.01 Termination (part 1/2)",
+    "Section 6.17 Parent Financing (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 13,
+   "query": "Enfusion stockholders per share premium Enfusion closing stock price unaffected per share value transaction",
+   "hits": [
+    "PR-1",
+    "2.03-p2",
+    "2.06",
+    "2.03",
+    "2.03-p3",
+    "4.05",
+    "SIG",
+    "PR-10"
+   ],
+   "labels": [
+    "Press release (1/17)",
+    "Section 2.03 Conversion of Shares and Units (part 2/3)",
+    "Section 2.06 Company Equity Awards; ESPP (part 1/3)",
+    "Section 2.03 Conversion of Shares and Units (part 1/3)",
+    "Section 2.03 Conversion of Shares and Units (part 3/3)",
+    "Section 4.05 Capitalization (part 1/3)",
+    "Signatures and exhibits",
+    "Press release (10/17)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 13,
+   "query": "Clearwater Analytics to acquire Enfusion press release Enfusion stockholders receive",
+   "hits": [
+    "PR-1",
+    "SIG",
+    "PRE",
+    "5.06",
+    "6.08",
+    "PR-16",
+    "6.14",
+    "PR-5"
+   ],
+   "labels": [
+    "Press release (1/17)",
+    "Signatures and exhibits",
+    "Preamble Parties and recitals (part 1/2)",
+    "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+    "Section 6.08 Obligations of Acquirer, Merger Sub and Merger Sub II",
+    "Press release (16/17)",
+    "Section 6.14 Confidentiality",
+    "Press release (5/17)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 13,
+   "id": "2.04",
+   "label": "Section 2.04 Election Procedures; Allocation of Merger Consideration (part 1/4)"
+  },
+  {
+   "step": "search",
+   "turn": 14,
+   "query": "Parent Termination Fee means an amount equal to",
+   "hits": [
+    "9.04-p2",
+    "8.01-p2",
+    "9.04",
+    "1.01-p16",
+    "6.17-p2",
+    "2.03",
+    "PR-10",
+    "1.01-p3"
+   ],
+   "labels": [
+    "Section 9.04 Fees and Expenses (part 2/2)",
+    "Section 8.01 Termination (part 2/2)",
+    "Section 9.04 Fees and Expenses (part 1/2)",
+    "Section 1.01 Definitions (definitions \u201cParent Related Parties\u201d to \u201cPayoff Letter\u201d) (part 16/21)",
+    "Section 6.17 Parent Financing (part 2/2)",
+    "Section 2.03 Conversion of Shares and Units (part 1/3)",
+    "Press release (10/17)",
+    "Section 1.01 Definitions (definitions \u201cBurdensome Condition\u201d to \u201cCompany Credit Agreement\u201d) (part 3/21)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 14,
+   "query": "End Date extended automatically regulatory approval pending extension of End Date",
+   "hits": [
+    "8.01",
+    "7.02-p2",
+    "6.04",
+    "2.04-p2",
+    "4.11",
+    "1.01-p12"
+   ],
+   "labels": [
+    "Section 8.01 Termination (part 1/2)",
+    "Section 7.02 Conditions to the Obligations of Parent, Acquirer, Merger Sub and Merger Sub II (part 2/2)",
+    "Section 6.04 Approval of Merger Agreement (part 1/3)",
+    "Section 2.04 Election Procedures; Allocation of Merger Consideration (part 2/4)",
+    "Section 4.11 Litigation",
+    "Section 1.01 Definitions (definitions \u201cMade Available\u201d to \u201cMarketing Period\u201d) (part 12/21)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 14,
+   "query": "Exchange Ratio collar Final Parent Stock Price VWAP adjustment within range",
+   "hits": [
+    "2.03",
+    "2.03-p2",
+    "2.03-p3",
+    "2.06",
+    "2.06-p3",
+    "2.05"
+   ],
+   "labels": [
+    "Section 2.03 Conversion of Shares and Units (part 1/3)",
+    "Section 2.03 Conversion of Shares and Units (part 2/3)",
+    "Section 2.03 Conversion of Shares and Units (part 3/3)",
+    "Section 2.06 Company Equity Awards; ESPP (part 1/3)",
+    "Section 2.06 Company Equity Awards; ESPP (part 3/3)",
+    "Section 2.05 Exchange of Eligible Shares and Delivery of Merger Consideration (part 1/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 15,
+   "query": "CFIUS Committee on Foreign Investment in the United States",
+   "hits": [
+    "1.01-p8",
+    "5.15",
+    "4.25",
+    "1.02-p2",
+    "6.10-p2",
+    "4.16-p3"
+   ],
+   "labels": [
+    "Section 1.01 Definitions (definitions \u201cESPP\u201d to \u201cIn-the-Money Company Stock Option\u201d) (part 8/21)",
+    "Section 5.15 Foreign Person",
+    "Section 4.25 Opinion of Financial Advisor",
+    "Section 1.02 Other Defined Terms (part 2/2)",
+    "Section 6.10 Reasonable Best Efforts (part 2/4)",
+    "Section 4.16 Employee Benefit Plans (part 3/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 15,
+   "query": "go-shop solicitation period after the date of this Agreement",
+   "hits": [
+    "1.01-p12",
+    "PR-8",
+    "6.03-p2",
+    "2.01",
+    "4.14",
+    "2.07"
+   ],
+   "labels": [
+    "Section 1.01 Definitions (definitions \u201cMade Available\u201d to \u201cMarketing Period\u201d) (part 12/21)",
+    "Press release (8/17)",
+    "Section 6.03 Company Recommendation (part 2/3)",
+    "Section 2.01 The Closing",
+    "Section 4.14 Material Contracts (part 1/3)",
+    "Section 2.07 Adjustments"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 15,
+   "id": "5.15",
+   "label": "Section 5.15 Foreign Person"
+  },
+  {
+   "step": "read",
+   "turn": 15,
+   "id": "6.04",
+   "label": "Section 6.04 Approval of Merger Agreement (part 1/3)"
+  },
+  {
+   "step": "search",
+   "turn": 16,
+   "query": "Antitrust Laws Foreign Investment Laws definition HSR Act Competition Act Investment Canada",
+   "hits": [
+    "6.10-p2",
+    "1.01-p8",
+    "4.03",
+    "1.01-p2",
+    "5.03",
+    "5.15"
+   ],
+   "labels": [
+    "Section 6.10 Reasonable Best Efforts (part 2/4)",
+    "Section 1.01 Definitions (definitions \u201cESPP\u201d to \u201cIn-the-Money Company Stock Option\u201d) (part 8/21)",
+    "Section 4.03 Governmental Authorization",
+    "Section 1.01 Definitions (definitions \u201cAffiliate\u201d to \u201cApplicable Law\u201d) (part 2/21)",
+    "Section 5.03 Governmental Authorization",
+    "Section 5.15 Foreign Person"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 16,
+   "id": "PR-17",
+   "label": "Press release (17/17)"
+  },
+  {
+   "step": "read",
+   "turn": 16,
+   "id": "PR-16",
+   "label": "Press release (16/17)"
+  },
+  {
+   "step": "read",
+   "turn": 16,
+   "id": "6.03-p2",
+   "label": "Section 6.03 Company Recommendation (part 2/3)"
+  },
+  {
+   "step": "submit",
+   "turn": 17,
+   "n": 1,
+   "pass": 13,
+   "fail": [
+    "collar"
+   ],
+   "not_stated": 12
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 17,
+   "text": "The verifier rejected these fields:\n- collar: value has 5.4, 10, 0.1766 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 18,
+   "n": 2,
+   "pass": 14,
+   "fail": [],
+   "not_stated": 12
+  }
+ ]
+}

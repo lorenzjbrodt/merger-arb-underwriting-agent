@@ -1,0 +1,317 @@
+{
+ "pipeline": "1.3",
+ "code_version": "1.3",
+ "fresh_cache": false,
+ "deal_id": "E14",
+ "company": "Olo Inc.",
+ "cik": "0001431695",
+ "announce_date": "2025-07-03",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 17,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Project Hospitality Parent, LLC",
+   "section": "S7",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Project Hospitality Parent, LLC, a Delaware limited liability company (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-07-03",
+   "section": "S7",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated July 3, 2025, is entered into by and among Olo Inc."
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 10.25,
+   "section": "S26",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares",
+   "quote": "the right to receive $10.25 in cash without interest"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 10.25,
+   "section": "S26",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares",
+   "quote": "the right to receive $10.25 in cash without interest"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S26",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares",
+   "quote": "the right to receive $10.25 in cash without interest"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "pass",
+   "reasons": [],
+   "value": 6.2,
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "a premium of 65% over Olo\u2019s unaffected share price of $6.20 as of April 30, 2025"
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S25",
+   "section_id": "2.02",
+   "section_label": "Section 2.02 The Merger",
+   "quote": "At the Effective Time, Merger Sub shall be merged with and into the Company in accordance with the DGCL"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S131",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "(a) the Stockholder Approval shall have been obtained;"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S80",
+   "section_id": "5.06",
+   "section_label": "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+   "quote": "No vote or consent of the holders of any class or series of capital stock of Parent or the holders of any other securities of Parent (equity or otherwise) is necessary"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S131",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "the applicable waiting period (and any extension thereof, subject to Section 6.12) applicable to the Merger under the HSR Act shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S131",
+   "section_id": null,
+   "section_label": null,
+   "quote": "all consents required under any other Antitrust Law of the jurisdictions set forth on Section 7.01(c) of the Company Disclosure Schedule shall have been obtained"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S131",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "The obligation of each party hereto to consummate the Merger is subject to the satisfaction or, to the extent permitted by Applicable Law, waiver of, at or prior to Closing, of the following conditions:"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S131",
+   "section_id": null,
+   "section_label": null,
+   "quote": "The obligation of each party hereto to consummate the Merger is subject to the satisfaction or, to the extent permitted by Applicable Law, waiver of, at or prior to Closing, of the following conditions:"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S121",
+   "section_id": "6.17-p2",
+   "section_label": "Section 6.17 Financing",
+   "quote": "the obtaining of the Equity Financing, or any alternative financing (including any Debt Financing contemplated by Section 6.17(c)), is not a condition to Closing."
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 73725000.0,
+   "section": "S14",
+   "section_id": "1.01-p6",
+   "section_label": "Section 1.01 Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $73,725,000;"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-01-03",
+   "section": "S134",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "if the Closing Date has not occurred on or before January 3, 2026 (the \u201cEnd Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Automatically extended to April 3, 2026 if the antitrust-related condition in Section 7.01(b) or the HSR/antitrust condition in Section 7.01(c) is not satisfied as of the close of business on the Business Day before the End Date.",
+   "section": "S134",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "the End Date shall be automatically extended until April 3, 2026 if the condition set forth in Section 7.01(b)"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "by the end of calendar year 2025",
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "is expected to close by the end of calendar year 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S146",
+   "section_id": "9.09",
+   "section_label": "Section 9.09 Specific Performance",
+   "quote": "(i) the parties hereto shall be entitled to an injunction or injunctions from a court of competent jurisdiction"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 127107,
+  "output_tokens": 4467,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.089674,
+  "llm_seconds": 35.04,
+  "cached_calls": 1,
+  "wall_seconds": 0.0
+ },
+ "timing": {
+  "days": 66.5,
+  "date": "2025-09-08",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 56.4,
+  "hi_days": 138.7,
+  "lo_date": "2025-08-28",
+  "hi_date": "2025-11-19",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-07-03",
+  "hi": "2025-12-31",
+  "mid": "2025-10-01",
+  "lo_days": 0,
+  "hi_days": 181,
+  "days": 90,
+  "text": "by the end of calendar year 2025"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

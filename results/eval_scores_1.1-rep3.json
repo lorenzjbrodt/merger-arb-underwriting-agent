@@ -1,0 +1,132 @@
+{
+ "versions": {
+  "v0": {
+   "deals": 0,
+   "given_per_deal": null,
+   "not_stated_per_deal": null,
+   "field_accuracy": null,
+   "n_fields": 0,
+   "verified_accuracy": null,
+   "citation_validity": null,
+   "abstention_precision": null,
+   "n_abstentions": 0,
+   "hallucination_rate": null,
+   "n_label_absent": 0,
+   "cost_per_deal": null,
+   "seconds_per_deal": null,
+   "timing_mae_days": null,
+   "timing_deals": 0
+  },
+  "v1": {
+   "deals": 0,
+   "given_per_deal": null,
+   "not_stated_per_deal": null,
+   "field_accuracy": null,
+   "n_fields": 0,
+   "verified_accuracy": null,
+   "citation_validity": null,
+   "abstention_precision": null,
+   "n_abstentions": 0,
+   "hallucination_rate": null,
+   "n_label_absent": 0,
+   "cost_per_deal": null,
+   "seconds_per_deal": null,
+   "timing_mae_days": null,
+   "timing_deals": 0
+  },
+  "v2": {
+   "deals": 0,
+   "given_per_deal": null,
+   "not_stated_per_deal": null,
+   "field_accuracy": null,
+   "n_fields": 0,
+   "verified_accuracy": null,
+   "citation_validity": null,
+   "abstention_precision": null,
+   "n_abstentions": 0,
+   "hallucination_rate": null,
+   "n_label_absent": 0,
+   "cost_per_deal": null,
+   "seconds_per_deal": null,
+   "timing_mae_days": null,
+   "timing_deals": 0
+  },
+  "v3": {
+   "deals": 20,
+   "given_per_deal": 17.1,
+   "not_stated_per_deal": 8.9,
+   "field_accuracy": 0.927461139896373,
+   "n_fields": 193,
+   "verified_accuracy": 1.0,
+   "citation_validity": 0.9678362573099415,
+   "abstention_precision": 0.7027027027027027,
+   "n_abstentions": 37,
+   "hallucination_rate": 0.037037037037037035,
+   "n_label_absent": 27,
+   "cost_per_deal": 0.02115905,
+   "seconds_per_deal": 101.50899999999999,
+   "timing_mae_days": 28.72222222222222,
+   "timing_deals": 18
+  }
+ },
+ "per_field": {
+  "v0": {
+   "offer_price": null,
+   "consideration_type": null,
+   "structure": null,
+   "target_fee_usd_m": null,
+   "reverse_fee_usd_m": null,
+   "outside_date": null,
+   "hsr_required": null,
+   "other_approvals": null,
+   "financing_condition": null,
+   "go_shop_days": null,
+   "shareholder_vote": null
+  },
+  "v1": {
+   "offer_price": null,
+   "consideration_type": null,
+   "structure": null,
+   "target_fee_usd_m": null,
+   "reverse_fee_usd_m": null,
+   "outside_date": null,
+   "hsr_required": null,
+   "other_approvals": null,
+   "financing_condition": null,
+   "go_shop_days": null,
+   "shareholder_vote": null
+  },
+  "v2": {
+   "offer_price": null,
+   "consideration_type": null,
+   "structure": null,
+   "target_fee_usd_m": null,
+   "reverse_fee_usd_m": null,
+   "outside_date": null,
+   "hsr_required": null,
+   "other_approvals": null,
+   "financing_condition": null,
+   "go_shop_days": null,
+   "shareholder_vote": null
+  },
+  "v3": {
+   "offer_price": 0.8947368421052632,
+   "consideration_type": 1.0,
+   "structure": 1.0,
+   "target_fee_usd_m": 1.0,
+   "reverse_fee_usd_m": 1.0,
+   "outside_date": 1.0,
+   "hsr_required": 0.9,
+   "other_approvals": 0.8,
+   "financing_condition": 0.7,
+   "go_shop_days": 1.0,
+   "shareholder_vote": 1.0
+  }
+ },
+ "timing_benchmarks": {
+  "stated_date_mae_days": 37.53846153846154,
+  "stated_deals": 13,
+  "median_by_type_mae_days": 34.22222222222222,
+  "median_deals": 18
+ }
+}

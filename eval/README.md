@@ -1,4 +1,4 @@
-# Evaluation kit (blind hand labels)
+# Evaluation: held-out deals, labels and results
 
 20 US public-target deals announced 2024-2025 with a merger agreement (EX-2.x) on EDGAR, chosen by
 `eval/select_deals.py` (fixed seed) from the public filings available locally, stratified by a keyword heuristic:
@@ -8,18 +8,57 @@ development deals (EA, Cidara, Kenvue) are excluded. `deals.csv` holds public id
 comes from keywords and is **not** a label.
 
 **Held-out test set.** Nothing is developed or debugged on these deals: prompts, tools and verifier rules change only
-on the demo and dev deals. The pipeline is frozen before an evaluation run, and each frozen version runs the 20 deals
-once into its own folder, `eval/runs/<pipeline version>/<deal_id>/<extraction version>.json` (1.0 and 1.1 so far;
-see DECISIONS.md 29-30).
+on the demo and dev deals. The pipeline is frozen and tagged before an evaluation run, and each frozen version runs the
+20 deals once into `eval/runs/<pipeline version>/<deal_id>/<extraction version>.json` (1.0, 1.1, 1.2, 1.3). Three
+pre-registered extra runs of v3 on 1.1 measure stability (`1.1-rep2`, `1.1-rep3`, without the response cache) and the
+model (`1.1-sonnet`). DECISIONS.md 29-30 and 33-39.
 
-## Labeling (do this before opening `eval/runs/`)
+**Labels.** `eval/labels.csv` (sha256 `1b096ef7…d4fc`) was made blind by a separate reviewer model (Claude in the
+planning chat, not the session that built the agent) from the packets and the filings, without seeing any agent
+output. `eval/labels_evidence.md` gives a verbatim passage for every label and the conventions. A blind hand spot check
+of five deals (E02, E03, E07, E08, E09; `eval/spotcheck.py`) is pending; their details stay out of the reports until it
+is in.
 
-1. Open `eval/packets/E01.html` … `E20.html`. Each packet shows the press release opening and, per field, the
-   passages found by plain keyword search (no AI) with their section numbers, plus links to the filing on EDGAR.
-2. Fill one row per deal in a copy of `eval/labels_template.csv` saved as **`eval/labels.csv`**. Leave a cell blank
-   only if you did not label it (blank cells are skipped, not scored).
-3. Run `python eval/score.py --pipeline 1.1` (and `--pipeline 1.0`) → `results/eval_scores_<version>.md` and `.json`.
-   Until `eval/labels.csv` exists the scorer writes only the label-free metrics (`results/eval_label_free_<version>.md`).
+## Results: frozen pipeline 1.1
+
+| Extraction version | Field accuracy [95% CI] | Verified values right [95% CI] | Citation validity [95% CI] | Abstention precision | Hallucination rate | Cost per deal | LLM seconds per deal |
+|---|---|---|---|---:|---:|---:|---:|
+| v0 model alone | 25.4% [13.8, 37.8] | n/a | 0.0% | 16.5% | 0.0% | $0.0009 | 9 |
+| v1 long context | 86.5% [75.5, 93.8] | 99.4% [98.0, 100] | 93.8% [91.7, 96.0] | 54.3% | 7.4% | $0.1040 | 42 |
+| v2 retrieval | 76.7% [71.6, 81.9] | 99.3% [97.8, 100] | 93.7% [91.0, 96.1] | 37.1% | 3.7% | $0.0065 | 22 |
+| **v3 agent** | **89.6% [85.9, 93.3]** | 98.1% [95.2, 100] | 97.0% [95.5, 98.5] | 65.0% | 3.7% | $0.0204 | 96 |
+
+193 labelled values and 27 "not stated"/"none" cells in 20 deals; claude-haiku-5-5 at low effort. Intervals from
+10,000 deal-level bootstrap draws (seed 15071). Scores: [eval_scores_1.1](../results/eval_scores_1.1.md).
+
+- **Significance** ([eval_stats_1.1](../results/eval_stats_1.1.md)). v3 beats v2 by 13.0 points [6.2, 19.6]
+  (exact McNemar on the same cells, 31 against 6, p = 4e-5). Against v1 the gain of 3.1 points [-4.1, 14.3] is not
+  significant (14 against 8, p = 0.29): v1 does well when its whole-document reply is usable and scores 0% on one deal.
+- **Stability** ([eval_stability_1.1](../results/eval_stability_1.1.md)). Two repeats of v3 without the cache:
+  field accuracy 89.6%, 89.1% and 92.7% (range 3.6 points, inside the interval above); 92.3% of the scored answers and
+  86.9% of all raw values are identical in the three runs. Five cells changed between two verified values
+  (consideration type, a reverse fee, other approvals); those fields go to a person ([deployment](../docs/deployment.md)).
+- **Model** ([eval_ablation_sonnet_1.1](../results/eval_ablation_sonnet_1.1.md), pre-registered, run once). Sonnet 5.5
+  instead of Haiku 5.5: 91.2% against 89.6%, +1.6 points [-2.6, 5.8], p = 0.58; $0.199 against $0.020 per deal; 53
+  against 96 LLM seconds. The headline stays Haiku.
+- **Errors** ([eval_error_analysis_1.1](../results/eval_error_analysis_1.1.md)). Of the 17 disagreements in the 15
+  open deals, 13 come from conventions (an implicit "no", approvals named only in a non-public schedule), 2 are misses
+  and 2 are wrong values with genuine quotes.
+- **Timing** on the 18 closed deals: 27.3 days mean absolute error for the timing tool against 34.2 for Project 1's
+  median by deal type; the midpoint of the closing window stated in the documents is 37.5 days off (13 deals).
+- **Other frozen versions** ([1.0](../results/eval_scores_1.0.md), [1.2](../results/eval_scores_1.2.md),
+  [1.3](../results/eval_scores_1.3.md)). 1.0, with the verifier before calibration, scored 90.2% for v3 at 96.4%
+  citation validity. 1.2 (live quotes) and 1.3 (memo) leave extraction alone; all 80 of their run files equal 1.1's.
+
+## Labeling a new sample (do this before opening any agent output)
+
+1. List the deals in `eval/deals.csv`, run `python eval/make_packets.py` and open `eval/packets/<deal_id>.html`. Each
+   packet shows the press release opening and, per field, the passages found by plain keyword search (no AI) with
+   their section numbers, plus links to the filing on EDGAR.
+2. Fill one row per deal in a copy of `eval/labels_template.csv`. Leave a cell blank only if you did not label it
+   (blank cells are skipped, not scored).
+3. Run `python eval/score.py --pipeline <version>` → `results/eval_scores_<version>.md` and `.json`;
+   `python eval/stats.py --pipeline <version>` adds the intervals and paired tests.
 
 | Column | Value |
 |---|---|

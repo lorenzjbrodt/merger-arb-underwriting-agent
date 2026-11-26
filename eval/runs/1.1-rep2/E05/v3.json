@@ -1,0 +1,943 @@
+{
+ "pipeline": "1.1-rep2",
+ "code_version": "1.2",
+ "fresh_cache": true,
+ "deal_id": "E05",
+ "company": "Stronghold Digital Mining, Inc.",
+ "cik": "0001856028",
+ "announce_date": "2024-08-22",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 17,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 8,
+  "given": 18,
+  "pass_rate": 0.944
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Bitfarms Ltd.",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "among Bitfarms Ltd., a corporation organized under the Business Corporations Act (Ontario) (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-08-21",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "AGREEMENT AND PLAN OF MERGER, dated as of August 21, 2024"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 6.02,
+   "section": "PR-3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "representing consideration per share of U.S. $6.02 and a 71% premium"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "3.1",
+   "section_id": "3.1",
+   "section_label": "Section 3.1 Effect of the Merger on Capital Stock",
+   "quote": "shall be converted into the right to receive 2.520 (the \u201cExchange Ratio\u201d) fully paid and nonassessable Parent Common Shares"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 2.52,
+   "section": "3.1",
+   "section_id": "3.1",
+   "section_label": "Section 3.1 Effect of the Merger on Capital Stock",
+   "quote": "the right to receive 2.520 (the \u201cExchange Ratio\u201d) fully paid and nonassessable Parent Common Shares"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Bitfarms will acquire Stronghold in a stock-for-stock merger transaction"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "if the Company Stockholder Approval shall not have been obtained upon a vote held at a duly held Company Stockholders Meeting"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "EXA-p4",
+   "section_id": "EXA-p4",
+   "section_label": "Annex A (definition of \u201cCompany Stockholder Approval\u201d)",
+   "quote": "\u201cCompany Stockholder Approval\u201d means the adoption of this Agreement by the holders of a majority of the outstanding shares of Company Common Stock"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.15",
+   "section_id": "5.15",
+   "section_label": "Section 5.15 No Vote/Approval Required",
+   "quote": "No vote or consent of the holders of any class or series of shares in the capital of Parent is necessary to approve this Agreement or the Merger"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Consummate the Merger",
+   "quote": "Any waiting period applicable to the Transactions under the HSR Act shall have been terminated or shall have expired"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "6.7",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the filings and notifications as may be required by foreign competition laws and merger regulations"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Consummate the Merger",
+   "quote": "(d) Regulatory Approval. (i) Any waiting period applicable to the Transactions under the HSR Act shall have been terminated or shall have expired and (ii) the Consents from Governmental Entities"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "7.1",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the Consents from Governmental Entities shall have been obtained, and the filings and petitions with Governmental Entities shall have been made, in each case as set forth on Schedule 4.4"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 5000000.0,
+   "section": "EXA-p4",
+   "section_id": "EXA-p4",
+   "section_label": "Annex A (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means $5,000,000, payable in cash and/or Bitcoin as elected by the Company."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 12500000.0,
+   "section": "EXA-p11",
+   "section_id": "EXA-p11",
+   "section_label": "Annex A (definition of \u201cParent Termination Fee\u201d)",
+   "quote": "\u201cParent Termination Fee\u201d means $12,500,000, payable in cash and/or Bitcoin as elected by Parent."
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Company terminates under Section 8.1(e) because Parent fails to consummate the Closing after the Company's closing conditions are satisfied and confirmed",
+   "section": "8.3",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Expenses",
+   "quote": "If the Company terminates this Agreement pursuant to Section 8.1(e) (Closing Failure), then Parent shall pay the Company the Parent Termination Fee"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-05-21",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "on May 21, 2025 (such date being the \u201cEnd Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Automatically extended to August 21, 2025 if the registration statement or stockholder approval condition is unsatisfied at the End Date (the extension is also available during specific performance actions)",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "then the End Date shall be automatically extended, without any further action on the part of any Party, to August 21, 2025"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the first quarter of 2025",
+   "section": "PR-3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "is expected to close in the first quarter of 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.11",
+   "section_id": "9.11",
+   "section_label": "Section 9.11 Specific Performance",
+   "quote": "the Parties shall be entitled to an injunction or injunctions, or any other appropriate form of specific performance or equitable relief"
+  }
+ },
+ "usage": {
+  "llm_calls": 15,
+  "input_tokens": 453697,
+  "output_tokens": 16867,
+  "cache_read_tokens": 405398,
+  "cost_usd": 0.018524,
+  "llm_seconds": 92.73,
+  "cached_calls": 0,
+  "wall_seconds": 93.03
+ },
+ "timing": {
+  "days": 149.9,
+  "date": "2025-01-19",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 121.4,
+  "hi_days": 222.9,
+  "lo_date": "2024-12-21",
+  "hi_date": "2025-04-02",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-01-01",
+  "hi": "2025-03-31",
+  "mid": "2025-02-14",
+  "lo_days": 132,
+  "hi_days": 221,
+  "days": 176,
+  "text": "in the first quarter of 2025"
+ },
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 16,
+  "fail": 2,
+  "missing": 0,
+  "not_stated": 8,
+  "given": 18,
+  "pass_rate": 0.889
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "dated as of merger agreement Stronghold Digital Mining",
+   "hits": [
+    "EXB",
+    "PR-1",
+    "SIG",
+    "PRE",
+    "EXAx"
+   ],
+   "labels": [
+    "Annex B",
+    "Press release (1/10)",
+    "Signatures",
+    "Preamble Parties and recitals (part 1/2)",
+    "Exhibit A (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Consideration per share cash Exchange Ratio",
+   "hits": [
+    "3.3-p2",
+    "3.3",
+    "3.1-p2",
+    "3.1",
+    "2.1"
+   ],
+   "labels": [
+    "Section 3.3 Payment for Securities (part 2/4)",
+    "Section 3.3 Payment for Securities (part 1/4)",
+    "Section 3.1 Effect of the Merger on Capital Stock (part 2/2)",
+    "Section 3.1 Effect of the Merger on Capital Stock (part 1/2)",
+    "Section 2.1 Divestiture Action 6.7(c)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date Parent Termination Fee",
+   "hits": [
+    "8.3-p2",
+    "EXA-p11",
+    "8.3",
+    "8.1-p2",
+    "8.1"
+   ],
+   "labels": [
+    "Section 8.3 Expenses (part 2/3)",
+    "Annex A (definitions \u201cParent Options\u201d to \u201cParent Termination Fee\u201d) (part 11/15)",
+    "Section 8.3 Expenses (part 1/3)",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 8.1 Termination (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-1",
+   "label": "Press release (1/10)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "3.1",
+   "label": "Section 3.1 Effect of the Merger on Capital Stock (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.1",
+   "label": "Section 8.1 Termination (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.3",
+   "label": "Section 8.3 Expenses (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "8.3-p2",
+   "label": "Section 8.3 Expenses (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "8.1-p2",
+   "label": "Section 8.1 Termination (part 2/2)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "\"Company Termination Fee\" means US$ million",
+   "hits": [
+    "8.3-p2",
+    "EXA-p11",
+    "8.3",
+    "8.1-p2",
+    "EXA-p4"
+   ],
+   "labels": [
+    "Section 8.3 Expenses (part 2/3)",
+    "Annex A (definitions \u201cParent Options\u201d to \u201cParent Termination Fee\u201d) (part 11/15)",
+    "Section 8.3 Expenses (part 1/3)",
+    "Section 8.1 Termination (part 2/2)",
+    "Annex A (definitions \u201cCompany Option\u201d to \u201cCompany Warrants\u201d) (part 4/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "specific performance equitable relief injunction",
+   "hits": [
+    "9.11",
+    "6.7-p2",
+    "8.1",
+    "6.1-p4",
+    "7.1"
+   ],
+   "labels": [
+    "Section 9.11 Specific Performance",
+    "Section 6.7 HSR and Other Approvals (part 2/3)",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 6.1 Conduct of Company Business Pending the Merger (part 4/4)",
+    "Section 7.1 Conditions to Each Party\u2019s Obligation to Consummate the Merger"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Conditions to Obligations HSR Act waiting period CFIUS foreign investment approvals",
+   "hits": [
+    "6.7",
+    "7.1",
+    "4.4",
+    "5.4",
+    "7.2"
+   ],
+   "labels": [
+    "Section 6.7 HSR and Other Approvals (part 1/3)",
+    "Section 7.1 Conditions to Each Party\u2019s Obligation to Consummate the Merger",
+    "Section 4.4 Consents",
+    "Section 5.4 Consents",
+    "Section 7.2 Additional Conditions to Obligations of Parent, BMS and Merger Sub"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.3-p3",
+   "label": "Section 8.3 Expenses (part 3/3)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.1",
+   "label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Consummate the Merger"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.2",
+   "label": "Section 7.2 Additional Conditions to Obligations of Parent, BMS and Merger Sub"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.11",
+   "label": "Section 9.11 Specific Performance"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "6.7",
+   "label": "Section 6.7 HSR and Other Approvals (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "EXA-p4",
+   "label": "Annex A (definitions \u201cCompany Option\u201d to \u201cCompany Warrants\u201d) (part 4/15)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "\"Parent Termination Fee\" means",
+   "hits": [
+    "EXA-p11",
+    "8.3-p2",
+    "8.3",
+    "8.1-p2",
+    "EXA-p8"
+   ],
+   "labels": [
+    "Annex A (definitions \u201cParent Options\u201d to \u201cParent Termination Fee\u201d) (part 11/15)",
+    "Section 8.3 Expenses (part 2/3)",
+    "Section 8.3 Expenses (part 1/3)",
+    "Section 8.1 Termination (part 2/2)",
+    "Annex A (definitions \u201cother Party\u201d to \u201cParent Fundamental Representations\u201d) (part 8/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Go-Shop Period no-shop solicitation Superior Proposal",
+   "hits": [
+    "6.3-p3",
+    "6.3",
+    "6.3-p2",
+    "6.3-p4",
+    "8.1-p2"
+   ],
+   "labels": [
+    "Section 6.3 No Solicitation (part 3/4)",
+    "Section 6.3 No Solicitation (part 1/4)",
+    "Section 6.3 No Solicitation (part 2/4)",
+    "Section 6.3 No Solicitation (part 4/4)",
+    "Section 8.1 Termination (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Parent shareholder approval Nasdaq TSX share issuance Parent Shareholder Approval",
+   "hits": [
+    "6.16",
+    "5.14",
+    "5.4",
+    "5.2",
+    "5.15"
+   ],
+   "labels": [
+    "Section 6.16 Stock Exchange Listing",
+    "Section 5.14 Valid Issuance",
+    "Section 5.4 Consents",
+    "Section 5.2 Capital Structure",
+    "Section 5.15 No Vote/Approval Required"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Parent financing condition Debt Financing commitment letter",
+   "hits": [
+    "6.18-p2",
+    "5.2",
+    "6.18",
+    "EXA-p9",
+    "9.4"
+   ],
+   "labels": [
+    "Section 6.18 Treatment of Company Indebtedness (part 2/2)",
+    "Section 5.2 Capital Structure",
+    "Section 6.18 Treatment of Company Indebtedness (part 1/2)",
+    "Annex A Parent Material Adverse Effect (part 9/15)",
+    "Section 9.4 Rules of Construction (part 1/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "PR-1",
+   "label": "Press release (1/10)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "EXA-p11",
+   "label": "Annex A (definitions \u201cParent Options\u201d to \u201cParent Termination Fee\u201d) (part 11/15)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "5.15",
+   "label": "Section 5.15 No Vote/Approval Required"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.7-p2",
+   "label": "Section 6.7 HSR and Other Approvals (part 2/3)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "exchange ratio per share premium closing expected first half transaction close",
+   "hits": [
+    "PR-3",
+    "3.3",
+    "3.1",
+    "2.1",
+    "3.3-p2",
+    "5.19",
+    "3.3-p3",
+    "2.3"
+   ],
+   "labels": [
+    "Press release (3/10)",
+    "Section 3.3 Payment for Securities (part 1/4)",
+    "Section 3.1 Effect of the Merger on Capital Stock (part 1/2)",
+    "Section 2.1 Divestiture Action 6.7(c)",
+    "Section 3.3 Payment for Securities (part 2/4)",
+    "Section 5.19 Opinion of Financial Advisor",
+    "Section 3.3 Payment for Securities (part 3/4)",
+    "Section 2.3 The Conversion"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "PR-2",
+   "label": "Press release (2/10)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "PR-3",
+   "label": "Press release (3/10)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "PR-4",
+   "label": "Press release (4/10)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "PR-5",
+   "label": "Press release (5/10)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "PR-6",
+   "label": "Press release (6/10)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "PR-7",
+   "label": "Press release (7/10)"
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "unaffected closing price Company Common Stock premium August 2024",
+   "hits": [
+    "4.2",
+    "6.1-p2",
+    "EXA-p4",
+    "3.1",
+    "PR-8",
+    "2.3"
+   ],
+   "labels": [
+    "Section 4.2 Capital Structure (part 1/2)",
+    "Section 6.1 Conduct of Company Business Pending the Merger (part 2/4)",
+    "Annex A (definitions \u201cCompany Option\u201d to \u201cCompany Warrants\u201d) (part 4/15)",
+    "Section 3.1 Effect of the Merger on Capital Stock (part 1/2)",
+    "Press release (8/10)",
+    "Section 2.3 The Conversion"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "Schedule 4.4 Governmental Entity consents Federal Energy Regulatory Commission Pennsylvania Public Utility Commission",
+   "hits": [
+    "4.19",
+    "4.4",
+    "5.4",
+    "EXA-p13",
+    "EXA-p14",
+    "6.7"
+   ],
+   "labels": [
+    "Section 4.19 Regulatory Status",
+    "Section 4.4 Consents",
+    "Section 5.4 Consents",
+    "Annex A (definitions \u201cPerson\u201d to \u201cSanctions\u201d) (part 13/15)",
+    "Annex A (definitions \u201cScrubgrass Plant\u201d to \u201cTakeover Law\u201d) (part 14/15)",
+    "Section 6.7 HSR and Other Approvals (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "Investment Canada Act Competition Act foreign antitrust approval CFIUS",
+   "hits": [
+    "6.7",
+    "5.21",
+    "6.7-p2",
+    "4.24",
+    "EXA",
+    "5.5"
+   ],
+   "labels": [
+    "Section 6.7 HSR and Other Approvals (part 1/3)",
+    "Section 5.21 Anti-Corruption",
+    "Section 6.7 HSR and Other Approvals (part 2/3)",
+    "Section 4.24 Anti-Corruption",
+    "Annex A (definitions \u201cAffiliate\u201d to \u201cCompany Equity Plans\u201d) (part 1/15)",
+    "Section 5.5 Disclosure Documents; Financial Statements"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "6.3",
+   "label": "Section 6.3 No Solicitation (part 1/4)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "PR-8",
+   "label": "Press release (8/10)"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "PR-9",
+   "label": "Press release (9/10)"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "PR-10",
+   "label": "Press release (10/10)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Go-Shop",
+   "hits": [
+    "EXAx",
+    "2.4",
+    "6.12",
+    "2.2",
+    "6.3-p4"
+   ],
+   "labels": [
+    "Exhibit A (part 1/2)",
+    "Section 2.4 Closing",
+    "Section 6.12 Tax Matters",
+    "Section 2.2 The Exchanges",
+    "Section 6.3 No Solicitation (part 4/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Closing Date Section 2.4 Closing shall take place third Business Day",
+   "hits": [
+    "2.4",
+    "9.4-p3",
+    "6.8-p2",
+    "8.1-p2",
+    "2.2"
+   ],
+   "labels": [
+    "Section 2.4 Closing",
+    "Section 9.4 Rules of Construction (part 3/3)",
+    "Section 6.8 Employee Matters (part 2/2)",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 2.2 The Exchanges"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Parent Common Shares 90-day volume weighted average price Company unaffected price premium",
+   "hits": [
+    "3.2-p2",
+    "5.14",
+    "5.2",
+    "3.1",
+    "3.1-p2"
+   ],
+   "labels": [
+    "Section 3.2 Treatment of Equity Compensation Awards; Company Warrants (part 2/2)",
+    "Section 5.14 Valid Issuance",
+    "Section 5.2 Capital Structure",
+    "Section 3.1 Effect of the Merger on Capital Stock (part 1/2)",
+    "Section 3.1 Effect of the Merger on Capital Stock (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "contingent value right collar adjustment exchange ratio fluctuation",
+   "hits": [
+    "3.1-p2",
+    "3.1",
+    "3.2-p2",
+    "2.1",
+    "3.2"
+   ],
+   "labels": [
+    "Section 3.1 Effect of the Merger on Capital Stock (part 2/2)",
+    "Section 3.1 Effect of the Merger on Capital Stock (part 1/2)",
+    "Section 3.2 Treatment of Equity Compensation Awards; Company Warrants (part 2/2)",
+    "Section 2.1 Divestiture Action 6.7(c)",
+    "Section 3.2 Treatment of Equity Compensation Awards; Company Warrants (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "financing not a condition Parent obligations Financing Sources funds available",
+   "hits": [
+    "7.2",
+    "7.3",
+    "3.3",
+    "5.23",
+    "6.18"
+   ],
+   "labels": [
+    "Section 7.2 Additional Conditions to Obligations of Parent, BMS and Merger Sub",
+    "Section 7.3 Additional Conditions to Obligations of the Company",
+    "Section 3.3 Payment for Securities (part 1/4)",
+    "Section 5.23 No Additional Representations",
+    "Section 6.18 Treatment of Company Indebtedness (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "7.3",
+   "label": "Section 7.3 Additional Conditions to Obligations of the Company"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "2.4",
+   "label": "Section 2.4 Closing"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "3.1-p2",
+   "label": "Section 3.1 Effect of the Merger on Capital Stock (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "6.7-p3",
+   "label": "Section 6.7 HSR and Other Approvals (part 3/3)"
+  },
+  {
+   "step": "submit",
+   "turn": 11,
+   "n": 1,
+   "pass": 16,
+   "fail": [
+    "cash_per_share",
+    "outside_date_extension"
+   ],
+   "not_stated": 8
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 11,
+   "text": "The verifier rejected these fields:\n- cash_per_share: value has 0 but the quote does not\n- outside_date_extension: value has 8, 5, 0, 5, 2, 2025-02-21, 2025-05-21 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "search",
+   "turn": 12,
+   "query": "fractional shares cash in lieu no cash consideration",
+   "hits": [
+    "3.3-p3",
+    "3.3",
+    "2.1",
+    "3.3-p2",
+    "3.2-p2"
+   ],
+   "labels": [
+    "Section 3.3 Payment for Securities (part 3/4)",
+    "Section 3.3 Payment for Securities (part 1/4)",
+    "Section 2.1 Divestiture Action 6.7(c)",
+    "Section 3.3 Payment for Securities (part 2/4)",
+    "Section 3.2 Treatment of Equity Compensation Awards; Company Warrants (part 2/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 13,
+   "id": "3.3-p3",
+   "label": "Section 3.3 Payment for Securities (part 3/4)"
+  },
+  {
+   "step": "read",
+   "turn": 13,
+   "id": "8.1",
+   "label": "Section 8.1 Termination (part 1/2)"
+  },
+  {
+   "step": "submit",
+   "turn": 14,
+   "n": 2,
+   "pass": 17,
+   "fail": [
+    "cash_per_share"
+   ],
+   "not_stated": 8
+  }
+ ]
+}
