@@ -1,0 +1,56 @@
+{
+  "about": "Aggregates exported from Project 1 (MIT 15.071, merger-arb) by scripts/export_p1_constants.py. Computed locally from licensed data (Capital IQ, CRSP); only these aggregates are stored. Returns are per deal, before costs.",
+  "break_model": {
+    "name": "P1 day-1 market logistic (src/day1_signals.py, one_origin: 'mkt')",
+    "formula": "P(adverse break) = 1 / (1 + exp(-(intercept + c_p_mkt * p_mkt + c_spread * clip(spread, -0.2, 0.6))))",
+    "intercept": -3.9238945057603685,
+    "c_p_mkt": 2.0282938677491935,
+    "c_spread": 0.18051362148376487,
+    "spread_clip": [
+      -0.2,
+      0.6
+    ],
+    "inputs": {
+      "p_mkt": "(offer value - price) / (offer value - unaffected price), clipped to [0, 1]",
+      "spread": "offer value / price - 1"
+    },
+    "trained_on": "priced all-cash core deals announced 2001-2018 with an announcement-date score: 1257 deals, 37 adverse breaks",
+    "check_test_2019_2025": {
+      "deals": 623,
+      "adverse_breaks": 22,
+      "auc_this_model": 0.644,
+      "auc_p_mkt_alone": 0.643,
+      "p1_published_auc_market_logistic": 0.644,
+      "p1_published_auc_p_mkt": 0.643
+    }
+  },
+  "ranking_sample": {
+    "description": "P1 ranking-test sample: priced all-cash core deals announced 2013-2025",
+    "deals": 1205,
+    "closed": 1150,
+    "adverse_breaks": 38,
+    "topped": 17
+  },
+  "p_topped": 0.014108,
+  "p_adverse_break_historical": 0.031535,
+  "loss_if_break": 0.31214,
+  "return_if_topped_mean": 0.146137,
+  "topping_bump": 0.14951,
+  "days_to_break_mean": 389.6,
+  "days_to_topping_mean": 63.5,
+  "days_held_closed_median": 88.0,
+  "day1_spread_closed_median": 0.01197,
+  "median_days_by_structure": {
+    "tender_offer": 46.0,
+    "one_step_merger": 121.0,
+    "all": 107.0
+  },
+  "published_checks": {
+    "deals": 1205,
+    "adverse_breaks": 38,
+    "topped": 17,
+    "loss_if_break": 0.3121,
+    "return_if_topped_mean": 0.1461,
+    "day1_spread_closed_median": 0.012
+  }
+}

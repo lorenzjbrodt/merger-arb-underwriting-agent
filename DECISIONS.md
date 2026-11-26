@@ -45,3 +45,87 @@ Every choice made while building the agent without asking, with the reason. Newe
 8. **Commit guard.** `scripts/hooks/pre-commit` (enabled with `git config core.hooksPath scripts/hooks`) blocks
    `.env*` (except `.env.example`), `data/`, `models/local/`, `*.parquet`, `*.pkl`, `*.pickle`, `*.joblib`, `*.npz`,
    `*.xls*`, CSV files over 100 rows not listed in `.csv-allowlist`, and any staged text that looks like an API key.
+
+## Milestone 1: the pipeline
+
+9. **Finding the announcement.** `find_filings` takes the target's 8-Ks with Item 1.01 (closest to the given date, or the
+   most recent), keeps the first whose EX-2.x is titled as a merger agreement (not an amendment), takes the press
+   release from an EX-99.x of the same filing (else of an 8-K/425/DEFA14A/SC TO-C filed within two days), and lists
+   SC TO-T / SC 14D9 filings for tender offers as links. Ticker to CIK: `company_tickers.json` when reachable, else EDGAR's
+   company search (efts), which works without a contact address.
+10. **Chunking.** HTML to text with one line per block element and every Unicode space normalized (Kenvue's headings
+    use U+202F). The operative text starts at the occurrence of the first section number with the most text after it
+    (the table of contents repeats every heading a few lines apart), before the first signature block (exhibits restart
+    their numbering). Headings in both styles (`Section 8.3 Title` and `8.3 Title`, titles wrapped onto the next line,
+    top-level `SECTION 1. THE OFFER`) are candidates; index-table cross-references are dropped by a minimum gap of 60
+    characters, and the kept headings are the longest increasing run of section numbers (a stray high cross-reference
+    cannot block the rest). Long sections are split into parts of at most 3,500 characters at paragraph breaks;
+    definition sections at the defined terms. Checked on all 302 cached 2024-2025 agreements: 293 split into sections
+    (median 93 sections, 98.5% of the text covered); 7 more after a reflow pass for image-based filings whose text layer
+    has no line breaks; 2 fall back to fixed passages ("Passage n"), so no agreement is ever dropped.
+11. **Retrieval.** As in the Lecture 18 demo: TF-IDF (1-2 grams) and bge-small embeddings (fastembed) fused by
+    reciprocal rank (k = 60), TF-IDF alone if the embedding model cannot load. The model files (~67 MB, public) are
+    downloaded once from Hugging Face into `data/fastembed`; no deal data is sent anywhere for this.
+12. **Fields.** 26 fields (the 19 asked for, split where code needs the parts: cash per share, exchange ratio,
+    unaffected price, reverse-fee trigger, outside-date extension, go-shop fee, agreement date, acquirer). Money is
+    extracted in dollars *as written* (`1000000000`), never converted by the model; code converts. Dates as YYYY-MM-DD;
+    a relative outside date ("12 months after the date of this Agreement") is kept as text and converted in code.
+13. **Version ladder.** v0 gets the naive prompt of a weekend prototype (no cite-or-abstain rules), so it shows what the
+    model makes up. v1-v3 share one rule block. v1: press release first, then every passage in document order, marked
+    [S1]..[Sn]. v2: one hybrid search per field in contract vocabulary, top 3, union capped at 40 passages, [S1]..
+    markers by retrieval order; press-release-only fields (unaffected price, expected closing) search the press release.
+    v3: native tool use (search_agreement, read_section, submit_terms); the verifier answers submit_terms; failed fields
+    go back once with the reasons; after the second submission each field keeps the second value if it passes, else the
+    first if that passed, else it is flagged for human review. Up to 40 turns; top-level prompt caching.
+14. **Verifier.** Verbatim means: after normalizing whitespace, curly quotes and dashes, case-sensitive. The cited
+    section is the whole section (all parts), since parts are only how the chunker split it. Every number and date in
+    the value must appear in the quote (numbers written in words and "$1.0 billion" style amounts are read). A value
+    of the wrong type fails. Grounding is checked, interpretation is not (see the failure examples).
+15. **P(break).** P1's day-1 module chose its LightGBM day-1 model for the test period, but that model needs ten CRSP /
+    Compustat / Hoberg-Phillips signals and P1's announcement-date score, none of which the agent can get at run time
+    from public sources, and a tree model cannot be exported as a few coefficients. The agent therefore uses the other
+    model of the same module, the day-1 **market logistic** on p_mkt and the clipped spread (P1 used it in 6 of 13
+    years), refitted exactly as P1 fits it (1,257 training deals, 37 adverse breaks; test AUC 0.644 = P1's published
+    0.644). Its three coefficients are in `models/p1_constants.json`. Without an unaffected price there is no p_mkt, so
+    P(break) falls back to P1's historical adverse-break rate (3.15%), and the memo says so.
+16. **Other P1 values** (ranking-test sample, 1,205 priced all-cash deals 2013-2025): P(topped) 1.41%, topping bump
+    +14.95% over the day-1 spread, loss if it breaks 31.21% (P1's sizing value), mean days to a break 390 and to a
+    topping bid 64. The expected annualized return follows P1's formula; days to close use the timing tool's median
+    forecast minus the days already elapsed (P1's ranking used the log-normal mean; the median is what the PM sees).
+17. **Timing tool.** LightGBM on log days with only public-at-announcement inputs: structure, consideration, deal
+    size, industry (SIC), approvals, votes, financing condition, fees relative to deal size, outside-date months,
+    go-shop, CVR, collar, the stated expected closing (lo / mid / hi days) and P1's seven FRED features. Trained on P1's
+    2001-2018 deals with P1's own LLM-read terms as the stand-in for the agent's extraction (same documents, different
+    reader: a train/serve difference to keep in mind). Grid of leaves x trees chosen by time-ordered CV on 2015-2018;
+    80% interval from quantile models with split-conformal calibration on 2016-2018 (P1's recipe). Deal size at run
+    time = offer value x shares outstanding from SEC XBRL (`dei:EntityCommonStockSharesOutstanding`). The stated closing
+    is parsed in code (calendar and fiscal quarters and halves using the filer's fiscal year end, early/mid/late/end of
+    year, "by", "within N months"). Target financials from XBRL were not added: P1 found market context adds nothing and
+    the stated date carries most of the signal.
+18. **Prices.** Target price: entered by the PM, else yfinance (latest close, or the close on the as-of date), else an
+    *illustrative* price at P1's median day-1 spread (1.20%), only when asked (`--assume-spread`) and labelled as such
+    in the memo, else none (the memo shows a sensitivity table). A quote implying a spread above 50% is rejected (it is
+    the wrong security). A ticker printed in a buyer's press release counts as the target's only when the target's name
+    stands right before it (the buyer's ticker comes first in a buyer's release: this was a real bug, see the failure
+    analysis). Stooq returned 404 for the delisted tickers, so it is not used.
+19. **Memo.** Code builds FACTS (every number already formatted) and renders the tables; Sonnet 5.5 writes only the
+    summary, three risks with section ids, what would break the thesis and dated monitoring triggers (dates only from
+    code-computed candidates: go-shop end, stated window, forecast date and interval, outside date). The check, as in
+    the Lecture 16 compliance gate: every number in the prose must equal a FACTS number within the precision shown
+    (section, form and rule references and counts up to 10 are not figures), cited sections must exist, dates must be
+    candidates. Pass: ship; fail: one rewrite with the violations; fail again: human review.
+
+## Milestones 2 and 3
+
+20. **Three deals for Milestone 2**, all in the local mirror: Electronic Arts (all-cash one-step merger, $210, CFIUS,
+    take-private financing), Cidara Therapeutics (tender offer by Merck, $221.50 cash), Kenvue (Kimberly-Clark, $3.50
+    cash + 0.14625 shares, both shareholder votes, antitrust approvals). No pending 2026 deal could be used: 2026
+    agreements need live `www.sec.gov` access (decision 6). All three have closed, so they are valued as of the first
+    trading day after the announcement with an illustrative target price (decision 18); the acquirer price for Kenvue
+    (KMB, still listed) is real.
+21. **Evaluation deals** come from the same mirror, so they are 2024-2025 announcements; the three development deals
+    and blank-check companies are excluded. Strata use a keyword heuristic that is only for sampling (stored as
+    `stratum_hint`, explicitly not a label). The agent was run on all 20 deals before any label exists; the runs sit in
+    `eval/runs/`, which the labeler should not open before labeling. Packets show plain keyword hits, never agent output.
+22. **Closing dates** from EDGAR: the completion 8-K (Item 2.01 together with 3.01, 3.03, 5.01 or 5.03; its event date),
+    else Form 25, else Form 15. Item 2.01 alone is not enough: targets also report their own acquisitions and spin-offs.

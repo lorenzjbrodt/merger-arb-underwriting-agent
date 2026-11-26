@@ -1,0 +1,74 @@
+# Deal Underwriting Agent for merger arbitrage
+
+MIT 15.071 The AI Edge, Project 2 (Lorenz J. Brodt). Builds on Project 1 ([merger-deal-break-prediction](https://github.com/lorenzjbrodt/merger-deal-break-prediction)).
+
+**Problem.** When a deal is announced, a merger-arbitrage PM must read a 100-page merger agreement and decide within
+hours. Project 1 showed what to trust: a model for timing, the market price for break risk, a 31% loss for sizing.
+This agent does the reading: from a ticker or CIK it finds the agreement and press release on SEC EDGAR, extracts 26
+terms with a section citation and a verbatim quote each, has a deterministic verifier check every quote, forecasts the
+closing date, prices the deal with P1's market-implied break model, and writes a one-page memo whose numbers all come
+from code. The LLM only reads and writes; the arithmetic is Python.
+
+```mermaid
+flowchart LR
+  A[Ticker / CIK] --> B[find_filings<br/>8-K, EX-2.1, EX-99.1]
+  B --> C[chunk at articles<br/>and sections]
+  C --> D{{extract_terms v3<br/>Haiku 5.5 agent}}
+  D <-->|search_agreement / read_section| C
+  D -->|submit_terms| E[verifier<br/>quote verbatim, numbers]
+  E -->|failed fields, once| D
+  E --> F[timing tool<br/>LightGBM, public inputs]
+  E --> G[return calculator<br/>P1 market logistic, 31.21% loss]
+  F --> G --> H{{write_memo<br/>Sonnet 5.5, prose only}}
+  H --> I[memo check<br/>numbers = code]
+  I -->|ship / rewrite once / human review| J[memo MD + JSON]
+```
+
+**Version ladder** (same deal, same verifier): v0 model alone (deal name only), v1 whole agreement in the prompt,
+v2 hybrid retrieval (TF-IDF + bge-small, RRF) with [S1] citations, v3 tool-using agent with a verifier retry.
+
+## Setup
+
+```bash
+python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt
+cp .env.example .env              # PARLEY_API_KEY=sk-parley-..., SEC_USER_AGENT="Your Name your-email"
+git config core.hooksPath scripts/hooks   # commit guard: secrets, data/, licensed tables, big CSVs
+```
+
+A Parley key is sent to `https://parley.api.mit.edu` (an `ANTHROPIC_API_KEY` also works). Every LLM response is cached
+in `data/llm_cache/`; a ledger in `data/logs/` caps spend (`MUA_BUDGET_USD`, default $4). Without `SEC_USER_AGENT`,
+`www.sec.gov` refuses filing downloads; the code then reads public filings that Project 1 cached (`MUA_P1_ROOT`).
+
+## Usage
+
+```bash
+python -m mua.run --ticker XYZ --version v3                     # live: filings -> memo (data/runs/<deal>/memo.md)
+python -m mua.run --cik 712515 --date 2025-09-29 --versions v0,v1,v2,v3 --as-of 2025-09-30 --assume-spread 0.012 --record
+python -m mua.run --replay EA                                   # recorded run: no key, no network
+streamlit run app/app.py                                        # PM view left, "Behind the scenes" right; replay toggle
+python -m pytest -q                                             # offline tests, incl. the app in replay mode
+```
+
+## Evaluation status
+
+- **Extraction, three real deals** ([results/prototype_runs.md](results/prototype_runs.md)): EA (cash merger), Cidara
+  (tender offer), Kenvue (cash + stock). v0 invents terms that never verify; v3 verifies every value it gives; failure
+  examples with diagnoses in the same file.
+- **Timing tool** ([results/timing_eval.md](results/timing_eval.md)), P1's split (train 2001-2018, test 2019-2025,
+  1,026 deals): MAE 50.43 days with public inputs only, vs 63.52 for the median by deal type and 46.43 vs 40.15 for the
+  stated date on deals that state one; P1's model with licensed features reaches 47.10.
+- **Blind evaluation kit** ([eval/README.md](eval/README.md)): 20 stratified 2024-2025 deals (18 closed), keyword-only
+  labeling packets, a labels template, agent runs for all four versions, and `eval/score.py` (field accuracy, citation
+  validity, abstention precision, hallucination rate, cost, latency, timing error). **Waiting for hand labels.**
+
+## Limitations and risks
+
+- The verifier proves grounding, not meaning (a 45-day "window shop" passed as a go-shop); a person signs off.
+- Break risk is the market's (P1: no model beat the day-1 spread); the 31.21% loss and topping odds are P1 averages.
+- Live EDGAR downloads need `SEC_USER_AGENT`; the recorded deals are closed, so their prices are labelled illustrative.
+- Licensed data (Capital IQ, CRSP, Compustat) never enters this repo: the timing model trained on it stays in
+  `models/local/` (git-ignored); the repo ships a stand-in trained on P1's synthetic rows, and the app says which is loaded.
+
+Code map: `mua/` (edgar, chunking, retrieval, schema, extract, verifier, timing, returns, memo, pipeline, run),
+`app/app.py`, `eval/`, `scripts/` (probe, P1 export, timing training, report), `replays/`, `results/`,
+[DECISIONS.md](DECISIONS.md), [STATUS.md](STATUS.md).

@@ -1,0 +1,66 @@
+{
+ "test_deals": 1026,
+ "train_deals": 3148,
+ "chosen": {
+  "num_leaves": 12,
+  "n_estimators": 400
+ },
+ "cv_mae_log": {
+  "6x200": 0.2963,
+  "6x400": 0.2898,
+  "6x800": 0.29,
+  "12x200": 0.2898,
+  "12x400": 0.2892,
+  "12x800": 0.2952,
+  "24x200": 0.2905,
+  "24x400": 0.2951,
+  "24x800": 0.3045
+ },
+ "conformal_q": 0.0423,
+ "mae_days": {
+  "this_model": 50.42930582858931,
+  "p1_final_model": 52.67601417383893,
+  "p1_product_model": 47.10168198396814,
+  "median_by_deal_type": 63.519493177387915
+ },
+ "median_abs_error_days": 25.733208448146634,
+ "within_30_days": 0.5526315789473685,
+ "r2_log": 0.48710215357035125,
+ "interval80": {
+  "coverage": 0.7758284600389863,
+  "below": 0.09259259259259259,
+  "above": 0.13157894736842105,
+  "median_width_days": 112.25801779430483
+ },
+ "diff_vs_p1_product_ci95": [
+  1.9536079405277367,
+  4.778073120458773
+ ],
+ "diff_vs_median_by_type_ci95": [
+  -15.760392533562419,
+  -10.40164452739397
+ ],
+ "with_stated_closing": {
+  "deals": 807,
+  "mae_this_model": 40.147805470288446,
+  "mae_stated_date": 46.43060718711276,
+  "mae_p1_product_model": 39.817862296203984,
+  "diff_vs_stated_ci95": [
+   -8.99212694502104,
+   -3.7189100839865183
+  ]
+ },
+ "top_features_by_gain": [
+  "tender",
+  "guide_days",
+  "guide_hi_days",
+  "log_value",
+  "target_vote",
+  "guide_lo_days",
+  "mkt_vix",
+  "mkt_equity_ret_3m",
+  "reg_hsr",
+  "mkt_vix_chg_30d"
+ ],
+ "standin_rows": 156
+}
