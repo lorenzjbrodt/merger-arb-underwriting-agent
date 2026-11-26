@@ -1,0 +1,329 @@
+{
+ "deal_id": "E09",
+ "company": "2seventy bio, Inc.",
+ "cik": "0001860782",
+ "announce_date": "2025-03-11",
+ "version": "v0",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 0,
+  "fail": 12,
+  "not_stated": 14,
+  "given": 12,
+  "pass_rate": 0.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": "Bristol-Myers Squibb Company",
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": 6.0,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": 6.0,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": "cash",
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": "Up to $1.00 per share in cash, payable on achievement of specified Abecma net sales milestones (exact thresholds and dates not verified)",
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": "tender_offer",
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": false,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": false,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": true,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": false,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": false,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "fail",
+   "reasons": [
+    "no quote or no section given"
+   ],
+   "value": "Second quarter of 2025",
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 1365,
+  "output_tokens": 2432,
+  "cache_read_tokens": 1308,
+  "cost_usd": 0.001236,
+  "llm_seconds": 11.76,
+  "cached_calls": 0,
+  "wall_seconds": 11.76
+ },
+ "timing": {
+  "days": 43.9,
+  "date": "2025-04-24",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 16.3,
+  "hi_days": 209.4,
+  "lo_date": "2025-03-27",
+  "hi_date": "2025-10-06",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

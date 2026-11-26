@@ -239,8 +239,8 @@ def main() -> None:
         L.append(f"| {fl} | " + " | ".join(f(per_field[v][fl]) for v in VERSIONS) + " |")
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.with_suffix(".md").write_text("\n".join(L) + "\n")
-    out.with_suffix(".json").write_text(json.dumps({"versions": res, "per_field": per_field, "timing_benchmarks": timing}, indent=1) + "\n")
+    Path(a.out + ".md").write_text("\n".join(L) + "\n")            # not with_suffix: "1.0" would lose its ".0"
+    Path(a.out + ".json").write_text(json.dumps({"versions": res, "per_field": per_field, "timing_benchmarks": timing}, indent=1) + "\n")
     print("\n".join(L))
 
 

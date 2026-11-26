@@ -1,0 +1,1197 @@
+{
+ "pipeline": "1.1",
+ "deal_id": "E13",
+ "company": "GUARANTY BANCSHARES INC /TX/",
+ "cik": "0001058867",
+ "announce_date": "2025-06-25",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 13,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 12,
+  "given": 14,
+  "pass_rate": 0.929
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Glacier Bancorp, Inc.",
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Glacier Bancorp, Inc. (\u201cGlacier\u201d or the \u201cCompany\u201d) (NYSE: GBCI) and Guaranty Bancshares, Inc. (\u201cGuaranty\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 41.58,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "and value of $41.58 per Guaranty share"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Guaranty shareholders are to receive 1.0000 share of Glacier stock for each Guaranty share"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 1.0,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Guaranty shareholders are to receive 1.0000 share of Glacier stock for each Guaranty share"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "pursuant to which Glacier will acquire Guaranty in an all-stock transaction"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "pass",
+   "reasons": [],
+   "value": "No fixed collar stated. Per Share Stock Consideration is reduced if GNTY Closing Capital falls short of the Closing Capital Requirement (Section 4.14.2).",
+   "section": "4.14.2",
+   "section_id": "4.14.2",
+   "section_label": "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+   "quote": "then the Per Share Stock Consideration will be reduced on a per share basis by an amount"
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "5.3.9",
+   "section_id": "5.3.9",
+   "section_label": "Section 5.3.9 Approval of GNTY Shareholders",
+   "quote": "The shareholders of GNTY will have approved this Agreement and the Merger by the requisite vote under Texas Law"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "5.3.9",
+   "section_id": "5.3.9",
+   "section_label": "Section 5.3.9 Approval of GNTY Shareholders",
+   "quote": "The shareholders of GNTY will have approved this Agreement and the Merger by the requisite vote under Texas Law"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "FDIC",
+    "Federal Reserve",
+    "OCC",
+    "Montana Commissioner",
+    "Texas Department of Banking"
+   ],
+   "section": "4.3",
+   "section_id": "4.3",
+   "section_label": "Section 4.3 Submission to Regulatory Authorities",
+   "quote": "an interagency bank merger application to be filed with the FDIC, a waiver to be sought from the Federal Reserve"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 18500000.0,
+   "section": "7.3",
+   "section_id": "7.3",
+   "section_label": "Section 7.3 Break-Up Fee",
+   "quote": "then GNTY will immediately pay to GBCI an amount equal to $18,500,000, (the \u201cBreak-Up Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-06-30",
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination by Reason of Lapse of Time",
+   "quote": "If Closing does not occur on or before June 30, 2026 (the \u201cOutside Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Extended to September 30, 2026 if the Section 5.1 required-approvals condition is unsatisfied at the Outside Date and either party elects in writing on or before the Outside Date.",
+   "section": "7.1",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination by Reason of Lapse of Time",
+   "quote": "then the Outside Date will be extended to on or before September 30, 2026, if either GNTY or GBCI notifies the other party in writing on or prior to the Outside Date"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2025",
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "which is anticipated to take place in the fourth quarter of 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "8.10",
+   "section_id": "8.10",
+   "section_label": "Section 8.10 Specific Performance",
+   "quote": "the parties shall be entitled to seek specific performance of the terms of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 15,
+  "input_tokens": 407532,
+  "output_tokens": 13681,
+  "cache_read_tokens": 361360,
+  "cost_usd": 0.016226,
+  "llm_seconds": 88.59,
+  "cached_calls": 14,
+  "wall_seconds": 9.64
+ },
+ "timing": {
+  "days": 133.2,
+  "date": "2025-11-05",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 118.4,
+  "hi_days": 203.1,
+  "lo_date": "2025-10-21",
+  "hi_date": "2026-01-14",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-10-01",
+  "hi": "2025-12-31",
+  "mid": "2025-11-15",
+  "lo_days": 98,
+  "hi_days": 189,
+  "days": 143,
+  "text": "in the fourth quarter of 2025"
+ },
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 13,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 12,
+  "given": 14,
+  "pass_rate": 0.929
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Consideration per share cash Exchange Ratio dated as of",
+   "hits": [
+    "1.2",
+    "4.14.2",
+    "1.6.5",
+    "4.14",
+    "1.1",
+    "1.6.2",
+    "3.1.20",
+    "1.5"
+   ],
+   "labels": [
+    "Section 1.2 Merger Consideration",
+    "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+    "Section 1.6.5 Unclaimed Merger Consideration",
+    "Section 4.14 Payment of Dividend; Adjustment to Per Share Stock Consideration",
+    "Section 1.1 Effect of Merger",
+    "Section 1.6.2 Payment Procedures",
+    "Section 3.1.20 Fairness Opinion",
+    "Section 1.5 Deposit of Cash and Shares"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date Termination Fee",
+   "hits": [
+    "7.3",
+    "7.4",
+    "6.4",
+    "7.2",
+    "7.1",
+    "8.4",
+    "7.2.6",
+    "5.2.15"
+   ],
+   "labels": [
+    "Section 7.3 Break-Up Fee",
+    "Section 7.4 Cost Allocation Upon Termination; Limitations; Break-Up Fee as Liquidated Damages",
+    "Section 6.4 Termination of GNTY KSOP",
+    "Section 7.2 Other Grounds for Termination",
+    "Section 7.1 Termination by Reason of Lapse of Time",
+    "Section 8.4 Survival of Representations, Warranties, and Covenants",
+    "Section 7.2.6 Superior Proposal\u2014Termination by GNTY",
+    "Section 5.2.15 Termination of Open Derivative Positions"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "press release announced merger per share premium unaffected",
+   "hits": [
+    "PR-6",
+    "PR-4",
+    "1.3",
+    "1.6.5",
+    "PR-5",
+    "1.2",
+    "3.1.20",
+    "4.4"
+   ],
+   "labels": [
+    "Press release (6/6)",
+    "Press release (4/6)",
+    "Section 1.3 No Fractional Shares",
+    "Section 1.6.5 Unclaimed Merger Consideration",
+    "Press release (5/6)",
+    "Section 1.2 Merger Consideration",
+    "Section 3.1.20 Fairness Opinion",
+    "Section 4.4 Public Announcements"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "1.2",
+   "label": "Section 1.2 Merger Consideration"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "7.1",
+   "label": "Section 7.1 Termination by Reason of Lapse of Time"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "7.3",
+   "label": "Section 7.3 Break-Up Fee"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-1",
+   "label": "Press release (1/6)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "4.14.2",
+   "label": "Section 4.14.2 Adjustment to Per Share Stock Consideration"
+  },
+  {
+   "step": "read",
+   "turn": 2,
+   "id": "1.2",
+   "label": "Section 1.2 Merger Consideration"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Per Share Stock Consideration exchange ratio GBCI Common Stock shares of GBCI",
+   "hits": [
+    "3.2.3",
+    "1.2.2",
+    "1.2.1",
+    "4.14.2",
+    "1.3",
+    "1.6.5",
+    "4.16",
+    "1.4.1"
+   ],
+   "labels": [
+    "Section 3.2.3 Capital Stock",
+    "Section 1.2.2 Outstanding GNTY Stock",
+    "Section 1.2.1 Outstanding GBCI Common Stock",
+    "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+    "Section 1.3 No Fractional Shares",
+    "Section 1.6.5 Unclaimed Merger Consideration",
+    "Section 4.16 GBCI Common Stock Issuable in Merger",
+    "Section 1.4.1 Options (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Regulatory Approvals condition HSR Act CFIUS Federal Reserve Texas Department of Banking",
+   "hits": [
+    "4.3",
+    "7.2.2",
+    "3.1.2",
+    "3.2.6",
+    "3.2.2",
+    "3.1.4",
+    "4.15",
+    "3.1.8"
+   ],
+   "labels": [
+    "Section 4.3 Submission to Regulatory Authorities",
+    "Section 7.2.2 No Regulatory Approvals",
+    "Section 3.1.2 No Breach or Violation",
+    "Section 3.2.6 Regulatory Matters",
+    "Section 3.2.2 No Breach or Violation",
+    "Section 3.1.4 Reports and Financial Statements (part 1/2)",
+    "Section 4.15 Commercially Reasonable Efforts",
+    "Section 3.1.8 Regulatory Matters (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Specific Performance; Injunctive relief; expected to close; Shareholder approval Glacier stock issuance; Financing",
+   "hits": [
+    "8.10",
+    "PR-4",
+    "PR-1",
+    "3.2.2",
+    "3.2",
+    "3.1.1-p2",
+    "8.10-p2",
+    "5.3.1"
+   ],
+   "labels": [
+    "Section 8.10 Specific Performance (part 1/2)",
+    "Press release (4/6)",
+    "Press release (1/6)",
+    "Section 3.2.2 No Breach or Violation",
+    "Section 3.2 Representations and Warranties of GBCI and Glacier Bank",
+    "Section 3.1.1 Organization and Good Standing; Authority (part 2/2)",
+    "Section 8.10 Specific Performance (part 2/2)",
+    "Section 5.3.1 Representations and Warranties"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "1.2.2",
+   "label": "Section 1.2.2 Outstanding GNTY Stock"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.2.2",
+   "label": "Section 7.2.2 No Regulatory Approvals"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.10",
+   "label": "Section 8.10 Specific Performance (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "PR-2",
+   "label": "Press release (2/6)"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "GBCI Average Closing Price collar Exchange Ratio adjustment",
+   "hits": [
+    "4.14.2",
+    "4.14.1",
+    "1.4.1",
+    "1.4.1-p2",
+    "1.5",
+    "4.12-p2",
+    "1.3",
+    "4.12"
+   ],
+   "labels": [
+    "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+    "Section 4.14.1 Payment of Dividend; Notice; Adjustment to Dividend",
+    "Section 1.4.1 Options (part 1/2)",
+    "Section 1.4.1 Options (part 2/2)",
+    "Section 1.5 Deposit of Cash and Shares",
+    "Section 4.12 GNTY Closing Capital (part 2/2)",
+    "Section 1.3 No Fractional Shares",
+    "Section 4.12 GNTY Closing Capital (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Per Share Stock Consideration means 1.0000 shares of GBCI Common Stock for each share of GNTY Stock",
+   "hits": [
+    "1.2.2",
+    "1.3",
+    "3.2.3",
+    "4.14.2",
+    "1.2.1",
+    "1.6.5",
+    "1.4.1",
+    "4.16"
+   ],
+   "labels": [
+    "Section 1.2.2 Outstanding GNTY Stock",
+    "Section 1.3 No Fractional Shares",
+    "Section 3.2.3 Capital Stock",
+    "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+    "Section 1.2.1 Outstanding GBCI Common Stock",
+    "Section 1.6.5 Unclaimed Merger Consideration",
+    "Section 1.4.1 Options (part 1/2)",
+    "Section 4.16 GBCI Common Stock Issuable in Merger"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Requisite Regulatory Approvals definition Federal Reserve FDIC Texas Department of Banking approval condition to closing",
+   "hits": [
+    "4.3",
+    "7.2.2",
+    "3.1.2",
+    "5.1",
+    "4.1.2",
+    "4.15",
+    "3.2.6",
+    "2.2"
+   ],
+   "labels": [
+    "Section 4.3 Submission to Regulatory Authorities",
+    "Section 7.2.2 No Regulatory Approvals",
+    "Section 3.1.2 No Breach or Violation",
+    "Section 5.1 Required Approvals",
+    "Section 4.1.2 Ordinary and Usual Course (part 1/3)",
+    "Section 4.15 Commercially Reasonable Efforts",
+    "Section 3.2.6 Regulatory Matters",
+    "Section 2.2 Events of Closing"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Glacier shareholder approval not required stock issuance Nasdaq NYSE listing condition",
+   "hits": [
+    "4.9",
+    "5.3.10",
+    "PR-1",
+    "3.2.2",
+    "PR-4",
+    "7.2.5",
+    "3.1.2",
+    "1.4.2"
+   ],
+   "labels": [
+    "Section 4.9 Listing",
+    "Section 5.3.10 Listing",
+    "Press release (1/6)",
+    "Section 3.2.2 No Breach or Violation",
+    "Press release (4/6)",
+    "Section 7.2.5 Failure to Recommend or Obtain Shareholder Approval",
+    "Section 3.1.2 No Breach or Violation",
+    "Section 1.4.2 Restricted Stock"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Regulatory Termination Fee Glacier pays GNTY terminated failure to obtain regulatory approval reverse fee",
+   "hits": [
+    "7.3",
+    "7.2",
+    "3.2.2",
+    "7.2.2",
+    "7.4",
+    "6.2.2",
+    "5.3.2",
+    "6.2.4"
+   ],
+   "labels": [
+    "Section 7.3 Break-Up Fee",
+    "Section 7.2 Other Grounds for Termination",
+    "Section 3.2.2 No Breach or Violation",
+    "Section 7.2.2 No Regulatory Approvals",
+    "Section 7.4 Cost Allocation Upon Termination; Limitations; Break-Up Fee as Liquidated Damages",
+    "Section 6.2.2 Treatment of Past Service",
+    "Section 5.3.2 Compliance",
+    "Section 6.2.4 Acknowledgement"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "closing expected fourth quarter 2025 Glacier Guaranty transaction anticipated to close",
+   "hits": [
+    "PR-1",
+    "PR-4",
+    "PR-3",
+    "PR-5",
+    "PR-2",
+    "5.3.2",
+    "4.14.1",
+    "4.12"
+   ],
+   "labels": [
+    "Press release (1/6)",
+    "Press release (4/6)",
+    "Press release (3/6)",
+    "Press release (5/6)",
+    "Press release (2/6)",
+    "Section 5.3.2 Compliance",
+    "Section 4.14.1 Payment of Dividend; Notice; Adjustment to Dividend",
+    "Section 4.12 GNTY Closing Capital (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "5.1",
+   "label": "Section 5.1 Required Approvals"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "2.2",
+   "label": "Section 2.2 Events of Closing"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "7.2.5",
+   "label": "Section 7.2.5 Failure to Recommend or Obtain Shareholder Approval"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "7.4",
+   "label": "Section 7.4 Cost Allocation Upon Termination; Limitations; Break-Up Fee as Liquidated Damages"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "5.3.9",
+   "label": "Section 5.3.9 Approval of GNTY Shareholders"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "1.2",
+   "label": "Section 1.2 Merger Consideration"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "HSR Act Hart-Scott-Rodino waiting period expiration",
+   "hits": [
+    "2.2",
+    "7.2.2",
+    "4.6.2",
+    "6.3.1",
+    "3.2.2",
+    "3.2.6",
+    "4.1.3",
+    "7.2.3"
+   ],
+   "labels": [
+    "Section 2.2 Events of Closing",
+    "Section 7.2.2 No Regulatory Approvals",
+    "Section 4.6.2 At such times as GBCI\u2019s Coordinator may reasonably request during the period from the Execution Date to the Effective Time, the Coordinators",
+    "Section 6.3.1 For a period of six years from and after the Effective Date, GBCI will indemnify and defend each present and former director and officer of",
+    "Section 3.2.2 No Breach or Violation",
+    "Section 3.2.6 Regulatory Matters",
+    "Section 4.1.3 GNTY and Bank Pre-Closing Actions (part 1/2)",
+    "Section 7.2.3 Breach of Representation"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "CFIUS foreign investment approval Competition Act antitrust non-U.S.",
+   "hits": [
+    "3.1.8-p2",
+    "3.1.2",
+    "3.2.2",
+    "3.1.8",
+    "3.2.6",
+    "7.2.5",
+    "4.1.2-p2",
+    "7.2.2"
+   ],
+   "labels": [
+    "Section 3.1.8 Regulatory Matters (part 2/2)",
+    "Section 3.1.2 No Breach or Violation",
+    "Section 3.2.2 No Breach or Violation",
+    "Section 3.1.8 Regulatory Matters (part 1/2)",
+    "Section 3.2.6 Regulatory Matters",
+    "Section 7.2.5 Failure to Recommend or Obtain Shareholder Approval",
+    "Section 4.1.2 Ordinary and Usual Course (part 2/3)",
+    "Section 7.2.2 No Regulatory Approvals"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Glacier financing condition obtain financing; reverse termination fee payable by GBCI",
+   "hits": [
+    "5.3.2",
+    "6.2.4",
+    "7.2",
+    "3.2.5",
+    "6.2.2",
+    "7.3",
+    "4.1.3",
+    "7.4"
+   ],
+   "labels": [
+    "Section 5.3.2 Compliance",
+    "Section 6.2.4 Acknowledgement",
+    "Section 7.2 Other Grounds for Termination",
+    "Section 3.2.5 Financing and Shares Available",
+    "Section 6.2.2 Treatment of Past Service",
+    "Section 7.3 Break-Up Fee",
+    "Section 4.1.3 GNTY and Bank Pre-Closing Actions (part 1/2)",
+    "Section 7.4 Cost Allocation Upon Termination; Limitations; Break-Up Fee as Liquidated Damages"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Requisite Regulatory Approvals Federal Reserve Board Montana Division of Banking approval Glacier Bank merger",
+   "hits": [
+    "4.3",
+    "1.7",
+    "PR-1",
+    "4.5",
+    "3.2.2",
+    "3.2.1",
+    "5.3.2",
+    "3.1.2"
+   ],
+   "labels": [
+    "Section 4.3 Submission to Regulatory Authorities",
+    "Section 1.7 Bank Merger",
+    "Press release (1/6)",
+    "Section 4.5 Consents",
+    "Section 3.2.2 No Breach or Violation",
+    "Section 3.2.1 Organization and Good Standing; Authority",
+    "Section 5.3.2 Compliance",
+    "Section 3.1.2 No Breach or Violation"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "unaffected share price premium Guaranty stock closing price prior to announcement",
+   "hits": [
+    "4.14.2",
+    "1.3",
+    "1.4.1",
+    "1.4.2",
+    "1.6.5",
+    "4.14",
+    "PR-4",
+    "4.14.1"
+   ],
+   "labels": [
+    "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+    "Section 1.3 No Fractional Shares",
+    "Section 1.4.1 Options (part 1/2)",
+    "Section 1.4.2 Restricted Stock",
+    "Section 1.6.5 Unclaimed Merger Consideration",
+    "Section 4.14 Payment of Dividend; Adjustment to Per Share Stock Consideration",
+    "Press release (4/6)",
+    "Section 4.14.1 Payment of Dividend; Notice; Adjustment to Dividend"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "4.3",
+   "label": "Section 4.3 Submission to Regulatory Authorities"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "7.2",
+   "label": "Section 7.2 Other Grounds for Termination"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "5.3",
+   "label": "Section 5.3 Conditions to Obligations of GNTY"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "PR-3",
+   "label": "Press release (3/6)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Conditions to Obligations of GBCI Section 5.3 closing condition Requisite Regulatory Approvals obtained no injunction",
+   "hits": [
+    "5.2",
+    "7.2.2",
+    "3.2.2",
+    "3.1.2",
+    "5.1",
+    "2.2",
+    "3.2.6",
+    "3.2.7"
+   ],
+   "labels": [
+    "Section 5.2 Conditions to Obligations of GBCI",
+    "Section 7.2.2 No Regulatory Approvals",
+    "Section 3.2.2 No Breach or Violation",
+    "Section 3.1.2 No Breach or Violation",
+    "Section 5.1 Required Approvals",
+    "Section 2.2 Events of Closing",
+    "Section 3.2.6 Regulatory Matters",
+    "Section 3.2.7 Compliance"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "go-shop solicit alternative acquisition proposals after the date hereof Acquisition Proposal no-shop",
+   "hits": [
+    "4.1.7",
+    "7.2.7",
+    "7.2.6",
+    "4.1.2",
+    "4.2.2",
+    "1.2",
+    "7.1",
+    "3.1.9-p2"
+   ],
+   "labels": [
+    "Section 4.1.7 Acquisition Proposal",
+    "Section 7.2.7 Superior Proposal\u2014Termination by GBCI",
+    "Section 7.2.6 Superior Proposal\u2014Termination by GNTY",
+    "Section 4.1.2 Ordinary and Usual Course (part 1/3)",
+    "Section 4.2.2 Submission to Shareholders",
+    "Section 1.2 Merger Consideration",
+    "Section 7.1 Termination by Reason of Lapse of Time",
+    "Section 3.1.9 Material Contracts (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Plan and Agreement of Merger dated as of June 2025 Glacier Bancorp Guaranty Bancshares",
+   "hits": [
+    "PR-1",
+    "PR-3",
+    "PR-2",
+    "PR-5",
+    "PR-4",
+    "7.2",
+    "1.7",
+    "4.5"
+   ],
+   "labels": [
+    "Press release (1/6)",
+    "Press release (3/6)",
+    "Press release (2/6)",
+    "Press release (5/6)",
+    "Press release (4/6)",
+    "Section 7.2 Other Grounds for Termination",
+    "Section 1.7 Bank Merger",
+    "Section 4.5 Consents"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Section 7.2.6 Superior Proposal Termination by GBCI; Section 7.2.7 termination fee; Glacier Bank terminate for breach payment",
+   "hits": [
+    "7.2.7",
+    "7.2.6",
+    "7.2",
+    "7.3",
+    "6.2.4",
+    "7.1",
+    "6.2.2",
+    "7.4"
+   ],
+   "labels": [
+    "Section 7.2.7 Superior Proposal\u2014Termination by GBCI",
+    "Section 7.2.6 Superior Proposal\u2014Termination by GNTY",
+    "Section 7.2 Other Grounds for Termination",
+    "Section 7.3 Break-Up Fee",
+    "Section 6.2.4 Acknowledgement",
+    "Section 7.1 Termination by Reason of Lapse of Time",
+    "Section 6.2.2 Treatment of Past Service",
+    "Section 7.4 Cost Allocation Upon Termination; Limitations; Break-Up Fee as Liquidated Damages"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "5.2",
+   "label": "Section 5.2 Conditions to Obligations of GBCI"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "PR-4",
+   "label": "Press release (4/6)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "PR-5",
+   "label": "Press release (5/6)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "7.2.7",
+   "label": "Section 7.2.7 Superior Proposal\u2014Termination by GBCI"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "5.2.1",
+   "label": "Section 5.2.1 Representations and Warranties"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "5.2.2",
+   "label": "Section 5.2.2 Compliance"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "5.3.10",
+   "label": "Section 5.3.10 Listing"
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Glacier Bancorp Guaranty Bancshares agreement made and entered into dated Execution Date June 2025",
+   "hits": [
+    "PR-1",
+    "PR-3",
+    "PR-2",
+    "PR-5",
+    "5.3.2",
+    "PR-4",
+    "3.2",
+    "1.7"
+   ],
+   "labels": [
+    "Press release (1/6)",
+    "Press release (3/6)",
+    "Press release (2/6)",
+    "Press release (5/6)",
+    "Section 5.3.2 Compliance",
+    "Press release (4/6)",
+    "Section 3.2 Representations and Warranties of GBCI and Glacier Bank",
+    "Section 1.7 Bank Merger"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Per Share Stock Consideration shall equal the Exchange Ratio multiplied GBCI Average Closing Price",
+   "hits": [
+    "4.14.2",
+    "1.3",
+    "1.4.1",
+    "1.6.5",
+    "1.2.2",
+    "1.6.2"
+   ],
+   "labels": [
+    "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+    "Section 1.3 No Fractional Shares",
+    "Section 1.4.1 Options (part 1/2)",
+    "Section 1.6.5 Unclaimed Merger Consideration",
+    "Section 1.2.2 Outstanding GNTY Stock",
+    "Section 1.6.2 Payment Procedures"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "1.6.2",
+   "label": "Section 1.6.2 Payment Procedures"
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "4.9",
+   "label": "Section 4.9 Listing"
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "3.2.5",
+   "label": "Section 3.2.5 Financing and Shares Available"
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "GBCI shareholders approval not required issuance of GBCI Shares Montana law",
+   "hits": [
+    "4.9",
+    "5.3.10",
+    "4.16",
+    "7.2.5",
+    "3.2.5",
+    "3.2.1"
+   ],
+   "labels": [
+    "Section 4.9 Listing",
+    "Section 5.3.10 Listing",
+    "Section 4.16 GBCI Common Stock Issuable in Merger",
+    "Section 7.2.5 Failure to Recommend or Obtain Shareholder Approval",
+    "Section 3.2.5 Financing and Shares Available",
+    "Section 3.2.1 Organization and Good Standing; Authority"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Anticipated Closing Date fourth quarter 2025 expected to close Glacier",
+   "hits": [
+    "PR-1",
+    "PR-4",
+    "4.12",
+    "4.1.3-p2",
+    "5.3.2",
+    "4.14.1"
+   ],
+   "labels": [
+    "Press release (1/6)",
+    "Press release (4/6)",
+    "Section 4.12 GNTY Closing Capital (part 1/2)",
+    "Section 4.1.3 GNTY and Bank Pre-Closing Actions (part 2/2)",
+    "Section 5.3.2 Compliance",
+    "Section 4.14.1 Payment of Dividend; Notice; Adjustment to Dividend"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 12,
+   "query": "Section 5.2.3 5.2.4 conditions no injunction regulatory approvals GBCI closing; Section 5.3.3 GNTY conditions",
+   "hits": [
+    "5.2",
+    "7.2.2",
+    "3.2.2",
+    "3.2.7",
+    "3.1.2",
+    "5.2.4"
+   ],
+   "labels": [
+    "Section 5.2 Conditions to Obligations of GBCI",
+    "Section 7.2.2 No Regulatory Approvals",
+    "Section 3.2.2 No Breach or Violation",
+    "Section 3.2.7 Compliance",
+    "Section 3.1.2 No Breach or Violation",
+    "Section 5.2.4 Closing Capital and Financial Statements"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 12,
+   "query": "Execution Date means the date first written above; this Plan and Agreement of Merger is dated",
+   "hits": [
+    "PRE",
+    "6.3.1",
+    "1.2",
+    "7.1",
+    "6.1",
+    "4.6.2"
+   ],
+   "labels": [
+    "Preamble Parties and recitals",
+    "Section 6.3.1 For a period of six years from and after the Effective Date, GBCI will indemnify and defend each present and former director and officer of",
+    "Section 1.2 Merger Consideration",
+    "Section 7.1 Termination by Reason of Lapse of Time",
+    "Section 6.1 Director, Executive Officer and Shareholder Agreements",
+    "Section 4.6.2 At such times as GBCI\u2019s Coordinator may reasonably request during the period from the Execution Date to the Effective Time, the Coordinators"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "7.2.6",
+   "label": "Section 7.2.6 Superior Proposal\u2014Termination by GNTY"
+  },
+  {
+   "step": "submit",
+   "turn": 13,
+   "n": 1,
+   "pass": 13,
+   "fail": [
+    "cash_per_share"
+   ],
+   "not_stated": 12
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 13,
+   "text": "The verifier rejected these fields:\n- cash_per_share: value has 0 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 14,
+   "n": 2,
+   "pass": 13,
+   "fail": [
+    "cash_per_share"
+   ],
+   "not_stated": 12
+  }
+ ]
+}

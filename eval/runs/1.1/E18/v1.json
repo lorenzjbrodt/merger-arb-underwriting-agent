@@ -1,0 +1,317 @@
+{
+ "pipeline": "1.1",
+ "deal_id": "E18",
+ "company": "89bio, Inc.",
+ "cik": "0001785173",
+ "announce_date": "2025-09-18",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 18,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 7,
+  "given": 19,
+  "pass_rate": 0.947
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Roche Holdings, Inc.",
+   "section": "S6",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Roche Holdings, Inc., a Delaware corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-09-17",
+   "section": "S6",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of September 17, 2025, is by and among"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 14.5,
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "for a price of $14.50 per share in cash at closing, representing an aggregate payment of $2.4 billion"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 14.5,
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "for a price of $14.50 per share in cash at closing, representing an aggregate payment of $2.4 billion"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "for a price of $14.50 per share in cash at closing, representing an aggregate payment of $2.4 billion"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "fail",
+   "reasons": [
+    "value has 6, 1.5, 3, 2.5, 4, 2033-12-31, 2035-12-31 but the quote does not"
+   ],
+   "value": "Non-tradeable CVR of up to $6.00 per share in cash: $2.00 on first commercial sale of pegozafermin in F4 MASH cirrhotic patients (by March 31, 2030); $1.50 on global annual net sales of at least US $3.0 billion (by December 31, 2033); $2.50 on global annual net sales of at least US $4.0 billion (by December 31, 2035)",
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "$2.00 per share in cash, upon the first commercial sale of pegozafermin in F4 MASH cirrhotic patients (by March 31, 2030)"
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "S6",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "it is proposed that Merger Sub shall commence a tender offer (the \u201cOffer\u201d)"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S17",
+   "section_id": "2.5",
+   "section_label": "Section 2.5 Merger Without Meeting of Stockholders",
+   "quote": "as soon as practicable following the consummation of the Offer without a vote by the holders of the Shares"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S79",
+   "section_id": "5.8",
+   "section_label": "Section 5.8 Vote/Approval Required",
+   "quote": "No vote or consent of the holders of any class or series of capital stock of Parent is necessary to approve this Agreement"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S154",
+   "section_id": "EXA",
+   "section_label": "Exhibit A",
+   "quote": "the applicable waiting period under the HSR Act (and any extensions thereof) applicable to the acquisition by Merger Sub of Shares pursuant to the Offer"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S39",
+   "section_id": null,
+   "section_label": null,
+   "quote": "any filings required under the applicable requirements of antitrust or other competition Laws of jurisdictions other than the United States"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S119",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+   "quote": "The obligation of each party to effect the Merger is subject to the satisfaction at or prior to the Effective Time of the following conditions:"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S119",
+   "section_id": null,
+   "section_label": null,
+   "quote": "The obligation of each party to effect the Merger is subject to the satisfaction at or prior to the Effective Time of the following conditions:"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S78",
+   "section_id": "5.6",
+   "section_label": "Section 5.6 Ownership and Operations of Merger Sub",
+   "quote": "In no event shall the receipt or availability of any funds or financing by or to Parent, Merger Sub or any of their respective Affiliates"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 79900000.0,
+   "section": "S125",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Fees and Expenses",
+   "quote": "the Company shall pay to Parent a fee of $79,900,000 (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 79900000.0,
+   "section": "S126",
+   "section_id": "8.3-p2",
+   "section_label": "Section 8.3 Fees and Expenses",
+   "quote": "Parent shall pay or cause to be paid to the Company a fee of $79,900,000 (the \u201cParent Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Payable by Parent if the Company or Parent terminates under Section 8.1(b)(i) (Outside Date) or 8.1(b)(iii) (final non-appealable restraint) while all Offer Conditions other than HSR/antitrust-related ones are satisfied and no Company material breach was a principal cause",
+   "section": "S126",
+   "section_id": "8.3-p2",
+   "section_label": "Section 8.3 Fees and Expenses",
+   "quote": "In the event that the Company or Parent terminates this Agreement pursuant to Section 8.1(b)(i) or Section 8.1(b)(iii)"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-03-17",
+   "section": "S121",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "the Acceptance Time shall not have occurred on or before March 17, 2026 (the \u201cOutside Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Either party may extend the Outside Date for up to two additional 120-day periods if all Offer Conditions other than those tied to HSR or other Antitrust Law are satisfied or waived; a party whose breach was a principal cause cannot terminate",
+   "section": "S121",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "the Outside Date may be extended by either Parent or the Company for up to two additional 120-day periods"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2025",
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "currently expected to take place in the fourth quarter of 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S147",
+   "section_id": "9.12",
+   "section_label": "Section 9.12 Specific Performance",
+   "quote": "shall be entitled to specific performance of the terms hereof, including an injunction or injunctions to prevent breaches"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 147080,
+  "output_tokens": 5582,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.104945,
+  "llm_seconds": 43.84,
+  "cached_calls": 1,
+  "wall_seconds": 0.0
+ },
+ "timing": {
+  "days": 42.8,
+  "date": "2025-10-31",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 36.3,
+  "hi_days": 72.0,
+  "lo_date": "2025-10-24",
+  "hi_date": "2025-11-29",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-10-01",
+  "hi": "2025-12-31",
+  "mid": "2025-11-15",
+  "lo_days": 13,
+  "hi_days": 104,
+  "days": 58,
+  "text": "in the fourth quarter of 2025"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

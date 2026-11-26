@@ -1,0 +1,317 @@
+{
+ "pipeline": "1.1",
+ "deal_id": "E03",
+ "company": "ENVESTNET, INC.",
+ "cik": "0001337619",
+ "announce_date": "2024-07-11",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 18,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 8,
+  "given": 18,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "BCPE Pequod Buyer, Inc.",
+   "section": "S8",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "BCPE Pequod Buyer, Inc., a Delaware corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-07-11",
+   "section": "S8",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of July 11, 2024 is by and among"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 63.15,
+   "section": "S15",
+   "section_id": "2.5",
+   "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+   "quote": "be converted into the right to receive $63.15 per Common Share, in cash"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 63.15,
+   "section": "S15",
+   "section_id": "2.5",
+   "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+   "quote": "be converted into the right to receive $63.15 per Common Share, in cash"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S15",
+   "section_id": "2.5",
+   "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+   "quote": "be converted into the right to receive $63.15 per Common Share, in cash"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S11",
+   "section_id": "2.1",
+   "section_label": "Section 2.1 The Merger",
+   "quote": "Merger Sub shall be merged with and into the Company, the separate corporate existence of Merger Sub shall thereupon cease"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S129",
+   "section_id": "9.1",
+   "section_label": "Section 9.1 Conditions to the Obligations of Each Party",
+   "quote": "(a) the Company Shareholder Approval has been obtained;"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S73",
+   "section_id": "5.4",
+   "section_label": "Section 5.4 Non-Contravention",
+   "quote": "The approval of the shareholders of Parent is not required by applicable Law to effect the Transactions."
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S129",
+   "section_id": "9.1",
+   "section_label": "Section 9.1 Conditions to the Obligations of Each Party",
+   "quote": "any applicable waiting period under any Antitrust Law set forth on Part I of Section 9.1 of the Company Disclosure Schedules"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S83",
+   "section_id": "5.13",
+   "section_label": "Section 5.13 CFIUS Foreign Person",
+   "quote": "Neither Parent nor Merger Sub is a foreign person, as defined in 31 C.F.R. \u00a7 800.224."
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "FINRA"
+   ],
+   "section": "S130",
+   "section_id": "9.2",
+   "section_label": "Section 9.2 Additional Conditions to the Obligations of Parent and Merger Sub",
+   "quote": "each Broker-Dealer Entity shall have received from FINRA its written approval of the respective CMA"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S127",
+   "section_id": "8.9-p7",
+   "section_label": "Section 8.9 Financing",
+   "quote": "the obligations of Parent and Merger Sub under this Agreement, including their obligations to consummate the Transactions, are not in any way conditioned or contingent upon"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 90650000.0,
+   "section": "S165",
+   "section_id": "EXA-p7",
+   "section_label": "Exhibit A (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means $90,650,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 220000000.0,
+   "section": "S170",
+   "section_id": "EXA-p12",
+   "section_label": "Exhibit A (definition of \u201cParent Termination Fee\u201d)",
+   "quote": "\u201cParent Termination Fee\u201d means $220,000,000."
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Payable by Parent if the Company terminates under Section 10.1(d)(ii) for a Parent/Merger Sub breach, or under Section 10.1(d)(iii) after Parent fails to close when required",
+   "section": "S135",
+   "section_id": "10.3",
+   "section_label": "Section 10.3 Expenses and Other Payments",
+   "quote": "Parent shall pay or cause to be paid to the Company the Parent Termination Fee in cash by wire transfer"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-01-11",
+   "section": "S132",
+   "section_id": "10.1",
+   "section_label": "Section 10.1 Termination",
+   "quote": "if the Closing has not yet occurred by 5:00 p.m. on January 11, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2024",
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "The transaction is expected to close in the fourth quarter of 2024"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S148",
+   "section_id": "11.10",
+   "section_label": "Section 11.10 Specific Performance",
+   "quote": "to specific performance by the other Parties, as applicable, of the terms and provisions of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 141555,
+  "output_tokens": 4331,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.098364,
+  "llm_seconds": 36.93,
+  "cached_calls": 1,
+  "wall_seconds": 0.0
+ },
+ "timing": {
+  "days": 92.5,
+  "date": "2024-10-11",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 76.9,
+  "hi_days": 146.0,
+  "lo_date": "2024-09-26",
+  "hi_date": "2024-12-04",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2024-10-01",
+  "hi": "2024-12-31",
+  "mid": "2024-11-15",
+  "lo_days": 82,
+  "hi_days": 173,
+  "days": 127,
+  "text": "in the fourth quarter of 2024"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

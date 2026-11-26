@@ -1,0 +1,1160 @@
+{
+ "deal_id": "E04",
+ "company": "Terran Orbital Corp",
+ "cik": "0001835512",
+ "announce_date": "2024-08-21",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 16,
+  "fail": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Lockheed Martin Corporation",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "is among Lockheed Martin Corporation, a Maryland corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-08-15",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated this 15th day of August 2024"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.25,
+   "section": "2.01",
+   "section_id": "2.01",
+   "section_label": "Section 2.01 Effect on Capital Stock",
+   "quote": "right to receive $0.25 per Share in cash, without interest"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.25,
+   "section": "2.01",
+   "section_id": "2.01",
+   "section_label": "Section 2.01 Effect on Capital Stock",
+   "quote": "right to receive $0.25 per Share in cash, without interest"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "2.01",
+   "section_id": "2.01",
+   "section_label": "Section 2.01 Effect on Capital Stock",
+   "quote": "right to receive $0.25 per Share in cash, without interest"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub will be merged with and into the Company (the \u201cMerger\u201d)"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation To Effect the Transactions",
+   "quote": "the Stockholder Approval shall have been obtained"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "FCC"
+   ],
+   "section": "7.02",
+   "section_id": "7.02",
+   "section_label": "Section 7.02 Conditions to Obligations of Parent and Merger Sub",
+   "quote": "approval of the Telecommunications Applications shall have been obtained."
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 1680000.0,
+   "section": "8.04",
+   "section_id": "8.04",
+   "section_label": "Section 8.04 Termination Fee",
+   "quote": "a fee of $1,680,000 in cash (the \u201cTermination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 1680000.0,
+   "section": "8.04-p3",
+   "section_id": "8.04-p3",
+   "section_label": "Section 8.04 Termination Fee",
+   "quote": "Parent shall pay to Company a fee of $1,680,000 (the \u201cParent Regulatory Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Regulatory failure: termination under the End Date provision (8.01(b)(i)) while a regulatory condition (7.01(b), (c) or (d)) is unsatisfied, or Parent termination for litigation by a Governmental Entity (8.01(c)(iv))",
+   "section": "8.04-p3",
+   "section_id": "8.04-p3",
+   "section_label": "Section 8.04 Termination Fee",
+   "quote": "validly terminated by Parent or the Company pursuant to (i) Section 8.01(b)(i) and on the date of such termination the condition set forth in Section 7.01(b)"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-02-14",
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "if the Closing has not occurred on or before February 14, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Parent may extend the End Date by written notice for up to two successive three-month periods if regulatory conditions are unsatisfied; the End Date is also extended automatically while a suit to enforce the Agreement is pending, plus 20 Business Days",
+   "section": "9.10",
+   "section_id": "9.10",
+   "section_label": "Section 9.10 Enforcement",
+   "quote": "the End Date shall automatically be extended by (A) the amount of time during which such suit, action or proceeding is pending, plus twenty (20) Business Days"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-09-13",
+   "section": "6.10",
+   "section_id": "6.10",
+   "section_label": "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation",
+   "quote": "continuing until 11:59 p.m. (New York City time) on September 13, 2024"
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 840000.0,
+   "section": "8.04",
+   "section_id": "8.04",
+   "section_label": "Section 8.04 Termination Fee",
+   "quote": "the Termination Fee shall mean $840,000 in the event the Company terminates this Agreement pursuant to Section 8.01(d)(ii) prior to the No-Shop Period Start Date"
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.10",
+   "section_id": "9.10",
+   "section_label": "Section 9.10 Enforcement",
+   "quote": "shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the terms and provisions of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 14,
+  "input_tokens": 427840,
+  "output_tokens": 17101,
+  "cache_read_tokens": 378348,
+  "cost_usd": 0.018521,
+  "llm_seconds": 96.25,
+  "cached_calls": 0,
+  "wall_seconds": 96.59
+ },
+ "timing": {
+  "days": 61.5,
+  "date": "2024-10-22",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 48.3,
+  "hi_days": 179.9,
+  "lo_date": "2024-10-08",
+  "hi_date": "2025-02-17",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 15,
+  "fail": 1,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 0.938
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Consideration per share cash Exchange Ratio Company Common Stock",
+   "hits": [
+    "2.01",
+    "2.02-p4",
+    "2.02-p2",
+    "2.02",
+    "2.02-p3",
+    "2.04",
+    "3.03",
+    "2.03"
+   ],
+   "labels": [
+    "Section 2.01 Effect on Capital Stock (part 1/2)",
+    "Section 2.02 Distribution of Merger Consideration (part 4/4)",
+    "Section 2.02 Distribution of Merger Consideration (part 2/4)",
+    "Section 2.02 Distribution of Merger Consideration (part 1/4)",
+    "Section 2.02 Distribution of Merger Consideration (part 3/4)",
+    "Section 2.04 Treatment of SPAC Warrants and Company Warrants (part 1/2)",
+    "Section 3.03 Capital Structure of the Company (part 1/3)",
+    "Section 2.03 Treatment of Company Equity Awards"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date Parent Termination Fee",
+   "hits": [
+    "8.04-p3",
+    "8.04",
+    "8.04-p4",
+    "8.01-p3",
+    "8.04-p2",
+    "8.01",
+    "8.03",
+    "8.01-p2"
+   ],
+   "labels": [
+    "Section 8.04 Termination Fee (part 3/4)",
+    "Section 8.04 Termination Fee (part 1/4)",
+    "Section 8.04 Termination Fee (part 4/4)",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 8.04 Termination Fee (part 2/4)",
+    "Section 8.01 Termination (part 1/3)",
+    "Section 8.03 Effect of Termination",
+    "Section 8.01 Termination (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "HSR Act CFIUS foreign investment approval closing condition",
+   "hits": [
+    "1.02",
+    "3.09-p2",
+    "6.13",
+    "3.13",
+    "8.04-p3",
+    "8.01",
+    "2.02-p3",
+    "6.10-p6"
+   ],
+   "labels": [
+    "Section 1.02 Closing",
+    "Section 3.09 Taxes (part 2/2)",
+    "Section 6.13 NYSE Delisting and Deregistration",
+    "Section 3.13 Compliance with Applicable Laws",
+    "Section 8.04 Termination Fee (part 3/4)",
+    "Section 8.01 Termination (part 1/3)",
+    "Section 2.02 Distribution of Merger Consideration (part 3/4)",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 6/8)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.01",
+   "label": "Section 2.01 Effect on Capital Stock (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.04",
+   "label": "Section 8.04 Termination Fee (part 1/4)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01",
+   "label": "Section 8.01 Termination (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.04-p3",
+   "label": "Section 8.04 Termination Fee (part 3/4)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01-p2",
+   "label": "Section 8.01 Termination (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01-p3",
+   "label": "Section 8.01 Termination (part 3/3)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Go-Shop Period Company Termination Fee reduced No-Shop Period Start Date",
+   "hits": [
+    "6.10",
+    "6.10-p2",
+    "8.04",
+    "8.04-p3",
+    "8.04-p2",
+    "8.04-p4"
+   ],
+   "labels": [
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 1/8)",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 2/8)",
+    "Section 8.04 Termination Fee (part 1/4)",
+    "Section 8.04 Termination Fee (part 3/4)",
+    "Section 8.04 Termination Fee (part 2/4)",
+    "Section 8.04 Termination Fee (part 4/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Agreement and Plan of Merger dated as of by and among Parent Merger Sub Company",
+   "hits": [
+    "PRE",
+    "1.01",
+    "4.03",
+    "SIG",
+    "4.01",
+    "4.07"
+   ],
+   "labels": [
+    "Preamble Parties and recitals",
+    "Section 1.01 The Merger",
+    "Section 4.03 Authority; Execution and Delivery; Enforceability",
+    "Signatures",
+    "Section 4.01 Organization, Standing and Power",
+    "Section 4.07 Financing"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Conditions to Obligations of Parent and Merger Sub Regulatory Approvals Antitrust Law waiting period expiration",
+   "hits": [
+    "7.02",
+    "7.01",
+    "7.03",
+    "4.04",
+    "6.04-p2",
+    "4.03"
+   ],
+   "labels": [
+    "Section 7.02 Conditions to Obligations of Parent and Merger Sub",
+    "Section 7.01 Conditions to Each Party\u2019s Obligation To Effect the Transactions",
+    "Section 7.03 Conditions to Obligations of the Company",
+    "Section 4.04 No Conflicts; Governmental Approvals",
+    "Section 6.04 Required Efforts (part 2/5)",
+    "Section 4.03 Authority; Execution and Delivery; Enforceability"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Terran Orbital Lockheed Martin merger per share cash premium unaffected closing expected",
+   "hits": [
+    "SIG",
+    "PRE",
+    "9.02",
+    "2.01",
+    "4.02",
+    "2.02-p2"
+   ],
+   "labels": [
+    "Signatures",
+    "Preamble Parties and recitals",
+    "Section 9.02 Notices",
+    "Section 2.01 Effect on Capital Stock (part 1/2)",
+    "Section 4.02 Ownership and Operations of Merger Sub",
+    "Section 2.02 Distribution of Merger Consideration (part 2/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "specific performance equitable relief Parent Financing Commitment Stockholder Approval vote required",
+   "hits": [
+    "6.11",
+    "4.03",
+    "6.02",
+    "3.04",
+    "4.07",
+    "8.01-p3"
+   ],
+   "labels": [
+    "Section 6.11 Sole Stockholder Approval; Parent Voting",
+    "Section 4.03 Authority; Execution and Delivery; Enforceability",
+    "Section 6.02 Stockholders\u2019 Meeting (part 1/2)",
+    "Section 3.04 Authority; Execution and Delivery; Enforceability",
+    "Section 4.07 Financing",
+    "Section 8.01 Termination (part 3/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.01",
+   "label": "Section 7.01 Conditions to Each Party\u2019s Obligation To Effect the Transactions"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "7.02",
+   "label": "Section 7.02 Conditions to Obligations of Parent and Merger Sub"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "6.10",
+   "label": "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 1/8)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.04-p2",
+   "label": "Section 8.04 Termination Fee (part 2/4)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.04-p4",
+   "label": "Section 8.04 Termination Fee (part 4/4)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "4.07",
+   "label": "Section 4.07 Financing"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "6.11",
+   "label": "Section 6.11 Sole Stockholder Approval; Parent Voting"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "PR-1",
+   "label": "(not found)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Telecommunications Applications Review Laws Governmental Approvals definition FCC",
+   "hits": [
+    "6.14",
+    "9.03-p15",
+    "4.04",
+    "6.04-p2",
+    "3.05",
+    "3.23",
+    "9.03-p6",
+    "6.04-p3"
+   ],
+   "labels": [
+    "Section 6.14 Telecommunications and FCC Applications",
+    "Section 9.03 Definitions (definitions \u201cTax Return\u201d to \u201cWarrant Agreements\u201d) (part 15/15)",
+    "Section 4.04 No Conflicts; Governmental Approvals",
+    "Section 6.04 Required Efforts (part 2/5)",
+    "Section 3.05 No Conflicts; Governmental Approvals",
+    "Section 3.23 Telecommunications Licenses",
+    "Section 9.03 Definitions (definitions \u201cEnvironmental Laws\u201d to \u201cFCC Rules\u201d) (part 6/15)",
+    "Section 6.04 Required Efforts (part 3/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "specific performance injunction enforce terms of this Agreement",
+   "hits": [
+    "9.10",
+    "PRE",
+    "3.04",
+    "6.10-p8",
+    "4.03",
+    "4.06"
+   ],
+   "labels": [
+    "Section 9.10 Enforcement",
+    "Preamble Parties and recitals",
+    "Section 3.04 Authority; Execution and Delivery; Enforceability",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 8/8)",
+    "Section 4.03 Authority; Execution and Delivery; Enforceability",
+    "Section 4.06 Litigation"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Lockheed Martin to acquire Terran Orbital per share in cash premium expected to close",
+   "hits": [
+    "SIG",
+    "PRE",
+    "9.02",
+    "9.03-p7",
+    "9.03-p9",
+    "2.01"
+   ],
+   "labels": [
+    "Signatures",
+    "Preamble Parties and recitals",
+    "Section 9.02 Notices",
+    "Section 9.03 Definitions (definitions \u201cFCPA\u201d to \u201cHazardous Materials\u201d) (part 7/15)",
+    "Section 9.03 Definitions (definitions \u201cLaw\u201d to \u201cMay 2023 RDO Common Stock Purchase Warrant\u201d) (part 9/15)",
+    "Section 2.01 Effect on Capital Stock (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "HSR Act waiting period expiration Hart-Scott-Rodino antitrust filing",
+   "hits": [
+    "6.04-p2",
+    "7.01",
+    "6.01",
+    "6.10",
+    "6.02-p2",
+    "6.04-p3"
+   ],
+   "labels": [
+    "Section 6.04 Required Efforts (part 2/5)",
+    "Section 7.01 Conditions to Each Party\u2019s Obligation To Effect the Transactions",
+    "Section 6.01 Proxy Statement (part 1/2)",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 1/8)",
+    "Section 6.02 Stockholders\u2019 Meeting (part 2/2)",
+    "Section 6.04 Required Efforts (part 3/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Stockholder Approval adoption of this Agreement majority of outstanding Shares Parent Securities issuance",
+   "hits": [
+    "6.11",
+    "3.03-p2",
+    "3.04",
+    "4.03",
+    "6.02",
+    "8.05"
+   ],
+   "labels": [
+    "Section 6.11 Sole Stockholder Approval; Parent Voting",
+    "Section 3.03 Capital Structure of the Company (part 2/3)",
+    "Section 3.04 Authority; Execution and Delivery; Enforceability",
+    "Section 4.03 Authority; Execution and Delivery; Enforceability",
+    "Section 6.02 Stockholders\u2019 Meeting (part 1/2)",
+    "Section 8.05 Amendment"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "9.10",
+   "label": "Section 9.10 Enforcement"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.14",
+   "label": "Section 6.14 Telecommunications and FCC Applications"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.04-p2",
+   "label": "Section 6.04 Required Efforts (part 2/5)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "press release announced Lockheed Martin Terran Orbital $0.25 per share premium",
+   "hits": [
+    "SIG",
+    "PRE",
+    "9.02",
+    "9.03-p7",
+    "9.03-p9",
+    "9.03-p12",
+    "2.01",
+    "6.08"
+   ],
+   "labels": [
+    "Signatures",
+    "Preamble Parties and recitals",
+    "Section 9.02 Notices",
+    "Section 9.03 Definitions (definitions \u201cFCPA\u201d to \u201cHazardous Materials\u201d) (part 7/15)",
+    "Section 9.03 Definitions (definitions \u201cLaw\u201d to \u201cMay 2023 RDO Common Stock Purchase Warrant\u201d) (part 9/15)",
+    "Section 9.03 Definitions (definitions \u201cPIPE Investment Obligation\u201d to \u201cRegulation S-K\u201d) (part 12/15)",
+    "Section 2.01 Effect on Capital Stock (part 1/2)",
+    "Section 6.08 Public Announcements"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "\"Review Laws\" means antitrust foreign investment national security Governmental Approvals definition",
+   "hits": [
+    "6.04-p2",
+    "3.05",
+    "4.04",
+    "9.03-p6",
+    "9.03-p15",
+    "9.03-p7"
+   ],
+   "labels": [
+    "Section 6.04 Required Efforts (part 2/5)",
+    "Section 3.05 No Conflicts; Governmental Approvals",
+    "Section 4.04 No Conflicts; Governmental Approvals",
+    "Section 9.03 Definitions (definitions \u201cEnvironmental Laws\u201d to \u201cFCC Rules\u201d) (part 6/15)",
+    "Section 9.03 Definitions (definitions \u201cTax Return\u201d to \u201cWarrant Agreements\u201d) (part 15/15)",
+    "Section 9.03 Definitions (definitions \u201cFCPA\u201d to \u201cHazardous Materials\u201d) (part 7/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Terran Orbital Lockheed Martin announce definitive agreement unaffected stock price closing first quarter 2025",
+   "hits": [
+    "SIG",
+    "PRE",
+    "9.02",
+    "8.01-p3",
+    "8.04-p2",
+    "9.03-p9",
+    "9.03-p7",
+    "8.01"
+   ],
+   "labels": [
+    "Signatures",
+    "Preamble Parties and recitals",
+    "Section 9.02 Notices",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 8.04 Termination Fee (part 2/4)",
+    "Section 9.03 Definitions (definitions \u201cLaw\u201d to \u201cMay 2023 RDO Common Stock Purchase Warrant\u201d) (part 9/15)",
+    "Section 9.03 Definitions (definitions \u201cFCPA\u201d to \u201cHazardous Materials\u201d) (part 7/15)",
+    "Section 8.01 Termination (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "FCC Consent Telecommunications Applications definition approval of the FCC",
+   "hits": [
+    "6.14",
+    "9.03-p15",
+    "3.23",
+    "EXI1",
+    "9.03-p6",
+    "EXI4"
+   ],
+   "labels": [
+    "Section 6.14 Telecommunications and FCC Applications",
+    "Section 9.03 Definitions (definitions \u201cTax Return\u201d to \u201cWarrant Agreements\u201d) (part 15/15)",
+    "Section 3.23 Telecommunications Licenses",
+    "Annex I-1",
+    "Section 9.03 Definitions (definitions \u201cEnvironmental Laws\u201d to \u201cFCC Rules\u201d) (part 6/15)",
+    "Annex I-4"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Parent obligations not subject to any condition regarding Parent's ability to obtain financing",
+   "hits": [
+    "4.07",
+    "6.04-p5",
+    "6.10",
+    "4.06",
+    "8.04-p3",
+    "4.04"
+   ],
+   "labels": [
+    "Section 4.07 Financing",
+    "Section 6.04 Required Efforts (part 5/5)",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 1/8)",
+    "Section 4.06 Litigation",
+    "Section 8.04 Termination Fee (part 3/4)",
+    "Section 4.04 No Conflicts; Governmental Approvals"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Telecommunications Authorizing Jurisdiction foreign jurisdictions transfer of control approval",
+   "hits": [
+    "6.14",
+    "3.23",
+    "9.03-p15",
+    "6.04-p2",
+    "4.08",
+    "3.05"
+   ],
+   "labels": [
+    "Section 6.14 Telecommunications and FCC Applications",
+    "Section 3.23 Telecommunications Licenses",
+    "Section 9.03 Definitions (definitions \u201cTax Return\u201d to \u201cWarrant Agreements\u201d) (part 15/15)",
+    "Section 6.04 Required Efforts (part 2/5)",
+    "Section 4.08 Compliance with Trade Control Laws",
+    "Section 3.05 No Conflicts; Governmental Approvals"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "CFIUS Committee on Foreign Investment in the United States",
+   "hits": [
+    "6.04-p2",
+    "9.03-p7",
+    "3.13",
+    "2.02-p3",
+    "6.10-p6",
+    "3.20-p2"
+   ],
+   "labels": [
+    "Section 6.04 Required Efforts (part 2/5)",
+    "Section 9.03 Definitions (definitions \u201cFCPA\u201d to \u201cHazardous Materials\u201d) (part 7/15)",
+    "Section 3.13 Compliance with Applicable Laws",
+    "Section 2.02 Distribution of Merger Consideration (part 3/4)",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 6/8)",
+    "Section 3.20 Government Contracts and Bids (part 2/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "PR-2",
+   "label": "(not found)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "6.04-p5",
+   "label": "Section 6.04 Required Efforts (part 5/5)"
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "closing of the Merger expected to occur fourth quarter 2024 first quarter 2025 press release",
+   "hits": [
+    "1.02",
+    "6.08",
+    "PRE",
+    "2.02-p4",
+    "8.01",
+    "1.03"
+   ],
+   "labels": [
+    "Section 1.02 Closing",
+    "Section 6.08 Public Announcements",
+    "Preamble Parties and recitals",
+    "Section 2.02 Distribution of Merger Consideration (part 4/4)",
+    "Section 8.01 Termination (part 1/3)",
+    "Section 1.03 Effective Time"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "Telecommunications Authorizing Jurisdictions definition Canada United Kingdom foreign regulators approval",
+   "hits": [
+    "6.14",
+    "3.23",
+    "9.03-p15",
+    "EXI4",
+    "3.05",
+    "3.13"
+   ],
+   "labels": [
+    "Section 6.14 Telecommunications and FCC Applications",
+    "Section 3.23 Telecommunications Licenses",
+    "Section 9.03 Definitions (definitions \u201cTax Return\u201d to \u201cWarrant Agreements\u201d) (part 15/15)",
+    "Annex I-4",
+    "Section 3.05 No Conflicts; Governmental Approvals",
+    "Section 3.13 Compliance with Applicable Laws"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "9.03-p6",
+   "label": "Section 9.03 Definitions (definitions \u201cEnvironmental Laws\u201d to \u201cFCC Rules\u201d) (part 6/15)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "press release Lockheed Martin Terran Orbital today announced",
+   "hits": [
+    "SIG",
+    "9.02",
+    "PRE",
+    "9.03-p7",
+    "6.08",
+    "9.03-p3",
+    "9.03-p9",
+    "9.03-p12"
+   ],
+   "labels": [
+    "Signatures",
+    "Section 9.02 Notices",
+    "Preamble Parties and recitals",
+    "Section 9.03 Definitions (definitions \u201cFCPA\u201d to \u201cHazardous Materials\u201d) (part 7/15)",
+    "Section 6.08 Public Announcements",
+    "Section 9.03 Definitions (definitions \u201cCompany Benefit Plan\u201d to \u201cCompany IT Systems\u201d) (part 3/15)",
+    "Section 9.03 Definitions (definitions \u201cLaw\u201d to \u201cMay 2023 RDO Common Stock Purchase Warrant\u201d) (part 9/15)",
+    "Section 9.03 Definitions (definitions \u201cPIPE Investment Obligation\u201d to \u201cRegulation S-K\u201d) (part 12/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Parent stockholder approval not required Parent Securities issued in connection with Merger",
+   "hits": [
+    "6.11",
+    "4.04",
+    "6.02",
+    "3.03-p2",
+    "6.10-p6",
+    "4.03"
+   ],
+   "labels": [
+    "Section 6.11 Sole Stockholder Approval; Parent Voting",
+    "Section 4.04 No Conflicts; Governmental Approvals",
+    "Section 6.02 Stockholders\u2019 Meeting (part 1/2)",
+    "Section 3.03 Capital Structure of the Company (part 2/3)",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 6/8)",
+    "Section 4.03 Authority; Execution and Delivery; Enforceability"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Section 6.02 Stockholders Meeting Stockholder Approval majority Shares outstanding DGCL 251",
+   "hits": [
+    "6.02",
+    "6.02-p2",
+    "6.11",
+    "8.01-p3",
+    "6.10-p6",
+    "3.03-p2"
+   ],
+   "labels": [
+    "Section 6.02 Stockholders\u2019 Meeting (part 1/2)",
+    "Section 6.02 Stockholders\u2019 Meeting (part 2/2)",
+    "Section 6.11 Sole Stockholder Approval; Parent Voting",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 6/8)",
+    "Section 3.03 Capital Structure of the Company (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "contingent value right deferred payment additional consideration milestone",
+   "hits": [
+    "2.02",
+    "2.01-p2",
+    "2.02-p2",
+    "2.03",
+    "2.07",
+    "2.02-p3"
+   ],
+   "labels": [
+    "Section 2.02 Distribution of Merger Consideration (part 1/4)",
+    "Section 2.01 Effect on Capital Stock (part 2/2)",
+    "Section 2.02 Distribution of Merger Consideration (part 2/4)",
+    "Section 2.03 Treatment of Company Equity Awards",
+    "Section 2.07 Treatment of FP Notes",
+    "Section 2.02 Distribution of Merger Consideration (part 3/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "exchange ratio adjustment collar stock price VWAP Parent common stock",
+   "hits": [
+    "2.01",
+    "3.03-p3",
+    "3.03",
+    "3.03-p2",
+    "2.02-p4",
+    "EXI3"
+   ],
+   "labels": [
+    "Section 2.01 Effect on Capital Stock (part 1/2)",
+    "Section 3.03 Capital Structure of the Company (part 3/3)",
+    "Section 3.03 Capital Structure of the Company (part 1/3)",
+    "Section 3.03 Capital Structure of the Company (part 2/3)",
+    "Section 2.02 Distribution of Merger Consideration (part 4/4)",
+    "Annex I-3"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Intervening Event Superior Proposal Acquisition Transaction 50% definition Company Termination Fee",
+   "hits": [
+    "8.04-p2",
+    "8.04",
+    "6.10-p8",
+    "6.10-p7",
+    "8.04-p3",
+    "9.03"
+   ],
+   "labels": [
+    "Section 8.04 Termination Fee (part 2/4)",
+    "Section 8.04 Termination Fee (part 1/4)",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 8/8)",
+    "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 7/8)",
+    "Section 8.04 Termination Fee (part 3/4)",
+    "Section 9.03 Definitions (definitions \u201c2027 Warrants\u201d to \u201cAcquisition Transaction\u201d) (part 1/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Stockholder Approval means the affirmative vote of holders of majority of outstanding Shares",
+   "hits": [
+    "3.04",
+    "6.11",
+    "6.02",
+    "4.03",
+    "3.03-p2",
+    "8.01-p3"
+   ],
+   "labels": [
+    "Section 3.04 Authority; Execution and Delivery; Enforceability",
+    "Section 6.11 Sole Stockholder Approval; Parent Voting",
+    "Section 6.02 Stockholders\u2019 Meeting (part 1/2)",
+    "Section 4.03 Authority; Execution and Delivery; Enforceability",
+    "Section 3.03 Capital Structure of the Company (part 2/3)",
+    "Section 8.01 Termination (part 3/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "closing price of Common Stock on unaffected date premium to the unaffected price",
+   "hits": [
+    "2.01",
+    "3.03-p3",
+    "6.09",
+    "3.03-p2",
+    "2.04",
+    "6.13"
+   ],
+   "labels": [
+    "Section 2.01 Effect on Capital Stock (part 1/2)",
+    "Section 3.03 Capital Structure of the Company (part 3/3)",
+    "Section 6.09 Section 16 Matters",
+    "Section 3.03 Capital Structure of the Company (part 2/3)",
+    "Section 2.04 Treatment of SPAC Warrants and Company Warrants (part 1/2)",
+    "Section 6.13 NYSE Delisting and Deregistration"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Regulatory approvals foreign jurisdictions Canada Investment Act Competition Act Export control approval Governmental Approval list Section 6.04(b) Company Disclosure Letter",
+   "hits": [
+    "6.04-p2",
+    "3.05",
+    "3.13",
+    "4.04",
+    "EXI3",
+    "EXI4"
+   ],
+   "labels": [
+    "Section 6.04 Required Efforts (part 2/5)",
+    "Section 3.05 No Conflicts; Governmental Approvals",
+    "Section 3.13 Compliance with Applicable Laws",
+    "Section 4.04 No Conflicts; Governmental Approvals",
+    "Annex I-3",
+    "Annex I-4"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "6.02",
+   "label": "Section 6.02 Stockholders\u2019 Meeting (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "4.04",
+   "label": "Section 4.04 No Conflicts; Governmental Approvals"
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "6.10-p2",
+   "label": "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation (part 2/8)"
+  },
+  {
+   "step": "submit",
+   "turn": 12,
+   "n": 1,
+   "pass": 15,
+   "fail": [
+    "outside_date_extension"
+   ],
+   "not_stated": 10
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 12,
+   "text": "The verifier rejected these fields:\n- outside_date_extension: value has 20 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 13,
+   "n": 2,
+   "pass": 16,
+   "fail": [],
+   "not_stated": 10
+  }
+ ]
+}

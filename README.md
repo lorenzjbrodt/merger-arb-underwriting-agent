@@ -58,13 +58,16 @@ python -m pytest -q                                             # offline tests,
 - **Timing tool** ([results/timing_eval.md](results/timing_eval.md)), P1's split (train 2001-2018, test 2019-2025,
   1,026 deals): MAE 50.43 days with public inputs only, vs 63.52 for the median by deal type and 46.43 vs 40.15 for the
   stated date on deals that state one; P1's model with licensed features reaches 47.10.
-- **Blind evaluation kit** ([eval/README.md](eval/README.md)): 20 stratified 2024-2025 deals (18 closed), keyword-only
-  labeling packets, a labels template, agent runs for all four versions, and `eval/score.py` (field accuracy, citation
-  validity, abstention precision, hallucination rate, cost, latency, timing error). **Waiting for hand labels.**
+- **Held-out evaluation** ([eval/README.md](eval/README.md)): 20 stratified 2024-2025 deals (18 closed), never used for
+  development; keyword-only labeling packets, a labels template, and `eval/score.py` (field accuracy, citation
+  validity, abstention precision, hallucination rate, cost, latency, timing error). Each frozen pipeline (1.0, 1.1 =
+  git tag `pipeline-1.1`) ran the 20 deals once. Label-free results for 1.1: citation validity 0% (v0), 94% (v1), 94% (v2), 97% (v3); cost per deal $0.104 (v1), $0.006 (v2), $0.020 (v3); on the 18 closed deals the timing tool (v3 terms) misses the closing by 27.3 days on average, against 34.2 for P1's median by deal type and 37.5 for the stated date (13 deals).
+  **Accuracy waits for the blind hand labels.**
 
 ## Limitations and risks
 
-- The verifier proves grounding, not meaning (a 45-day "window shop" passed as a go-shop); a person signs off.
+- The verifier proves grounding plus a few narrow meaning rules (a 45-day "window shop" once passed as a go-shop);
+  other misreadings are possible, so a person signs off on the key terms.
 - Break risk is the market's (P1: no model beat the day-1 spread); the 31.21% loss and topping odds are P1 averages.
 - Live EDGAR downloads need `SEC_USER_AGENT`; the recorded deals are closed, so their prices are labelled illustrative.
 - Licensed data (Capital IQ, CRSP, Compustat) never enters this repo: the timing model trained on it stays in

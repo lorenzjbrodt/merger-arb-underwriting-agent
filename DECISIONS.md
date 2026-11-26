@@ -149,8 +149,29 @@ Every choice made while building the agent without asking, with the reason. Newe
     unsolicited bids) pass as a go-shop. For the go-shop fields the verifier now fails a quote whose surrounding text or
     defined term is about a window-shop period, or that comes from the definition of a term that is not a go-shop term.
     Rules like this are cheap, deterministic and narrow; each one should come from an observed failure.
-28. **What was rerun after the verifier changes** (decisions 23 and 27). v0-v2 are single calls whose answers do not
-    depend on the verifier: they were re-checked without any LLM call. v3 talks to the verifier inside its loop, so v3
-    was rerun on all 23 deals; every turn up to the first submission is an identical request and comes from the cache,
-    so only the turns after a changed verdict cost anything. Memos were rebuilt only where their facts changed (an
-    unchanged request is a cache hit).
+28. **What was rerun after the verifier changes** (decisions 23 and 27). On the demo deals the whole pipeline was rerun
+    and re-recorded (replays are stamped `pipeline_version` 1.1). Every request identical to an earlier one is a cache
+    hit, so this cost only the v3 turns after a changed verdict and the memo whose facts changed (EA's).
+
+## Evaluation discipline (from the PM, mid-session)
+
+29. **The 20 evaluation deals are a held-out test set.** Prompts, tools and verifier rules are developed only on the
+    three demo deals (EA, Cidara, Kenvue) plus at most five extra dev deals outside the evaluation set; so far one was
+    added, Couchbase (dev deal 4, a real go-shop, used to check that the window-shop rule keeps genuine go-shops). The
+    pipeline is frozen before each evaluation run and each frozen version runs the 20 deals once, into its own folder:
+    - **pipeline 1.0** (`eval/runs/1.0/`): the code at 20:19 on 2026-11-25, before the verifier calibration;
+    - **pipeline 1.1** (`eval/runs/1.1/`, git tag `pipeline-1.1`): + decisions 23 and 27, all derived from demo deals.
+    `eval/run_eval.py` writes only to the folder of the version it runs (`mua.PIPELINE_VERSION`) and no longer re-checks
+    stored runs in place; `eval/score.py --pipeline X` scores one version.
+30. **Audit of what happened before the rule** (so nothing is hidden). No pipeline change came from evaluation outputs:
+    the verifier rules came from EA and Kenvue, the ticker fix from Cidara, and the chunker was built on the whole pool of
+    2024-2025 agreements *before* the evaluation set was drawn from that pool (no agent output involved). The first
+    draw of evaluation deals was discarded because the stratification heuristic tagged Frontier (an all-cash deal, a
+    known fact) as stock; the heuristic was fixed and the deals redrawn with the same seed. While pipeline 1.0 ran,
+    its progress log showed per-run counts (pass / fail / not stated, cost), and label-free aggregates were computed
+    on partial runs; no evaluation values or quotes were opened. The "not returned" rule (decision 24) came from Kenvue's
+    v0 reply; two evaluation deals showed the same count pattern in the log. The scorer test used three dummy label
+    rows (E01, E06, E11) that partly contained real values I knew from memory (offer prices); they were deleted and
+    changed nothing. One test of the old in-place re-check rewrote E01's 1.0 files with 1.1 rules (no status changed;
+    only the summary gained a `missing` count). Because no change was informed by test outputs, there is no
+    "v3.1 (after seeing test failures)" run; if one is ever needed, it gets that name and its own folder.

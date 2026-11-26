@@ -1,0 +1,323 @@
+{
+ "pipeline": "1.1",
+ "deal_id": "E17",
+ "company": "Berry Corp (bry)",
+ "cik": "0001705873",
+ "announce_date": "2025-09-16",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 16,
+  "fail": 3,
+  "missing": 0,
+  "not_stated": 7,
+  "given": 19,
+  "pass_rate": 0.842
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "California Resources Corporation",
+   "section": "S11",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "California Resources Corporation, a Delaware corporation"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-09-14",
+   "section": "S11",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of September 14, 2025"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "to combine in an all-stock transaction valuing Berry"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.0718,
+   "section": "S20",
+   "section_id": "2.1",
+   "section_label": "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+   "quote": "shall be converted into, and become exchangeable for 0.0718 (the \u201cExchange Ratio\u201d) shares of Parent Common Stock"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "to combine in an all-stock transaction valuing Berry"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S42",
+   "section_id": "4.3",
+   "section_label": "Section 4.3 Authority; No Violations; Consents and Approvals",
+   "quote": "subject only to adoption of this Agreement and the Transactions, including the Merger, by the holders of a majority of the outstanding shares of Company Common Stock"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S137",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+   "quote": "This Agreement shall have been duly adopted by holders of shares of Company Common Stock constituting the Requisite Company Vote"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S83",
+   "section_id": "5.3",
+   "section_label": "Section 5.3 Authority; No Violations; Consents and Approvals",
+   "quote": "No vote of holders of capital stock of Parent is necessary to approve this Agreement and the Transactions."
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S137",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+   "quote": "Any waiting period applicable to the Merger and under the HSR Act shall have been terminated or shall have expired"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S137",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+   "quote": "The respective obligation of each Party to consummate the Merger is subject to the satisfaction or waiver at or prior to the Effective Time of each of the following conditions"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "FERC"
+   ],
+   "section": "S137",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+   "quote": "the FERC Approval shall have been received and shall be in full force and effect"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S135",
+   "section_id": "6.20-p3",
+   "section_label": "Section 6.20 Financing Cooperation",
+   "quote": "obtaining the Financing is not a condition to the obligations of the parties to consummate the Transactions"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 12044370.0,
+   "section": "S145",
+   "section_id": "8.5",
+   "section_label": "Section 8.5 Effect of Termination and Abandonment",
+   "quote": "the Company shall pay a termination fee of $12,044,370.00"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 5000000.0,
+   "section": "S175",
+   "section_id": "EXA-p10",
+   "section_label": "Annex A (definition of \u201cParent Expense Reimbursement\u201d)",
+   "quote": "provided, however, that in no event shall the Parent Expense Reimbursement exceed $5,000,000.00"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "fail",
+   "reasons": [
+    "value has 5000000, 8.5 but the quote does not"
+   ],
+   "value": "Parent Expense Reimbursement (capped at $5,000,000) is payable by Parent to the Company if the Agreement is terminated at the Outside Date or under the Parent-side termination rights tied to Specified Effects (Sec. 8.5(d)); not a standard termination fee.",
+   "section": "S146",
+   "section_id": "8.5-p2",
+   "section_label": "Section 8.5 Effect of Termination and Abandonment",
+   "quote": "Parent shall pay the Company the Parent Expense Reimbursement by wire transfer of immediately available cash funds"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-03-14",
+   "section": "S142",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination by Mutual Written Consent",
+   "quote": "the Merger shall not have been consummated by 5:00 p.m., (Pacific Time) on March 14, 2026"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "value has 7.1 but the quote does not"
+   ],
+   "value": "If only the Regulatory Approvals condition (7.1(c)) is unsatisfied, either Party may extend the Outside Date by three months by written notice at least five Business Days before the then-current date; a second three-month extension is available on the same basis if the only unsatisfied condition is still Regulatory Approvals.",
+   "section": "S142",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination by Mutual Written Consent",
+   "quote": "either Party may extend the Outside Date by three months by delivery of written"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the first quarter of 2026",
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "which is expected to close in the first quarter of 2026"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S151",
+   "section_id": "9.5",
+   "section_label": "Section 9.5 Specific Performance",
+   "quote": "each Party shall be entitled to enforce specifically the terms and provisions of this Agreement and to obtain an injunction"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 137117,
+  "output_tokens": 5701,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.099015,
+  "llm_seconds": 41.16,
+  "cached_calls": 1,
+  "wall_seconds": 0.0
+ },
+ "timing": {
+  "days": 100.1,
+  "date": "2025-12-25",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 90.6,
+  "hi_days": 199.2,
+  "lo_date": "2025-12-16",
+  "hi_date": "2026-04-03",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2026-01-01",
+  "hi": "2026-03-31",
+  "mid": "2026-02-14",
+  "lo_days": 107,
+  "hi_days": 196,
+  "days": 151,
+  "text": "in the first quarter of 2026"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

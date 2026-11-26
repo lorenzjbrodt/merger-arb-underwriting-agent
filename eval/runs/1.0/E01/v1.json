@@ -1,0 +1,314 @@
+{
+ "deal_id": "E01",
+ "company": "Apartment Income REIT Corp.",
+ "cik": "0001820877",
+ "announce_date": "2024-04-09",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 20,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 6,
+  "given": 20,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Apex Purchaser LLC, Aries Purchaser LLC and Astro Purchaser LLC (collectively, Parent)",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Astro Purchaser LLC, a Delaware limited liability company (\u201cBuyer 3\u201d and, together with Buyer 1 and Buyer 2, collectively, \u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-04-07",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of April 7, 2024, is entered into by and among"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 39.12,
+   "section": "3.01",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect of the Merger on Capital Stock",
+   "quote": "an amount in cash equal to $39.12 per share"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 39.12,
+   "section": "3.01",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect of the Merger on Capital Stock",
+   "quote": "an amount in cash equal to $39.12 per share"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "3.01",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect of the Merger on Capital Stock",
+   "quote": "an amount in cash equal to $39.12 per share"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub will merge with and into the Company, with the Company surviving such merger"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "4.02",
+   "section_id": "4.02",
+   "section_label": "Section 4.02 Authority",
+   "quote": "Except for the Required Company Stockholder Approval, no vote of the holders of Company Capital Stock"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.02",
+   "section_id": "5.02",
+   "section_label": "Section 5.02 Authority",
+   "quote": "No vote of, or consent by, the holders of any equity interests of Parent is necessary to authorize"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "6.03",
+   "section_id": "6.03",
+   "section_label": "Section 6.03 Governmental Consents and Filings",
+   "quote": "(A) obtain termination or expiration of any waiting period and such approvals, consents and clearances as may be necessary"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "The respective obligations of each party to consummate the Merger are subject to the satisfaction"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.08-p2",
+   "section_id": "5.08-p2",
+   "section_label": "Section 5.08 Financial Capacity",
+   "quote": "are not subject to, or conditioned on, Parent\u2019s or Merger Sub\u2019s receipt of financing."
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 183000000.0,
+   "section": "1.01-p7",
+   "section_id": "1.01-p7",
+   "section_label": "Section 1.01 Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means an amount in cash equal to $183,000,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 550000000.0,
+   "section": "8.03",
+   "section_id": "8.03",
+   "section_label": "Section 8.03 Termination Fee",
+   "quote": "an amount equal to $550,000,000 (the \u201cParent Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Company termination under Section 8.01(f) (Terminating Parent Breach) or Section 8.01(i) (Parent failure to close after conditions satisfied)",
+   "section": "8.03",
+   "section_id": "8.03",
+   "section_label": "Section 8.03 Termination Fee",
+   "quote": "If, but only if, this Agreement is validly terminated by the Company pursuant to Section 8.01(f) or Section 8.01(i)"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-10-07",
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "on or before 5:00 p.m. (Eastern Time) on October 7, 2024"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Extendable at either Parent's or the Company's option, by written notice, to 5:00 p.m. (Eastern Time) on January 7, 2025, if the Section 7.01(b) no-injunction condition is unsatisfied solely due to a Governmental Order arising from a Governmental Authority proceeding",
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "to 5:00 p.m. (Eastern Time) on January 7, 2025, if the condition set forth in Section 7.01(b) has not been satisfied"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-05-12",
+   "section": "1.01-p8",
+   "section_id": "1.01-p8",
+   "section_label": "Section 1.01 Definitions (definition of \u201cExcluded Party\u201d)",
+   "quote": "prior to 11:59 p.m. (New York City time) on May 12, 2024 (the \u201cFirst Period Expiration Time\u201d)"
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 92000000.0,
+   "section": "8.03",
+   "section_id": "8.03",
+   "section_label": "Section 8.03 Termination Fee",
+   "quote": "the Company shall instead pay, or cause to be paid, to Parent $92,000,000 prior to or concurrently with such termination"
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the third quarter of 2024",
+   "section": "PR-2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "I expect the transaction will close in the third quarter of 2024."
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.02",
+   "section_id": "9.02",
+   "section_label": "Section 9.02 Remedies Cumulative; Specific Performance",
+   "quote": "the Parent Parties shall be entitled to an injunction or injunctions, specific performance and other equitable relief"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 140932,
+  "output_tokens": 5516,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.100937,
+  "llm_seconds": 40.65,
+  "cached_calls": 0,
+  "wall_seconds": 40.65
+ },
+ "timing": {
+  "days": 112.7,
+  "date": "2024-07-31",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 91.9,
+  "hi_days": 161.0,
+  "lo_date": "2024-07-10",
+  "hi_date": "2024-09-17",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2024-07-01",
+  "hi": "2024-09-30",
+  "mid": "2024-08-15",
+  "lo_days": 83,
+  "hi_days": 174,
+  "days": 128,
+  "text": "in the third quarter of 2024"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}
