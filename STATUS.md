@@ -20,24 +20,31 @@
 - **Timing tool:** MAE 50.43 days on P1's 1,026 test deals with public inputs only (median by deal type 63.52; P1's
   model with licensed inputs 47.10); 6.28 days better than the parties' stated date on deals that state one
   (`results/timing_eval.md`).
-- **Held-out evaluation (Milestone 3):** 20 stratified deals (`eval/deals.csv`, 18 closed), keyword-only packets
-  (`eval/packets/`), `eval/labels_template.csv`, `eval/score.py` (tested with dummy labels, then deleted). Each frozen
+- **Held-out evaluation (Milestone 3), now labelled:** 20 stratified deals (`eval/deals.csv`, 18 closed), keyword-only
+  packets (`eval/packets/`), labels in `eval/labels.csv` (sha256 `1b096ef7…d4fc`, unchanged), `eval/score.py`. Each frozen
   pipeline ran the 20 deals once: 1.0 (before the demo-deal verifier calibration), 1.1 and 1.2 (identical to 1.1: the
-  evaluation never uses market prices). Label-free results
-  (`results/eval_label_free_1.0.md`, `results/eval_label_free_1.1.md`):
+  evaluation never uses market prices). **Labeling method:** a separate reviewer model (not the session that built the
+  agent) labelled all 20 deals blind, from the packets and the cached filings only, with one verbatim quote (or an
+  explicit "evidence by absence" line) per label; conventions and the judgment calls most open to dispute are in
+  `eval/labels_evidence.md`. **Pending:** Lorenz's blind hand spot check of E02, E03, E07, E08, E09
+  (`eval/spotcheck_template.csv` -> `eval/spotcheck_lorenz.csv`, then `python eval/spotcheck.py`). Results for pipeline 1.1
+  (`results/eval_scores_1.1.md`; 1.0 and 1.2 in their own files; all three reproduce exactly from `eval/runs/`):
 
-  | Pipeline | Version | Values given / not stated per deal | Citation validity | Cost per deal (calls as if live) | LLM seconds per deal | Timing MAE, days (18 closed deals) |
-  |---|---|---:|---:|---:|---:|---:|
-  | 1.0 | v0 | 5.2 / 12.2 | 0% | $0.001 | 9 | 45.8 |
-  | 1.0 | v1 | 16.2 / 8.4 | 93% | $0.104 | 42 | 37.7 |
-  | 1.0 | v2 | 14.2 / 11.8 | 92% | $0.006 | 22 | 25.0 |
-  | 1.0 | v3 | 16.9 / 9.2 | 96% | $0.021 | 97 | 26.6 |
-  | 1.1 | v0 | 5.2 / 12.2 | 0% | $0.001 | 9 | 45.8 |
-  | 1.1 | v1 | 16.2 / 8.4 | 94% | $0.104 | 42 | 37.7 |
-  | 1.1 | v2 | 14.2 / 11.8 | 94% | $0.006 | 22 | 25.0 |
-  | 1.1 | v3 | 16.9 / 9.2 | 97% | $0.020 | 96 | 27.3 |
+  | Version | Field accuracy | Accuracy of verified values | Citation validity | Abstention precision | Hallucination rate | Cost per deal |
+  |---|---:|---:|---:|---:|---:|---:|
+  | v0 model alone | 25.4% | n/a | 0.0% | 16.5% | 0.0% | $0.001 |
+  | v1 long context | 86.5% | 99.4% | 93.8% | 54.3% | 7.4% | $0.104 |
+  | v2 retrieval | 76.7% | 99.3% | 93.7% | 37.1% | 3.7% | $0.006 |
+  | v3 agent | 89.6% | 98.1% | 97.0% | 65.0% | 3.7% | $0.020 |
 
-  Timing benchmarks on the same closed deals: P1's median by deal type 34.2 days (18 deals); the parties' stated date 37.5 days (13 deals that state one).
+  193 labelled values and 27 "not stated"/"none" cells. Timing on the 18 closed deals: v3's terms 27.3 days off,
+  P1's median by deal type 34.2, the stated date 37.5 (13 deals). **Error analysis**
+  (`results/eval_error_analysis_1.1.md`): v3 disagrees with 21 of 220 label cells; of the 17 in the 15 open deals,
+  9 are abstentions on an implicit "no", 4 approvals only in a non-public schedule, 2 real errors (E17 missed an
+  explicit "financing is not a condition"; E20's press release sat outside the two-day search window) and 2 wrong
+  values that passed the verifier (E01 read a window-shop as a 35-day go-shop; E18 called cash plus a cash CVR
+  "mixed"); 0 definitional questions; 4 are in the spot-check deals and stay hidden until the spot check is done.
+  No label is disputed.
 
 ## Evaluation discipline
 
@@ -50,8 +57,10 @@ EA, Cidara, Kenvue, Couchbase, PTC; up to eight allowed), freeze as 1.3, run the
 
 ## What does not work yet
 
-- **Accuracy, abstention precision and hallucination rate are not measured yet:** they need the blind hand labels
-  (`eval/labels.csv`).
+- **What the evaluation found** (no fix applied: held-out rule): condition fields have no rule for an implicit "no";
+  schedule-only approvals cannot be named; the press-release search window is two days; the verifier cannot tell
+  whether a quote supports a category or a yes/no value (E18, and `cfius_required = false` with quotes that do not
+  mention CFIUS); the window-shop rule keys on words and missed E01.
 - **Memo framing (seen on PTC):** the summary weighs the raw market-implied p_mkt (14.8%) against the 12.8% break-even
   and omits the calibrated P(break) of 2.6% that the memo's own table shows; one thesis breaker compares a spread with
   a probability. The numbers check cannot catch this, since every number is right.
@@ -78,8 +87,12 @@ at least $8 of the Parley balance (about $26.70 when the rule changed) stays uns
 
 ## Next steps
 
-1. Label the 20 deals blind from the packets, then `python eval/score.py --pipeline 1.2` (and 1.1, 1.0).
+1. Lorenz's blind spot check of E02, E03, E07, E08, E09, then `python eval/spotcheck.py` and the error analysis of
+   those five deals.
 2. Slides (5-10, on the agentic workflow) and the 2-minute video, from the app's replay mode (PTC first) and the
    evaluation tables.
-3. Pipeline 1.3 on the demo and dev deals only: a code-written break-risk comparison in the memo, and better reading of
-   foreign-investment conditions; freeze, then run the 20 deals once.
+3. Any fix that the evaluation motivates (implicit "no" for condition fields, a wider press-release search, a check
+   that a quote supports a category or yes/no, a go-shop rule based on solicitation language) is "after seeing test
+   failures" by the held-out rule: develop it on the demo and dev deals, freeze it under that name, run the 20 deals
+   once, and report it next to 1.1, never instead of it. The memo's break-risk comparison (seen on PTC) can go in the
+   same version.

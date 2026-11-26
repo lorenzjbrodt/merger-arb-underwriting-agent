@@ -59,11 +59,24 @@ python -m pytest -q                                             # offline tests,
 - **Timing tool** ([results/timing_eval.md](results/timing_eval.md)), P1's split (train 2001-2018, test 2019-2025,
   1,026 deals): MAE 50.43 days with public inputs only, vs 63.52 for the median by deal type and 46.43 vs 40.15 for the
   stated date on deals that state one; P1's model with licensed features reaches 47.10.
-- **Held-out evaluation** ([eval/README.md](eval/README.md)): 20 stratified 2024-2025 deals (18 closed), never used for
-  development; keyword-only labeling packets, a labels template, and `eval/score.py` (field accuracy, citation
-  validity, abstention precision, hallucination rate, cost, latency, timing error). Each frozen pipeline (1.0, 1.1, 1.2;
-  git tags `pipeline-1.x`) ran the 20 deals once. Label-free results for 1.1: citation validity 0% (v0), 94% (v1), 94% (v2), 97% (v3); cost per deal $0.104 (v1), $0.006 (v2), $0.020 (v3); on the 18 closed deals the timing tool (v3 terms) misses the closing by 27.3 days on average, against 34.2 for P1's median by deal type and 37.5 for the stated date (13 deals).
-  **Accuracy waits for the blind hand labels.**
+- **Held-out evaluation** ([eval/README.md](eval/README.md)): 20 stratified 2024-2025 deals (18 closed), never used
+  for development; each frozen pipeline (1.0, 1.1, 1.2; git tags `pipeline-1.x`) ran them once. **Labels:** written
+  blind by a separate reviewer model (not the session that built the agent) from the keyword packets and the filings,
+  one verbatim quote per label, conventions in [eval/labels_evidence.md](eval/labels_evidence.md); a blind hand spot
+  check of 5 deals is pending (`eval/spotcheck.py`). Pipeline 1.1 (193 labelled values, 27 "not stated"/"none" cells):
+
+| Version | Field accuracy | Accuracy of verified values | Citation validity | Abstention precision | Hallucination rate | Cost per deal |
+|---|---:|---:|---:|---:|---:|---:|
+| v0 model alone | 25.4% | n/a | 0.0% | 16.5% | 0.0% | $0.001 |
+| v1 long context | 86.5% | 99.4% | 93.8% | 54.3% | 7.4% | $0.104 |
+| v2 retrieval | 76.7% | 99.3% | 93.7% | 37.1% | 3.7% | $0.006 |
+| v3 agent | 89.6% | 98.1% | 97.0% | 65.0% | 3.7% | $0.020 |
+
+  Timing on the 18 closed deals: v3's terms give a forecast 27.3 days off on average, against
+  34.2 for P1's median by deal type and 37.5 for the stated date (13 deals). Of v3's 17
+  disagreements in the 15 deals outside the spot check, 13 are conventions (an implicit "no", approvals in non-public
+  schedules), 2 are real errors and 2 are wrong values with genuine quotes:
+  [results/eval_error_analysis_1.1.md](results/eval_error_analysis_1.1.md).
 
 ## Limitations and risks
 
