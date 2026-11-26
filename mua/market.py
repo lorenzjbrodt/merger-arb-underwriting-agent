@@ -30,9 +30,18 @@ def _yf_history(ticker: str, start: date, end: date) -> pd.DataFrame | None:
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")
             h = yf.Ticker(ticker).history(start=start.isoformat(), end=end.isoformat(), auto_adjust=False)
-        return h if h is not None and len(h) else None
+        return complete_bars(h)
     except Exception:  # noqa: BLE001
         return None
+
+
+def complete_bars(h: pd.DataFrame | None) -> pd.DataFrame | None:
+    """Daily bars with a close. During the trading day yfinance returns today's unfinished bar with a NaN close
+    (pipeline 1.2 fix: 1.1 passed that NaN on as the price)."""
+    if h is None or not len(h):
+        return None
+    h = h[h["Close"].notna()]
+    return h if len(h) else None
 
 
 def last_price(ticker: str) -> dict | None:

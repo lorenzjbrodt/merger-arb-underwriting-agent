@@ -175,3 +175,13 @@ Every choice made while building the agent without asking, with the reason. Newe
     changed nothing. One test of the old in-place re-check rewrote E01's 1.0 files with 1.1 rules (no status changed;
     only the summary gained a `missing` count). Because no change was informed by test outputs, there is no
     "v3.1 (after seeing test failures)" run; if one is ever needed, it gets that name and its own folder.
+
+## Live demo deal (after `SEC_USER_AGENT` was set)
+
+31. **Pipeline 1.2: a bug in the live quote path.** Run during the trading day, yfinance returns today's unfinished bar
+    with a NaN close, and `market.last_price` (pipeline 1.1) passed that NaN on as the target price, which blocks a
+    live run. Found and fixed on the dev-deal tickers KMB and MRK (the acquirers in Kenvue and Cidara), with an offline
+    unit test: bars without a close are skipped, so the price is the last complete close (dated in the memo). Nothing
+    else changed; extraction, verifier, timing and memo are as in 1.1. Frozen as git tag `pipeline-1.2`; per the
+    evaluation rule it ran the 20 held-out deals once (`eval/runs/1.2/`). The evaluation never uses market prices, so
+    every request was a cache hit and the label-free results equal 1.1's.

@@ -116,3 +116,12 @@ def test_meaning_rule_window_shop_is_not_a_go_shop():
     assert bad["status"] == "fail" and bad["reasons"][0].startswith("meaning")
     good = check_field("go_shop_days", {"value": 30, "section": sec, "quote": "the date that is thirty (30) days after the date of this Agreement"}, ch)
     assert good["status"] == "pass"
+
+
+def test_live_quote_skips_unfinished_bar():
+    import pandas as pd
+    from mua.market import complete_bars
+    h = pd.DataFrame({"Close": [107.72, 108.70, float("nan")]}, index=pd.to_datetime(["2026-11-23", "2026-11-24", "2026-11-25"]))
+    c = complete_bars(h)
+    assert len(c) == 2 and c["Close"].iloc[-1] == 108.70
+    assert complete_bars(pd.DataFrame({"Close": [float("nan")]})) is None
