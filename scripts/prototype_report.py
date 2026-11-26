@@ -23,7 +23,8 @@ def main() -> None:
          "illustrative one at P1's median day-1 spread (1.20%), labelled as such in the memo. Recorded runs: `replays/`; memos: "
          "`results/memos/`. Extraction model claude-haiku-5-5 (effort low), memo claude-sonnet-5-5 (effort low).", "",
          "**Found** = fields with a value; **verified** = values whose quote the verifier found verbatim in the cited section with every "
-         "number of the value in it; **not stated** = abstentions (26 fields in all). Tokens include prompt-cache reads.", ""]
+         "number of the value in it; **not stated** = abstentions; **not returned** = no usable answer (e.g. no JSON). 26 fields in all. "
+         "Tokens include prompt-cache reads.", ""]
     tot = {}
     for r in runs:
         d = r["deal"]
@@ -32,17 +33,17 @@ def main() -> None:
               f"Agreement `{d['agreement']['filename']}` ({d['passages']} passages after chunking). EDGAR shows the deal closed on "
               f"{cl.get('date', 'n/a')}; the timing tool forecast {r['timing']['date']} ({r['timing']['days']:.0f} days, 80% interval "
               f"{r['timing'].get('lo_date')} to {r['timing'].get('hi_date')}). Memo gate: **{r['memo']['gate']}**.", "",
-              "| Version | Found | Verified | Failed | Not stated | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |",
-              "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+              "| Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |",
+              "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
         for v, e in r["versions"].items():
             s, u = e["verify"]["summary"], e["usage"]
             L.append(f"| {v} {VERSIONS[v].split(' (')[0].lower()} | {s['given']} | {s['pass']} | {s['fail']} | {s['not_stated']} | "
-                     f"{'n/a' if s['pass_rate'] is None else format(s['pass_rate'], '.0%')} | {u['llm_calls']} | {u['input_tokens']:,} | "
+                     f"{s.get('missing', 0)} | {'n/a' if s['pass_rate'] is None else format(s['pass_rate'], '.0%')} | {u['llm_calls']} | {u['input_tokens']:,} | "
                      f"{u['output_tokens']:,} | ${u['cost_usd']:.4f} | {u['llm_seconds']:.0f} |")
             t = tot.setdefault(v, [0, 0, 0, 0, 0.0, 0.0])
             t[0] += s["given"]; t[1] += s["pass"]; t[2] += s["not_stated"]; t[3] += u["input_tokens"]; t[4] += u["cost_usd"]; t[5] += u["llm_seconds"]
         m = r["memo"]
-        L += [f"| memo (claude-sonnet-5-5) | | | | | | {len(m['calls'])} | {sum(c['input_tokens'] for c in m['calls']):,} | "
+        L += [f"| memo (claude-sonnet-5-5) | | | | | | | {len(m['calls'])} | {sum(c['input_tokens'] + c.get('cache_read_input_tokens', 0) + c.get('cache_creation_input_tokens', 0) for c in m['calls']):,} | "
               f"{sum(c['output_tokens'] for c in m['calls']):,} | ${m['cost_usd']:.4f} | {m['seconds']:.0f} |", ""]
     L += ["## All three deals", "", "| Version | Found | Verified | Pass rate | Not stated | Cost | LLM seconds |", "|---|---:|---:|---:|---:|---:|---:|"]
     for v, t in tot.items():

@@ -129,3 +129,14 @@ Every choice made while building the agent without asking, with the reason. Newe
     `eval/runs/`, which the labeler should not open before labeling. Packets show plain keyword hits, never agent output.
 22. **Closing dates** from EDGAR: the completion 8-K (Item 2.01 together with 3.01, 3.03, 5.01 or 5.03; its event date),
     else Form 25, else Form 15. Item 2.01 alone is not enough: targets also report their own acquisitions and spin-offs.
+23. **Verifier calibration after the first runs** (no LLM calls needed: `reverify` re-checks stored answers). Two rules
+    were too strict and produced false alarms: (a) a quote cited to one part of a long section but found in another
+    part of the same section now passes; (b) section cross-references in a free-text value ("termination under Section
+    8.1(d)") no longer have to appear in the quote, since they are not deal figures. Amounts, dates and day counts still
+    must. The recorded replays and the evaluation runs were re-verified with the final rules.
+24. **"Not returned" is not "wrong".** When a reply has no parsable JSON (v0 on Kenvue answered in prose and declined to
+    fill the schema), its fields count as *not returned*: they are excluded from "found" and from citation validity, and
+    reported separately. A returned value that fails a check stays a failure.
+25. **Evaluation spend.** v1 is the expensive rung: whole agreements run 110-190K tokens and Haiku 5.5 bills prompts over
+    100K tokens at the long-context rate, about $0.10 per deal; v3 costs about $0.02 per deal thanks to prompt caching;
+    v2 under $0.01. All four versions were run on all 20 evaluation deals under the session cap.

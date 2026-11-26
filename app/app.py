@@ -21,7 +21,7 @@ from mua import pipeline as P  # noqa: E402
 from mua.extract import VERSIONS  # noqa: E402
 
 st.set_page_config(page_title="Deal Underwriting Agent", page_icon="📑", layout="wide")
-st.markdown("<style>.block-container{padding-top:1.4rem} div[data-testid='stMetricValue']{font-size:1.25rem}</style>",
+st.markdown("<style>.block-container{padding-top:3.6rem} div[data-testid='stMetricValue']{font-size:1.25rem}</style>",
             unsafe_allow_html=True)
 
 has_key = llm.has_key()
@@ -119,12 +119,12 @@ with right:
         st.error(e["error"])
     tabs = st.tabs(["Verifier", "Tool calls" if v == "v3" else ("Retrieved" if v == "v2" else "Prompt"), "Sections", "Numbers", "Calls"])
     with tabs[0]:
-        rows = [{"field": n, "status": r["status"], "value": json.dumps(r["value"]) if isinstance(r["value"], (list, dict)) else r["value"],
+        mark = {"pass": "✅ pass", "fail": "❌ fail", "not stated": "· not stated"}
+        rows = [{"field": n, "status": mark.get(r["status"], r["status"]),
+                 "value": json.dumps(r["value"]) if isinstance(r["value"], (list, dict)) else (None if r["value"] is None else str(r["value"])),
                  "section": r["section_label"] or r["section"], "why": "; ".join(r["reasons"]), "quote": r["quote"]}
                 for n, r in e["verify"]["fields"].items()]
-        df = pd.DataFrame(rows)
-        st.dataframe(df.style.apply(lambda c: [("background-color:#e8f5e9" if x == "pass" else "background-color:#ffebee" if x == "fail" else "")
-                                               for x in c], subset=["status"]), hide_index=True, height=420)
+        st.dataframe(pd.DataFrame(rows), hide_index=True, height=420)
     with tabs[1]:
         if v == "v3":
             for step in e.get("trace", []):

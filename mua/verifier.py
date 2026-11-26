@@ -161,6 +161,9 @@ def value_numbers(name: str, v) -> tuple[list[float], list[date]]:
     if t == "number_or_date":
         return [float(v)], []
     text = " ".join(v) if isinstance(v, list) else str(v)
+    # cross-references ("Section 8.1(d)", "Sections 7.1(b) and 7.1(c)") are not deal figures: not required in the quote
+    text = re.sub(r"(?:Sections?|§§?)\s*\d+(?:\.\d+)*(?:\([a-zA-Z0-9]+\))*(?:\s*(?:,|and|or|through|to)\s*\d+(?:\.\d+)*(?:\([a-zA-Z0-9]+\))*)*",
+                  " ", text)
     nums = [float(x.replace(",", "")) for x in re.findall(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)", norm(text))]
     return nums, sorted(dates_in(text))
 
@@ -233,8 +236,10 @@ def verify(fields: dict | None, chunks: list[Chunk], markers: dict[str, str] | N
     fields = fields if isinstance(fields, dict) else {}
     per = {n: check_field(n, fields.get(n), chunks, markers) for n in NAMES}
     st = [r["status"] for r in per.values()]
-    given = sum(1 for s in st if s != "not stated")
-    return {"fields": per, "summary": {"pass": st.count("pass"), "fail": st.count("fail"), "not_stated": st.count("not stated"),
+    missing = sum(1 for r in per.values() if r["status"] == "fail" and r["reasons"] and r["reasons"][0].startswith("missing"))
+    fail = st.count("fail") - missing
+    given = st.count("pass") + fail                       # fields with a value (missing ones are not answers)
+    return {"fields": per, "summary": {"pass": st.count("pass"), "fail": fail, "missing": missing, "not_stated": st.count("not stated"),
                                        "given": given, "pass_rate": round(st.count("pass") / given, 3) if given else None}}
 
 
