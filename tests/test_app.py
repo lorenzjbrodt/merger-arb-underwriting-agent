@@ -38,3 +38,17 @@ def test_app_opens_on_the_default_replay():
     slug = default.read_text().strip()
     company = __import__("json").loads((ROOT / "replays" / f"{slug}.json").read_text())["deal"]["company"]
     assert at.selectbox[0].value.startswith(company)
+
+
+def test_monitor_tab_opens_on_the_default_deal():
+    if not list((ROOT / "replays" / "monitor").glob("*.json")):
+        pytest.skip("no recorded monitor timeline")
+    at = AppTest.from_file(str(ROOT / "app" / "app.py"), default_timeout=120).run()
+    if at.toggle and not at.toggle[0].value:
+        at.toggle[0].set_value(True).run()
+    assert not at.exception
+    sel = at.selectbox(key="monitor_deal")
+    default = (ROOT / "replays" / "default.txt").read_text().strip().split("_")[0]
+    assert sel.value == default
+    at.toggle(key="monitor_all").set_value(True).run()
+    assert not at.exception

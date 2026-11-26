@@ -5,4 +5,5 @@
 # 1.1  + verifier: whole cited section, section references exempt, window-shop meaning rule (demo deals only)
 # 1.2  + live quotes skip today's unfinished bar (NaN close); found on the dev-deal tickers KMB and MRK
 # 1.3  + memo only: P1's break probability against the break-even in code and in the summary; three memo-check rules
-PIPELINE_VERSION = "1.3"
+# 1.4  + monitoring mode (mua/monitor.py): watchlist, triage, update, diff, note, urgency, stage-0 card; the base run is 1.3
+PIPELINE_VERSION = "1.4"
