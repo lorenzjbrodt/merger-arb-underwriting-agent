@@ -1,0 +1,21 @@
+deal_id,company,offer_price,consideration_type,structure,target_fee_usd_m,reverse_fee_usd_m,outside_date,hsr_required,other_approvals,financing_condition,go_shop_days,shareholder_vote,notes
+E01,Apartment Income REIT Corp.,39.12,cash,one_step_merger,183,550,2024-10-07,no,none,no,none,yes,
+E02,"AssetMark Financial Holdings, Inc.",35.25,cash,one_step_merger,80.76087,161.52174,2025-05-01,yes,Required Statutory Approvals per Company Disclosure Schedule 9.01(d),no,none,yes,Other approvals sit in non-public Schedule 9.01(d) (FINRA Rule 1017 approval likely among them).
+E03,"ENVESTNET, INC.",63.15,cash,one_step_merger,90.65,220,2025-01-11,yes,FINRA; approvals per Part II of Company Disclosure Schedule 9.1,no,none,yes,HSR condition only via Part I of non-public Schedule 9.1; HSR filing mandated.
+E04,Terran Orbital Corp,0.25,cash,one_step_merger,1.68,1.68,2025-02-14,no,FCC; other Telecommunications Authorizing Jurisdictions,no,29,yes,No explicit HSR condition (Review Laws generally; deal may not be HSR-reportable). Reduced $0.84m fee during go-shop.
+E05,"Stronghold Digital Mining, Inc.",6.02,stock,one_step_merger,5,12.5,2025-05-21,yes,Consents of Governmental Entities per Company Disclosure Letter Schedule 4.4,no,none,yes,
+E06,"Shutterstock, Inc.",28.8487,mixed,one_step_merger,32.7,32.7,2026-01-06,yes,Clearances per Company Disclosure Schedule 5.7(a); other approvals required by any Regulatory Law,no,none,yes,Reverse fee = reciprocal Parent Termination Fee $32.7m; separate Parent Additional Termination Fee $40m.
+E07,"Enfusion, Inc.",11.25,mixed,one_step_merger,52.325,none,2025-07-09,yes,none,no,none,yes,
+E08,"bluebird bio, Inc.",3.00,cash,tender_offer,1.5,1.0,2025-04-25,no,Foreign Antitrust Law approvals per Company Disclosure Letter Section 7.2(a),no,none,no,Reverse fee tiered: $1.0m after first extension; $2.0m after second extension. CVR excluded.
+E09,"2seventy bio, Inc.",5.00,cash,tender_offer,10,none,2025-09-10,yes,none,no,none,no,
+E10,PACIFIC PREMIER BANCORP INC,20.83,stock,one_step_merger,75,75,2026-04-23,no,Federal Reserve; FDIC; DCBS,no,none,yes,
+E11,Regulus Therapeutics Inc.,7.00,cash,tender_offer,27.293938,41.990674,2026-07-29,yes,none,no,none,no,CVR excluded.
+E12,PHX MINERALS INC.,4.35,cash,tender_offer,6.8,6.8,2025-11-10,no,none,no,none,no,
+E13,GUARANTY BANCSHARES INC /TX/,41.58,stock,one_step_merger,18.5,none,2026-06-30,no,FDIC; Federal Reserve; OCC; Montana Commissioner; Texas Department of Banking,no,none,yes,
+E14,Olo Inc.,10.25,cash,one_step_merger,73.725,none,2026-01-03,yes,Antitrust Law consents of jurisdictions per Company Disclosure Schedule 7.01(c),no,none,yes,
+E15,"Core Scientific, Inc./tx",20.40,stock,one_step_merger,270,none,2026-04-07,yes,none,no,none,yes,
+E16,POTBELLY CORP,17.12,cash,tender_offer,19.8,none,2026-03-09,yes,none,no,none,no,
+E17,Berry Corp (bry),not stated,stock,one_step_merger,12.04437,none,2026-03-14,yes,FERC,no,none,yes,Press release states no per-share dollar value.
+E18,"89bio, Inc.",14.50,cash,tender_offer,79.9,79.9,2026-03-17,yes,none,no,none,no,CVR excluded.
+E19,"Warner Bros. Discovery, Inc.",27.75,mixed,one_step_merger,2800,5800,2027-03-04,yes,Approvals per Buyer Disclosure Letter Section 7.1(d)(ii),no,none,yes,
+E20,HERITAGE COMMERCE CORP,13.00,stock,one_step_merger,32.45,32.45,2027-01-15,no,Federal Reserve; OCC,no,none,yes,Offer price from press release fetched live from EDGAR (8-K 0001104659-25-122098).
