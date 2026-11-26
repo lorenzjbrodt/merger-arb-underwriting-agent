@@ -16,11 +16,12 @@ from mua.extract import VERSIONS  # noqa: E402
 
 def main() -> None:
     runs = [json.loads(p.read_text()) for p in sorted((ROOT / "replays").glob("*.json"))]
-    L = ["# Prototype runs: three real deals, four versions", "",
+    L = ["# Recorded runs: three closed demo deals and one live pending deal, four versions each", "",
          "Each deal was run through every extraction version on the same documents (the announcement 8-K's merger agreement and "
          "press release from SEC EDGAR), then the v3 terms went through the timing tool, the return calculator and the memo writer. "
-         "Valued as of the first trading day after the announcement; the targets are delisted now, so the target price is an "
-         "illustrative one at P1's median day-1 spread (1.20%), labelled as such in the memo. Recorded runs: `replays/`; memos: "
+         "The three closed deals (EA, Cidara, Kenvue) are valued as of the first trading day after the announcement; their targets "
+         "are delisted, so the target price is an illustrative one at P1's median day-1 spread (1.20%), labelled as such in the memo. "
+         "PTC (pending, run live on 2026-11-25) is valued at its last market close from the live quote path. Recorded runs: `replays/`; memos: "
          "`results/memos/`. Extraction model claude-haiku-5-5 (effort low), memo claude-sonnet-5-5 (effort low).", "",
          "**Found** = fields with a value; **verified** = values whose quote the verifier found verbatim in the cited section with every "
          "number of the value in it; **not stated** = abstentions; **not returned** = no usable answer (e.g. no JSON). 26 fields in all. "
@@ -30,9 +31,11 @@ def main() -> None:
         d = r["deal"]
         cl = d.get("closing") or {}
         L += [f"## {d['company']} ({d.get('ticker')}), announced {d['announce_date']}", "",
-              f"Agreement `{d['agreement']['filename']}` ({d['passages']} passages after chunking). EDGAR shows the deal closed on "
-              f"{cl.get('date', 'n/a')}; the timing tool forecast {r['timing']['date']} ({r['timing']['days']:.0f} days, 80% interval "
-              f"{r['timing'].get('lo_date')} to {r['timing'].get('hi_date')}). Memo gate: **{r['memo']['gate']}**.", "",
+              f"Agreement `{d['agreement']['filename']}` ({d['passages']} passages after chunking). "
+              + (f"EDGAR shows the deal closed on {cl['date']}" if cl.get("date") else "Still pending on EDGAR on " + r["as_of"])
+              + f"; the timing tool forecast {r['timing']['date']} ({r['timing']['days']:.0f} days, 80% interval "
+              f"{r['timing'].get('lo_date')} to {r['timing'].get('hi_date')}). Target price {r['market'].get('price') and round(r['market']['price'], 2)} "
+              f"({r['market'].get('price_source')}); pipeline {r.get('pipeline_version', '1.1')}. Memo gate: **{r['memo']['gate']}**.", "",
               "| Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |",
               "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
         for v, e in r["versions"].items():
@@ -45,7 +48,7 @@ def main() -> None:
         m = r["memo"]
         L += [f"| memo (claude-sonnet-5-5) | | | | | | | {len(m['calls'])} | {sum(c['input_tokens'] + c.get('cache_read_input_tokens', 0) + c.get('cache_creation_input_tokens', 0) for c in m['calls']):,} | "
               f"{sum(c['output_tokens'] for c in m['calls']):,} | ${m['cost_usd']:.4f} | {m['seconds']:.0f} |", ""]
-    L += ["## All three deals", "", "| Version | Found | Verified | Pass rate | Not stated | Cost | LLM seconds |", "|---|---:|---:|---:|---:|---:|---:|"]
+    L += ["## All recorded deals", "", "| Version | Found | Verified | Pass rate | Not stated | Cost | LLM seconds |", "|---|---:|---:|---:|---:|---:|---:|"]
     for v, t in tot.items():
         L.append(f"| {v} | {t[0]} | {t[1]} | {t[1] / t[0]:.0%} | {t[2]} | ${t[4]:.4f} | {t[5]:.0f} |" if t[0] else f"| {v} | 0 | 0 | n/a | {t[2]} | ${t[4]:.4f} | {t[5]:.0f} |")
     fail = ROOT / "results" / "prototype_failures.md"

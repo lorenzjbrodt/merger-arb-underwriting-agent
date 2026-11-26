@@ -49,7 +49,10 @@ with left:
             st.warning("No recorded runs in replays/.")
             st.stop()
         labels = {f"{r['company']} ({r['ticker'] or 'CIK ' + str(int(r['cik']))}), announced {r['announce_date']}": r for r in replays}
-        pick = st.selectbox("Recorded deal", list(labels))
+        keys = list(labels)
+        default_file = C.REPLAYS / "default.txt"                     # the Demo Day deal opens first
+        default_slug = default_file.read_text().strip() if default_file.exists() else ""
+        pick = st.selectbox("Recorded deal", keys, index=next((i for i, k in enumerate(keys) if labels[k]["slug"] == default_slug), 0))
         if st.session_state.get("run_key") != pick:
             st.session_state["run"] = json.loads(labels[pick]["path"].read_text())
             st.session_state["run_key"] = pick

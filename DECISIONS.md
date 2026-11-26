@@ -185,3 +185,17 @@ Every choice made while building the agent without asking, with the reason. Newe
     else changed; extraction, verifier, timing and memo are as in 1.1. Frozen as git tag `pipeline-1.2`; per the
     evaluation rule it ran the 20 held-out deals once (`eval/runs/1.2/`). The evaluation never uses market prices, so
     every request was a cache hit and the label-free results equal 1.1's.
+32. **The live demo deal: PTC Inc.** Found with EDGAR full-text search (2026 8-Ks with an EX-2.x merger agreement and
+    cash consideration: 188 filings) and screened without any LLM call: the filer must be "the Company" of the
+    agreement, EDGAR must show no completion, and the live quote must leave a visible spread. PTC (Schneider Electric,
+    $205 in cash, announced 2026-10-05; HSR, CFIUS and foreign-investment conditions; definitive proxy filed 2026-11-13)
+    fits best: all cash, a foreign buyer, a 4.59% spread at the last complete close ($196.00 on 2026-11-24). Runners-up:
+    Synaptics (+5.3%, HSR only) and Maplebear (+13.3%). Run live with pipeline 1.2 (1.1 was blocked by the quote bug,
+    decision 31), the agreement and press release downloaded from `www.sec.gov`; recorded as
+    `replays/PTC_2026-10-05.json` and opened first by the app (`replays/default.txt`, an app setting, not pipeline code).
+    Observed and left as is in the frozen pipeline: (a) the memo's summary compares the raw market-implied p_mkt (14.8%,
+    which assumes a fall to the $144.03 unaffected close) with the break-even at P1's 31.21% loss (12.8%) and leaves out
+    the calibrated P(break) of 2.6% that its own table shows; one thesis breaker compares a spread with a probability;
+    (b) v3 returned the foreign approvals as not stated although closing depends on Foreign Investment Law approvals
+    (the jurisdictions sit in the non-public disclosure letter); the memo lists the field under "needing review";
+    (c) v0 declined to fill the schema for a deal after its training data, as it should.

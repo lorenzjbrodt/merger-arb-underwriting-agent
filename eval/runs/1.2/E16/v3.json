@@ -1,0 +1,1234 @@
+{
+ "pipeline": "1.2",
+ "deal_id": "E16",
+ "company": "POTBELLY CORP",
+ "cik": "0001195734",
+ "announce_date": "2025-09-10",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 16,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "RaceTrac, Inc. (acting through Hero Sub Inc., Merger Sub)",
+   "section": "SIG",
+   "section_id": "SIG",
+   "section_label": "Signatures",
+   "quote": "RACETRAC, INC. By: /s/ Natalie Bolch Morhous Name: Natalie Bolch Morhous Title: Chief Executive Officer HERO SUB INC."
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-09-09",
+   "section": "PR-5",
+   "section_id": "PR-5",
+   "section_label": "Press release",
+   "quote": "an Agreement and Plan of Merger, dated as of September 9, 2025, by and among the Company, RaceTrac and Merger Sub"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 17.12,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "at a price per share of Company Common Stock of $17.12"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 17.12,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "at a price per share of Company Common Stock of $17.12"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "2.6",
+   "section_id": "2.6",
+   "section_label": "Section 2.6 Effect on Capital Stock",
+   "quote": "will automatically be cancelled, extinguished and converted into the right to receive the Per Share Price in cash"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "2.1",
+   "section_id": "2.1",
+   "section_label": "Section 2.1 The Offer",
+   "quote": "Merger Sub shall, and Parent shall cause Merger Sub to, commence (within the meaning of Rule 14d-2 promulgated under the Exchange Act) the Offer"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger shall be governed by and effected pursuant to Section 251(h) of the DGCL"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "4.9",
+   "section_id": "4.9",
+   "section_label": "Section 4.9 No Parent Vote or Approval Required",
+   "quote": "No vote or consent of the holders of any capital stock of, or other equity or voting interest in, Parent is necessary to approve this Agreement, the Offer or the Merger."
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "EXI1",
+   "section_id": "EXI1",
+   "section_label": "Annex I-1",
+   "quote": "the waiting periods applicable to the Offer pursuant to the HSR Act shall have expired or otherwise been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "EXI",
+   "section_id": null,
+   "section_label": null,
+   "quote": "subject to the satisfaction of the conditions set forth in clauses (a) through (h) below"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "EXI",
+   "section_id": "EXI",
+   "section_label": "Annex I",
+   "quote": "subject to the satisfaction of the conditions set forth in clauses (a) through (h) below"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "EXI",
+   "section_id": null,
+   "section_label": null,
+   "quote": "subject to the satisfaction of the conditions set forth in clauses (a) through (h) below"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "4.10",
+   "section_id": "4.10",
+   "section_label": "Section 4.10 Available Funds",
+   "quote": "Parent or Merger Sub have access to sources of immediately available funds and will have available at the Closing Date immediately available funds"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 19800000.0,
+   "section": "1.1-p5",
+   "section_id": "1.1-p5",
+   "section_label": "Section 1.1 Certain Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $19,800,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-03-09",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "if the Closing has not occurred by 11:59 p.m., New York City time, on March 9, 2026"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Automatically extended to 11:59 p.m. New York City time on July 9, 2026 if the Annex I condition in clause (f) (HSR) or (g) (no antitrust law/order, as to antitrust) is unsatisfied or unwaived at the Termination Date; the right does not apply to a party whose breach primarily caused the failure.",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "the Termination Date shall automatically be extended until 11:59 p.m., New York City time, on July 9, 2026"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2025",
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "The acquisition is expected to close in the fourth quarter of 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.8",
+   "section_id": "9.8",
+   "section_label": "Section 9.8 Remedies",
+   "quote": "the Parties will be entitled, in addition to any other remedy to which they are entitled at Law or in equity, to an injunction, specific performance"
+  }
+ },
+ "usage": {
+  "llm_calls": 15,
+  "input_tokens": 581153,
+  "output_tokens": 13467,
+  "cache_read_tokens": 519226,
+  "cost_usd": 0.019666,
+  "llm_seconds": 86.6,
+  "cached_calls": 15,
+  "wall_seconds": 0.82
+ },
+ "timing": {
+  "days": 40.4,
+  "date": "2025-10-20",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 35.2,
+  "hi_days": 67.1,
+  "lo_date": "2025-10-15",
+  "hi_date": "2025-11-16",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-10-01",
+  "hi": "2025-12-31",
+  "mid": "2025-11-15",
+  "lo_days": 21,
+  "hi_days": 112,
+  "days": 66,
+  "text": "in the fourth quarter of 2025"
+ },
+ "notes": [],
+ "submissions": 1,
+ "first_submission_summary": {
+  "pass": 16,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 1.0
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "merger agreement dated as of Potbelly Company Parent Merger Sub",
+   "hits": [
+    "9.4",
+    "PR-2",
+    "6.13",
+    "4.8",
+    "4.5",
+    "PR-1",
+    "2.1-p3",
+    "4.10"
+   ],
+   "labels": [
+    "Section 9.4 Confidentiality",
+    "Press release (2/6)",
+    "Section 6.13 Parent Vote",
+    "Section 4.8 Operations of Parent and Merger Sub",
+    "Section 4.5 Legal Proceedings; Orders",
+    "Press release (1/6)",
+    "Section 2.1 The Offer (part 3/6)",
+    "Section 4.10 Available Funds (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Per Share Merger Consideration cash price per share",
+   "hits": [
+    "2.6",
+    "PRE",
+    "2.1",
+    "2.8",
+    "2.9-p3",
+    "2.7-p2",
+    "2.9",
+    "4.8"
+   ],
+   "labels": [
+    "Section 2.6 Effect on Capital Stock (part 1/2)",
+    "Preamble Parties and recitals",
+    "Section 2.1 The Offer (part 1/6)",
+    "Section 2.8 Company Warrants",
+    "Section 2.9 Exchange of Certificates and Company Warrants (part 3/4)",
+    "Section 2.7 Equity Awards (part 2/3)",
+    "Section 2.9 Exchange of Certificates and Company Warrants (part 1/4)",
+    "Section 4.8 Operations of Parent and Merger Sub"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date Parent Termination Fee",
+   "hits": [
+    "8.3",
+    "8.1",
+    "1.1-p5",
+    "8.1-p2",
+    "EXI2",
+    "2.1-p3",
+    "2.1-p2",
+    "6.2-p3"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 1.1 Certain Definitions (part 5/15)",
+    "Section 8.1 Termination (part 2/2)",
+    "Annex I-2",
+    "Section 2.1 The Offer (part 3/6)",
+    "Section 2.1 The Offer (part 2/6)",
+    "Section 6.2 Antitrust Matters (part 3/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "press release announces definitive agreement to be acquired premium unaffected",
+   "hits": [
+    "6.8",
+    "PR-5",
+    "8.3",
+    "PR-4",
+    "6.6-p3",
+    "5.3",
+    "4.14-p2",
+    "9.5"
+   ],
+   "labels": [
+    "Section 6.8 Obligations of Merger Sub",
+    "Press release (5/6)",
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Press release (4/6)",
+    "Section 6.6 Directors\u2019 and Officers\u2019 Exculpation, Indemnification and Insurance (part 3/4)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 1/5)",
+    "Section 4.14 No Other Representations or Warranties (part 2/2)",
+    "Section 9.5 Entire Agreement"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-1",
+   "label": "Press release (1/6)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.1",
+   "label": "Section 8.1 Termination (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.3",
+   "label": "Section 8.3 Fees and Expenses (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "1.1-p5",
+   "label": "Section 1.1 Certain Definitions (part 5/15)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "dated as of September 2025 by and among RaceTrac, Inc. Parent, Merger Sub",
+   "hits": [
+    "PR-5",
+    "PR-2",
+    "9.4",
+    "PR-1",
+    "PR-3",
+    "2.1-p3",
+    "6.13",
+    "4.8"
+   ],
+   "labels": [
+    "Press release (5/6)",
+    "Press release (2/6)",
+    "Section 9.4 Confidentiality",
+    "Press release (1/6)",
+    "Press release (3/6)",
+    "Section 2.1 The Offer (part 3/6)",
+    "Section 6.13 Parent Vote",
+    "Section 4.8 Operations of Parent and Merger Sub"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Parent Termination Fee reverse termination fee Regulatory Failure",
+   "hits": [
+    "8.3",
+    "8.1-p2",
+    "EXI2",
+    "8.1",
+    "5.3-p4",
+    "4.3",
+    "6.14-p2",
+    "6.1"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 8.1 Termination (part 2/2)",
+    "Annex I-2",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 4/5)",
+    "Section 4.3 Non-Contravention",
+    "Section 6.14 Assistance with Restructuring Transactions (part 2/2)",
+    "Section 6.1 Required Action and Forbearance; Efforts"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Go-Shop Period",
+   "hits": [
+    "5.3-p4",
+    "2.1-p2",
+    "9.8-p2",
+    "5.3-p3",
+    "3.17-p2",
+    "3.11",
+    "5.1",
+    "3.29-p3"
+   ],
+   "labels": [
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 4/5)",
+    "Section 2.1 The Offer (part 2/6)",
+    "Section 9.8 Remedies (part 2/2)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 3/5)",
+    "Section 3.17 Tax Matters (part 2/3)",
+    "Section 3.11 Absence of Certain Changes",
+    "Section 5.1 Affirmative Obligations",
+    "Section 3.29 Franchise Matters (part 3/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Annex I conditions HSR Act waiting period CFIUS foreign antitrust approvals",
+   "hits": [
+    "6.2",
+    "6.2-p3",
+    "6.2-p4",
+    "EXI1",
+    "3.5",
+    "EXI2",
+    "EXI",
+    "EXI3"
+   ],
+   "labels": [
+    "Section 6.2 Antitrust Matters (part 1/4)",
+    "Section 6.2 Antitrust Matters (part 3/4)",
+    "Section 6.2 Antitrust Matters (part 4/4)",
+    "Annex I-1",
+    "Section 3.5 Requisite Governmental Approvals",
+    "Annex I-2",
+    "Annex I",
+    "Annex I-3"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "specific performance equitable remedies",
+   "hits": [
+    "9.8",
+    "EXI1",
+    "1.1-p4",
+    "1.1-p3",
+    "2.7",
+    "9.6",
+    "6.7",
+    "3.2"
+   ],
+   "labels": [
+    "Section 9.8 Remedies (part 1/2)",
+    "Annex I-1",
+    "Section 1.1 Certain Definitions (part 4/15)",
+    "Section 1.1 Certain Definitions (part 3/15)",
+    "Section 2.7 Equity Awards (part 1/3)",
+    "Section 9.6 Third Party Beneficiaries",
+    "Section 6.7 Employee Matters (part 1/2)",
+    "Section 3.2 Corporate Power; Enforceability"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Company Stockholder Approval Potbelly stockholders vote Section 251(h) tender offer",
+   "hits": [
+    "4.9",
+    "PR-2",
+    "3.3",
+    "PRE",
+    "PR-3",
+    "2.1-p3",
+    "6.13",
+    "PR-4"
+   ],
+   "labels": [
+    "Section 4.9 No Parent Vote or Approval Required",
+    "Press release (2/6)",
+    "Section 3.3 Company Board Approval; Fairness Opinion; Anti-Takeover Laws",
+    "Preamble Parties and recitals",
+    "Press release (3/6)",
+    "Section 2.1 The Offer (part 3/6)",
+    "Section 6.13 Parent Vote",
+    "Press release (4/6)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "EXI",
+   "label": "Annex I"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "EXI2",
+   "label": "Annex I-2"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.1-p2",
+   "label": "Section 8.1 Termination (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.3-p2",
+   "label": "Section 8.3 Fees and Expenses (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.8-p2",
+   "label": "Section 9.8 Remedies (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "2.1",
+   "label": "Section 2.1 The Offer (part 1/6)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "2.6",
+   "label": "Section 2.6 Effect on Capital Stock (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "PR-2",
+   "label": "Press release (2/6)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Parent Termination Fee payable by Parent to the Company",
+   "hits": [
+    "8.3",
+    "8.1",
+    "1.1-p5",
+    "EXI2",
+    "8.1-p2",
+    "2.12",
+    "2.9-p2",
+    "2.9-p3"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 1.1 Certain Definitions (part 5/15)",
+    "Annex I-2",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 2.12 Withholding",
+    "Section 2.9 Exchange of Certificates and Company Warrants (part 2/4)",
+    "Section 2.9 Exchange of Certificates and Company Warrants (part 3/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "CFIUS Exon-Florio foreign investment approval condition",
+   "hits": [
+    "EXI",
+    "2.1",
+    "3.3",
+    "2.1-p5",
+    "6.1",
+    "EXI1",
+    "3.23",
+    "1.1-p2"
+   ],
+   "labels": [
+    "Annex I",
+    "Section 2.1 The Offer (part 1/6)",
+    "Section 3.3 Company Board Approval; Fairness Opinion; Anti-Takeover Laws",
+    "Section 2.1 The Offer (part 5/6)",
+    "Section 6.1 Required Action and Forbearance; Efforts",
+    "Annex I-1",
+    "Section 3.23 Anti-Corruption Compliance",
+    "Section 1.1 Certain Definitions (part 2/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "financing condition Debt Financing not a condition Parent obligations",
+   "hits": [
+    "4.14",
+    "EXI2",
+    "7.1",
+    "6.1",
+    "4.5",
+    "EXI",
+    "4.3",
+    "1.1-p4"
+   ],
+   "labels": [
+    "Section 4.14 No Other Representations or Warranties (part 1/2)",
+    "Annex I-2",
+    "Section 7.1 Conditions to Each Party\u2019s Obligations to Effect the Merger",
+    "Section 6.1 Required Action and Forbearance; Efforts",
+    "Section 4.5 Legal Proceedings; Orders",
+    "Annex I",
+    "Section 4.3 Non-Contravention",
+    "Section 1.1 Certain Definitions (part 4/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Company Stock Price closing price unaffected trading day prior to announcement",
+   "hits": [
+    "2.1",
+    "2.1-p2",
+    "2.2",
+    "1.1-p4",
+    "6.14",
+    "2.6",
+    "2.12",
+    "2.10"
+   ],
+   "labels": [
+    "Section 2.1 The Offer (part 1/6)",
+    "Section 2.1 The Offer (part 2/6)",
+    "Section 2.2 The Closing",
+    "Section 1.1 Certain Definitions (part 4/15)",
+    "Section 6.14 Assistance with Restructuring Transactions (part 1/2)",
+    "Section 2.6 Effect on Capital Stock (part 1/2)",
+    "Section 2.12 Withholding",
+    "Section 2.10 No Further Ownership Rights in Company Common Stock"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Hero Sub Inc. RaceTrac, Inc. Delaware corporation Parent recitals",
+   "hits": [
+    "SIG",
+    "PR-3",
+    "PR-2",
+    "PRE",
+    "4.1",
+    "PR-1",
+    "6.13",
+    "4.8"
+   ],
+   "labels": [
+    "Signatures",
+    "Press release (3/6)",
+    "Press release (2/6)",
+    "Preamble Parties and recitals",
+    "Section 4.1 Organization; Good Standing",
+    "Press release (1/6)",
+    "Section 6.13 Parent Vote",
+    "Section 4.8 Operations of Parent and Merger Sub"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "expected to close fourth quarter 2025 Offer Expiration Time expected closing",
+   "hits": [
+    "2.1-p2",
+    "EXI",
+    "2.1",
+    "2.2",
+    "EXI1",
+    "1.2",
+    "6.7",
+    "2.1-p3"
+   ],
+   "labels": [
+    "Section 2.1 The Offer (part 2/6)",
+    "Annex I",
+    "Section 2.1 The Offer (part 1/6)",
+    "Section 2.2 The Closing",
+    "Annex I-1",
+    "Section 1.2 Index of Additional Defined Terms",
+    "Section 6.7 Employee Matters (part 1/2)",
+    "Section 2.1 The Offer (part 3/6)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "SIG",
+   "label": "Signatures"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "EXI1",
+   "label": "Annex I-1"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "2.1-p2",
+   "label": "Section 2.1 The Offer (part 2/6)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "2.1-p3",
+   "label": "Section 2.1 The Offer (part 3/6)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.2-p3",
+   "label": "Section 6.2 Antitrust Matters (part 3/4)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "PR-3",
+   "label": "Press release (3/6)"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "EXI3",
+   "label": "Annex I-3"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Parent shall pay Company a termination fee upon termination by Company",
+   "hits": [
+    "8.3",
+    "8.1-p2",
+    "8.1",
+    "6.6-p2",
+    "EXI2",
+    "1.1-p5",
+    "6.7",
+    "6.14-p2"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 6.6 Directors\u2019 and Officers\u2019 Exculpation, Indemnification and Insurance (part 2/4)",
+    "Annex I-2",
+    "Section 1.1 Certain Definitions (part 5/15)",
+    "Section 6.7 Employee Matters (part 1/2)",
+    "Section 6.14 Assistance with Restructuring Transactions (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Company Stockholder Approval not required Section 251(h) no vote of stockholders",
+   "hits": [
+    "4.9",
+    "4.13",
+    "2.1-p5",
+    "3.2",
+    "3.3",
+    "5.3-p5",
+    "6.13",
+    "3.5"
+   ],
+   "labels": [
+    "Section 4.9 No Parent Vote or Approval Required",
+    "Section 4.13 Stockholder and Management Arrangements",
+    "Section 2.1 The Offer (part 5/6)",
+    "Section 3.2 Corporate Power; Enforceability",
+    "Section 3.3 Company Board Approval; Fairness Opinion; Anti-Takeover Laws",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 5/5)",
+    "Section 6.13 Parent Vote",
+    "Section 3.5 Requisite Governmental Approvals"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "foreign antitrust filing non-U.S. merger control approval required",
+   "hits": [
+    "6.2-p2",
+    "6.2",
+    "4.9",
+    "3.5",
+    "6.2-p3",
+    "5.4",
+    "4.4",
+    "2.1-p5"
+   ],
+   "labels": [
+    "Section 6.2 Antitrust Matters (part 2/4)",
+    "Section 6.2 Antitrust Matters (part 1/4)",
+    "Section 4.9 No Parent Vote or Approval Required",
+    "Section 3.5 Requisite Governmental Approvals",
+    "Section 6.2 Antitrust Matters (part 3/4)",
+    "Section 5.4 No Control of the Other Party\u2019s Business",
+    "Section 4.4 Requisite Governmental Approvals",
+    "Section 2.1 The Offer (part 5/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Section 8.1(h) Superior Proposal Termination Date Offer Acceptance Time Minimum Condition 50%",
+   "hits": [
+    "8.1",
+    "5.3-p4",
+    "8.1-p2",
+    "2.1-p2",
+    "EXI2",
+    "EXI",
+    "2.1",
+    "5.3-p3"
+   ],
+   "labels": [
+    "Section 8.1 Termination (part 1/2)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 4/5)",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 2.1 The Offer (part 2/6)",
+    "Annex I-2",
+    "Annex I",
+    "Section 2.1 The Offer (part 1/6)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 3/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "8.1-p2",
+   "label": "Section 8.1 Termination (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "4.10",
+   "label": "Section 4.10 Available Funds (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "7.1",
+   "label": "Section 7.1 Conditions to Each Party\u2019s Obligations to Effect the Merger"
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "premium closing price of Company Common Stock on September 9, 2025 unaffected",
+   "hits": [
+    "2.10",
+    "3.6",
+    "2.1",
+    "1.1-p5",
+    "EXI",
+    "2.6",
+    "PR-5",
+    "2.9-p4"
+   ],
+   "labels": [
+    "Section 2.10 No Further Ownership Rights in Company Common Stock",
+    "Section 3.6 Company Capitalization (part 1/2)",
+    "Section 2.1 The Offer (part 1/6)",
+    "Section 1.1 Certain Definitions (part 5/15)",
+    "Annex I",
+    "Section 2.6 Effect on Capital Stock (part 1/2)",
+    "Press release (5/6)",
+    "Section 2.9 Exchange of Certificates and Company Warrants (part 4/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "Parent Termination Fee $ fee payable by Parent Merger Sub upon termination Section 8.1",
+   "hits": [
+    "8.3",
+    "8.1-p2",
+    "EXI2",
+    "8.1",
+    "4.8",
+    "7.1",
+    "8.2",
+    "2.1-p3"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 8.1 Termination (part 2/2)",
+    "Annex I-2",
+    "Section 8.1 Termination (part 1/2)",
+    "Section 4.8 Operations of Parent and Merger Sub",
+    "Section 7.1 Conditions to Each Party\u2019s Obligations to Effect the Merger",
+    "Section 8.2 Manner and Notice of Termination; Effect of Termination",
+    "Section 2.1 The Offer (part 3/6)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "8.2",
+   "label": "Section 8.2 Manner and Notice of Termination; Effect of Termination"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "1.1-p6",
+   "label": "Section 1.1 Certain Definitions (definition of \u201cContinuing Employees\u201d) (part 6/15)"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "PR-4",
+   "label": "Press release (4/6)"
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "8.3-p2",
+   "label": "Section 8.3 Fees and Expenses (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "9.8",
+   "label": "Section 9.8 Remedies (part 1/2)"
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Parent financing commitment letters debt financing sources",
+   "hits": [
+    "4.10",
+    "5.3-p5",
+    "5.3-p4",
+    "4.9",
+    "5.3-p2",
+    "4.14"
+   ],
+   "labels": [
+    "Section 4.10 Available Funds (part 1/2)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 5/5)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 4/5)",
+    "Section 4.9 No Parent Vote or Approval Required",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 2/5)",
+    "Section 4.14 No Other Representations or Warranties (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "6.2-p2",
+   "label": "Section 6.2 Antitrust Matters (part 2/4)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "PR-5",
+   "label": "Press release (5/6)"
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Agreement and Plan of Merger dated as of September 9, 2025",
+   "hits": [
+    "PR-5",
+    "9.4",
+    "1.2",
+    "PRE",
+    "6.7",
+    "6.13"
+   ],
+   "labels": [
+    "Press release (5/6)",
+    "Section 9.4 Confidentiality",
+    "Section 1.2 Index of Additional Defined Terms",
+    "Preamble Parties and recitals",
+    "Section 6.7 Employee Matters (part 1/2)",
+    "Section 6.13 Parent Vote"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Parent shall pay to the Company a fee Reverse Termination Fee Parent Termination Fee amount",
+   "hits": [
+    "8.3",
+    "6.14-p2",
+    "8.1-p2",
+    "8.1",
+    "EXI2",
+    "1.1-p5"
+   ],
+   "labels": [
+    "Section 8.3 Fees and Expenses (part 1/2)",
+    "Section 6.14 Assistance with Restructuring Transactions (part 2/2)",
+    "Section 8.1 Termination (part 2/2)",
+    "Section 8.1 Termination (part 1/2)",
+    "Annex I-2",
+    "Section 1.1 Certain Definitions (part 5/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "Company unaffected share price per share closing price before announcement premium 47%",
+   "hits": [
+    "2.1",
+    "2.1-p4",
+    "2.6",
+    "PRE",
+    "2.1-p2",
+    "6.6-p3"
+   ],
+   "labels": [
+    "Section 2.1 The Offer (part 1/6)",
+    "Section 2.1 The Offer (part 4/6)",
+    "Section 2.6 Effect on Capital Stock (part 1/2)",
+    "Preamble Parties and recitals",
+    "Section 2.1 The Offer (part 2/6)",
+    "Section 6.6 Directors\u2019 and Officers\u2019 Exculpation, Indemnification and Insurance (part 3/4)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "no-shop window solicitation after date of agreement go shop Acquisition Proposal before Offer Acceptance Time",
+   "hits": [
+    "5.3-p2",
+    "5.3",
+    "5.3-p3",
+    "5.3-p5",
+    "5.3-p4",
+    "2.1-p2"
+   ],
+   "labels": [
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 2/5)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 1/5)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 3/5)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 5/5)",
+    "Section 5.3 No Solicitation; Company Board Recommendation (part 4/5)",
+    "Section 2.1 The Offer (part 2/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "this Agreement is dated as of, Agreement and Plan of Merger preamble parties",
+   "hits": [
+    "9.4",
+    "PRE",
+    "PR-5",
+    "8.4",
+    "9.5"
+   ],
+   "labels": [
+    "Section 9.4 Confidentiality",
+    "Preamble Parties and recitals",
+    "Press release (5/6)",
+    "Section 8.4 Amendment",
+    "Section 9.5 Entire Agreement"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "5.3",
+   "label": "Section 5.3 No Solicitation; Company Board Recommendation (part 1/5)"
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "1.2",
+   "label": "Section 1.2 Index of Additional Defined Terms"
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals"
+  },
+  {
+   "step": "search",
+   "turn": 12,
+   "query": "Potbelly Corporation, a Delaware corporation; Hero Sub Inc.; RaceTrac, Inc., a Georgia corporation",
+   "hits": [
+    "PR-3",
+    "PR-1",
+    "SIG",
+    "PR-2",
+    "9.2"
+   ],
+   "labels": [
+    "Press release (3/6)",
+    "Press release (1/6)",
+    "Signatures",
+    "Press release (2/6)",
+    "Section 9.2 Notices"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 13,
+   "id": "4.9",
+   "label": "Section 4.9 No Parent Vote or Approval Required"
+  },
+  {
+   "step": "submit",
+   "turn": 14,
+   "n": 1,
+   "pass": 16,
+   "fail": [],
+   "not_stated": 10
+  }
+ ]
+}

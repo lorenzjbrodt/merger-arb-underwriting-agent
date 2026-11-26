@@ -45,23 +45,24 @@ set to keep a reserve on the Parley account). Without `SEC_USER_AGENT`,
 ```bash
 python -m mua.run --ticker XYZ --version v3                     # live: filings -> memo (data/runs/<deal>/memo.md)
 python -m mua.run --cik 712515 --date 2025-09-29 --versions v0,v1,v2,v3 --as-of 2025-09-30 --assume-spread 0.012 --record
-python -m mua.run --replay EA                                   # recorded run: no key, no network
-streamlit run app/app.py                                        # PM view left, "Behind the scenes" right; replay toggle
+python -m mua.run --replay PTC                                  # recorded run: no key, no network
+streamlit run app/app.py                                        # PM view left, "Behind the scenes" right; replay opens on PTC
 python -m pytest -q                                             # offline tests, incl. the app in replay mode
 ```
 
 ## Evaluation status
 
-- **Extraction, three real deals** ([results/prototype_runs.md](results/prototype_runs.md)): EA (cash merger), Cidara
-  (tender offer), Kenvue (cash + stock). v0 invents terms that never verify; v3 verifies every value it gives; failure
-  examples with diagnoses in the same file.
+- **Recorded deals** ([results/prototype_runs.md](results/prototype_runs.md)): three closed demo deals, EA (cash
+  merger), Cidara (tender offer) and Kenvue (cash + stock), plus the **live Demo Day deal PTC** (Schneider Electric,
+  $205 cash, pending; run 2026-11-25 at the $196.00 close, spread 4.59%). v0 invents or declines; v3 verified all 67
+  values it gave; failure examples with diagnoses in the same file.
 - **Timing tool** ([results/timing_eval.md](results/timing_eval.md)), P1's split (train 2001-2018, test 2019-2025,
   1,026 deals): MAE 50.43 days with public inputs only, vs 63.52 for the median by deal type and 46.43 vs 40.15 for the
   stated date on deals that state one; P1's model with licensed features reaches 47.10.
 - **Held-out evaluation** ([eval/README.md](eval/README.md)): 20 stratified 2024-2025 deals (18 closed), never used for
   development; keyword-only labeling packets, a labels template, and `eval/score.py` (field accuracy, citation
-  validity, abstention precision, hallucination rate, cost, latency, timing error). Each frozen pipeline (1.0, 1.1 =
-  git tag `pipeline-1.1`) ran the 20 deals once. Label-free results for 1.1: citation validity 0% (v0), 94% (v1), 94% (v2), 97% (v3); cost per deal $0.104 (v1), $0.006 (v2), $0.020 (v3); on the 18 closed deals the timing tool (v3 terms) misses the closing by 27.3 days on average, against 34.2 for P1's median by deal type and 37.5 for the stated date (13 deals).
+  validity, abstention precision, hallucination rate, cost, latency, timing error). Each frozen pipeline (1.0, 1.1, 1.2;
+  git tags `pipeline-1.x`) ran the 20 deals once. Label-free results for 1.1: citation validity 0% (v0), 94% (v1), 94% (v2), 97% (v3); cost per deal $0.104 (v1), $0.006 (v2), $0.020 (v3); on the 18 closed deals the timing tool (v3 terms) misses the closing by 27.3 days on average, against 34.2 for P1's median by deal type and 37.5 for the stated date (13 deals).
   **Accuracy waits for the blind hand labels.**
 
 ## Limitations and risks
@@ -69,7 +70,9 @@ python -m pytest -q                                             # offline tests,
 - The verifier proves grounding plus a few narrow meaning rules (a 45-day "window shop" once passed as a go-shop);
   other misreadings are possible, so a person signs off on the key terms.
 - Break risk is the market's (P1: no model beat the day-1 spread); the 31.21% loss and topping odds are P1 averages.
-- Live EDGAR downloads need `SEC_USER_AGENT`; the recorded deals are closed, so their prices are labelled illustrative.
+- The three closed demo deals carry labelled illustrative prices; PTC uses the last complete close. The memo prose can
+  frame correct numbers poorly (PTC's summary weighs the raw market-implied 14.8% against the break-even, not the 2.6%
+  calibrated P(break)).
 - Licensed data (Capital IQ, CRSP, Compustat) never enters this repo: the timing model trained on it stays in
   `models/local/` (git-ignored); the repo ships a stand-in trained on P1's synthetic rows, and the app says which is loaded.
 

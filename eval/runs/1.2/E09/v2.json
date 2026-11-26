@@ -1,0 +1,317 @@
+{
+ "pipeline": "1.2",
+ "deal_id": "E09",
+ "company": "2seventy bio, Inc.",
+ "cik": "0001860782",
+ "announce_date": "2025-03-11",
+ "version": "v2",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 14,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 11,
+  "given": 15,
+  "pass_rate": 0.933
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Bristol-Myers Squibb Company",
+   "section": "S6",
+   "section_id": "EXC",
+   "section_label": "Exhibit C",
+   "quote": "Bristol-Myers Squibb Company, a Delaware corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 5.0,
+   "section": "S5",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "to acquire all of the issued and outstanding shares of Company Common Stock for $5.00 per share"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 5.0,
+   "section": "S5",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "to acquire all of the issued and outstanding shares of Company Common Stock for $5.00 per share"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S14",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "$5.00 per share, all-cash transaction"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "pass",
+   "reasons": [],
+   "value": 2.66,
+   "section": "S14",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "The deal represents an 88% premium to the closing price of $2.66 on March 7, 2025."
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "S8",
+   "section_id": "2.1",
+   "section_label": "Section 2.1 Tender Offer",
+   "quote": "Merger Sub shall (and Parent shall cause Merger Sub to) commence (within the meaning of Rule 14d-2 under the Exchange Act) the Offer"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S2",
+   "section_id": "2.2-p2",
+   "section_label": "Section 2.2 Actions of Parent and Merger Sub",
+   "quote": "This Agreement and the Transactions shall be effected under Section 251(h) of the DGCL"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S4",
+   "section_id": "EXI",
+   "section_label": "Annex I",
+   "quote": "terminations or expiration of any applicable mandatory waiting period (and any extensions thereof) applicable to the Offer or the Merger under the HSR Act"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S8",
+   "section_id": null,
+   "section_label": null,
+   "quote": "shall be subject only to the conditions set forth on Annex I"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S8",
+   "section_id": "2.1",
+   "section_label": "Section 2.1 Tender Offer",
+   "quote": "shall be subject only to the conditions set forth on Annex I"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S8",
+   "section_id": null,
+   "section_label": null,
+   "quote": "shall be subject only to the conditions set forth on Annex I"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S12",
+   "section_id": "5.6",
+   "section_label": "Section 5.6 Financing",
+   "quote": "in no event shall the receipt or availability of any funds or financing (including any debt financing) by or to Parent, Merger Sub"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 10000000.0,
+   "section": "S32",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Expenses; Termination Fee",
+   "quote": "a termination fee in the amount of $10,000,000 (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-09-10",
+   "section": "S34",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "the Acceptance Time shall not have occurred on or prior to 5:00 p.m. Eastern Time on September 10, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "value has 2026-03-10 but the quote does not"
+   ],
+   "value": "End Date extendable by written notice to 5:00 p.m. Eastern Time on December 10, 2025, and once more to March 10, 2026, if the HSR or antitrust-related Offer Conditions remain unsatisfied",
+   "section": "S34",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "the End Date may be extended to (and including) 5:00 p.m. Eastern Time on December 10, 2025"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the second quarter of 2025",
+   "section": "S14",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "The closing of the transaction is expected to occur in the second quarter of 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S40",
+   "section_id": "9.11",
+   "section_label": "Section 9.11 Specific Performance; Waiver of Jury Trial",
+   "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 37861,
+  "output_tokens": 5398,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.007245,
+  "llm_seconds": 26.63,
+  "cached_calls": 1,
+  "wall_seconds": 0.22
+ },
+ "timing": {
+  "days": 42.8,
+  "date": "2025-04-23",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 35.3,
+  "hi_days": 75.5,
+  "lo_date": "2025-04-15",
+  "hi_date": "2025-05-26",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-04-01",
+  "hi": "2025-06-30",
+  "mid": "2025-05-16",
+  "lo_days": 21,
+  "hi_days": 111,
+  "days": 66,
+  "text": "in the second quarter of 2025"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

@@ -1,0 +1,1044 @@
+{
+ "pipeline": "1.2",
+ "deal_id": "E09",
+ "company": "2seventy bio, Inc.",
+ "cik": "0001860782",
+ "announce_date": "2025-03-11",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 13,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 12,
+  "given": 14,
+  "pass_rate": 0.929
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Bristol-Myers Squibb Company",
+   "section": "SIG",
+   "section_id": "SIG",
+   "section_label": "Signatures",
+   "quote": "BRISTOL-MYERS SQUIBB COMPANY"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 5.0,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "to acquire all of the issued and outstanding shares of Company Common Stock for $5.00 per share"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 5.0,
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "to acquire all of the issued and outstanding shares of Company Common Stock for $5.00 per share"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub has agreed to commence a cash tender offer"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "pass",
+   "reasons": [],
+   "value": 2.66,
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "The deal represents an 88% premium to the closing price of $2.66 on March 7, 2025."
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub has agreed to commence a cash tender offer"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "3.10",
+   "section_id": "3.10",
+   "section_label": "Section 3.10 Merger Without Vote of Stockholders",
+   "quote": "The Merger shall be effected under Section 251(h) of the DGCL."
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "EXI",
+   "section_id": "EXI",
+   "section_label": "Annex I",
+   "quote": "terminations or expiration of any applicable mandatory waiting period (and any extensions thereof) applicable to the Offer or the Merger under the HSR Act"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.6",
+   "section_id": "5.6",
+   "section_label": "Section 5.6 Financing",
+   "quote": "in no event shall the receipt or availability of any funds or financing (including any debt financing) by or to Parent, Merger Sub or any of their respective Affiliates"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 10000000.0,
+   "section": "8.3",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Expenses; Termination Fee",
+   "quote": "a termination fee in the amount of $10,000,000 (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-09-10",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "on September 10, 2025 (as such date may be extended pursuant to this Agreement, the \u201cEnd Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "value has 2026-03-10 but the quote does not"
+   ],
+   "value": "End Date may be extended by either party (by written notice two Business Days before the then End Date, if Antitrust-related Offer Conditions are unsatisfied) to December 10, 2025, and one additional time to March 10, 2026",
+   "section": "8.1",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "the End Date may be extended to (and including) 5:00 p.m. Eastern Time on December 10, 2025"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the second quarter of 2025",
+   "section": "PR-1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Expected to close in the second quarter of 2025, subject to customary closing conditions"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.11",
+   "section_id": "9.11",
+   "section_label": "Section 9.11 Specific Performance; Waiver of Jury Trial",
+   "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement and to enforce specifically the terms and provisions of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 15,
+  "input_tokens": 483973,
+  "output_tokens": 12726,
+  "cache_read_tokens": 434477,
+  "cost_usd": 0.016894,
+  "llm_seconds": 81.78,
+  "cached_calls": 15,
+  "wall_seconds": 0.31
+ },
+ "timing": {
+  "days": 42.2,
+  "date": "2025-04-22",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 32.0,
+  "hi_days": 75.7,
+  "lo_date": "2025-04-12",
+  "hi_date": "2025-05-26",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-04-01",
+  "hi": "2025-06-30",
+  "mid": "2025-05-16",
+  "lo_days": 21,
+  "hi_days": 111,
+  "days": 66,
+  "text": "in the second quarter of 2025"
+ },
+ "notes": [],
+ "submissions": 2,
+ "first_submission_summary": {
+  "pass": 13,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 12,
+  "given": 14,
+  "pass_rate": 0.929
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Merger Agreement dated as of parties Acquirer Company",
+   "hits": [
+    "PRE",
+    "EXC",
+    "EXC-p2",
+    "EXC-p3",
+    "EXI-p2",
+    "1.1-p2",
+    "SIG",
+    "9.6"
+   ],
+   "labels": [
+    "Preamble Parties and recitals",
+    "Exhibit C (part 1/15)",
+    "Exhibit C (part 2/15)",
+    "Exhibit C (part 3/15)",
+    "Annex I (part 2/2)",
+    "Section 1.1 Definitions (definitions \u201cAcquisition Proposal\u201d to \u201cBMS Agreement\u201d) (part 2/14)",
+    "Signatures",
+    "Section 9.6 Assignability; Parties in Interest"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date Parent Termination Fee",
+   "hits": [
+    "8.3-p2",
+    "8.3",
+    "8.1-p2",
+    "8.1",
+    "8.1-p3",
+    "6.7-p2",
+    "6.7",
+    "2.1-p2"
+   ],
+   "labels": [
+    "Section 8.3 Expenses; Termination Fee (part 2/2)",
+    "Section 8.3 Expenses; Termination Fee (part 1/2)",
+    "Section 8.1 Termination (part 2/3)",
+    "Section 8.1 Termination (part 1/3)",
+    "Section 8.1 Termination (part 3/3)",
+    "Section 6.7 Employee Benefits (part 2/2)",
+    "Section 6.7 Employee Benefits (part 1/2)",
+    "Section 2.1 Tender Offer (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Exchange Ratio cash consideration per share Contingent Value Right",
+   "hits": [
+    "3.5",
+    "2.1",
+    "3.7",
+    "3.6",
+    "6.10",
+    "5.10",
+    "4.3-p2",
+    "4.3"
+   ],
+   "labels": [
+    "Section 3.5 Conversion of Company Common Stock",
+    "Section 2.1 Tender Offer (part 1/3)",
+    "Section 3.7 Company Compensatory Awards; Company ESPP (part 1/2)",
+    "Section 3.6 Payment for Company Common Stock (part 1/2)",
+    "Section 6.10 Section 16 Matters",
+    "Section 5.10 Merger Sub",
+    "Section 4.3 Capitalization (part 2/2)",
+    "Section 4.3 Capitalization (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.3",
+   "label": "Section 8.3 Expenses; Termination Fee (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.3-p2",
+   "label": "Section 8.3 Expenses; Termination Fee (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.1",
+   "label": "Section 8.1 Termination (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.1-p2",
+   "label": "Section 8.1 Termination (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "2.1",
+   "label": "Section 2.1 Tender Offer (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "3.5",
+   "label": "Section 3.5 Conversion of Company Common Stock"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-1",
+   "label": "Press release (1/12)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Annex I Offer Conditions Minimum Condition Antitrust Laws foreign investment approval",
+   "hits": [
+    "2.1",
+    "2.1-p2",
+    "EXI",
+    "EXI-p2",
+    "8.1",
+    "6.3",
+    "EXC-p2",
+    "4.22"
+   ],
+   "labels": [
+    "Section 2.1 Tender Offer (part 1/3)",
+    "Section 2.1 Tender Offer (part 2/3)",
+    "Annex I (part 1/2)",
+    "Annex I (part 2/2)",
+    "Section 8.1 Termination (part 1/3)",
+    "Section 6.3 Filings; Further Actions; Reasonable Best Efforts (part 1/3)",
+    "Exhibit C (part 2/15)",
+    "Section 4.22 Non-Contravention; Consents"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "specific performance equitable relief Parent financing Financing condition",
+   "hits": [
+    "5.6",
+    "9.11",
+    "EXC-p13",
+    "9.10",
+    "6.1-p4",
+    "5.2"
+   ],
+   "labels": [
+    "Section 5.6 Financing",
+    "Section 9.11 Specific Performance; Waiver of Jury Trial",
+    "Exhibit C (part 13/15)",
+    "Section 9.10 Obligation of Parent",
+    "Section 6.1 Conduct of the Company (part 4/4)",
+    "Section 5.2 Legal Proceedings; Orders"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "go-shop no-shop Superior Proposal Parent Termination Fee reverse termination fee",
+   "hits": [
+    "8.3",
+    "8.3-p2",
+    "8.1-p2",
+    "2.3-p3",
+    "2.3-p2",
+    "EXC-p2"
+   ],
+   "labels": [
+    "Section 8.3 Expenses; Termination Fee (part 1/2)",
+    "Section 8.3 Expenses; Termination Fee (part 2/2)",
+    "Section 8.1 Termination (part 2/3)",
+    "Section 2.3 Actions of the Company (part 3/5)",
+    "Section 2.3 Actions of the Company (part 2/5)",
+    "Exhibit C (part 2/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Bristol-Myers Squibb Company Parent Merger Sub Purchaser dated as of March 10, 2025 Agreement and Plan of Merger",
+   "hits": [
+    "EXBxx",
+    "EXC",
+    "SIG",
+    "PR-1",
+    "EXD"
+   ],
+   "labels": [
+    "Exhibit B",
+    "Exhibit C (part 1/15)",
+    "Signatures",
+    "Press release (1/12)",
+    "Exhibit D (part 1/8)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "EXI",
+   "label": "Annex I (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "EXI-p2",
+   "label": "Annex I (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "9.11",
+   "label": "Section 9.11 Specific Performance; Waiver of Jury Trial"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "5.6",
+   "label": "Section 5.6 Financing"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.1-p3",
+   "label": "Section 8.1 Termination (part 3/3)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "2.1-p2",
+   "label": "Section 2.1 Tender Offer (part 2/3)"
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Parent Termination Fee payable by Parent to the Company regulatory failure",
+   "hits": [
+    "8.3-p2",
+    "8.3",
+    "8.1-p2",
+    "8.1-p3",
+    "4.12-p2",
+    "3.6"
+   ],
+   "labels": [
+    "Section 8.3 Expenses; Termination Fee (part 2/2)",
+    "Section 8.3 Expenses; Termination Fee (part 1/2)",
+    "Section 8.1 Termination (part 2/3)",
+    "Section 8.1 Termination (part 3/3)",
+    "Section 4.12 Employee Benefit Plans (part 2/3)",
+    "Section 3.6 Payment for Company Common Stock (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "go-shop period solicit Acquisition Proposals reduced termination fee",
+   "hits": [
+    "8.3",
+    "8.1-p2",
+    "6.2",
+    "2.3-p3",
+    "8.3-p2"
+   ],
+   "labels": [
+    "Section 8.3 Expenses; Termination Fee (part 1/2)",
+    "Section 8.1 Termination (part 2/3)",
+    "Section 6.2 No Solicitation (part 1/3)",
+    "Section 2.3 Actions of the Company (part 3/5)",
+    "Section 8.3 Expenses; Termination Fee (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "CFIUS foreign investment non-U.S. antitrust approval required Offer Conditions expected to close",
+   "hits": [
+    "8.1",
+    "2.1-p2",
+    "2.1",
+    "EXC-p2",
+    "8.1-p2",
+    "EXI"
+   ],
+   "labels": [
+    "Section 8.1 Termination (part 1/3)",
+    "Section 2.1 Tender Offer (part 2/3)",
+    "Section 2.1 Tender Offer (part 1/3)",
+    "Exhibit C (part 2/15)",
+    "Section 8.1 Termination (part 2/3)",
+    "Annex I (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 4,
+   "query": "Section 251(h) stockholder approval not required short-form merger Company Stockholder Approval",
+   "hits": [
+    "3.10",
+    "4.21",
+    "EXC-p6",
+    "EXBx",
+    "EXC-p2"
+   ],
+   "labels": [
+    "Section 3.10 Merger Without Vote of Stockholders",
+    "Section 4.21 No Vote Required",
+    "Exhibit C (part 6/15)",
+    "Exhibit B.",
+    "Exhibit C (part 2/15)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "3.10",
+   "label": "Section 3.10 Merger Without Vote of Stockholders"
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "6.3",
+   "label": "Section 6.3 Filings; Further Actions; Reasonable Best Efforts (part 1/3)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Parent stockholder vote not required Parent Board approval acquirer stockholders",
+   "hits": [
+    "4.21",
+    "EXC-p8",
+    "EXC-p6",
+    "3.10",
+    "5.5"
+   ],
+   "labels": [
+    "Section 4.21 No Vote Required",
+    "Exhibit C (part 8/15)",
+    "Exhibit C (part 6/15)",
+    "Section 3.10 Merger Without Vote of Stockholders",
+    "Section 5.5 Not an Interested Stockholder"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Parent Termination Fee reverse fee $ payable by Parent or Merger Sub",
+   "hits": [
+    "8.3-p2",
+    "8.3",
+    "8.1-p2",
+    "7.1",
+    "5.10"
+   ],
+   "labels": [
+    "Section 8.3 Expenses; Termination Fee (part 2/2)",
+    "Section 8.3 Expenses; Termination Fee (part 1/2)",
+    "Section 8.1 Termination (part 2/3)",
+    "Section 7.1 Consummation of the Offer",
+    "Section 5.10 Merger Sub"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "6.3-p2",
+   "label": "Section 6.3 Filings; Further Actions; Reasonable Best Efforts (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "4.21",
+   "label": "Section 4.21 No Vote Required"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "SIG",
+   "label": "Signatures"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "1.1-p2",
+   "label": "Section 1.1 Definitions (definitions \u201cAcquisition Proposal\u201d to \u201cBMS Agreement\u201d) (part 2/14)"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Merger Agreement made and entered into as of March 2025 by and among Bristol-Myers Squibb Company, Merger Sub, 2seventy bio",
+   "hits": [
+    "PR-1",
+    "EXD",
+    "EXBxx",
+    "PR-9",
+    "SIG"
+   ],
+   "labels": [
+    "Press release (1/12)",
+    "Exhibit D (part 1/8)",
+    "Exhibit B",
+    "Press release (9/12)",
+    "Signatures"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "expected to close second quarter 2025 anticipated closing timing",
+   "hits": [
+    "PR-10",
+    "PR-1",
+    "EXD",
+    "EXD-p7",
+    "3.3"
+   ],
+   "labels": [
+    "Press release (10/12)",
+    "Press release (1/12)",
+    "Exhibit D (part 1/8)",
+    "Exhibit D (part 7/8)",
+    "Section 3.3 Closing; Effective Time"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "Agreement and Plan of Merger dated as of March 10, 2025",
+   "hits": [
+    "EXBxx",
+    "EXC",
+    "8.1",
+    "EXI",
+    "PRE"
+   ],
+   "labels": [
+    "Exhibit B",
+    "Exhibit C (part 1/15)",
+    "Section 8.1 Termination (part 1/3)",
+    "Annex I (part 1/2)",
+    "Preamble Parties and recitals"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "3.3",
+   "label": "Section 3.3 Closing; Effective Time"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "6.2",
+   "label": "Section 6.2 No Solicitation (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "2.3-p3",
+   "label": "Section 2.3 Actions of the Company (part 3/5)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Parent shall pay Company fee termination Parent breach Regulatory Termination Fee",
+   "hits": [
+    "8.3-p2",
+    "8.3",
+    "8.1-p2",
+    "8.1-p3",
+    "9.10",
+    "4.12-p2"
+   ],
+   "labels": [
+    "Section 8.3 Expenses; Termination Fee (part 2/2)",
+    "Section 8.3 Expenses; Termination Fee (part 1/2)",
+    "Section 8.1 Termination (part 2/3)",
+    "Section 8.1 Termination (part 3/3)",
+    "Section 9.10 Obligation of Parent",
+    "Section 4.12 Employee Benefit Plans (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Section 8.2 Effect of Termination survival",
+   "hits": [
+    "8.2",
+    "8.3-p2",
+    "9.3",
+    "8.1-p2",
+    "8.3"
+   ],
+   "labels": [
+    "Section 8.2 Effect of Termination",
+    "Section 8.3 Expenses; Termination Fee (part 2/2)",
+    "Section 9.3 No Survival of Representations, Warranties and Covenants",
+    "Section 8.1 Termination (part 2/3)",
+    "Section 8.3 Expenses; Termination Fee (part 1/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Section 1.1 Definitions Business Day Parent Bristol-Myers Squibb Company Delaware corporation Daybreak Merger Sub",
+   "hits": [
+    "EXC",
+    "SIG",
+    "9.7",
+    "1.1-p3",
+    "EXBxx"
+   ],
+   "labels": [
+    "Exhibit C (part 1/15)",
+    "Signatures",
+    "Section 9.7 Notices",
+    "Section 1.1 Definitions (definitions \u201cBusiness Day\u201d to \u201cCompany Intellectual Property\u201d) (part 3/14)",
+    "Exhibit B"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "8.2",
+   "label": "Section 8.2 Effect of Termination"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "9.10",
+   "label": "Section 9.10 Obligation of Parent"
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Parent Termination Fee $ Merger Agreement Parent fails to consummate Offer",
+   "hits": [
+    "8.3",
+    "8.3-p2",
+    "8.1-p3",
+    "8.1-p2",
+    "EXI"
+   ],
+   "labels": [
+    "Section 8.3 Expenses; Termination Fee (part 1/2)",
+    "Section 8.3 Expenses; Termination Fee (part 2/2)",
+    "Section 8.1 Termination (part 3/3)",
+    "Section 8.1 Termination (part 2/3)",
+    "Annex I (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Acceptance Time Parent Merger Sub Daybreak Bristol-Myers Squibb preamble parties entered into",
+   "hits": [
+    "SIG",
+    "EXC",
+    "PRE",
+    "EXBxx",
+    "EXD"
+   ],
+   "labels": [
+    "Signatures",
+    "Exhibit C (part 1/15)",
+    "Preamble Parties and recitals",
+    "Exhibit B",
+    "Exhibit D (part 1/8)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 10,
+   "query": "dated as of March 10, 2025 Agreement and Plan of Merger Parent Company Merger Sub Company Delaware corporation recitals",
+   "hits": [
+    "PRE",
+    "EXC",
+    "EXBxx",
+    "2.2-p2",
+    "8.1"
+   ],
+   "labels": [
+    "Preamble Parties and recitals",
+    "Exhibit C (part 1/15)",
+    "Exhibit B",
+    "Section 2.2 Actions of Parent and Merger Sub (part 2/2)",
+    "Section 8.1 Termination (part 1/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "EXD",
+   "label": "Exhibit D (part 1/8)"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "PR-10",
+   "label": "Press release (10/12)"
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Termination Fee payable by Parent reverse termination fee Parent Termination Fee $ regulatory Antitrust failure",
+   "hits": [
+    "8.3-p2",
+    "8.3",
+    "8.1-p2",
+    "8.1-p3",
+    "8.1"
+   ],
+   "labels": [
+    "Section 8.3 Expenses; Termination Fee (part 2/2)",
+    "Section 8.3 Expenses; Termination Fee (part 1/2)",
+    "Section 8.1 Termination (part 2/3)",
+    "Section 8.1 Termination (part 3/3)",
+    "Section 8.1 Termination (part 1/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "this Agreement is dated as of",
+   "hits": [
+    "EXI-p2",
+    "PRE",
+    "EXBxx",
+    "8.1-p3",
+    "EXC-p11"
+   ],
+   "labels": [
+    "Annex I (part 2/2)",
+    "Preamble Parties and recitals",
+    "Exhibit B",
+    "Section 8.1 Termination (part 3/3)",
+    "Exhibit C (part 11/15)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 12,
+   "query": "Section 1.1 Definitions Acceptance Time Closing Date Company Material Adverse Effect",
+   "hits": [
+    "1.1-p4",
+    "8.1-p3",
+    "4.15",
+    "EXI-p2",
+    "5.2"
+   ],
+   "labels": [
+    "Section 1.1 Definitions: Company Material Adverse Effect (part 4/14)",
+    "Section 8.1 Termination (part 3/3)",
+    "Section 4.15 Insurance",
+    "Annex I (part 2/2)",
+    "Section 5.2 Legal Proceedings; Orders"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 12,
+   "query": "CFIUS Exon-Florio Committee on Foreign Investment",
+   "hits": [
+    "4.17",
+    "4.24",
+    "2.3-p2",
+    "EXC-p8"
+   ],
+   "labels": [
+    "Section 4.17 Anti-Corruption Laws",
+    "Section 4.24 Brokers",
+    "Section 2.3 Actions of the Company (part 2/5)",
+    "Exhibit C (part 8/15)"
+   ]
+  },
+  {
+   "step": "submit",
+   "turn": 13,
+   "n": 1,
+   "pass": 13,
+   "fail": [
+    "outside_date_extension"
+   ],
+   "not_stated": 12
+  },
+  {
+   "step": "verifier_feedback",
+   "turn": 13,
+   "text": "The verifier rejected these fields:\n- outside_date_extension: value has 2025-12-10 but the quote does not\nFix them (search and read again; quote character for character from read_section output, or return null if the documents do not state the term) and call submit_terms again with all fields."
+  },
+  {
+   "step": "submit",
+   "turn": 14,
+   "n": 2,
+   "pass": 13,
+   "fail": [
+    "outside_date_extension"
+   ],
+   "not_stated": 12
+  }
+ ]
+}

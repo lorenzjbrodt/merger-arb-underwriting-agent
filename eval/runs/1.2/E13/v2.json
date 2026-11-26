@@ -1,0 +1,325 @@
+{
+ "pipeline": "1.2",
+ "deal_id": "E13",
+ "company": "GUARANTY BANCSHARES INC /TX/",
+ "cik": "0001058867",
+ "announce_date": "2025-06-25",
+ "version": "v2",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 11,
+  "fail": 2,
+  "missing": 0,
+  "not_stated": 13,
+  "given": 13,
+  "pass_rate": 0.846
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Glacier Bancorp, Inc.",
+   "section": "S15",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Glacier Bancorp, Inc. (\u201cGlacier\u201d or the \u201cCompany\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 41.58,
+   "section": "S15",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "and value of $41.58 per Guaranty share."
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "S15",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "in an all-stock transaction"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 1.0,
+   "section": "S15",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Guaranty shareholders are to receive 1.0000 share of Glacier stock for each Guaranty share"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "S15",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "in an all-stock transaction"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "pass",
+   "reasons": [],
+   "value": "Per Share Stock Consideration reduced per share if GNTY Closing Capital is less than the Closing Capital Requirement (capital shortfall adjustment, computed using GBCI Average Closing Price)",
+   "section": "S7",
+   "section_id": "4.14.2",
+   "section_label": "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+   "quote": "then the Per Share Stock Consideration will be reduced on a per share basis by an amount"
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S4",
+   "section_id": "1.1",
+   "section_label": "Section 1.1 Effect of Merger",
+   "quote": "GNTY will merge with and into GBCI, with GBCI as the surviving corporation"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S20",
+   "section_id": "5.3.9",
+   "section_label": "Section 5.3.9 Approval of GNTY Shareholders",
+   "quote": "The shareholders of GNTY will have approved this Agreement and the Merger by the requisite vote under Texas Law"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "FDIC",
+    "Federal Reserve",
+    "OCC",
+    "Montana Commissioner",
+    "Texas Department of Banking"
+   ],
+   "section": "S29",
+   "section_id": "4.3",
+   "section_label": "Section 4.3 Submission to Regulatory Authorities",
+   "quote": "an interagency bank merger application to be filed with the FDIC, a waiver to be sought from the Federal Reserve, pursuant to Federal Reserve Regulation Y \u00a7 225.12(d) with respect to the Merger, and a notice to be provided to the OCC"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 18500000.0,
+   "section": "S35",
+   "section_id": "7.3",
+   "section_label": "Section 7.3 Break-Up Fee",
+   "quote": "an amount equal to $18,500,000, (the \u201cBreak-Up Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-06-30",
+   "section": "S19",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination by Reason of Lapse of Time",
+   "quote": "If Closing does not occur on or before June 30, 2026 (the \u201cOutside Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "value has 9 but the quote does not"
+   ],
+   "value": "Extended to 2026-09-30 if the Section 5.1 closing condition is unsatisfied at the Outside Date and either GNTY or GBCI elects in writing on or before the Outside Date",
+   "section": "S19",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination by Reason of Lapse of Time",
+   "quote": "then the Outside Date will be extended to on or before September 30, 2026, if either GNTY or GBCI notifies the other party in writing on or prior to the Outside Date of its election to extend the Outside Date"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2025",
+   "section": "S15",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "which is anticipated to take place in the fourth quarter of 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 21133,
+  "output_tokens": 4606,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.004758,
+  "llm_seconds": 19.99,
+  "cached_calls": 1,
+  "wall_seconds": 0.21
+ },
+ "timing": {
+  "days": 133.2,
+  "date": "2025-11-05",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 118.4,
+  "hi_days": 203.1,
+  "lo_date": "2025-10-21",
+  "hi_date": "2026-01-14",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-10-01",
+  "hi": "2025-12-31",
+  "mid": "2025-11-15",
+  "lo_days": 98,
+  "hi_days": 189,
+  "days": 143,
+  "text": "in the fourth quarter of 2025"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

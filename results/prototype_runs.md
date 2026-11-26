@@ -1,12 +1,12 @@
-# Prototype runs: three real deals, four versions
+# Recorded runs: three closed demo deals and one live pending deal, four versions each
 
-Each deal was run through every extraction version on the same documents (the announcement 8-K's merger agreement and press release from SEC EDGAR), then the v3 terms went through the timing tool, the return calculator and the memo writer. Valued as of the first trading day after the announcement; the targets are delisted now, so the target price is an illustrative one at P1's median day-1 spread (1.20%), labelled as such in the memo. Recorded runs: `replays/`; memos: `results/memos/`. Extraction model claude-haiku-5-5 (effort low), memo claude-sonnet-5-5 (effort low).
+Each deal was run through every extraction version on the same documents (the announcement 8-K's merger agreement and press release from SEC EDGAR), then the v3 terms went through the timing tool, the return calculator and the memo writer. The three closed deals (EA, Cidara, Kenvue) are valued as of the first trading day after the announcement; their targets are delisted, so the target price is an illustrative one at P1's median day-1 spread (1.20%), labelled as such in the memo. PTC (pending, run live on 2026-11-25) is valued at its last market close from the live quote path. Recorded runs: `replays/`; memos: `results/memos/`. Extraction model claude-haiku-5-5 (effort low), memo claude-sonnet-5-5 (effort low).
 
 **Found** = fields with a value; **verified** = values whose quote the verifier found verbatim in the cited section with every number of the value in it; **not stated** = abstentions; **not returned** = no usable answer (e.g. no JSON). 26 fields in all. Tokens include prompt-cache reads.
 
 ## Cidara Therapeutics, Inc. (CDTX), announced 2025-11-14
 
-Agreement `d59851dex21.htm` (153 passages after chunking). EDGAR shows the deal closed on 2026-01-07; the timing tool forecast 2026-01-14 (61 days, 80% interval 2025-12-30 to 2026-03-02). Memo gate: **ship**.
+Agreement `d59851dex21.htm` (153 passages after chunking). EDGAR shows the deal closed on 2026-01-07; the timing tool forecast 2026-01-14 (61 days, 80% interval 2025-12-30 to 2026-03-02). Target price 218.88 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)); pipeline 1.1. Memo gate: **ship**.
 
 | Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -18,7 +18,7 @@ Agreement `d59851dex21.htm` (153 passages after chunking). EDGAR shows the deal 
 
 ## ELECTRONIC ARTS INC. (EA), announced 2025-09-29
 
-Agreement `ef20056167_ex2-1.htm` (140 passages after chunking). EDGAR shows the deal closed on 2026-08-04; the timing tool forecast 2026-05-20 (233 days, 80% interval 2026-02-11 to 2026-07-09). Memo gate: **ship**.
+Agreement `ef20056167_ex2-1.htm` (140 passages after chunking). EDGAR shows the deal closed on 2026-08-04; the timing tool forecast 2026-05-20 (233 days, 80% interval 2026-02-11 to 2026-07-09). Target price 207.52 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)); pipeline 1.1. Memo gate: **ship**.
 
 | Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -30,7 +30,7 @@ Agreement `ef20056167_ex2-1.htm` (140 passages after chunking). EDGAR shows the 
 
 ## Kenvue Inc. (KVUE), announced 2025-11-03
 
-Agreement `tm2529895d1_ex2-1.htm` (217 passages after chunking). EDGAR shows the deal closed on 2026-11-01; the timing tool forecast 2026-09-22 (323 days, 80% interval 2026-04-14 to 2027-01-27). Memo gate: **ship**.
+Agreement `tm2529895d1_ex2-1.htm` (217 passages after chunking). EDGAR shows the deal closed on 2026-11-01; the timing tool forecast 2026-09-22 (323 days, 80% interval 2026-04-14 to 2027-01-27). Target price 18.0 (ILLUSTRATIVE: no quote for this delisted target; price set so the spread is 1.20% (P1's median day-1 spread of completed all-cash deals)); pipeline 1.1. Memo gate: **ship**.
 
 | Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -40,14 +40,26 @@ Agreement `tm2529895d1_ex2-1.htm` (217 passages after chunking). EDGAR shows the
 | v3 agent | 19 | 19 | 0 | 7 | 0 | 100% | 20 | 992,783 | 20,042 | $0.0293 | 132 |
 | memo (claude-sonnet-5-5) | | | | | | | 1 | 2,949 | 1,647 | $0.0238 | 12 |
 
-## All three deals
+## PTC INC. (PTC), announced 2026-10-05
+
+Agreement `d174191dex21.htm` (177 passages after chunking). Still pending on EDGAR on 2026-11-25; the timing tool forecast 2027-06-02 (240 days, 80% interval 2027-01-17 to 2027-08-12). Target price 196.0 (yfinance close of PTC on 2026-11-24); pipeline 1.2. Memo gate: **ship**.
+
+| Version | Found | Verified | Failed | Not stated | Not returned | Verifier pass rate | LLM calls | Tokens in | Tokens out | Cost | LLM seconds |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| v0 model alone | 0 | 0 | 0 | 0 | 26 | n/a | 1 | 1,358 | 833 | $0.0004 | 6 |
+| v1 long context | 17 | 16 | 1 | 9 | 0 | 94% | 1 | 144,277 | 5,112 | $0.1020 | 39 |
+| v2 retrieval | 14 | 14 | 0 | 12 | 0 | 100% | 1 | 37,371 | 3,404 | $0.0062 | 18 |
+| v3 agent | 15 | 15 | 0 | 11 | 0 | 100% | 23 | 953,526 | 17,494 | $0.0261 | 114 |
+| memo (claude-sonnet-5-5) | | | | | | | 1 | 2,455 | 1,070 | $0.0168 | 9 |
+
+## All recorded deals
 
 | Version | Found | Verified | Pass rate | Not stated | Cost | LLM seconds |
 |---|---:|---:|---:|---:|---:|---:|
-| v0 | 23 | 0 | 0% | 25 | $0.0029 | 28 |
-| v1 | 55 | 52 | 95% | 23 | $0.3021 | 120 |
-| v2 | 47 | 44 | 94% | 31 | $0.0215 | 69 |
-| v3 | 52 | 52 | 100% | 26 | $0.0653 | 317 |
+| v0 | 23 | 0 | 0% | 25 | $0.0034 | 34 |
+| v1 | 72 | 68 | 94% | 32 | $0.4041 | 159 |
+| v2 | 61 | 58 | 95% | 43 | $0.0277 | 87 |
+| v3 | 67 | 67 | 100% | 37 | $0.0914 | 431 |
 
 ## Failure examples and diagnosis
 

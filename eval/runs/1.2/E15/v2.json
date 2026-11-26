@@ -1,0 +1,317 @@
+{
+ "pipeline": "1.2",
+ "deal_id": "E15",
+ "company": "Core Scientific, Inc./tx",
+ "cik": "0001839341",
+ "announce_date": "2025-07-07",
+ "version": "v2",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 15,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 10,
+  "given": 16,
+  "pass_rate": 0.938
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "CoreWeave, Inc.",
+   "section": "S3",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "CoreWeave, Inc. (\u201cParent\u201d), a Delaware corporation, Miami Merger Sub I, Inc., a Delaware corporation"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-07-07",
+   "section": "S3",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "is made and entered into as of July 7, 2025, by and among"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 20.4,
+   "section": "S12",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "This represents a $20.40 per share value based on the closing price of CoreWeave Class A common stock as of July 3, 2025"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "S18",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "CoreWeave will acquire Core Scientific in an all-stock transaction."
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.1235,
+   "section": "S18",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "Core Scientific stockholders will receive 0.1235 newly issued shares of CoreWeave Class A common stock for each share of Core Scientific common stock"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "S18",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "CoreWeave will acquire Core Scientific in an all-stock transaction."
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "pass",
+   "reasons": [],
+   "value": "Contingent Value Rights Agreement referenced; CVR amount and trigger not stated in the provided passages",
+   "section": "S15",
+   "section_id": "7.16",
+   "section_label": "Section 7.16 Contingent Value Rights Agreement",
+   "quote": "The CVRs shall be treated in accordance with the terms of the Contingent Value Rights Agreement."
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "pass",
+   "reasons": [],
+   "value": 12.3,
+   "section": "S12",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "unaffected Core Scientific closing share price of $12.30 on June 25, 2025"
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S3",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub will merge with and into the Company, with the Company surviving as a wholly owned Subsidiary of Parent"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S24",
+   "section_id": "4.02",
+   "section_label": "Section 4.02 Authorization; Valid and Binding Agreement",
+   "quote": "subject, in the case of the Merger, to the receipt of the affirmative vote of the holders of a majority of the issued and outstanding shares of Company Common Stock"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S27",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Conditions to All Parties\u2019 Obligations",
+   "quote": "The waiting period (and any extension thereof, including any commitment to, or agreement with, any Governmental Body to delay the consummation of, or not to consummate before a certain date, the Contemplated Transactions) applicable to the Contemplated Transactions under the HSR Act shall have expired or been terminated;"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S34",
+   "section_id": "7.22-p3",
+   "section_label": "Section 7.22 Financing",
+   "quote": "In no event shall the receipt or availability of any funds or financing by Parent, any of its Affiliates or any other financing or other transactions be a condition to any of Parent\u2019s obligations under this Agreement."
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 270000000.0,
+   "section": "S38",
+   "section_id": "9.03-p2",
+   "section_label": "Section 9.03 Termination Fees",
+   "quote": "shall mean (a) $270,000,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-04-07",
+   "section": "S39",
+   "section_id": "9.01",
+   "section_label": "Section 9.01 Termination",
+   "quote": "has not been consummated by 5:00 p.m., New York time on April 7, 2026 (the \u201cEnd Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2025",
+   "section": "S12",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "The transaction is expected to close in the fourth quarter of 2025, subject to customary closing conditions"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S38",
+   "section_id": "9.03-p2",
+   "section_label": "Section 9.03 Termination Fees",
+   "quote": "Parent may seek specific performance to cause the Company to consummate the Contemplated Transactions in accordance with Section 10.12"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 33773,
+  "output_tokens": 4146,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.006108,
+  "llm_seconds": 20.81,
+  "cached_calls": 1,
+  "wall_seconds": 0.19
+ },
+ "timing": {
+  "days": 159.6,
+  "date": "2025-12-14",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 115.7,
+  "hi_days": 219.0,
+  "lo_date": "2025-10-31",
+  "hi_date": "2026-02-11",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-10-01",
+  "hi": "2025-12-31",
+  "mid": "2025-11-15",
+  "lo_days": 86,
+  "hi_days": 177,
+  "days": 131,
+  "text": "in the fourth quarter of 2025"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}
