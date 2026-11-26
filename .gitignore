@@ -1,0 +1,28 @@
+# --- secrets: never commit -------------------------------------------------
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- data: EDGAR cache, LLM cache, anything derived from licensed data ------
+# Capital IQ / CRSP / Compustat and every deal-level table derived from them
+# stay in the Project 1 folder; local outputs go to data/ (git-ignored).
+data/
+models/local/
+*.parquet
+*.pkl
+*.pickle
+*.joblib
+*.xls
+*.xlsx
+*.xlsm
+*.npz
+
+# --- environment and caches -------------------------------------------------
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.ipynb_checkpoints/

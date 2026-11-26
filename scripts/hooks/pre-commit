@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Pre-commit guard: keep secrets and licensed or bulk data out of git.
+
+Blocks a commit that stages
+  - .env files (anything named .env or .env.*, except .env.example);
+  - anything under data/ or models/local/;
+  - *.parquet, *.pkl, *.pickle, *.joblib, *.npz, *.xls, *.xlsx, *.xlsm;
+  - a CSV file with more than 100 data rows, unless its path is listed in .csv-allowlist;
+  - any file whose staged content contains an API key (sk-parley-..., sk-ant-...).
+Enable once per clone:  git config core.hooksPath scripts/hooks
+"""
+import re
+import subprocess
+import sys
+
+BLOCKED_EXT = (".parquet", ".pkl", ".pickle", ".joblib", ".npz", ".xls", ".xlsx", ".xlsm")
+KEY_RE = re.compile(rb"sk-(parley|ant)-[A-Za-z0-9_\-]{16,}")
+
+
+def staged() -> list[str]:
+    out = subprocess.run(["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR", "-z"],
+                         capture_output=True, check=True).stdout
+    return [p for p in out.decode().split("\0") if p]
+
+
+def allowlist() -> set[str]:
+    try:
+        text = subprocess.run(["git", "show", ":.csv-allowlist"], capture_output=True, check=True).stdout.decode()
+    except subprocess.CalledProcessError:
+        try:
+            text = open(".csv-allowlist").read()
+        except OSError:
+            text = ""
+    return {ln.strip() for ln in text.splitlines() if ln.strip() and not ln.startswith("#")}
+
+
+def main() -> int:
+    problems = []
+    allowed = allowlist()
+    for path in staged():
+        name = path.rsplit("/", 1)[-1]
+        low = path.lower()
+        if (name == ".env" or name.startswith(".env.")) and name != ".env.example":
+            problems.append(f"{path}: secrets file")
+            continue
+        if low.startswith("data/") or "/data/" in low or low.startswith("models/local/"):
+            problems.append(f"{path}: data/ and models/local/ are never committed")
+            continue
+        if low.endswith(BLOCKED_EXT):
+            problems.append(f"{path}: blocked file type")
+            continue
+        blob = subprocess.run(["git", "show", f":{path}"], capture_output=True).stdout
+        if KEY_RE.search(blob):
+            problems.append(f"{path}: contains what looks like an API key")
+        if low.endswith(".csv") and path not in allowed:
+            rows = max(blob.count(b"\n") - 1, 0)
+            if rows > 100:
+                problems.append(f"{path}: CSV with {rows} rows (limit 100 outside .csv-allowlist)")
+    if problems:
+        sys.stderr.write("pre-commit: commit blocked\n" + "\n".join(f"  - {p}" for p in problems) + "\n")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

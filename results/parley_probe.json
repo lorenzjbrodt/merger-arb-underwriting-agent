@@ -1,0 +1,195 @@
+{
+  "base_url": "https://parley.api.mit.edu",
+  "models": [
+    {
+      "model": "claude-haiku-5-5",
+      "text": {
+        "ok": true,
+        "reply": "ok",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cost_usd": 4e-06,
+        "seconds": 1.93,
+        "cached": false,
+        "stop_reason": "end_turn"
+      },
+      "tool_use": {
+        "ok": true,
+        "stop_reason": "tool_use",
+        "first": {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 404,
+          "output_tokens": 54,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "cost_usd": 6.7e-05,
+          "seconds": 1.72,
+          "cached": false,
+          "stop_reason": "tool_use"
+        },
+        "round_trip": true,
+        "answer": "The offer price for deal D1 is $56.50 per share.",
+        "second": {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 466,
+          "output_tokens": 21,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "cost_usd": 5.7e-05,
+          "seconds": 1.95,
+          "cached": false,
+          "stop_reason": "end_turn"
+        }
+      }
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "text": {
+        "ok": true,
+        "reply": "ok",
+        "model": "claude-haiku-4-5",
+        "input_tokens": 14,
+        "output_tokens": 4,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cost_usd": 3.4e-05,
+        "seconds": 1.64,
+        "cached": false,
+        "stop_reason": "end_turn"
+      },
+      "tool_use": {
+        "ok": true,
+        "stop_reason": "tool_use",
+        "first": {
+          "model": "claude-haiku-4-5",
+          "input_tokens": 588,
+          "output_tokens": 59,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "cost_usd": 0.000883,
+          "seconds": 1.6,
+          "cached": false,
+          "stop_reason": "tool_use"
+        },
+        "round_trip": true,
+        "answer": "The offer price for deal D1 is $56.50 per share.",
+        "second": {
+          "model": "claude-haiku-4-5",
+          "input_tokens": 662,
+          "output_tokens": 20,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "cost_usd": 0.000762,
+          "seconds": 1.78,
+          "cached": false,
+          "stop_reason": "end_turn"
+        }
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "text": {
+        "ok": true,
+        "reply": "ok",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 18,
+        "output_tokens": 4,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cost_usd": 7.6e-05,
+        "seconds": 1.55,
+        "cached": false,
+        "stop_reason": "end_turn"
+      },
+      "tool_use": {
+        "ok": true,
+        "stop_reason": "tool_use",
+        "first": {
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 404,
+          "output_tokens": 54,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "cost_usd": 0.001348,
+          "seconds": 1.72,
+          "cached": false,
+          "stop_reason": "tool_use"
+        },
+        "round_trip": true,
+        "answer": "The offer price for deal D1 is $56.50 per share.",
+        "second": {
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 466,
+          "output_tokens": 21,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "cost_usd": 0.001142,
+          "seconds": 1.47,
+          "cached": false,
+          "stop_reason": "end_turn"
+        }
+      }
+    }
+  ],
+  "prompt_caching": {
+    "note": "system-prompt prefix with cache_control, identical across two calls",
+    "claude-haiku-5-5": {
+      "ok": true,
+      "calls": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 4,
+          "output_tokens": 48,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 7471,
+          "cost_usd": 0.000958,
+          "seconds": 1.94,
+          "cached": false,
+          "stop_reason": "end_turn"
+        },
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 4,
+          "output_tokens": 4,
+          "cache_read_input_tokens": 7454,
+          "cache_creation_input_tokens": 17,
+          "cost_usd": 7.9e-05,
+          "seconds": 1.72,
+          "cached": false,
+          "stop_reason": "end_turn"
+        }
+      ]
+    },
+    "claude-haiku-4-5": {
+      "ok": true,
+      "calls": [
+        {
+          "model": "claude-haiku-4-5",
+          "input_tokens": 3,
+          "output_tokens": 4,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 4824,
+          "cost_usd": 0.006053,
+          "seconds": 1.51,
+          "cached": false,
+          "stop_reason": "end_turn"
+        },
+        {
+          "model": "claude-haiku-4-5",
+          "input_tokens": 3,
+          "output_tokens": 4,
+          "cache_read_input_tokens": 4809,
+          "cache_creation_input_tokens": 15,
+          "cost_usd": 0.000523,
+          "seconds": 1.46,
+          "cached": false,
+          "stop_reason": "end_turn"
+        }
+      ]
+    }
+  },
+  "spent_usd_total": 0.013906
+}
