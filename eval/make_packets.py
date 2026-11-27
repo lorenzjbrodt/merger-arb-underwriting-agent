@@ -1,4 +1,4 @@
-"""Labeling packets for blind hand labels -> eval/packets/<deal_id>.html, eval/labels_template.csv.
+"""Labeling packets for blind labels -> eval/packets/<deal_id>.html, eval/labels_template.csv.
 
 Each packet shows, for every label field, the sections found by PLAIN KEYWORD SEARCH (fixed regular expressions,
 independent of the agent's retrieval and of any LLM), with their section numbers, the keywords highlighted, and links

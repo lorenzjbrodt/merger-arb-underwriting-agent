@@ -15,9 +15,17 @@ model (`1.1-sonnet`). DECISIONS.md 29-30 and 33-39.
 
 **Labels.** `eval/labels.csv` (sha256 `1b096ef7…d4fc`) was made blind by a separate reviewer model (Claude in the
 planning chat, not the session that built the agent) from the packets and the filings, without seeing any agent
-output. `eval/labels_evidence.md` gives a verbatim passage for every label and the conventions. A blind hand spot check
-of five deals (E02, E03, E07, E08, E09; `eval/spotcheck.py`) is pending; their details stay out of the reports until it
-is in.
+output. `eval/labels_evidence.md` gives a verbatim passage for every label and the conventions. A second, independent
+labeler (Claude, separate session) agreed on 220 of 220 cells (`eval/labels_model2.csv`,
+[label_agreement](../results/label_agreement.md)). `eval/spotcheck.py` compares any label file in the format of
+`eval/spotcheck_template.csv` (or of `labels.csv`) with `eval/labels.csv` under the scorer's rules; it produced that
+comparison.
+
+**Hand review.** "I worked through five deals (E02, E03, E07, E08, E09) by hand. For each of the 11 terms I searched
+the merger agreement and the press release, read the passages and decided the value myself (about 15 minutes per
+deal). I then pasted individual passages into an AI chat to clarify legal wording I was unsure about (about 5 minutes)
+and finished by double-checking every value against the text (5 to 7 minutes). In total this took about 25 to 27
+minutes per deal. The review was not blind, and no agreement rate was recorded."
 
 ## Results: frozen pipeline 1.1
 
@@ -41,9 +49,10 @@ is in.
 - **Model** ([eval_ablation_sonnet_1.1](../results/eval_ablation_sonnet_1.1.md), pre-registered, run once). Sonnet 5.5
   instead of Haiku 5.5: 91.2% against 89.6%, +1.6 points [-2.6, 5.8], p = 0.58; $0.199 against $0.020 per deal; 53
   against 96 LLM seconds. The headline stays Haiku.
-- **Errors** ([eval_error_analysis_1.1](../results/eval_error_analysis_1.1.md)). Of the 17 disagreements in the 15
-  open deals, 13 come from conventions (an implicit "no", approvals named only in a non-public schedule), 2 are misses
-  and 2 are wrong values with genuine quotes.
+- **Errors** ([eval_error_analysis_1.1](../results/eval_error_analysis_1.1.md)). Of the 21 disagreements in the 20
+  deals, 14 come from conventions (an implicit "no", approvals named only in a non-public schedule), 1 from a
+  definition the schema leaves open (which step of a stepped reverse fee counts), 3 are misses (E17; E07 and E20,
+  whose press release never reached the agent) and 3 are wrong values with genuine quotes (E01, E08, E18).
 - **Timing** on the 18 closed deals: 27.3 days mean absolute error for the timing tool against 34.2 for Project 1's
   median by deal type; the midpoint of the closing window stated in the documents is 37.5 days off (13 deals).
 - **Other frozen versions** ([1.0](../results/eval_scores_1.0.md), [1.2](../results/eval_scores_1.2.md),

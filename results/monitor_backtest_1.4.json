@@ -25,6 +25,14 @@
    "hit": 9,
    "misses": [
     {
+     "deal": "E02",
+     "form": "8-K",
+     "filed": "2024-05-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000017/0001591587-24-000017-index.htm",
+     "triage": "irrelevant",
+     "summary": "The 8-K reports results of AssetMark's May 20, 2024 annual meeting (director elections, KPMG ratification, and an equity plan approval) and says nothing about the pending GTCR merger."
+    },
+    {
      "deal": "E04",
      "form": "8-K",
      "filed": "2024-10-30",
@@ -96,6 +104,14 @@
    "hit": 47,
    "misses": [
     {
+     "deal": "E09",
+     "form": "SC TO-T/A",
+     "filed": "2025-05-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125017439/0001140361-25-017439-index.htm",
+     "triage": "irrelevant",
+     "summary": "Amendment No. 4 to the tender offer statement only updates Schedule I of the Offer to Purchase, removing a former BMS director and revising the bio of BMS General Counsel Cari Gallman. It changes no offer price, conditions, timing, or other deal terms."
+    },
+    {
      "deal": "E16",
      "form": "SC TO-T/A",
      "filed": "2025-10-23",
@@ -126,19 +142,29 @@
   "proxy_or_tender_document": 42,
   "approval_received": 7,
   "litigation": 6,
-  "agreement_amendment": 3,
   "price_change": 5,
+  "agreement_amendment": 3,
   "other": 6,
   "(irrelevant)": 4,
   "closing": 3,
-  "financing": 3,
   "competing_bid": 17,
+  "financing": 3,
   "shareholder_vote": 2
  },
  "fa": {
   "n": 12,
   "alarms": 2,
   "examples": [
+   {
+    "deal": "E09",
+    "filed": "2025-05-07",
+    "events": [
+     "approval_received"
+    ],
+    "summary": "The Q1 earnings release reports that the HSR waiting period for the BMS tender offer expired on May 2, 2025, and that the deal remains on track to close in Q2 2025, with the tender offer currently set to expire May 12, 2025 unless extended.",
+    "urgency": "info",
+    "url": "https://www.sec.gov/Archives/edgar/data/1860782/000186078225000036/0001860782-25-000036-index.htm"
+   },
    {
     "deal": "E17",
     "filed": "2025-11-05",
@@ -899,6 +925,17 @@
  },
  "fails": [
   {
+   "deal": "E03",
+   "form": "DEFA14A",
+   "filed": "2024-07-11",
+   "field": "financing_status",
+   "value": "Equity financing committed: Bain Capital Private Equity, LP-managed or advised investment vehicles and certain co-investors committed, under equity commitment letters dated July 11, 2024, to capitalize Parent with an aggregate equity contribution of $2,300,264,000.00 at or immediately prior to closing. No debt financing terms are stated.",
+   "reasons": [
+    "value has 2300264000.0 but the quote does not"
+   ],
+   "quote": "Certain investment vehicles managed or advised by Bain Capital Private Equity, LP and certain co-investors have committed, pursuant to the equity commitment letters dated July 11, 2024"
+  },
+  {
    "deal": "E04",
    "form": "DEFA14A",
    "filed": "2024-10-21",
@@ -1031,13 +1068,5 @@
  "notes": {
   "ship": 190,
   "ship after rewrite": 1
- },
- "hidden_deals": [
-  "E02",
-  "E03",
-  "E07",
-  "E08",
-  "E09"
- ],
- "hidden_items": 4
+ }
 }

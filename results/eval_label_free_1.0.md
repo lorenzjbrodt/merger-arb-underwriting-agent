@@ -1,6 +1,6 @@
-# Evaluation of frozen pipeline 1.0: extraction versions against blind hand labels
+# Evaluation of frozen pipeline 1.0: extraction versions against blind labels
 
-**No hand labels yet** (`eval/labels.csv` missing): only the metrics that need no label are filled in (20 deals); accuracy, abstention precision and hallucination rate wait for the labels. Agent runs: `eval/runs/1.0/`. Script: `eval/score.py --pipeline 1.0`.
+**No labels yet** (`eval/labels.csv` missing): only the metrics that need no label are filled in (20 deals); accuracy, abstention precision and hallucination rate wait for the labels. Agent runs: `eval/runs/1.0/`. Script: `eval/score.py --pipeline 1.0`.
 
 | Version | Deals | Values given / not stated per deal | Field accuracy | Accuracy of verified values | Citation validity | Abstention precision | Hallucination rate | Cost per deal | LLM seconds per deal | Timing MAE, days (closed deals) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|

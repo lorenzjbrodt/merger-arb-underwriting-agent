@@ -67,7 +67,7 @@ Every choice made while building the agent without asking, with the reason. Newe
 11. **Retrieval.** As in the Lecture 18 demo: TF-IDF (1-2 grams) and bge-small embeddings (fastembed) fused by
     reciprocal rank (k = 60), TF-IDF alone if the embedding model cannot load. The model files (~67 MB, public) are
     downloaded once from Hugging Face into `data/fastembed`; no deal data is sent anywhere for this.
-12. **Fields.** 26 fields (the 19 asked for, split where code needs the parts: cash per share, exchange ratio,
+12. **Fields.** 26 fields (the 19 I asked for, split where code needs the parts: cash per share, exchange ratio,
     unaffected price, reverse-fee trigger, outside-date extension, go-shop fee, agreement date, acquirer). Money is
     extracted in dollars *as written* (`1000000000`), never converted by the model; code converts. Dates as YYYY-MM-DD;
     a relative outside date ("12 months after the date of this Agreement") is kept as text and converted in code.
@@ -141,7 +141,7 @@ Every choice made while building the agent without asking, with the reason. Newe
 25. **Evaluation spend.** v1 is the expensive rung: whole agreements run 110-190K tokens and Haiku 5.5 bills prompts over
     100K tokens at the long-context rate, about $0.10 per deal; v3 costs about $0.02 per deal thanks to prompt caching;
     v2 under $0.01. All four versions were run on all 20 evaluation deals under the session cap.
-26. **Budget update (from the PM, mid-session).** The Parley account held about $26.70 and the $4 session cap was
+26. **Budget update (mine, mid-session).** The Parley account held about $26.70 and the $4 session cap was
     dropped; at least $8 must stay unspent for next week's final runs. The ledger guard is now $20 in total
     (`MUA_BUDGET_USD`; about $2.60 had been spent when the rule changed, so $20 leaves more than $8 of the balance).
     The response cache stays; only what changed is rerun.
@@ -153,7 +153,7 @@ Every choice made while building the agent without asking, with the reason. Newe
     and re-recorded (replays are stamped `pipeline_version` 1.1). Every request identical to an earlier one is a cache
     hit, so this cost only the v3 turns after a changed verdict and the memo whose facts changed (EA's).
 
-## Evaluation discipline (from the PM, mid-session)
+## Evaluation discipline (my rule, mid-session)
 
 29. **The 20 evaluation deals are a held-out test set.** Prompts, tools and verifier rules are developed only on the
     three demo deals (EA, Cidara, Kenvue) plus at most five extra dev deals outside the evaluation set; so far one was
@@ -210,11 +210,11 @@ Every choice made while building the agent without asking, with the reason. Newe
     the violations, then goes to human review. On the four dev deals, PTC and EA shipped after one rewrite, Cidara and
     Kenvue at once. Extraction, prompts for extraction and the verifier are unchanged; the 1.3 evaluation pass exists
     only to show that.
-34. **Evaluation runner options for the requested checks** (not pipeline code): `--label` writes to its own folder,
+34. **Evaluation runner options for the checks I requested** (not pipeline code): `--label` writes to its own folder,
     `--model` runs a pre-registered model ablation, and `--fresh` bypasses the response cache by giving the run its own
     cache folder, so the original responses stay untouched and the repeat stays reproducible.
 
-## Uncertainty, stability, model and licence checks (requested after the labels)
+## Uncertainty, stability, model and licence checks (I requested them after the labels)
 
 35. **Pipeline 1.3 on the held-out deals.** 1.3 ran the 20 deals once, like every frozen version, only to show that it
     leaves extraction alone: all 80 run files equal 1.1's in fields, verifier summary, timing and stated closing, and
@@ -256,7 +256,7 @@ Every choice made while building the agent without asking, with the reason. Newe
     Developed only on the dev deals EA, Cidara, Kenvue, Couchbase and PTC; the held-out deals were touched only after
     the freeze, except for a count of their filings by form type (metadata, no documents, no LLM) for the cost estimate.
 41. **Triage = rules, then Haiku.** Form rules skip what never carries deal news (Forms 3/4/5, 144, S-8, POS AM, EFFECT,
-    13G, 10-Q, 10-K, ...; the brief names earnings and 10-Qs as irrelevant); delisting forms (25, 15) mean closing; a
+    13G, 10-Q, 10-K, ...; my brief names earnings and 10-Qs as irrelevant); delisting forms (25, 15) mean closing; a
     buyer filing that does not name the target is skipped. Everything else goes to Haiku with the form, filer, exhibit
     list and the openings of the documents (about 16,000 characters). The model returns relevant or not, event types
     from a closed list, a one-sentence summary and a verbatim evidence excerpt (checked). **The 8-K item numbers are
@@ -294,9 +294,32 @@ Every choice made while building the agent without asking, with the reason. Newe
     dev deals ran at about $0.003 per such filing including notes); run once with a hard stop at $5 of new spend.
 47. **The backtest ran once** (18 deals, 1,158 filings, $2.28 of new spend; `results/monitor_backtest_1.4.md`) and
     nothing in the monitor was changed after it. Two fixes went into the report script only, both to match the
-    pre-registered text: the filing "the base run read" had matched the preliminary card's stage label too, which
-    scored two announcement 8-Ks as amendments; and the JSON file name lost its version suffix. The report hides the
-    per-filing details of the five spot-check deals (E02, E03, E07, E08, E09) while `eval/spotcheck_lorenz.csv` is
-    empty; their counts are in every number. What the backtest found (one agreement per watched deal, elections, history
-    read as news, repeated alerts on contested tenders, a parse failure read as "irrelevant") is "after seeing test
-    failures": any fix is developed on dev deals, frozen as a new version and run once, next to 1.4.
+    pre-registered text: the filing "the base run read" had matched the preliminary card's stage label too, which scored
+    two announcement 8-Ks as amendments; and the JSON file name lost its version suffix. The report hid the per-filing
+    details of the five deals then planned for a blind hand check (E02, E03, E07, E08, E09) while
+    `eval/spotcheck_lorenz.csv` was empty; their counts were in every number (lifted in decision 48). What the backtest
+    found (one agreement per watched deal, elections, history read as news, repeated alerts on contested tenders, a
+    parse failure read as "irrelevant") is "after seeing test failures": any fix is developed on dev deals, frozen as a
+    new version and run once, next to 1.4.
+
+## Clean-up before the deck
+
+48. **No blind hand check; all 20 deals shown.** The blind hand check of E02, E03, E07, E08 and E09 did not take place,
+    and the empty `eval/spotcheck_lorenz.csv` is deleted. What took place instead, in my words: "I worked through five
+    deals (E02, E03, E07, E08, E09) by hand. For each of the 11 terms I searched the merger agreement and the press
+    release, read the passages and decided the value myself (about 15 minutes per deal). I then pasted individual
+    passages into an AI chat to clarify legal wording I was unsure about (about 5 minutes) and finished by
+    double-checking every value against the text (5 to 7 minutes). In total this took about 25 to 27 minutes per deal.
+    The review was not blind, and no agreement rate was recorded." With nothing left to keep blind, the reports show the
+    five deals like the others: the error analysis lists all 21 disagreements of v3 on 1.1 (the 4 new ones: E07 offer
+    price, the press release exhibit was a support agreement; E08 consideration type, cash plus a cash CVR read as
+    mixed; E08 reverse fee, the second step of a stepped fee; E09 other approvals, an implicit "none"), the label
+    agreement names them, and the monitor backtest report was regenerated from the stored run without the filter
+    (`--report`, no LLM call; every number unchanged, 4 list items added). `eval/spotcheck.py` and its template stay:
+    they compare two label sets (default `labels_model2.csv`). Nothing in the pipeline, the prompts, the verifier or
+    `eval/labels.csv` changed. The scorer's title said "blind hand labels"; the labels come from a reviewer model, so
+    the title now says "blind labels" (the same edit in the 1.x score files; rerunning the scorer on 1.1 gives them
+    byte for byte).
+49. **First person.** The texts people read (README, STATUS, DECISIONS, eval/README, docs, results, the app) speak as
+    "I" and "my", not as "the author", "the PM" (where that meant me) or "the user"; report scripts carry the same
+    wording. Quotes from filings, label files, run files and replays are unchanged.

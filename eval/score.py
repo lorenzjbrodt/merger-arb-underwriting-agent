@@ -1,4 +1,4 @@
-"""Score every extraction version against the blind hand labels -> results/eval_scores.md and .json.
+"""Score every extraction version against the blind labels -> results/eval_scores.md and .json.
 
     python eval/score.py                                  # labels from eval/labels.csv (the filled-in template)
     python eval/score.py --labels other.csv --out /tmp/x  # e.g. a test file
@@ -149,7 +149,7 @@ def main() -> None:
     a.out = a.out or default_out
     deals = {r["deal_id"]: r for r in csv.DictReader(open(ROOT / "eval" / "deals.csv"))}
     label_free = not Path(a.labels).exists()
-    if label_free:                       # before the hand labels exist: only the metrics that need no label
+    if label_free:                       # before the labels exist: only the metrics that need no label
         labels = {d: {} for d in deals}
         if a.out == default_out:
             a.out = str(ROOT / "results" / f"eval_label_free_{a.pipeline}")
@@ -216,9 +216,9 @@ def main() -> None:
     timing = {"stated_date_mae_days": (sum(stated_err) / len(stated_err)) if stated_err else None, "stated_deals": len(stated_err),
               "median_by_type_mae_days": (sum(median_err) / len(median_err)) if median_err else None, "median_deals": len(median_err)}
     f = lambda x, p=True: "n/a" if x is None else (f"{x:.0%}" if p else f"{x:.1f}")  # noqa: E731
-    L = [f"# Evaluation of frozen pipeline {a.pipeline}: extraction versions against blind hand labels", "",
+    L = [f"# Evaluation of frozen pipeline {a.pipeline}: extraction versions against blind labels", "",
          (f"Labels: `{Path(a.labels).name}` ({len(labels)} deals). " if not label_free else
-          f"**No hand labels yet** (`eval/labels.csv` missing): only the metrics that need no label are filled in "
+          f"**No labels yet** (`eval/labels.csv` missing): only the metrics that need no label are filled in "
           f"({len(labels)} deals); accuracy, abstention precision and hallucination rate wait for the labels. ") +
          f"Agent runs: `eval/runs/{a.pipeline}/`. Script: `eval/score.py --pipeline {a.pipeline}`.", "",
          "| Version | Deals | Values given / not stated per deal | Field accuracy | Accuracy of verified values | Citation validity | "

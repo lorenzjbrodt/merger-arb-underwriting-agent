@@ -10,7 +10,7 @@ Pre-registered definitions (fixed before the run)
 - Window: every filing listed under the target's CIK from the announcement date to the filing date of the completion
   8-K (closing_evidence in eval/deals.csv), in acceptance order. Only the target's CIK: the deal documents of buyers and
   bidders (425, SC TO-T, DFAN14A) are listed under the target as subject company.
-- Ground truth from EDGAR metadata only (no hand labels); the triage never receives the item numbers (they are kept out
+- Ground truth from EDGAR metadata only (no labels); the triage never receives the item numbers (they are kept out
   of its input and masked in the text):
     vote              8-K with Item 5.07
     closing           8-K with Item 2.01
@@ -195,39 +195,8 @@ def _pct(a: int, b: int) -> str:
     return f"{a / b:.0%} ({a}/{b})" if b else "n/a (0)"
 
 
-def hidden_deals() -> set[str]:
-    """The five deals of the blind hand spot check: their details stay out of the reports until it is filled in."""
-    tmpl = ROOT / "eval" / "spotcheck_template.csv"
-    done = ROOT / "eval" / "spotcheck_lorenz.csv"
-    ids = {r["deal_id"] for r in csv.DictReader(open(tmpl))} if tmpl.exists() else set()
-    if done.exists():
-        filled = [r for r in csv.DictReader(open(done)) if any(v.strip() for k, v in r.items() if k not in ("deal_id", "company", "notes"))]
-        if len(filled) == len(ids):
-            return set()
-    return ids
-
-
-def _hide(r: dict, hide: set[str]) -> int:
-    n = 0
-    for g in GT_TYPES:
-        keep = [m for m in r["gt"][g]["misses"] if m["deal"] not in hide]
-        n += len(r["gt"][g]["misses"]) - len(keep)
-        r["gt"][g]["misses"] = keep
-    for key in ("fails", "stage0"):
-        keep = [m for m in r[key] if m["deal"] not in hide]
-        n += len(r[key]) - len(keep)
-        r[key] = keep
-    keep = [m for m in r["fa"]["examples"] if m["deal"] not in hide]
-    n += len(r["fa"]["examples"]) - len(keep)
-    r["fa"]["examples"] = keep
-    return n
-
-
 def report() -> None:
     r = analyse()
-    hide = hidden_deals()
-    n_hidden = _hide(r, hide)
-    r["hidden_deals"], r["hidden_items"] = sorted(hide), n_hidden
     c = r["cost"]
     n_f = sum(x["filings"] for x in c.values()); n_m = sum(x["to_model"] for x in c.values()); cost = sum(x["cost_usd"] for x in c.values())
     steps = defaultdict(lambda: [0, 0.0])
@@ -267,9 +236,6 @@ def report() -> None:
           "Urgency: " + ", ".join(f"{k} {v}" for k, v in r["urgency"].most_common()) + ".", "",
           "## Stage 0 (preliminary cards)", ""]
     L += [f"- {s}" for s in r["stage0"]] or ["- none"]
-    if hide:
-        L += ["", f"Details of the five spot-check deals ({', '.join(sorted(hide))}) are left out of the lists below until the blind "
-                  f"hand spot check is in ({n_hidden} items); their counts are in every number above."]
     L += ["", "## Misses", ""]
     for g in GT_TYPES:
         for m in r["gt"][g]["misses"]:

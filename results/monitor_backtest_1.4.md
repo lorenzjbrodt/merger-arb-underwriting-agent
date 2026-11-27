@@ -63,26 +63,28 @@ Urgency: none 855, info 199, action 104.
 - {'deal': 'E10', 'form': '425', 'filed': '2025-04-25', 'card': {'acquirer': ('pass', 'Columbia Banking System, Inc.'), 'offer_price_per_share': ('not stated', None), 'consideration_type': ('pass', 'stock'), 'expected_closing': ('pass', '2025'), 'approvals_named': ('not stated', None)}}
 - {'deal': 'E19', 'form': '425', 'filed': '2025-12-05', 'card': {'acquirer': ('pass', 'Netflix, Inc.'), 'offer_price_per_share': ('pass', 27.75), 'consideration_type': ('pass', 'mixed'), 'expected_closing': ('pass', 'in 12-18 months'), 'approvals_named': ('pass', ['HSR'])}}
 
-Details of the five spot-check deals (E02, E03, E07, E08, E09) are left out of the lists below until the blind hand spot check is in (4 items); their counts are in every number above.
-
 ## Misses
 
+- vote: E02 8-K 2024-05-22 (irrelevant): The 8-K reports results of AssetMark's May 20, 2024 annual meeting (director elections, KPMG ratification, and an equity plan approval) and says nothing about the pending GTCR merger.
 - vote: E04 8-K 2024-10-30 (relevant: closing): Terran Orbital reports that its merger with Lockheed Martin was completed on October 30, 2024, with each common share converted into $0.25 in cash, and that it requested NYSE delisting and deregistrat
 - vote: E10 8-K 2025-05-20 (irrelevant): The 8-K reports the target's May 19, 2025 annual meeting results (director elections, say-on-pay, an LTIP share increase, and auditor ratification) and says nothing about the Columbia Banking System m
 - vote: E19 8-K 2026-04-23 (irrelevant): The 8-K reports the April 23, 2026 WBD stockholder vote on a merger agreement with Paramount Skydance (PSKY) and Prince Sub Inc., dated February 27, 2026, not the Netflix deal announced 2025-12-05 tha
 - vote: E19 8-K 2026-06-12 (irrelevant): This 8-K reports the results of Warner Bros. Discovery's June 9, 2026 annual meeting (director elections, auditor ratification, say-on-pay and a shareholder proposal) and says nothing about the pendin
 - termination: E19 8-K 2026-02-27 (relevant: competing_bid): WBD signed a merger agreement with Paramount Skydance (PSKY) for a $31.00 per share cash deal plus a ticking fee after September 30, 2026, a rival transaction to the pending Netflix acquisition; the e
 - amendment: E19 8-K 2026-02-27 (relevant: competing_bid): WBD signed a merger agreement with Paramount Skydance (PSKY) for a $31.00 per share cash deal plus a ticking fee after September 30, 2026, a rival transaction to the pending Netflix acquisition; the e
+- tender_amendment: E09 SC TO-T/A 2025-05-06 (irrelevant): Amendment No. 4 to the tender offer statement only updates Schedule I of the Offer to Purchase, removing a former BMS director and revising the bio of BMS General Counsel Cari Gallman. It changes no o
 - tender_amendment: E16 SC TO-T/A 2025-10-23 (irrelevant): 
 - tender_amendment: E19 SC TO-T/A 2026-01-09 (irrelevant): Paramount's Amendment No. 12 to its $30.00 per share tender offer for WBD only adds an exhibit, a Fortune article posted to a Paramount website, and changes no offer terms, conditions, expiration or d
 - tender_amendment: E19 SC TO-T/A 2026-01-20 (irrelevant): Amendment No. 15 to Paramount's $30.00 per share tender offer for WBD only adds an exhibit, a January 18, 2026 LinkedIn post by Paramount's Chief Legal Officer. The visible text is a forward-looking-s
 
 ## False alarms
 
+- E09 2025-05-07 (approval_received, info): The Q1 earnings release reports that the HSR waiting period for the BMS tender offer expired on May 2, 2025, and that the deal remains on track to close in Q2 2025, with the tender offer currently set
 - E17 2025-11-05 (shareholder_vote, proxy_or_tender_document, info): Berry's Q3 2025 earnings release discloses that the registration statement for the CRC merger went effective on November 3, 2025, and that the special shareholder meeting to approve the merger will be
 
 ## Update fields that failed the verifier
 
+- E03 DEFA14A 2024-07-11 financing_status: value has 2300264000.0 but the quote does not
 - E04 DEFA14A 2024-10-21 litigation: value has 14.0 but the quote does not
 - E16 SC 14D9/A 2025-10-10 litigation: value has 2025-10-02 but the quote does not
 - E19 SC 14D9 2025-12-17 competing_bid: value has 1.0 but the quote does not
@@ -91,17 +93,18 @@ Details of the five spot-check deals (E02, E03, E07, E08, E09) are left out of t
 ## Reading
 
 - **Closings are found every time** (18 of 18) and 17 of 18 deals end the timeline in the state "closed" with a closing
-  date quoted from the filing. Votes: 9 of 14; at least two of the five misses (E10 in May 2025, E19 in June 2026) are
-  annual meetings that the triage rightly called irrelevant to the deal, a case the metadata ground truth cannot tell
-  from a merger vote. Tender amendments: 47 of 51; the visible misses add only an exhibit (an article, a LinkedIn post)
+  date quoted from the filing. Votes: 9 of 14; three of the five misses (E02 in May 2024, E10 in May 2025, E19 in June 2026)
+  are annual meetings that the triage rightly called irrelevant to the deal, a case the metadata ground truth cannot tell
+  from a merger vote. Tender amendments: 47 of 51; the misses add only an exhibit or update a director list (an article, a LinkedIn post)
   and the triage said so, except E16, whose triage reply could not be parsed and so counted as irrelevant.
 - **False alarms:** 2 of 12 earnings 8-Ks were marked relevant, and both carry deal news inside the earnings release
-  (E17: the merger registration went effective and the meeting date was set; the other reports a regulatory
-  clearance). By the pre-registered rule they count as false alarms; for the PM they are early information.
+  (E17: the merger registration went effective and the meeting date was set; E09: the HSR waiting period
+  expired). By the pre-registered rule they count as false alarms; for the PM they are early information.
 - **Citation validity** of the updates is 99% (399 of 404 values verified); the five failures are numbers in the value
   that the quote lacks. The verifier caught them and none entered the state.
 - **Alerts concentrate where they should, but too many:** 103 of the 104 action items come from two contested deals
-  (E19, Paramount's hostile bid against Netflix, and one of the spot-check deals) and one from E13. Every new amendment
+  (91 from E19, Paramount's hostile bid against Netflix; 12 from E08, bluebird bio: Ayrmid's rival proposal, the
+  initial outside date passing, then the amended offer with a $5.00 all-cash election) and one from E13. Every new amendment
   of a contested tender is flagged again; a PM would want one alert per change of terms.
 - **Cost:** $2.30 for 1,158 filings, $0.13 per deal; notes (Sonnet) are 42% of it. E19 alone is half ($1.13, 312
   filings). Stage 0 fired on three deals (E05, E10, E19: a 425 accepted before the agreement 8-K on the same day) and on

@@ -1,4 +1,4 @@
-# Status (2026-11-26)
+# Status (2026-11-27)
 
 ## What works
 
@@ -45,7 +45,8 @@
   (`results/timing_eval.md`).
 - **Held-out evaluation (Milestone 3):** 20 stratified deals (`eval/deals.csv`, 18 closed), keyword-only packets,
   labels in `eval/labels.csv` (sha256 `1b096ef7…d4fc`, unchanged), made blind by a separate reviewer model with a quote
-  per label (`eval/labels_evidence.md`). Each frozen pipeline ran the 20 deals once (1.0, 1.1, 1.2, 1.3; 1.2 and 1.3
+  per label (`eval/labels_evidence.md`); a second, independent labeler agreed on 220 of 220 cells
+  (`results/label_agreement.md`). Each frozen pipeline ran the 20 deals once (1.0, 1.1, 1.2, 1.3; 1.2 and 1.3
   are identical to 1.1 in all 80 run files). Headline, v3 on 1.1 (details and links in `eval/README.md`):
 
   | Version | Field accuracy [95% CI] | Verified values right | Citation validity | Hallucination rate | Cost per deal |
@@ -62,15 +63,21 @@
     between right and wrong; 5 cells changed between two verified values.
   - *Model ablation* (`results/eval_ablation_sonnet_1.1.md`, pre-registered, once): Sonnet 5.5 91.2% against Haiku
     89.6% (+1.6 [-2.6, 5.8], p = 0.58) at $0.199 against $0.020 per deal and 53 against 96 seconds. Headline stays Haiku.
-  - *Errors* (`results/eval_error_analysis_1.1.md`): of the 17 disagreements in the 15 open deals, 13 come from
-    conventions (implicit "no", approvals in a non-public schedule), 2 are misses (E17, E20), 2 wrong values with
-    genuine quotes (E01, E18); 4 sit in the spot-check deals and stay hidden. No label is disputed.
+  - *Errors* (`results/eval_error_analysis_1.1.md`, all 20 deals): of the 21 disagreements, 14 come from
+    conventions (implicit "no", approvals in a non-public schedule), 1 from a definition the schema leaves open (E08:
+    which step of a stepped reverse fee), 3 are misses (E17; E07 and E20, whose press release never reached the
+    agent), 3 wrong values with genuine quotes (E01, E08, E18). No label is disputed.
+  - *Hand review:* "I worked through five deals (E02, E03, E07, E08, E09) by hand. For each of the 11 terms I searched
+    the merger agreement and the press release, read the passages and decided the value myself (about 15 minutes per
+    deal). I then pasted individual passages into an AI chat to clarify legal wording I was unsure about (about 5
+    minutes) and finished by double-checking every value against the text (5 to 7 minutes). In total this took about
+    25 to 27 minutes per deal. The review was not blind, and no agreement rate was recorded."
   - *Timing* on the 18 closed deals: 27.3 days off, against 34.2 for P1's median by deal type and 37.5 for the stated
     date (13 deals).
 - **Licence and secret scan** (`python scripts/license_scan.py --p1-deals ../merger-arb/data/interim/deals.parquet
-  --worktree`): all 10 earlier commits on all refs (376 blobs, 334 paths ever committed, every commit message) and
-  the 492 files this commit records. **Nothing found:** no blocked path (.env, data/, models/local/, parquet, pickle, Excel, PDF,
-  notebooks), no key and none of the local `.env` values, no Capital IQ identifier (none of Project 1's 9,278 deal and
+  --worktree`): all 14 earlier commits on all refs (667 blobs, 604 paths ever committed, every commit message) and
+  the 604 files this commit records. **Nothing found:** no blocked path (.env, data/, models/local/, parquet, pickle,
+  Excel, PDF, notebooks), no key and none of the local `.env` values, no Capital IQ identifier (none of Project 1's 9,278 deal and
   company IDs, no other ID in that format) or mnemonic, no header or records with Capital IQ, CRSP or Compustat column
   names, no list of Project 1 targets (at most 11 in one file: the evaluation deals that Project 1's table also
   holds), no CSV over 100 rows, no blob over 2 MB. The one hit, the placeholder `sk-parley-your-key-here` in
@@ -80,7 +87,7 @@
 
 ## Evaluation discipline
 
-The 20 evaluation deals are a held-out test set (the PM's rule, set mid-session). Every pipeline change came from the
+The 20 evaluation deals are a held-out test set (my rule, set mid-session). Every pipeline change came from the
 demo and dev deals (EA, Cidara, Kenvue, Couchbase, PTC), so there is no "v3.1 (after seeing test failures)" run;
 versions 1.0 to 1.3 sit in separate folders and were each run once. The repeats and the Sonnet run are pre-registered
 measurements of 1.1, not versions, and nothing was tuned on them. What was visible before the rule is listed in
@@ -100,8 +107,9 @@ approvals 8-K.
   a new action item; an unparseable triage reply counts as irrelevant.
 
 - **What the evaluation found** (no fix applied: held-out rule): condition fields have no rule for an implicit "no";
-  schedule-only approvals cannot be named; the press-release search window is two days; the verifier cannot tell
-  whether a quote supports a category or a yes/no value (E18, and `cfius_required = false` with quotes that do not
+  schedule-only approvals cannot be named; the press-release search window is two days, and the first EX-99 that
+  mentions the merger counts as the press release (E07: a support agreement); the verifier cannot tell
+  whether a quote supports a category or a yes/no value (E08, E18, and `cfius_required = false` with quotes that do not
   mention CFIUS); the window-shop rule keys on words and missed E01.
 - **Run-to-run variation:** 5 of 220 scored cells changed between two verified values across three runs (consideration
   type, a reverse fee, other approvals). Handled by the field rules in `docs/deployment.md`, not in the pipeline.
@@ -129,11 +137,10 @@ and the budget guard stops at $20 in total.
 
 ## Next steps
 
-1. Lorenz's blind spot check of E02, E03, E07, E08, E09 (`eval/spotcheck_template.csv` -> `eval/spotcheck_lorenz.csv`,
-   then `python eval/spotcheck.py`), then the error analysis of those five deals.
-2. Slides (5-10, on the agentic workflow) and the 2-minute video, from the app's replay mode (PTC first) and the
+1. Slides (5-10, on the agentic workflow) and the 2-minute video, from the app's replay mode (PTC first) and the
    evaluation tables.
-3. Any fix that the evaluation motivates (implicit "no" for condition fields, a wider press-release search, a check
+2. Any fix that the evaluation motivates (implicit "no" for condition fields, a wider press-release search that skips
+   exhibits other than press releases, a rule for stepped fees, a check
    that a quote supports a category or yes/no, a go-shop rule based on solicitation language) is "after seeing test
    failures" by the held-out rule: develop it on the demo and dev deals, freeze it under that name, run the 20 deals
    once, and report it next to 1.1, never instead of it. The same holds for the monitor's backtest findings (a

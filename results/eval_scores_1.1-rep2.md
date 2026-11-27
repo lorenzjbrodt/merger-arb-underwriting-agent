@@ -1,4 +1,4 @@
-# Evaluation of frozen pipeline 1.1-rep2: extraction versions against blind hand labels
+# Evaluation of frozen pipeline 1.1-rep2: extraction versions against blind labels
 
 Labels: `labels.csv` (20 deals). Agent runs: `eval/runs/1.1-rep2/`. Script: `eval/score.py --pipeline 1.1-rep2`.
 

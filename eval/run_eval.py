@@ -3,7 +3,7 @@
 The 20 deals are a held-out test set: run them once per frozen pipeline version (mua.PIPELINE_VERSION), never to
 develop or debug. Output: eval/runs/<version>/<deal_id>/<extraction version>.json.
 
-No memo, no prices: the evaluation scores the extracted terms (against blind hand labels, eval/score.py) and the
+No memo, no prices: the evaluation scores the extracted terms (against blind labels, eval/score.py) and the
 timing forecast built from each version's verified terms (against the closing date EDGAR shows). Runs are resumable
 (existing files are skipped) and stop cleanly at the budget cap. Do not open eval/runs/ before labeling.
 

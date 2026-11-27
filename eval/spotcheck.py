@@ -1,8 +1,9 @@
-"""Agreement between the reviewer-model labels (eval/labels.csv) and a blind hand spot check.
+"""Agreement between eval/labels.csv and a second label set in the same columns.
 
-    1. Copy eval/spotcheck_template.csv to eval/spotcheck_lorenz.csv and fill it from eval/packets/
+    1. Fill a copy of eval/spotcheck_template.csv (or of eval/labels_template.csv) from eval/packets/
        (vocabulary in eval/README.md) without looking at labels.csv or labels_evidence.md first.
     2. python eval/spotcheck.py [file]   -> agreement per field and overall, and every disagreement
+       (default file: labels_model2.csv, the second labeler; results/label_agreement.md)
 
 Uses the scorer's own parsing and comparison rules (money within 1%, same date, same go-shop days).
 """
@@ -30,7 +31,7 @@ def agree(field, a, b):
 
 
 def main() -> None:
-    path = HERE / (sys.argv[1] if len(sys.argv) > 1 else "spotcheck_lorenz.csv")
+    path = HERE / (sys.argv[1] if len(sys.argv) > 1 else "labels_model2.csv")
     hand = {r["deal_id"]: r for r in csv.DictReader(open(path))}
     model = {r["deal_id"]: r for r in csv.DictReader(open(HERE / "labels.csv"))}
     per, diffs, n, k = {}, [], 0, 0
