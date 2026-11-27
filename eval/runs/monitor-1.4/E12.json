@@ -1,0 +1,2885 @@
+{
+ "deal_id": "E12",
+ "company": "PHX MINERALS INC.",
+ "cik": "0000315131",
+ "announce_date": "2025-05-12",
+ "end": "2025-06-23",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 217.7,
+ "entry": {
+  "deal": "E12",
+  "target_cik": "0000315131",
+  "buyer_ciks": [],
+  "target": "PHX MINERALS INC.",
+  "buyer": "WhiteHawk Acquisition, Inc.",
+  "announce_date": "2025-05-12",
+  "last_accession": {
+   "0000315131": "0001104659-25-061847"
+  },
+  "last_check": "2026-11-26T17:51:13",
+  "stage": "agreement",
+  "base": {
+   "slug": "PHX_2025-05-12",
+   "accession": "0001104659-25-047293",
+   "sic": "1311",
+   "fiscal_year_end": "1231",
+   "ticker": "PHX",
+   "deal_value_usd": 164962300.79999998,
+   "unaffected_price": null,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 15,
+    "fail": 0,
+    "missing": 0,
+    "not_stated": 11,
+    "given": 15,
+    "pass_rate": 1.0
+   },
+   "usage": {
+    "llm_calls": 21,
+    "input_tokens": 947173,
+    "output_tokens": 22095,
+    "cache_read_tokens": 874060,
+    "cost_usd": 0.028926,
+    "llm_seconds": 131.18,
+    "cached_calls": 21,
+    "wall_seconds": 11.97
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "WhiteHawk Acquisition, Inc.",
+    "status": "pass",
+    "section_id": "SIG",
+    "section_label": "Signatures",
+    "quote": "WHITEHAWK ACQUISITION, INC.",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 4.35,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "at a price of $4.35 per Company Common Share, net to the holder thereof, in cash, without interest thereon",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 4.35,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "at a price of $4.35 per Company Common Share, net to the holder thereof, in cash, without interest thereon",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "cash",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "commence a cash tender offer",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "tender_offer",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "commence a cash tender offer",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": false,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "without a vote or approval of the Company Stockholders",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "EXA",
+    "section_label": "Annex A",
+    "quote": "the additional conditions set forth in clauses (a) through (g) below",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "the additional conditions set forth in clauses (a) through (g) below",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "EXA",
+    "section_label": "Annex A",
+    "quote": "the additional conditions set forth in clauses (a) through (g) below",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "the additional conditions set forth in clauses (a) through (g) below",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": false,
+    "status": "pass",
+    "section_id": "5.12-p2",
+    "section_label": "Section 5.12 Financing",
+    "quote": "Parent and Merger Sub each acknowledge and agree that Parent and Merger Sub\u2019s obligation to consummate the transactions contemplated by this Agreement is not in any way contingent upon or otherwise subject to",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 6800000.0,
+    "status": "pass",
+    "section_id": "9.6-p7",
+    "section_label": "Section 9.6 Certain Definitions (definition of \u201cCompany Termination Fee\u201d)",
+    "quote": "\u201cCompany Termination Fee\u201d means an amount in cash equal to $6,800,000.00.",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": 6800000.0,
+    "status": "pass",
+    "section_id": "9.6-p11",
+    "section_label": "Section 9.6 Certain Definitions (definition of \u201cParent Termination Fee\u201d)",
+    "quote": "\u201cParent Termination Fee\u201d means an amount in cash equal to $6,800,000.00.",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": "Payable by Parent if the Company terminates under Section 8.1(i) (Merger Sub fails to consummate the Offer after conditions are satisfied), or under Section 8.1(b) when the Company could have terminated under Section 8.1(i)",
+    "status": "pass",
+    "section_id": "8.3",
+    "section_label": "Section 8.3 Fees and Expenses",
+    "quote": "terminated by the Company pursuant to (x) Section 8.1(i) or (y) Section",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2025-11-10",
+    "status": "pass",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination",
+    "quote": "shall not have occurred on or before November 10, 2025 (as such date may",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "Extendable only by mutual written consent of the parties hereto",
+    "status": "pass",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination",
+    "quote": "be extended by the mutual written consent of the parties hereto",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "Monday, June 23, 2025",
+    "status": "pass",
+    "section_id": "D2-1",
+    "section_label": "EX-99.(A)(5)(B)",
+    "quote": "WhiteHawk anticipates the acquisition of PHX will be consummated by WhiteHawk in accordance with, and subject to the terms of, the definitive agreement for the acquisition on Monday, June 23, 2025.",
+    "source": {
+     "accession": "0001104659-25-061303",
+     "form": "SC TO-T/A",
+     "filing_date": "2025-06-23",
+     "by": "update"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.16",
+    "section_label": "Section 9.16 Specific Performance",
+    "quote": "an injunction or injunctions to prevent or remedy breaches of this Agreement and to specific performance of the terms hereof",
+    "source": {
+     "accession": "0001104659-25-047293",
+     "form": "8-K",
+     "filing_date": "2025-05-12",
+     "by": "base run"
+    }
+   },
+   "tender_expiration": {
+    "value": "2025-06-20",
+    "status": "pass",
+    "section_id": "D2-7",
+    "section_label": "EX-99.(A)(1)(A) (part 7/86)",
+    "quote": "The term \u201cExpiration Time\u201d means 12:00 midnight, New York City time, at the end of June 20, 2025, unless the expiration of the Offer is extended",
+    "source": {
+     "accession": "0001104659-25-051793",
+     "form": "SC TO-T",
+     "filing_date": "2025-05-22",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2025-06-23",
+    "status": "pass",
+    "section_id": "D1-4",
+    "section_label": "Section 8-K (main document) FORM 8-K (part 4/5)",
+    "quote": "and the consummation of the Merger pursuant to Section 251(h) of the DGCL on June 23, 2025, a change in control of PHX occurred and PHX now is a subsidiary of WHIC.",
+    "source": {
+     "accession": "0001104659-25-061419",
+     "form": "8-K",
+     "filing_date": "2025-06-23",
+     "by": "update"
+    }
+   },
+   "financing_status": {
+    "value": "Completed: the filing says Parent and Purchaser funded the consideration for the Offer and Merger through the Debt Financing and the Equity Financing, as defined in the Merger Agreement. The Note Purchase Agreement was also amended in connection with the Merger.",
+    "status": "pass",
+    "section_id": "D1-4",
+    "section_label": "Section 8-K (main document) FORM 8-K (part 4/5)",
+    "quote": "Parent and Purchaser funded the consideration paid to stockholders in the Offer and pursuant to the Merger through the Debt Financing and the Equity Financing, each",
+    "source": {
+     "accession": "0001104659-25-061419",
+     "form": "8-K",
+     "filing_date": "2025-06-23",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2025-06-23",
+   "closing_date": "2025-06-23"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2025-06-23",
+   "prose": {
+    "headline": "PHX Minerals merger closed June 23, 2025; WhiteHawk now owns PHX",
+    "what_changed": "The 8-K filed 2025-06-23 says the merger was completed on June 23, 2025 under Section 251(h) of the DGCL, and PHX is now a subsidiary of WHIC. Parent and Purchaser funded the consideration through the Debt Financing and the Equity Financing, and the Note Purchase Agreement was amended in connection with the merger.",
+    "so_what": "The deal has closed ahead of the prior forecast close of 2025-07-30, so there is no remaining timing or spread exposure on the $4.35 offer value."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2025-05-12",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001104659-25-047293",
+   "form": "8-K",
+   "filing_date": "2025-05-12",
+   "acceptance": "2025-05-12T20:05:33.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925047293/0001104659-25-047293-index.htm",
+   "filed_by": [
+    "PHX MINERALS INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "tm2514675d1_ex2-1.htm",
+     "description": "EXHIBIT 2.1"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "tm2514675d1_ex10-1.htm",
+     "description": "EXHIBIT 10.1"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "tm2514675d1_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-99.3",
+     "filename": "tm2514675d1_ex99-3.htm",
+     "description": "EXHIBIT 99.3"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "phx-20250508.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "phx-20250508_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "phx-20250508_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2514675d1_ex99-1img001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2514675d1_ex99-1img002.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001104659-25-047293-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tm2514675d1_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "2.02",
+    "5.02",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 15,
+     "fail": 0,
+     "missing": 0,
+     "not_stated": 11,
+     "given": 15,
+     "pass_rate": 1.0
+    },
+    "slug": "PHX_2025-05-12",
+    "cached_calls": 21,
+    "base_cost_usd": 0.028926,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "PHX Minerals filed the merger agreement with WhiteHawk entities for a cash tender offer at $4.35 per share, followed by a second-step merger under DGCL 251(h), with the board recommending acceptance.",
+    "evidence": "entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) with WhiteHawk Acquisition, Inc., a Delaware corporation (\u201cParent\u201d)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "WhiteHawk Acquisition, Inc.",
+     "status": "pass",
+     "section_label": "Signatures",
+     "quote": "WHITEHAWK ACQUISITION, INC."
+    },
+    "agreement_date": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "offer_price_per_share": {
+     "value": 4.35,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "at a price of $4.35 per Company Common Share, net to the holder thereof, in cash, without interest thereon"
+    },
+    "cash_per_share": {
+     "value": 4.35,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "at a price of $4.35 per Company Common Share, net to the holder thereof, in cash, without interest thereon"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "cash",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "commence a cash tender offer"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "tender_offer",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "commence a cash tender offer"
+    },
+    "target_shareholder_vote": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "without a vote or approval of the Company Stockholders"
+    },
+    "acquirer_shareholder_vote": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "hsr_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Annex A",
+     "quote": "the additional conditions set forth in clauses (a) through (g) below"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "the additional conditions set forth in clauses (a) through (g) below"
+    },
+    "cfius_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Annex A",
+     "quote": "the additional conditions set forth in clauses (a) through (g) below"
+    },
+    "sector_regulators": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "the additional conditions set forth in clauses (a) through (g) below"
+    },
+    "financing_condition": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 5.12 Financing",
+     "quote": "Parent and Merger Sub each acknowledge and agree that Parent and Merger Sub\u2019s obligation to consummate the transactions contemplated by this Agreement is not in any way contingent upon or otherwise subject to"
+    },
+    "target_termination_fee_usd": {
+     "value": 6800000.0,
+     "status": "pass",
+     "section_label": "Section 9.6 Certain Definitions (definition of \u201cCompany Termination Fee\u201d)",
+     "quote": "\u201cCompany Termination Fee\u201d means an amount in cash equal to $6,800,000.00."
+    },
+    "reverse_termination_fee_usd": {
+     "value": 6800000.0,
+     "status": "pass",
+     "section_label": "Section 9.6 Certain Definitions (definition of \u201cParent Termination Fee\u201d)",
+     "quote": "\u201cParent Termination Fee\u201d means an amount in cash equal to $6,800,000.00."
+    },
+    "reverse_fee_trigger": {
+     "value": "Payable by Parent if the Company terminates under Section 8.1(i) (Merger Sub fails to consummate the Offer after conditions are satisfied), or under Section 8.1(b) when the Company could have terminated under Section 8.1(i)",
+     "status": "pass",
+     "section_label": "Section 8.3 Fees and Expenses",
+     "quote": "terminated by the Company pursuant to (x) Section 8.1(i) or (y) Section"
+    },
+    "outside_date": {
+     "value": "2025-11-10",
+     "status": "pass",
+     "section_label": "Section 8.1 Termination",
+     "quote": "shall not have occurred on or before November 10, 2025 (as such date may"
+    },
+    "outside_date_extension": {
+     "value": "Extendable only by mutual written consent of the parties hereto",
+     "status": "pass",
+     "section_label": "Section 8.1 Termination",
+     "quote": "be extended by the mutual written consent of the parties hereto"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.16 Specific Performance",
+     "quote": "an injunction or injunctions to prevent or remedy breaches of this Agreement and to specific performance of the terms hereof"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-12",
+    "forecast_close": "2025-07-30",
+    "forecast_days": 78.5,
+    "remaining_days": 78.5,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.35,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 7372,
+    "output_tokens": 628,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001162,
+    "llm_seconds": 4.49,
+    "cached_calls": 0,
+    "wall_seconds": 17.52
+   }
+  },
+  {
+   "accession": "0001104659-25-047298",
+   "form": "SC14D9C",
+   "filing_date": "2025-05-12",
+   "acceptance": "2025-05-12T20:06:16.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925047298/0001104659-25-047298-index.htm",
+   "filed_by": [
+    "PHX MINERALS INC."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "PHX Minerals filed a pre-commencement Schedule 14D-9 on the announcement date that incorporates by reference its May 12, 2025 Form 8-K, which carries the WhiteHawk acquisition announcement; the document itself states no deal terms.",
+    "evidence": "The information set forth under [item], 5.02, 8.01 and 9.01 of the Current Report on Form 8-K filed by PHX Minerals Inc., a Delaware corporation, on May 12, 2025",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-12",
+    "forecast_close": "2025-07-30",
+    "forecast_days": 78.5,
+    "remaining_days": 78.5,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.35,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 1347,
+    "output_tokens": 810,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.0005,
+    "llm_seconds": 4.88,
+    "cached_calls": 0,
+    "wall_seconds": 4.89
+   }
+  },
+  {
+   "accession": "0001104659-25-049002",
+   "form": "SCHEDULE 13D",
+   "filing_date": "2025-05-15",
+   "acceptance": "2025-05-15T12:01:31.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925049002/0001104659-25-049002-index.htm",
+   "filed_by": [
+    "WhiteHawk Income Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "tm2515080d1_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "tm2515080d1_ex99-2.htm",
+     "description": "EXHIBIT 99.2"
+    },
+    {
+     "type": "EX-99.3",
+     "filename": "tm2515080d1_ex99-3.htm",
+     "description": "EXHIBIT 99.3"
+    },
+    {
+     "type": "EX-99.4",
+     "filename": "tm2515080d1_ex99-4.htm",
+     "description": "EXHIBIT 99.4"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "A Schedule 13D joint filing by the buyer's affiliates reports their holdings of PHX shares and related voting and joint-filing arrangements, with officer schedules and supporting-stockholder share counts. It contains no new deal terms, approvals, votes, or amendments, so it is a holder report restating the already-announced transaction.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4570,
+    "output_tokens": 840,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000918,
+    "llm_seconds": 7.2,
+    "cached_calls": 0,
+    "wall_seconds": 7.22
+   }
+  },
+  {
+   "accession": "0001398344-25-009478",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-05-15",
+   "acceptance": "2025-05-15T13:15:04.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000139834425009478/0001398344-25-009478-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-050624",
+   "form": "3",
+   "filing_date": "2025-05-19",
+   "acceptance": "2025-05-20T00:07:20.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925050624/0001104659-25-050624-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 3: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-051793",
+   "form": "SC TO-T",
+   "filing_date": "2025-05-22",
+   "acceptance": "2025-05-22T10:11:30.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925051793/0001104659-25-051793-index.htm",
+   "filed_by": [
+    "WhiteHawk Income Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(1)(A)",
+     "filename": "tm2515587d1_exh-a1a.htm",
+     "description": "EX-99.(A)(1)(A)"
+    },
+    {
+     "type": "EX-99.(A)(1)(B)",
+     "filename": "tm2515587d1_exh-a1b.htm",
+     "description": "EX-99.(A)(1)(B)"
+    },
+    {
+     "type": "EX-99.(A)(1)(C)",
+     "filename": "tm2515587d1_exh-a1c.htm",
+     "description": "EX-99.(A)(1)(C)"
+    },
+    {
+     "type": "EX-99.(A)(1)(D)",
+     "filename": "tm2515587d1_exh-a1d.htm",
+     "description": "EX-99.(A)(1)(D)"
+    },
+    {
+     "type": "EX-99.(A)(1)(E)",
+     "filename": "tm2515587d1_exh-a1e.htm",
+     "description": "EX-99.(A)(1)(E)"
+    },
+    {
+     "type": "EX-99.(A)(1)(F)",
+     "filename": "tm2515587d1_exh-a1f.htm",
+     "description": "EX-99.(A)(1)(F)"
+    },
+    {
+     "type": "EX-99.(B)(1)",
+     "filename": "tm2515587d1_exh-b1.htm",
+     "description": "EX-99.(B)(1)"
+    },
+    {
+     "type": "EX-99.(D)(3)",
+     "filename": "tm2515587d1_exh-d3.htm",
+     "description": "EX-99.(D)(3)"
+    },
+    {
+     "type": "EX-99.(D)(4)",
+     "filename": "tm2515587d1_exh-d4.htm",
+     "description": "EX-99.(D)(4)"
+    },
+    {
+     "type": "EX-FILING FEES",
+     "filename": "tm2515587d1_ex-filingfees.htm",
+     "description": "EX-FILING FEES"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "lg_computershare-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "lg_innidfreereg-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw9pg01-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw9pg02-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw9pg03-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw9pg04-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw9pg05-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw9pg06-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw9pg07-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R2.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R3.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001104659-25-051793-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tm2515587d1_ex-filingfees_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "tender_expiration",
+     "name": "Tender offer expires",
+     "before": null,
+     "after": "2025-06-20",
+     "quote": "The term \u201cExpiration Time\u201d means 12:00 midnight, New York City time, at the end of June 20, 2025, unless the expiration of the Offer is extended",
+     "section": "EX-99.(A)(1)(A) (part 7/86)",
+     "source": {
+      "accession": "0001104659-25-051793",
+      "form": "SC TO-T",
+      "filing_date": "2025-05-22",
+      "by": "update"
+     }
+    },
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": null,
+     "after": "as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day)",
+     "quote": "We expect to complete the Merger as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day).",
+     "section": "EX-99.(A)(1)(A)",
+     "source": {
+      "accession": "0001104659-25-051793",
+      "form": "SC TO-T",
+      "filing_date": "2025-05-22",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "WhiteHawk tender for PHX Minerals expires June 20, 2025",
+     "what_changed": "WhiteHawk Income Corp filed the SC TO-T on 2025-05-22. The offer expires at 12:00 midnight New York City time at the end of June 20, 2025, unless extended. The merger is expected to close as promptly as practicable after the offer is consummated, on the same Business Day.",
+     "so_what": "The tender sets a firm expiration date, but our forecast close stays at 2025-07-30 and no price, spread or return is available to compare with the $4.35 offer value."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "PHX MINERALS INC.",
+      "buyer": "WhiteHawk Acquisition, Inc.",
+      "announced": "2025-05-12"
+     },
+     "filing": {
+      "form": "SC TO-T",
+      "filed": "2025-05-22",
+      "filed_by": [
+       "WhiteHawk Income Corp"
+      ]
+     },
+     "events": [
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Tender offer expires",
+       "before": "not stated",
+       "after": "2025-06-20",
+       "quote": "The term \u201cExpiration Time\u201d means 12:00 midnight, New York City time, at the end of June 20, 2025, unless the expiration of the Offer is extended"
+      },
+      {
+       "field": "Stated expected closing",
+       "before": "not stated",
+       "after": "as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day)",
+       "quote": "We expect to complete the Merger as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day)."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-07-30",
+      "price": null,
+      "offer_value": "$4.35",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2025-07-30",
+      "price": null,
+      "offer_value": "$4.35",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-06-20",
+      "status": "pass",
+      "section_label": "EX-99.(A)(1)(A) (part 7/86)",
+      "quote": "The term \u201cExpiration Time\u201d means 12:00 midnight, New York City time, at the end of June 20, 2025, unless the expiration of the Offer is extended",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day)",
+      "status": "pass",
+      "section_label": "EX-99.(A)(1)(A)",
+      "quote": "We expect to complete the Merger as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day).",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D2-7": {
+      "label": "EX-99.(A)(1)(A) (part 7/86)",
+      "text": "You will have until the Expiration Time to tender your Shares in the Offer. The term \u201cExpiration Time\u201d means 12:00 midnight, New York City time, at the end of June 20, 2025, unless the expiration of the Offer is extended to a subsequent date in accordance with the terms of the Merger Agreement, in which event\n\n3\n\nTABLE OF CONTENTS\n\nthe term \u201cExpiration Time\u201d means such subsequent date or the Offer is earlier terminated. In addition, if, pursuant to the Merger Agreement, we decide to, or are required to, extend the Offer as described below, you will have an additional opportunity to tender your Shares.\n\nIf you cannot deliver everything required to make a valid tender by the scheduled expiration of the Offer, you may still participate in the Offer by using the guaranteed delivery procedures that are described in Section 3 \u2014 \u201cProcedures for Accepting the Offer and Tendering Shares\u201d prior to the scheduled expiration of the Offer.\n\nSee Section 1 \u2014 \u201cTerms of the Offer\u201d and Section 3 \u2014 \u201cProcedures for Accepting the Offer and Tendering Shares.\u201d\n\nCan the Offer be extended and under what circumstances?\n\nYes. The Merger Agreement provides for extension of the Offer under the following circumstances:\n\n\u2022\n\nPurchaser must extend the Offer for any period required by law, order or any rule, regulation, interpretation or position of the SEC or its staff or the New York Stock Exchange, in each case, as applicable to the Offer;\n\n\u2022\n\nif, as of any then-scheduled Expiration Time, all of the conditions to the Offer set forth in Annex A to the Merger Agreement (collectively, the \u201cOffer Conditions\u201d) are not satisfied or waived (if permitted by applicable law), Purchaser may (in its sole discretion), and Parent may (in its sole discretion) cause Purchaser to, extend the Offer for one or more successive extension periods of up to 10 Business Days each (with each such period to end at 12:00 midnight (New York City time) at the end of the last business day of such period) (or any other period as may be approved in advance in writing by PHX) in order to permit the satisfaction of all Offer Conditions; provided, however, that if the sole then-unsatisfied Offer Condition is the Minimum Condition, Purchaser shall be required to extend the Offer for no more than three occasions in consecutive periods of 10 Business Days each (each such period to end at 12:00 midnight (New York City time) at the end of the last Business Day of such period) (or such other period as may be approved in advance by PHX, Parent and Purchaser);\n\n\u2022\n\nif, at the then-scheduled Expiration Time, PHX brings or shall have brought any action in accordance with the Merger Agreement that is pending to enforce specifically the performance of the terms and provisions of the Merger Agreement by Parent or Purchaser, the Expiration Time shall be extended not beyond the Outside Date (as defined below), (i) for the period during which such action is pending or (ii) by such other time period established by the court presiding over such action, as the case may be; and\n\n\u2022\n"
+     },
+     "D2-10": {
+      "label": "EX-99.(A)(1)(A) (part 10/86)",
+      "text": "No. We expect to complete the Merger as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day). Once the Merger takes place, PHX will be a subsidiary of Parent. Following the Merger, we intend to cause PHX to be delisted from the New York Stock Exchange and deregistered under the Exchange Act.\n\nSee Section 13 \u2014 \u201cCertain Effects of the Offer.\u201d\n\nWill a meeting of PHX\u2019s stockholders be required to approve the Merger?\n\nNo. Section 251(h) of the DGCL provides that, unless expressly required by its certificate of incorporation, no vote of stockholders will be necessary to authorize the merger of a constituent corporation whose shares are listed on a national securities exchange or held of record by more than 2,000 holders immediately prior to the execution of the applicable agreement of merger by such constituent corporation if, subject to certain statutory provisions:\n\n\u2022\n\nthe agreement of merger expressly permits or requires that the merger shall be effected by Section 251(h) of the DGCL and provides that such merger be effected as soon as practicable following the consummation of the tender offer;\n\n\u2022\n\nan acquiring corporation consummates a tender offer for any and all of the outstanding stock of such constituent corporation on the terms provided in such agreement of merger that, absent the applicable provisions of Section 251(h), would be entitled to vote on the adoption or rejection of the agreement of merger; provided, however, that such offer may be conditioned on the tender of a minimum number or percentage of shares of the stock of such constituent corporation, or of any class or series thereof, and such offer may exclude any excluded stock (as defined in Section 251(h)(6)d. of the DGCL) and provided further that the corporation may consummate separate offers for separate classes or series of the stock of such constituent corporation;\n\n\u2022\n\nimmediately following the consummation of the tender offer, the stock irrevocably accepted for purchase or exchange pursuant to such offer and received by the depository prior to expiration of such offer, together with the stock otherwise owned by the consummating corporation or its affiliates and any rollover stock, equals at least such percentage of the shares of stock of such constituent\n\n6\n\nTABLE OF CONTENTS\n\ncorporation, and of each class or series thereof, that, absent the applicable provisions of Section 251(h), would be required to adopt the agreement of merger by this chapter and by the certificate of incorporation of such constituent corporation;\n\n\u2022\n\nthe corporation consummating the offer merges with or into such constituent corporation pursuant to such agreement; and\n\n\u2022\n\neach outstanding share (other than shares of excluded stock) of each class or series of stock of such constituent corporation that is not irrevocably accepted for purchase or exchange in the offer is to be converted in such merger into, or into the right to receive, the same amount and kind of cash, property, rights or securities to be paid for shares of such class or series of stock of such constituent corporation irrevocably accepted for purchase or exchange in such offer.\n\nIf the conditions to the Offer and the Merger are satisfied or waived (to the extent waivable), we are required by the Merger Agreement to effect the Merger pursuant to Section 251(h) of the DGCL without a meeting of PHX\u2019s stockholders and without a vote or any further action by the PHX stockholders."
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "WhiteHawk's merger subsidiary formally commenced the $4.35 per share cash tender offer for PHX, which expires at midnight on June 20, 2025 unless extended.",
+    "evidence": "THE OFFER AND WITHDRAWAL RIGHTS WILL EXPIRE AT 12:00 MIDNIGHT, NEW YORK CITY TIME, AT THE END OF JUNE 20, 2025, UNLESS THE OFFER IS EXTENDED.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-22",
+    "forecast_close": "2025-07-30",
+    "forecast_days": 78.5,
+    "remaining_days": 68.5,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.35,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 39791,
+    "output_tokens": 2573,
+    "cache_read_tokens": 22687,
+    "cost_usd": 0.007773,
+    "llm_seconds": 22.71,
+    "cached_calls": 0,
+    "wall_seconds": 43.3
+   }
+  },
+  {
+   "accession": "0001104659-25-051830",
+   "form": "SC 14D9",
+   "filing_date": "2025-05-22",
+   "acceptance": "2025-05-22T11:44:26.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925051830/0001104659-25-051830-index.htm",
+   "filed_by": [
+    "PHX MINERALS INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(E)(13)",
+     "filename": "tm2515778d2_ex99e13.htm",
+     "description": "EXHIBIT 99.(E)(13)"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "lg_rbccapmrkt-4c.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-06-20",
+      "status": "pass",
+      "section_label": "SC 14D9 (main document) SC 14D9 (part 4/85)",
+      "quote": "the Offer is initially scheduled to expire at 12:00 midnight, New York City time, at the end of the day on June 20, 2025",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-4": {
+      "label": "SC 14D9 (main document) SC 14D9 (part 4/85)",
+      "text": "At the effective time of the Merger (the \u201cEffective Time\u201d), which, under the terms of the Merger Agreement, will take place no later same business day as the irrevocable acceptance for payment by Merger Sub of the Shares pursuant to and subject to the conditions of the Offer (the \u201cAcceptance Time\u201d), all remaining outstanding Shares not tendered in the Offer (other than Shares (i) owned directly by the Company as treasury stock, Parent, Merger Sub or any of their respective affiliates, which Shares will be automatically cancelled and will cease to exist (the \u201cCancelled Shares\u201d), (ii) owned by any stockholder who is entitled to demand and does properly demand the appraisal of such Shares in accordance with, and in compliance in all respects with, the DGCL in connection with the Merger (the \u201cDissenting Shares\u201d) or (iii) that are Time-Based Restricted Shares or Performance-Based Restricted Shares (each, as defined below)) will be cancelled and automatically converted into the right to receive an amount in cash equal to the Offer Price (the \u201cMerger Consideration\u201d and the Merger Consideration or Offer Price to be received by holders of Shares in the Transactions, as applicable, the \u201cConsideration\u201d), without interest and less any applicable taxes required to be withheld by applicable law. See \u201cItem 3. Past Contacts, Transactions, Negotiations and Agreements \u2014 Effect of the Merger on Shares and Equity-Based Incentive Awards\u201d below for a description of the treatment of Company time-based restricted stock, performance-based restricted stock and director deferred compensation.\n\nMerger Sub commenced (within the meaning of Rule 14d-2 promulgated under the Securities Exchange Act of 1934 (the \u201cExchange Act\u201d)) the Offer on May 22, 2025. Subject to the terms and conditions of the Merger Agreement and the Offer, the Offer is initially scheduled to expire at 12:00 midnight, New York City time, at the end of the day on June 20, 2025 (one minute after 11:59 p.m. on the 20th business day following (and including the day of) the commencement of the Offer), unless the Offer is extended or earlier terminated pursuant to the applicable provisions of the Merger Agreement.\n\nThe foregoing summary of the Offer, the Merger and the Merger Agreement is qualified in its entirety by the descriptions contained in the Offer to Purchase and the Letter of Transmittal as well as the full text of the Merger Agreement. Copies of the Merger Agreement, the Offer to Purchase and the Letter of\n\n2\n\nTABLE OF CONTENTS\n\nTransmittal are filed as Exhibits (e)(1), (a)(1)(A) and (a)(1)(B), respectively, to this Schedule 14D-9 and are incorporated herein by reference.\n\nAs set forth in the Schedule TO, the principal executive offices of Parent and Merger Sub are located at c/o WhiteHawk Income Corporation, 2000 Market Street, Suite 910 Philadelphia, PA 19103.\n\nThe information relating to the Offer, including the Offer to Purchase, the Letter of Transmittal and related documents (including, without limitation, the Merger Agreement) and this Schedule 14D-9 (including certain referenced documents), can be obtained without charge from the SEC\u2019s website at www.sec.gov.\n\nItem 3.\n\nPast Contacts, Transactions, Negotiations and Agreements.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "PHX Minerals files its Schedule 14D-9 solicitation/recommendation statement on WhiteHawk's $4.35 per share all-cash tender offer, which launches under an Offer to Purchase dated May 22, 2025 and stays open for a minimum of 20 business days.",
+    "evidence": "This Schedule 14D-9 relates to the cash tender offer (the \u201cOffer\u201d) by WhiteHawk Merger Sub, Inc.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-22",
+    "forecast_close": "2025-07-30",
+    "forecast_days": 78.5,
+    "remaining_days": 68.5,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.35,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 12,
+    "input_tokens": 112590,
+    "output_tokens": 2986,
+    "cache_read_tokens": 94117,
+    "cost_usd": 0.004742,
+    "llm_seconds": 34.6,
+    "cached_calls": 0,
+    "wall_seconds": 43.91
+   }
+  },
+  {
+   "accession": "0001104659-25-052096",
+   "form": "3/A",
+   "filing_date": "2025-05-22",
+   "acceptance": "2025-05-22T23:01:40.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925052096/0001104659-25-052096-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 3/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001062993-25-010317",
+   "form": "SCHEDULE 13D/A",
+   "filing_date": "2025-05-27",
+   "acceptance": "2025-05-27T11:30:15.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000106299325010317/0001062993-25-010317-index.htm",
+   "filed_by": [
+    "Edenbrook Capital, LLC"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-1",
+     "filename": "exhibit1.htm",
+     "description": "SCHEDULE A"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Edenbrook Capital's Schedule 13D/A is a holder report on its own position in PHX Minerals, with only a Schedule A transaction list attached, and it reports no new deal terms, approvals, votes, or other deal events.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 763,
+    "output_tokens": 193,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000119,
+    "llm_seconds": 2.6,
+    "cached_calls": 0,
+    "wall_seconds": 2.62
+   }
+  },
+  {
+   "accession": "0000935836-25-000403",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-05-27",
+   "acceptance": "2025-05-27T22:18:06.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000093583625000403/0000935836-25-000403-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001076809-25-000065",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-05-30",
+   "acceptance": "2025-05-30T20:29:22.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000107680925000065/0001076809-25-000065-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-058657",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-06-12",
+   "acceptance": "2025-06-12T10:00:19.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925058657/0001104659-25-058657-index.htm",
+   "filed_by": [
+    "PHX MINERALS INC."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Amendment No. 1 to the target's Schedule 14D-9 restates parts of the background and executive-arrangement disclosures for the $4.35 cash tender offer, including that the executive officers' employment will end at the Effective Time, without changing the offer price.",
+    "evidence": "This Amendment No. 1 (this \u201cAmendment No. 1\u201d) amends and supplements the Solicitation/Recommendation Statement on Schedule 14D-9 (the \u201cSchedule 14D-9\u201d) filed by PHX Minerals Inc.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-22",
+    "forecast_close": "2025-07-30",
+    "forecast_days": 78.5,
+    "remaining_days": 68.5,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.35,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 53142,
+    "output_tokens": 2472,
+    "cache_read_tokens": 35768,
+    "cost_usd": 0.003765,
+    "llm_seconds": 24.59,
+    "cached_calls": 0,
+    "wall_seconds": 25.34
+   }
+  },
+  {
+   "accession": "0001140361-25-022378",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-06-13",
+   "acceptance": "2025-06-13T12:49:36.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000114036125022378/0001140361-25-022378-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061303",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T10:02:10.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061303/0001104659-25-061303-index.htm",
+   "filed_by": [
+    "WhiteHawk Income Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(5)(B)",
+     "filename": "tm2515587d2_exh-a5b.htm",
+     "description": "EX-99.(A)(5)(B)"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": "as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day)",
+     "after": "Monday, June 23, 2025",
+     "quote": "WhiteHawk anticipates the acquisition of PHX will be consummated by WhiteHawk in accordance with, and subject to the terms of, the definitive agreement for the acquisition on Monday, June 23, 2025.",
+     "section": "EX-99.(A)(5)(B)",
+     "source": {
+      "accession": "0001104659-25-061303",
+      "form": "SC TO-T/A",
+      "filing_date": "2025-06-23",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "other"
+   ],
+   "note": {
+    "prose": {
+     "headline": "WhiteHawk amends tender offer, states closing on June 23, 2025",
+     "what_changed": "In an SC TO-T/A filed 2025-06-23, WhiteHawk changed its stated expected closing from \"as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day)\" to \"Monday, June 23, 2025.\" The offer value stays at $4.35.",
+     "so_what": "The filing points to a closing on the filing date, well ahead of the 2025-07-30 forecast close, which the system has not updated, and no price or spread data is available to size the return."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "PHX MINERALS INC.",
+      "buyer": "WhiteHawk Acquisition, Inc.",
+      "announced": "2025-05-12"
+     },
+     "filing": {
+      "form": "SC TO-T/A",
+      "filed": "2025-06-23",
+      "filed_by": [
+       "WhiteHawk Income Corp"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "other"
+     ],
+     "changes": [
+      {
+       "field": "Stated expected closing",
+       "before": "as promptly as practicable following the consummation of the Offer (but in any event on the same Business Day)",
+       "after": "Monday, June 23, 2025",
+       "quote": "WhiteHawk anticipates the acquisition of PHX will be consummated by WhiteHawk in accordance with, and subject to the terms of, the definitive agreement for the acquisition on Monday, June 23, 2025."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-07-30",
+      "price": null,
+      "offer_value": "$4.35",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2025-07-30",
+      "price": null,
+      "offer_value": "$4.35",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "other"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-06-20",
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+      "quote": "The Offer and withdrawal rights expired as scheduled at 12:00 midnight, New York City Time, at the end of June 20, 2025 (such date and time, the \u201cExpiration Time\u201d), without being extended.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "Monday, June 23, 2025",
+      "status": "pass",
+      "section_label": "EX-99.(A)(5)(B)",
+      "quote": "WhiteHawk anticipates the acquisition of PHX will be consummated by WhiteHawk in accordance with, and subject to the terms of, the definitive agreement for the acquisition on Monday, June 23, 2025.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+      "text": "Items 1 through 9 and Item 11 of the Schedule TO are hereby amended and supplemented by adding the following:\n\n\u201cThe Offer and withdrawal rights expired as scheduled at 12:00 midnight, New York City Time, at the end of June 20, 2025 (such date and time, the \u201cExpiration Time\u201d), without being extended. Computershare Trust Company, N.A., the depositary for the Offer (the \u201cDepositary\u201d), has advised that, as of the Expiration Time: (i) 28,806,761 Shares (excluding Shares tendered pursuant to guaranteed delivery procedures that are not yet delivered in settlement or satisfaction of such guarantee) had been validly tendered and not properly withdrawn pursuant to the Offer, representing approximately 73.7% of the aggregate number of issued and outstanding Shares as of the Expiration Time. Accordingly, the number of Shares validly tendered and not withdrawn pursuant to the Offer satisfies the Minimum Condition. As a result of the satisfaction of the Minimum Condition and each of the other conditions to the Offer, Purchaser has accepted for payment all Shares that were validly tendered and not properly withdrawn pursuant to the Offer. In addition, the Depositary has advised that, as of the Expiration Time, 50,315 Shares have been tendered by Notice of Guaranteed Delivery, representing approximately 0.1% of the aggregate number of then issued and outstanding Shares.\n\nAs a result of its acceptance of the Shares tendered pursuant to the Offer and in accordance with Section 251(h) of the DGCL, Purchaser owns at least the percentage of Shares that would be required to adopt the Merger Agreement by a vote of the stockholders of PHX. Pursuant to Section 251(h) of the DGCL, subject to the satisfaction of the remaining conditions set forth in the Merger Agreement, Parent and Purchaser intend to complete the acquisition of PHX through the Merger as promptly as practicable without a meeting of stockholders of PHX in accordance with the terms of the Merger Agreement. At the effective time of, and as a result of, the Merger, each Share issued and outstanding immediately prior to the effective time of the Merger (other than (i) Shares owned by any stockholders who have properly demanded their appraisal rights in accordance with Section 262 of the DGCL, (ii) Shares owned directly by PHX (or any wholly owned subsidiary of PHX), Parent, Purchaser or any of their respective affiliates and (iii) PHX Restricted Shares) will be converted into the right to receive the Offer Price, in cash, without interest thereon and subject to any required tax withholding.\n\nFollowing the Merger, the Shares will no longer be listed on the New York Stock Exchange.\u201d\n\nITEM 12. Exhibits.\n\nItem 12 is hereby amended and supplemented by adding the following exhibit:\n\nExhibit No.\n\nDescription\n\n(a)(5)(B)\n\nPress release issued by WhiteHawk Income Corporation on June 21, 2025.\n\nSIGNATURES\n\nAfter due inquiry and to the best knowledge and belief of the undersigned, each of the undersigned certifies that the information set forth in this statement is true, complete and correct.\n\nDate: June 23, 2025\n\nWhiteHawk Merger Sub, Inc.\n\nBy:\n\n/s/ Jeffrey Slotterback\n\nName:\u2007Jeffrey Slotterback\n\nTitle:\u2007\u2007President\n\nWhiteHawk Acquisition, Inc.\n\nBy:\n\n/s/ Jeffrey Slotterback\n\nName:\u2007Jeffrey Slotterback\n\nTitle:\u2007\u2007President\n\nWhiteHawk Income Corporation\n\nBy:\n\n/s/ Jeffrey Slotterback\n\nName:\u2007Jeffrey Slotterback\n\nTitle:\u2007\u2007Chief Financial Officer"
+     },
+     "D2-1": {
+      "label": "EX-99.(A)(5)(B) (part 1/3)",
+      "text": "tm2515587-2_sctota_DIV_11-exh-a5b - none - 3.031249s\n\nExhibit (a)(5)(B)\n\nWhiteHawk Completes Tender Offer for Acquisition of PHX\n\nPHILADELPHIA, PA \u2014 June 21, 2025 \u2014 WhiteHawk Income Corporation (together with WhiteHawk Energy, LLC and their respective subsidiaries, \u201cWhiteHawk\u201d or the \u201cCompany\u201d) announced that a majority of the outstanding shares of common stock, par value $0.01666 per share (the \u201cShares\u201d), of PHX Minerals Inc. (\u201cPHX\u201d) (NYSE: PHX) were validly tendered and the other conditions to the tender offer have been satisfied. WhiteHawk anticipates the acquisition of PHX will be consummated by WhiteHawk in accordance with, and subject to the terms of, the definitive agreement for the acquisition on Monday, June 23, 2025. Computershare Trust Company, N.A., the depositary for the tender offer, has indicated that as of 12:00 Midnight, Eastern time, at the end of June 20, 2025, approximately 28,806,761 total Shares, or 73.7% of the total Shares issued and outstanding, have been tendered into and not properly withdrawn from the tender offer. This figure does not include 50,315 Shares tendered pursuant to the guaranteed delivery procedures set forth in the Offer to Purchase. When the 50,315 Shares tendered pursuant to the guaranteed delivery procedures are included in the results, approximately 28,857,076 total Shares, or 73.8% of the total Shares issued and outstanding, will have been tendered into and not properly withdrawn from the tender offer.\n\nAbout WhiteHawk Energy, LLC\n\nWhiteHawk Energy, LLC is focused on acquiring mineral and royalty interests in top-tier natural gas resource plays, including the Marcellus Shale and Haynesville Shale. The management team at WhiteHawk Energy has successfully grown over $13 billion of minerals, midstream, and exploration and development companies over the last 20 years. WhiteHawk Energy currently manages approximately 1,350,000 gross unit acres within core operating areas of the Marcellus Shale and Haynesville Shale, with interests in more than 3,400 producing horizontal wells. Please go to www.whitehawkenergy.com for more information.\n\nAbout PHX Minerals Inc.\n\nPHX Minerals is a natural gas and oil mineral company with a strategy to proactively grow its mineral position in its core focus areas. PHX owns mineral acreage principally located in Oklahoma, Texas, Louisiana, North Dakota and Arkansas. Additional information on the Company can be found at www.phxmin.com.\n\nCautionary Statement Regarding Forward-Looking Statements\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "other"
+    ],
+    "summary": "The tender offer for PHX at $4.35 per share expired unextended on June 20, 2025, with about 73.7% of shares tendered, so the minimum condition was met and Purchaser accepted the shares for payment. The merger will follow under DGCL Section 251(h) without a stockholder meeting, and PHX shares will be delisted from the NYSE afterward.",
+    "evidence": "Accordingly, the number of Shares validly tendered and not withdrawn pursuant to the Offer satisfies the Minimum Condition.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-06-23",
+    "forecast_close": "2025-07-30",
+    "forecast_days": 78.5,
+    "remaining_days": 36.5,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.35,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 24017,
+    "output_tokens": 2627,
+    "cache_read_tokens": 13034,
+    "cost_usd": 0.006834,
+    "llm_seconds": 22.23,
+    "cached_calls": 0,
+    "wall_seconds": 22.79
+   }
+  },
+  {
+   "accession": "0001104659-25-061319",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T10:11:45.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061319/0001104659-25-061319-index.htm",
+   "filed_by": [
+    "PHX MINERALS INC."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-06-20",
+      "status": "pass",
+      "section_label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "quote": "The Offer and withdrawal rights expired as scheduled at 12:00 midnight, New York City Time, at the end of June 20, 2025 (such date and time, the \u201cExpiration Time\u201d), without being extended.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "text": "The Offer and withdrawal rights expired as scheduled at 12:00 midnight, New York City Time, at the end of June 20, 2025 (such date and time, the \u201cExpiration Time\u201d), without being extended. Computershare Trust Company, N.A., the depositary for the Offer (the \u201cDepositary\u201d), has advised that, as of the Expiration Time, 28,806,761 Shares (excluding Shares tendered pursuant to guaranteed delivery procedures that are not yet delivered in settlement or satisfaction of such guarantee) had been validly tendered and not properly withdrawn pursuant to the Offer, representing approximately 73.7% of the aggregate number of issued and outstanding Shares as of the Expiration Time. Accordingly, the number of Shares validly tendered and not withdrawn pursuant to the Offer satisfies the Minimum Condition. As a result of the satisfaction of the Minimum Condition and each of the other conditions to the Offer, Purchaser has accepted for payment all Shares that were validly tendered and not properly withdrawn pursuant to the Offer. In addition, the Depositary has advised that, as of the Expiration Time, 50,315 Shares have been tendered by Notice of Guaranteed Delivery, representing approximately 0.1% of the aggregate number of then issued and outstanding Shares.\n\nAs a result of its acceptance of the Shares tendered pursuant to the Offer and in accordance with Section 251(h) of the DGCL, Purchaser owns at least the percentage of Shares that would be required to adopt the Merger Agreement by a vote of the stockholders of the Company. Pursuant to Section 251(h) of the DGCL, subject to the satisfaction of the remaining conditions set forth in the Merger Agreement, Parent and Purchaser intend to complete the acquisition of the Company through the Merger as promptly as practicable without a meeting of stockholders of the Company in accordance with the terms of the Merger Agreement. At the effective time of, and as a result of, the Merger, each Share issued and outstanding immediately prior to the effective time of the Merger (other than (i) Shares owned by any stockholders who have properly demanded their appraisal rights in accordance with Section 262 of the DGCL, (ii) Shares owned directly by the Company (or any wholly owned subsidiary of the Company), Parent, Purchaser or any of their respective affiliates and (iii) the Company\u2019s restricted Shares) will be converted into the right to receive the Offer Price, in cash, without interest thereon and subject to any required tax withholding.\n\nFollowing the Merger, the Shares will no longer be listed on the New York Stock Exchange.\u201d\n\nSIGNATURE\n\nAfter due inquiry and to the best of my knowledge and belief, I certify that the information set forth in this Statement is true, complete and correct.\n\nDated: June 23, 2025\n\nPHX MINERALS INC.\n\nBy:\n\n/s/ Chad L. Stephens\n\nName:\u2007Chad L. Stephens\n\nTitle:\u2007\u2007President and Chief Executive Officer"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "other"
+    ],
+    "summary": "The tender offer expired at midnight on June 20, 2025 without extension, with about 73.7% of shares validly tendered, satisfying the minimum condition. The buyer accepted the tendered shares for payment and intends to complete the merger promptly under DGCL Section 251(h) without a stockholder meeting.",
+    "evidence": "Accordingly, the number of Shares validly tendered and not withdrawn pursuant to the Offer satisfies the Minimum Condition.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-06-23",
+    "forecast_close": "2025-07-30",
+    "forecast_days": 78.5,
+    "remaining_days": 36.5,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.35,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 18122,
+    "output_tokens": 1880,
+    "cache_read_tokens": 10820,
+    "cost_usd": 0.001961,
+    "llm_seconds": 14.93,
+    "cached_calls": 0,
+    "wall_seconds": 15.24
+   }
+  },
+  {
+   "accession": "0001104659-25-061419",
+   "form": "8-K",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T12:36:58.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061419/0001104659-25-061419-index.htm",
+   "filed_by": [
+    "PHX MINERALS INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "tm2518602d1_ex3-1.htm",
+     "description": "EXHIBIT 3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "tm2518602d1_ex3-2.htm",
+     "description": "EXHIBIT 3.2"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "phx-20250621.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "phx-20250621_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "phx-20250621_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001104659-25-061419-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tm2518602d1_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "1.02",
+    "2.01",
+    "2.03",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2025-06-23",
+     "quote": "and the consummation of the Merger pursuant to Section 251(h) of the DGCL on June 23, 2025, a change in control of PHX occurred and PHX now is a subsidiary of WHIC.",
+     "section": "Section 8-K (main document) FORM 8-K (part 4/5)",
+     "source": {
+      "accession": "0001104659-25-061419",
+      "form": "8-K",
+      "filing_date": "2025-06-23",
+      "by": "update"
+     }
+    },
+    {
+     "field": "financing_status",
+     "name": "Financing",
+     "before": null,
+     "after": "Completed: the filing says Parent and Purchaser funded the consideration for the Offer and Merger through the Debt Financing and the Equity Financing, as defined in the Merger Agreement. The Note Purchase Agreement was also amended in connection with the Merger.",
+     "quote": "Parent and Purchaser funded the consideration paid to stockholders in the Offer and pursuant to the Merger through the Debt Financing and the Equity Financing, each",
+     "section": "Section 8-K (main document) FORM 8-K (part 4/5)",
+     "source": {
+      "accession": "0001104659-25-061419",
+      "form": "8-K",
+      "filing_date": "2025-06-23",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing",
+    "financing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "PHX Minerals merger closed June 23, 2025; WhiteHawk now owns PHX",
+     "what_changed": "The 8-K filed 2025-06-23 says the merger was completed on June 23, 2025 under Section 251(h) of the DGCL, and PHX is now a subsidiary of WHIC. Parent and Purchaser funded the consideration through the Debt Financing and the Equity Financing, and the Note Purchase Agreement was amended in connection with the merger.",
+     "so_what": "The deal has closed ahead of the prior forecast close of 2025-07-30, so there is no remaining timing or spread exposure on the $4.35 offer value."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "PHX MINERALS INC.",
+      "buyer": "WhiteHawk Acquisition, Inc.",
+      "announced": "2025-05-12"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-06-23",
+      "filed_by": [
+       "PHX MINERALS INC."
+      ]
+     },
+     "events": [
+      "closing",
+      "financing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2025-06-23",
+       "quote": "and the consummation of the Merger pursuant to Section 251(h) of the DGCL on June 23, 2025, a change in control of PHX occurred and PHX now is a subsidiary of WHIC."
+      },
+      {
+       "field": "Financing",
+       "before": "not stated",
+       "after": "Completed: the filing says Parent and Purchaser funded the consideration for the Offer and Merger through the Debt Financing and the Equity Financing, as defined in the Merger Agreement. The Note Purchase Agreement was also amended in connection with the Merger.",
+       "quote": "Parent and Purchaser funded the consideration paid to stockholders in the Offer and pursuant to the Merger through the Debt Financing and the Equity Financing, each"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-07-30",
+      "price": null,
+      "offer_value": "$4.35",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2025-06-23"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing",
+      "financing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2025-06-23",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) FORM 8-K (part 4/5)",
+      "quote": "and the consummation of the Merger pursuant to Section 251(h) of the DGCL on June 23, 2025, a change in control of PHX occurred and PHX now is a subsidiary of WHIC.",
+      "reasons": []
+     },
+     "financing_status": {
+      "value": "Completed: the filing says Parent and Purchaser funded the consideration for the Offer and Merger through the Debt Financing and the Equity Financing, as defined in the Merger Agreement. The Note Purchase Agreement was also amended in connection with the Merger.",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) FORM 8-K (part 4/5)",
+      "quote": "Parent and Purchaser funded the consideration paid to stockholders in the Offer and pursuant to the Merger through the Debt Financing and the Equity Financing, each",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-4": {
+      "label": "Section 8-K (main document) FORM 8-K (part 4/5)",
+      "text": "applicable Company equity plan and deferral election form that will not trigger a tax or penalty under Section 409A of the Code.\n\nThe aggregate consideration paid by Parent and Purchaser in the Offer\nand Merger was approximately $187 million, without giving effect to related transaction fees and expenses. Parent and Purchaser funded\nthe consideration paid to stockholders in the Offer and pursuant to the Merger through the Debt Financing and the Equity Financing, each\nas defined in the Merger Agreement.\n\nThe foregoing summary description of the Merger Agreement does not\npurport to be complete and is qualified in its entirety by reference to the terms of the Merger Agreement, which is included as Exhibit\n2.1 to this Current Report on Form 8-K and is incorporated herein by reference.\n\nItem 2.03\n\nCreation of a Direct Financial Obligation or an Obligation\nunder an Off-Balance Sheet Arrangement of a Registrant.\n\nThe information disclosed under Item 1.01 of this Current Report on\nForm 8-K is incorporated herein by reference into this Item 2.03.\n\nItem 3.01\nNotice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing.\n\nIn connection with the closing of the Merger, PHX notified the New\nYork Stock Exchange (the \u201cNYSE\u201d) on June 23, 2025, that the Merger was consummated, and trading of the Shares on the NYSE\nhas been suspended. Accordingly, the NYSE has filed a notification of delisting of the Shares from the NYSE and deregistration of the\nShares under Section 12(b) of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d) on Form 25 with the SEC.\nPHX intends to file a certification on Form 15 with the SEC to cause PHX\u2019s reporting obligations under Sections 13 and 15(d) of\nthe Exchange Act to be suspended.\n\nItem 3.03\nMaterial Modification to Rights of Security Holders.\n\nThe information disclosed under Item 2.01 and Item 5.01 of this Current\nReport on Form 8-K is incorporated by reference into this Item 3.03.\n\nItem 5.01\nChanges in Control of Registrant.\n\nAs a result of the Purchaser\u2019s acceptance for payment on June\n21, 2025 of all Shares that were validly tendered and not properly withdrawn in accordance with the terms of the Offer, and the consummation\nof the Merger pursuant to Section 251(h) of the DGCL on June 23, 2025, a change in control of PHX occurred and PHX now is a subsidiary\nof WHIC.\n\nThe information disclosed under Item 2.01 and Item 3.01 of this Current\nReport on Form 8-K is incorporated by reference into this Item 5.01.\n\nItem 5.02\nDeparture of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.\n\nIn connection with the Merger, the employment of each of Ralph D\u2019Amico,\nthe Company\u2019s Chief Financial Officer and Executive Vice President and Chad L. Stephens, the Company\u2019s President and Chief\nExecutive Officer was terminated at the effective time of the Merger.\n\nAdditionally, in connection with the Merger, each of Mark T. Behrman,\nGlen A. Brown, Lee M. Canaan, Steven L. Packebush, John H. Pinkerton, and Chad L. Stephens resigned from his or her respective position\nas a member of the Board of Directors, and any committee thereof, of the Company, effective at the effective time of the Merger on June\n23, 2025. At the effective time of the Merger on June 23, 2025, the size of the Board of Directors of the Company was reduced to one member"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing",
+     "financing"
+    ],
+    "summary": "The tender offer expired June 20, 2025 with the minimum condition satisfied (about 73.7% of shares tendered), Purchaser accepted the tendered shares, and the merger closed June 23, 2025 under DGCL Section 251(h), making PHX a wholly owned subsidiary of WhiteHawk. PHX also became a guarantor of the buyer's amended note purchase agreement.",
+    "evidence": "On June 23, 2025, pursuant to the terms of the Merger Agreement and in accordance with Section 251(h) of the Delaware General Corporation Law (\u201cDGCL\u201d), Purchaser was merged with and into PHX",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2025-06-23",
+    "closing_date": "2025-06-23"
+   },
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 28172,
+    "output_tokens": 4308,
+    "cache_read_tokens": 15142,
+    "cost_usd": 0.008311,
+    "llm_seconds": 26.55,
+    "cached_calls": 0,
+    "wall_seconds": 27.11
+   }
+  },
+  {
+   "accession": "0001104659-25-061421",
+   "form": "POS AM",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T12:39:26.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061421/0001104659-25-061421-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061423",
+   "form": "POS AM",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T12:41:51.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061423/0001104659-25-061423-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061426",
+   "form": "POS AM",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T12:44:39.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061426/0001104659-25-061426-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061428",
+   "form": "POS AM",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T12:46:43.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061428/0001104659-25-061428-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061429",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T12:49:53.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061429/0001104659-25-061429-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061430",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T12:53:03.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061430/0001104659-25-061430-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061432",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T12:55:05.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061432/0001104659-25-061432-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061433",
+   "form": "SCHEDULE 13D/A",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T12:57:29.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061433/0001104659-25-061433-index.htm",
+   "filed_by": [
+    "WhiteHawk Income Corp"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is a Schedule 13D/A, a beneficial-ownership amendment by WhiteHawk Income Corp, which is a holder report and does not report a new deal event.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 742,
+    "output_tokens": 300,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00017,
+    "llm_seconds": 2.77,
+    "cached_calls": 0,
+    "wall_seconds": 2.78
+   }
+  },
+  {
+   "accession": "0001104659-25-061436",
+   "form": "4",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T13:01:35.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061436/0001104659-25-061436-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000876661-25-000459",
+   "form": "25-NSE",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T15:42:13.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000087666125000459/0000876661-25-000459-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000876661-25-000460",
+   "form": "25-NSE",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T15:44:05.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000087666125000460/0000876661-25-000460-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061838",
+   "form": "4",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-24T00:36:53.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061838/0001104659-25-061838-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061839",
+   "form": "4",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-24T00:38:36.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061839/0001104659-25-061839-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061840",
+   "form": "4",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-24T00:40:13.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061840/0001104659-25-061840-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061841",
+   "form": "4",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-24T00:41:54.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061841/0001104659-25-061841-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061844",
+   "form": "4",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-24T00:43:39.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061844/0001104659-25-061844-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061846",
+   "form": "4",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-24T00:45:23.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061846/0001104659-25-061846-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061847",
+   "form": "4",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-24T00:47:08.000Z",
+   "role": "target",
+   "cik": "0000315131",
+   "url": "https://www.sec.gov/Archives/edgar/data/315131/000110465925061847/0001104659-25-061847-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 34,
+  "to_model": 11,
+  "relevant": 10,
+  "action": 0,
+  "info": 7,
+  "notes": 3,
+  "llm_calls": 48,
+  "cost_usd": 0.036255,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 11,
+    "cost_usd": 0.008602
+   },
+   "update": {
+    "calls": 34,
+    "cost_usd": 0.014475
+   },
+   "note": {
+    "calls": 3,
+    "cost_usd": 0.013178
+   }
+  },
+  "llm_seconds": 167.6,
+  "base_cost_usd": 0.028926
+ }
+}

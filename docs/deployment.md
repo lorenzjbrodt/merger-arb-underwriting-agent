@@ -19,7 +19,11 @@
 
 **Trigger.** Poll EDGAR every 10 minutes in market hours for 8-Ks with Item 1.01 whose exhibits include a merger
 agreement (EX-2.x), within the SEC's rate limit and with a declared `SEC_USER_AGENT`. A PM can also start a run by
-ticker or CIK; amendments (8-K/A, DEFM14A, SC TO-T/A) trigger a re-run.
+ticker or CIK; amendments (8-K/A, DEFM14A, SC TO-T/A) trigger a re-run. After the announcement, the same poll feeds
+the monitor ([monitoring.md](monitoring.md)) for every watched deal's target and buyer CIKs: each new filing is triaged,
+changed fields are re-read with quotes, and an *action* item (termination, price change, second request, competing bid,
+outside date extended or passed) goes to the PM at once; *info* items go into the daily deal sheet. A monitor value
+enters the book under the same field rules as the base run.
 
 **Deal sheet.** Each run becomes one row per deal; every term cell links to its quote, its section and the EDGAR
 document, and the memo is attached. Prices refresh daily from the quote feed and move the spread, the expected return

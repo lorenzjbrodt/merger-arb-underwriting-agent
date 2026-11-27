@@ -1,0 +1,2967 @@
+{
+ "schema": 1,
+ "pipeline_version": "1.4",
+ "created": "2026-11-26T17:26:07",
+ "entry": {
+  "deal": "PTC",
+  "target_cik": "0000857005",
+  "buyer_ciks": [
+   "0000923734"
+  ],
+  "target": "PTC INC.",
+  "buyer": "Schneider Electric SE",
+  "announce_date": "2026-10-05",
+  "last_accession": {
+   "0000857005": "0001252191-26-000006"
+  },
+  "last_check": "2026-11-26T17:26:07",
+  "stage": "agreement",
+  "base": {
+   "slug": "PTC_2026-10-05",
+   "accession": "0001193125-26-413124",
+   "sic": "7372",
+   "fiscal_year_end": "0930",
+   "ticker": "PTC",
+   "deal_value_usd": 22243783505.0,
+   "unaffected_price": 144.02999877929688,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 15,
+    "fail": 0,
+    "missing": 0,
+    "not_stated": 11,
+    "given": 15,
+    "pass_rate": 1.0
+   },
+   "usage": {
+    "llm_calls": 23,
+    "input_tokens": 953526,
+    "output_tokens": 17494,
+    "cache_read_tokens": 885864,
+    "cost_usd": 0.02606,
+    "llm_seconds": 114.32,
+    "cached_calls": 23,
+    "wall_seconds": 0.23
+   },
+   "memo_gate": "ship",
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "Schneider Electric SE",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "SCHNEIDER\nELECTRIC SE,\n\na soci\u00e9t\u00e9 europ\u00e9enne organized under the laws of France",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2026-10-04",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Dated as of October 4, 2026",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 205.0,
+    "status": "pass",
+    "section_id": "1.5",
+    "section_label": "Section 1.5 Conversion of Shares",
+    "quote": "will be converted into the right to receive $205.00 in cash, without interest",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 205.0,
+    "status": "pass",
+    "section_id": "1.5",
+    "section_label": "Section 1.5 Conversion of Shares",
+    "quote": "will be converted into the right to receive $205.00 in cash, without interest",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "cash",
+    "status": "pass",
+    "section_id": "1.5",
+    "section_label": "Section 1.5 Conversion of Shares",
+    "quote": "will be converted into the right to receive $205.00 in cash, without interest",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "one_step_merger",
+    "status": "pass",
+    "section_id": "6.1",
+    "section_label": "Section 6.1 Conditions to Obligations of Each Party",
+    "quote": "This Agreement shall have been duly approved at the Company Shareholders\u2019 Meeting by the Required Company Shareholder Vote.",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": true,
+    "status": "pass",
+    "section_id": "2.22",
+    "section_label": "Section 2.22 Vote Required",
+    "quote": "the affirmative vote of the holders of a majority of the shares of Company Common Stock outstanding on the record date",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "6.1",
+    "section_label": "Section 6.1 Conditions to Obligations of Each Party",
+    "quote": "under the HSR Act shall have expired or otherwise been terminated",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "in each jurisdiction identified in Part 6.1(c) of the Parent Disclosure Letter shall have expired or otherwise been terminated",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "6.1",
+    "section_label": "Section 6.1 Conditions to Obligations of Each Party",
+    "quote": "the CFIUS Approval shall have been obtained and shall be in full force and effect",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": false,
+    "status": "pass",
+    "section_id": "5.15-p7",
+    "section_label": "Section 5.15 Financing",
+    "quote": "neither Parent\u2019s nor Merger Sub\u2019s obligations hereunder are conditioned in any manner upon Parent or Merger Sub obtaining the Debt Financing",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 700000000.0,
+    "status": "pass",
+    "section_id": "7.3",
+    "section_label": "Section 7.3 Expenses; Termination Fees",
+    "quote": "the Company shall pay to Parent a non-refundable fee in the amount of $700,000,000",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2027-04-04",
+    "status": "pass",
+    "section_id": "7.1",
+    "section_label": "Section 7.1 Termination",
+    "quote": "11:59 p.m. (Eastern Time) on April 4, 2027 (the \u201cInitial End Date\u201d",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "Automatic extension of three months (and further automatic extensions) if the antitrust, CFIUS or Foreign Investment Law conditions remain unsatisfied at the End Date; no extension if failure to close is primarily due to the party's own breach",
+    "status": "pass",
+    "section_id": "7.1",
+    "section_label": "Section 7.1 Termination",
+    "quote": "then the End Date shall be automatically extended, without any further action on the part of any party hereto, to the day that is three months after the Initial End Date",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "by Q3 2027",
+    "status": "pass",
+    "section_id": "PR-6",
+    "section_label": "Press release",
+    "quote": "Closing of the transaction is anticipated by Q3 2027",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "8.11",
+    "section_label": "Section 8.11 Remedies",
+    "quote": "a decree or order of specific performance to enforce the observance and performance of such covenant or obligation",
+    "source": {
+     "accession": "0001193125-26-413124",
+     "form": "8-K",
+     "filing_date": "2026-10-05",
+     "by": "base run"
+    }
+   },
+   "vote_date": {
+    "value": "2026-12-17",
+    "status": "pass",
+    "section_id": "D1-36",
+    "section_label": "DEFM14A (main document) DEFM14A (part 36/307)",
+    "quote": "the Special Meeting to be held on December 17, 2026, at 11:00 a.m., Eastern Time or at any adjournment or postponement thereof.",
+    "source": {
+     "accession": "0001140361-26-043760",
+     "form": "DEFM14A",
+     "filing_date": "2026-11-13",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "pending",
+   "as_of": "2026-11-13",
+   "forecast_close": "2027-06-02",
+   "forecast_days": 240.0,
+   "remaining_days": 201.0,
+   "stated_closing": "by Q3 2027",
+   "price_source": "yfinance close of PTC on 2026-11-13",
+   "offer_value": 205.0,
+   "price": 196.0,
+   "spread": 0.04591836734693877,
+   "annualized_spread": 0.08338409990862017,
+   "p_break": 0.0261807347698183,
+   "break_even_p_break": 0.12824268760195293,
+   "expected_return": 0.0386534232793144,
+   "expected_annualized_return": 0.0691600447026495
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2026-11-13",
+   "prose": {
+    "headline": "PTC definitive proxy sets December 17 shareholder vote",
+    "what_changed": "PTC filed its definitive proxy (DEFM14A) on 2026-11-13, setting the Special Meeting for 2026-12-17 at 11:00 a.m. Eastern, or any adjournment or postponement. The meeting date was previously not stated. The forecast close stays 2027-06-02 and the stated expected closing stays by Q3 2027.",
+    "so_what": "The vote date is now fixed, and the price has risen to $196.00 against the $205.00 offer, so the spread has narrowed from 6.63% to 4.59% and the expected annualized return has dropped from 8.6% to 6.9%."
+   },
+   "gate": "ship"
+  },
+  "status": "pending",
+  "since": "2026-10-05",
+  "card_replaced": false
+ },
+ "card": null,
+ "timeline": [
+  {
+   "accession": "0001193125-26-413124",
+   "form": "8-K",
+   "filing_date": "2026-10-05",
+   "acceptance": "2026-10-05T11:22:43.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000119312526413124/0001193125-26-413124-index.htm",
+   "filed_by": [
+    "PTC INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "d174191dex21.htm",
+     "description": "EX-2.1"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "d174191dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "ptc-20261004.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "ptc-20261004_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "ptc-20261004_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g174191dsp100.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g174191dsp100a.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g174191dsp108.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-26-413124-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d174191d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 15,
+     "fail": 0,
+     "missing": 0,
+     "not_stated": 11,
+     "given": 15,
+     "pass_rate": 1.0
+    },
+    "slug": "PTC_2026-10-05",
+    "cached_calls": 23,
+    "base_cost_usd": 0.02606,
+    "memo": "# PTC INC. (PTC): merger arbitrage underwriting memo\n\nAnnounced 2026-10-05 \u00b7 acquirer Schneider Electric SE \u00b7 as of 2026-10-05 \u00b7 terms read by v3 (claude-haiku-5-5) \u00b7 numbers checked\n\n**Summary.** Schneider Electric SE is buying PTC INC. for $205.00 per share in cash ($22.24 billion), and the stock closed at $192.26, a 6.63% spread. P1's calibrated break probability of 3.0% is below the 17.5% break-even by 14.5 percentage points, so the spread pays for the modelled break risk. The main risk is timing: the model forecasts a close on 2027-06-02, after the 2027-04-04 outside date, and the close depends on HSR and CFIUS clearance.\n\n## Deal snapshot\n\n| | |\n|---|---|\n| Offer value per share | $205.00 (cash per share) |\n| Target price | $192.26 (yfinance close of PTC on 2026-10-05) |\n| Spread \u00b7 annualized | 6.63% \u00b7 10.1% |\n| Deal value | $22.24 billion |\n| Industry | Services-Prepackaged Software |\n\n## Key terms (each verified against the cited section)\n\n| Term | Value | Section | Check |\n|---|---|---|---|\n| Offer price per share | $205.00 | Section 1.5 Conversion of Shares | \u2713 |\n| Cash per share | $205.00 | Section 1.5 Conversion of Shares | \u2713 |\n| Consideration | cash | Section 1.5 Conversion of Shares | \u2713 |\n| Structure | one step merger | Section 6.1 Conditions to Obligations of Each Party | \u2713 |\n| Target shareholder vote | yes | Section 2.22 Vote Required | \u2713 |\n| HSR clearance | yes | Section 6.1 Conditions to Obligations of Each Party | \u2713 |\n| CFIUS | yes | Section 6.1 Conditions to Obligations of Each Party | \u2713 |\n| Financing condition | no | Section 5.15 Financing | \u2713 |\n| Target termination fee | $700.0 million | Section 7.3 Expenses; Termination Fees | \u2713 |\n| Outside date | 2027-04-04 | Section 7.1 Termination | \u2713 |\n| Outside date extension | Automatic extension of three months (and further automatic extensions) if the antitrust, CFIUS or Foreign Investment Law conditions remain unsatisfied at the En | Section 7.1 Termination | \u2713 |\n| Stated expected closing | by Q3 2027 | Press release | \u2713 |\n| Specific performance | yes | Section 8.11 Remedies | \u2713 |\n\n## Timing\n\n| | |\n|---|---|\n| Model forecast | 2027-06-02 (240 days); 80% interval 2027-01-17 to 2027-08-12 |\n| Stated expected closing | by Q3 2027 (2027-07-01 to 2027-09-30) |\n| Outside date | 2027-04-04 |\n| Timing model | trained on P1 deals 2001-2018 (local, licensed inputs) |\n\n## Break risk and downside\n\n| | |\n|---|---|\n| P(adverse break), P1 | 3.0% (P1 day-1 market logistic (p_mkt and spread)) |\n| Raw market-implied probability | 20.9% (if a break sent the price back to the unaffected $144.03; not P1's estimate) |\n| Loss if it breaks | 31.21% (P1 sizing value) \u2192 downside price $132.25 |\n\n## Expected return\n\n| | |\n|---|---|\n| Expected return \u00b7 expected holding days | 5.72% \u00b7 242 |\n| **Expected annualized return** | **8.6%** |\n| Break-even break probability (spread / (spread + loss)) | 17.5% vs P1's 3.0% |\n| Verdict (computed) | P1's calibrated break probability (3.0%) is below the break-even (17.5%) by 14.5 percentage points: the spread pays for the modelled break risk. |\n\n## Top 3 risks\n\n1. **Regulatory clearance (HSR and CFIUS)** Closing requires both HSR clearance and CFIUS clearance. A foreign acquirer buying a US software company makes CFIUS a real gating item. The facts do not identify any other antitrust or foreign approvals. (6.1)\n2. **Forecast close falls after the outside date** The model forecast of 2027-06-02 (240 days) and the 80% interval of 2027-01-17 to 2027-08-12 both run past the 2027-04-04 outside date. The agreement extends automatically by three months, and further, if the antitrust, CFIUS or Foreign Investment Law conditions are unsatisfied, but not where the failure is primarily due to a party's own breach. A longer timeline lowers the annualized return, which is 8.6% on a 242-day expected hold. (7.1; press release)\n3. **Shareholder vote and downside if the deal breaks** PTC shareholders must approve the merger. A break would take the price toward $132.25, a 31.21% loss, against a 5.72% expected return. There is no financing condition and specific performance is available, which supports completion. The only fee in the facts is the $700.0 million target termination fee, and no reverse termination fee was found. (2.22; 5.15; 7.3; 8.11)\n\n## What would break the thesis\n\n- CFIUS or HSR review is extended or draws a second request, or either authority signals opposition, so that closing slips past the end of the stated window (2027-09-30).\n- The outside date is not extended, or an extension is disputed as the result of a party's own breach.\n- The PTC shareholder vote fails or is delayed.\n- The spread widens well beyond 6.63%, pushing the market-implied break signal toward the 17.5% break-even.\n\n## Monitoring triggers\n\n| Date | Trigger |\n|---|---|\n| no date | HSR filing and any second request; CFIUS filing acceptance and review milestones |\n| no date | PTC shareholder meeting date and vote result |\n| 2027-04-04 | Outside date before extensions: watch for an automatic extension if the antitrust, CFIUS or Foreign Investment Law conditions are unsatisfied |\n| 2027-06-02 | Model forecast of the closing date: check whether all conditions are satisfied by then |\n| 2027-07-01 | Start of the stated closing window (by Q3 2027): confirm the company still guides to it |\n| 2027-08-12 | Upper end of the 80% closing interval: a close after this date means the timing risk has materialised |\n\n## Not found or needing review\n\n- Exchange ratio (not stated)\n- Collar (not stated)\n- CVR / deferred payment (not stated)\n- Acquirer shareholder vote (not stated)\n- Other antitrust / foreign approvals (not stated)\n- Sector regulators (not stated)\n- Reverse termination fee (not stated)\n- Reverse fee trigger (not stated)\n- Go-shop (not stated)\n"
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "PTC and Schneider Electric signed a definitive merger agreement on October 4, 2026, under which Schneider will acquire PTC for $205 per share in cash, with the deal conditioned on a shareholder vote, HSR and CFIUS clearances, and other customary conditions.",
+    "evidence": "they have signed a definitive agreement under which Schneider Electric will acquire PTC",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "Schneider Electric SE",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "SCHNEIDER\nELECTRIC SE,\n\na soci\u00e9t\u00e9 europ\u00e9enne organized under the laws of France"
+    },
+    "agreement_date": {
+     "value": "2026-10-04",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Dated as of October 4, 2026"
+    },
+    "offer_price_per_share": {
+     "value": 205.0,
+     "status": "pass",
+     "section_label": "Section 1.5 Conversion of Shares",
+     "quote": "will be converted into the right to receive $205.00 in cash, without interest"
+    },
+    "cash_per_share": {
+     "value": 205.0,
+     "status": "pass",
+     "section_label": "Section 1.5 Conversion of Shares",
+     "quote": "will be converted into the right to receive $205.00 in cash, without interest"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "cash",
+     "status": "pass",
+     "section_label": "Section 1.5 Conversion of Shares",
+     "quote": "will be converted into the right to receive $205.00 in cash, without interest"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "one_step_merger",
+     "status": "pass",
+     "section_label": "Section 6.1 Conditions to Obligations of Each Party",
+     "quote": "This Agreement shall have been duly approved at the Company Shareholders\u2019 Meeting by the Required Company Shareholder Vote."
+    },
+    "target_shareholder_vote": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 2.22 Vote Required",
+     "quote": "the affirmative vote of the holders of a majority of the shares of Company Common Stock outstanding on the record date"
+    },
+    "acquirer_shareholder_vote": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "hsr_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 6.1 Conditions to Obligations of Each Party",
+     "quote": "under the HSR Act shall have expired or otherwise been terminated"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "in each jurisdiction identified in Part 6.1(c) of the Parent Disclosure Letter shall have expired or otherwise been terminated"
+    },
+    "cfius_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 6.1 Conditions to Obligations of Each Party",
+     "quote": "the CFIUS Approval shall have been obtained and shall be in full force and effect"
+    },
+    "sector_regulators": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "financing_condition": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 5.15 Financing",
+     "quote": "neither Parent\u2019s nor Merger Sub\u2019s obligations hereunder are conditioned in any manner upon Parent or Merger Sub obtaining the Debt Financing"
+    },
+    "target_termination_fee_usd": {
+     "value": 700000000.0,
+     "status": "pass",
+     "section_label": "Section 7.3 Expenses; Termination Fees",
+     "quote": "the Company shall pay to Parent a non-refundable fee in the amount of $700,000,000"
+    },
+    "reverse_termination_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "reverse_fee_trigger": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "outside_date": {
+     "value": "2027-04-04",
+     "status": "pass",
+     "section_label": "Section 7.1 Termination",
+     "quote": "11:59 p.m. (Eastern Time) on April 4, 2027 (the \u201cInitial End Date\u201d"
+    },
+    "outside_date_extension": {
+     "value": "Automatic extension of three months (and further automatic extensions) if the antitrust, CFIUS or Foreign Investment Law conditions remain unsatisfied at the End Date; no extension if failure to close is primarily due to the party's own breach",
+     "status": "pass",
+     "section_label": "Section 7.1 Termination",
+     "quote": "then the End Date shall be automatically extended, without any further action on the part of any party hereto, to the day that is three months after the Initial End Date"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "by Q3 2027",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "Closing of the transaction is anticipated by Q3 2027"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 8.11 Remedies",
+     "quote": "a decree or order of specific performance to enforce the observance and performance of such covenant or obligation"
+    }
+   },
+   "base_sections": {
+    "1.5": {
+     "label": "Section 1.5 Conversion of Shares",
+     "text": "1.5 Conversion of Shares.\n\n(a) At the Effective Time, by virtue of the Merger and without any further action on the part of Parent, Merger Sub, the Company or any\nshareholder of the Company:\n\n(i) any shares of Company Common Stock held by the Company, by any wholly owned Subsidiary of the Company,\nin the Company\u2019s treasury or, directly or indirectly, by Parent, Merger Sub or any other wholly owned Subsidiary of Parent immediately prior to the Effective Time shall be canceled and retired and shall cease to exist, and no consideration\nshall be delivered in exchange therefor;\n\n(ii) except as provided in Section 1.5(a)(i), and subject to\nSections 1.5(b), 1.7 and 1.8, each share of Company Common Stock outstanding immediately prior to the Effective Time will be converted into the right to receive $205.00 in cash, without interest (the\n\u201cMerger Consideration\u201d); and\n\n(iii) each share of the common stock, $0.01 par value per share, of Merger Sub\noutstanding immediately prior to the Effective Time will be converted into one share of common stock of the Surviving Corporation.\n\n(b)\nIf, during the period commencing on the date of this Agreement and ending at the earlier of (i) the valid termination of this Agreement pursuant to Section 7.1 and (ii) the Effective Time (the \u201cPre-Closing Period\u201d), the outstanding shares of Company Common Stock are changed into a different number or class of shares by reason of any stock split, division or subdivision of shares, stock dividend,\nreverse stock split, consolidation of shares, reclassification, recapitalization or other similar transaction, or if a stock dividend is declared by the Company during the Pre-Closing Period, or a record date\nwith respect to any such event occurs during the Pre-Closing Period, then the Merger Consideration will be adjusted to the extent appropriate to provide the same economic effect as contemplated by this\nAgreement prior to such action."
+    },
+    "2.22": {
+     "label": "Section 2.22 Vote Required",
+     "text": "2.22 Vote\nRequired. Subject to the accuracy of the representations and warranties in Section 3.5, the affirmative vote of the holders of a majority of the shares of Company Common Stock outstanding on the record date for the\nCompany Shareholders\u2019 Meeting (the \u201cRequired Company Shareholder Vote\u201d) is the only vote of the holders of any class or series of the Company\u2019s capital stock necessary to approve this Agreement and\napprove the Merger."
+    },
+    "4.3": {
+     "label": "Section 4.3 No Solicitation (part 1/3)",
+     "text": "4.3 No Solicitation.\n\n(a) During the Pre-Closing Period, the Company shall not, and shall cause the other Acquired Companies\nand its and their respective directors, officers and employees not to, and shall use its reasonable best efforts to cause its and their respective other Representatives not to, in each case, directly or indirectly: (i) solicit, initiate,\nknowingly encourage, knowingly assist, induce or knowingly facilitate the making, submission or announcement of any Acquisition Proposal or Acquisition Inquiry (including by approving any transaction, or approving any Person (other than Parent and\nits Affiliates) becoming an \u201cinterested stockholder,\u201d for purposes of Chapter 110F of the Massachusetts General Laws) or take any action that would reasonably be expected to lead to an Acquisition Proposal or Acquisition Inquiry;\n(ii) furnish or otherwise provide access to any non-public information regarding any of the Acquired Companies to any Person in connection with or in response to an Acquisition Proposal or Acquisition\nInquiry; (iii) engage in discussions or negotiations with any Person with respect to any Acquisition Proposal or Acquisition Inquiry (other than to inform such Person of the provisions of this Section 4.3(a));\n(iv) approve, endorse or recommend any Acquisition Proposal; (v) enter into any letter of intent, memorandum of understanding, agreement in principle or similar document or any Contract relating to, or that contemplates or would reasonably be\nexpected to result in, an Acquisition Transaction (other than a confidentiality agreement described in clause \u201c(v)\u201d of Section 4.3(b)); or (vi) resolve or publicly propose to take any of the actions\ndescribed in clauses \u201c(i)\u201d through \u201c(v)\u201d of this sentence.\n\n(b) Notwithstanding anything to the contrary contained\nin Section 4.3(a), but subject to Section 4.3(c), prior to the approval of this Agreement by the Required Company Shareholder Vote the Company may furnish non-public information regarding the Acquired Companies to, and may enter into discussions or negotiations with, any Person (and its Representatives) in response to an unsolicited written Acquisition Proposal that\nis received by the Company from, or on behalf of, such Person after the date of this Agreement (and not withdrawn) if: (i) such Acquisition Proposal did not result from a breach of the provisions set forth in this Section 4.3 or\nSection 5.2 in any material respect; (ii) the Company\u2019s board of directors determines in good faith, after having taken into account the advice of a financial advisor of nationally recognized reputation and the advice of the\nCompany\u2019s outside legal counsel, that such Acquisition Proposal constitutes or would reasonably be expected to lead to a Superior Offer; (iii) the Company\u2019s board of directors determines in good faith, after having taken into\naccount the advice of the Company\u2019s outside legal counsel, that the failure to take such action would be inconsistent with the directors\u2019 fiduciary\n\n33\n\nobligations under applicable Massachusetts law; (iv) as promptly as practicable after (and in any event, within 24 hours of) the receipt of the unsolicited written Acquisition Proposal, the\nCompany gives Parent written notice of the identity of such Person submitting such Acquisition Proposal; (v) the Company receives from such Person, and delivers Parent a copy of, an executed confidentiality agreement containing"
+    },
+    "4.3-p2": {
+     "label": "Section 4.3 No Solicitation (part 2/3)",
+     "text": "(A) customary limitations on the use and disclosure of all non-public written and oral information furnished to such Person by or on behalf of the Company and (B) other provisions no less favorable\nin the aggregate to the Company than the provisions of the Confidentiality Agreement as in effect immediately prior to the execution of this Agreement (it being understood and agreed that (x) such confidentiality agreement need not contain a\n\u201cstandstill\u201d or other provisions having a similar effect, (y) such confidentiality agreement shall not prohibit compliance by the Company with any of the provisions of this Section 4.3 or\nSection 5.2(e) and (z) no new confidentiality agreement shall be required if such Person and the Company have a currently effective confidentiality agreement in place that satisfies the requirements of this\nclause \u201c(v)\u201d); and (vi) prior to or contemporaneously with furnishing any non-public information to such Person, the Company furnishes such non-public\ninformation to Parent (to the extent such non-public information has not been previously furnished by the Company to Parent).\n\n(c) If the Company, any other Acquired Company or any Representative of any Acquired Company receives an Acquisition Proposal or an\nAcquisition Inquiry at any time during the Pre-Closing Period, then the Company shall promptly (and in no event more than 24 hours after receipt of such Acquisition Proposal or Acquisition Inquiry) (i)\nadvise Parent in writing of such Acquisition Proposal or Acquisition Inquiry (including the identity of the Person making or submitting such Acquisition Proposal or Acquisition Inquiry and the material terms and conditions thereof), and\n(ii) provide Parent with copies of all relevant documents and communications received by the Company or any Representative of the Company setting forth the material terms and conditions of such Acquisition Proposal or Acquisition Inquiry. The\nCompany shall keep Parent reasonably informed on a reasonably current basis with respect to the status of any such Acquisition Proposal or Acquisition Inquiry and any modification thereto (including any amendments thereto) and shall promptly (and in\nno event later than 24 hours after transmittal or receipt of any correspondence or communication) provide Parent with a copy of any material written correspondence or communication between or involving (A) the Company or any Representative of\nthe Company, on the one hand, and (B) the Person that made or submitted such Acquisition Proposal or Acquisition Inquiry or any Representative of such Person, on the other hand, relating to such Acquisition Proposal or Acquisition Inquiry.\n\n(d) The Company shall, and shall cause each of the other Acquired Companies and shall cause its and their respective directors, officers and\nemployees to, and shall use its reasonable best efforts to cause its and their respective other Representatives to, immediately cease and cause to be terminated any existing solicitation, encouragement or assistance of, or discussions or\nnegotiations with, any Person relating to any Acquisition Proposal or Acquisition Inquiry. Promptly (and in any event within two Business Days) after the date of this Agreement, the Company shall (i) require each Person that has executed a"
+    },
+    "5.15": {
+     "label": "Section 5.15 Financing (part 1/8)",
+     "text": "5.15 Financing.\n\n(a) To\nthe extent necessary for Parent to secure funds necessary to satisfy all Financing Uses at the Closing, taking into account all other sources of cash available to Parent on the Closing Date, each of Parent and Merger Sub shall, and shall cause its\nrespective Representatives to, use its reasonable best efforts to take, or cause to be taken, all actions and to do, or cause to be done, all things necessary, proper or advisable to arrange and obtain the Debt Financing on or prior to the Closing,\non the terms and subject solely to the conditions (including, to the extent applicable, the \u201cmarket flex\u201d provisions) described in the Debt Commitment Letter (it being understood that, for purposes of this Section 5.15, references\nto the Debt Commitment Letter shall be deemed to include any Fee Letter), including using its reasonable best efforts to: (i) maintain in full force and effect the Debt Commitment Letter in accordance with its terms, (ii) enter into and\ndeliver definitive agreements with respect to the Debt Financing on the terms and subject solely to the conditions contemplated by the Debt Commitment Letter (the \u201cDefinitive Debt Financing Agreements\u201d), (iii) satisfy (or obtain a\nwaiver of) on a timely basis all conditions and comply with all obligations applicable to Parent, including with respect to the payment of any commitment, engagement or placement fees, in the Debt Commitment Letter and the Definitive Debt Financing\nAgreements, (iv) enforce all of its rights under the Debt Commitment Letter and the Definitive Debt Financing Agreements, (v) if required under the Debt Commitment Letter, enter into amendments to the Definitive Debt Financing Agreements\nwith respect to the Debt Financing to give effect to any \u201cmarket flex\u201d provisions contained in any Debt Commitment Letter and (vi) consummate the Debt Financing no later than the Closing.\n\n(b) Parent shall not agree to any amendments, restatements, supplements or modifications to, obtain any replacement of, or waive any of its\nrights under, the Debt Commitment Letter or the Definitive Debt Financing Agreements, in whole or in part, without the prior written consent of the Company if any such amendment, restatement, supplement, replacement, modification or waiver of the\nDebt Commitment Letter or the Definitive Debt Financing Agreements shall: (i) impose new or additional conditions or otherwise amend, modify or expand any conditions to the Debt Financing that would make the funding thereof less likely to occur\nin any material respect, (ii) reduce the aggregate amount of the Debt Financing to less than the amount required, together with all other sources of cash or other financing sources available to Parent on the Closing Date, for the satisfaction\nof all of Parent\u2019s payment obligations under this Agreement due at the Closing, including the payment of the Financing Uses, (iii) materially delay or prevent the Closing, (iv) make the receipt or funding of the Debt Financing less\nlikely to occur (including, without limitation, by making any condition to the receipt or funding of the Debt Financing less likely to be satisfied) or (v) adversely impact the ability of Parent to (A) enforce its rights against the other\nparties to the Debt Commitment Letter or the Definitive Debt Financing Agreements or (B) cause the Merger to be timely consummated (it being\n\n49\n"
+    },
+    "5.15-p7": {
+     "label": "Section 5.15 Financing (part 7/8)",
+     "text": "any of their respective Subsidiaries to take any action that would conflict with or violate any applicable law.\n\n(j) Notwithstanding\nanything to the contrary in this Agreement, the Company shall not be deemed to have breached its obligations under Section 5.14 or Section 5.15(f) unless (i) the Company, any other Acquired Company or any of its or their respective\nRepresentatives committed a knowing and intentional breach of Section 5.14 or Section 5.15(f), (ii) Parent provided written notice to the Company of such breach and a period of 10 days for such breach to be cured, (iii) such breach\nhas not been cured by the end of such 10-day period and (iv) such breach was the material and proximate cause of the failure to obtain the Debt Financing, the Company Note Offers and Consent Solicitations\nor any Redemption prior to the Merger Effective Time.\n\n(k) Notwithstanding anything contained in this Agreement to the contrary, Parent\nand Merger Sub expressly acknowledge and agree that neither Parent\u2019s nor Merger Sub\u2019s obligations hereunder are conditioned in any manner upon Parent or Merger Sub obtaining the Debt Financing, any Alternative Financing or any other\nfinancing.\n\n(l) The Company and the other Acquired Companies shall supplement the information provided pursuant to Section 5.15(f) on\na reasonably current basis to the extent that any such information, to the knowledge of the Company or any other Acquired Company, when taken as a whole and in light of the circumstances under which such statements were made, contains any material\nmisstatement of fact or omits to state any material fact necessary to make such information not materially misleading.\n\n(m) At the\nreasonable request of Parent, the Company shall use reasonable best efforts to (i) file or furnish a Form 8-K with the SEC and (ii) post on Debtdomain, IntraLinks, SyndTrak Online or\nsimilar electronic means, disclosing information identified by Parent relating to the Company and the other Acquired Companies reasonably necessary for obtaining the Debt Financing or consummating any Capital Markets Issuance for purposes of\npermitting such information to be included in any marketing materials in connection with obtaining any Debt Financing or consummating any Capital Markets Issuance to be provided to potential investors who do not wish to receive material nonpublic\ninformation with respect to any of Parent, the Company, the Acquired Companies, the Business, any of their respective Affiliates or any of their respective securities.\n\n(n) Subject to, and without limiting, the foregoing Section 5.15(m), all\nnon-public or otherwise confidential information provided by the Company, any other Acquired Company or any of their Subsidiaries or any of their Representatives pursuant to this Section 5.15 shall be\nkept confidential in accordance with the Confidentiality Agreement; provided that Parent shall be permitted to disclose such information to financing sources, other potential sources of capital and prospective lenders and investors in connection\nwith obtaining the Debt Financing or consummating any Capital Markets Issuance or any other direct or indirect equity financing, subject to the recipient thereof entering into customary confidentiality undertakings at least as restrictive upon such\nrecipient as the Confidentiality Agreement is upon the Parent, with respect to such information (including in the form of a customary click-through confidentiality undertaking).\n"
+    },
+    "5.7": {
+     "label": "Section 5.7 Regulatory Approvals and Related Matters (part 1/7)",
+     "text": "5.7 Regulatory Approvals and Related Matters.\n\n(a) Each of Parent and the Company shall file, as soon as practicable and advisable after the date of this Agreement, all notices, reports and\nother documents required to be filed by such party with any Governmental Body with respect to the Merger and the other Contemplated Transactions, and submit promptly any additional information requested by any such Governmental Body. Without\nlimiting the generality of the foregoing: (i) the Company and Parent shall: (A)(1) within 25 Business Days after the date of this Agreement, make an appropriate filing of a notification and report form pursuant to the HSR Act; (2) prepare,\nfile and submit the notifications, reports and other documents (or, if appropriate, drafts of documents) required under any applicable foreign antitrust or competition laws or regulations in the jurisdictions set forth on Part 5.7(a) of the Parent\nDisclosure Letter as soon as reasonably practicable and advisable; and (3) promptly after the date of this Agreement, prepare, file and submit the notifications, reports and other documents required under (x) any applicable Foreign\nInvestment Laws in the jurisdictions set forth on Part 5.7(a) of the Parent Disclosure Letter and (y) the NISPOM Rule (including notification to the DCSA and, as required, any other cognizant security authority pursuant to the NISPOM Rule) and\ncooperate in good faith and use reasonable best efforts to obtain DCSA\u2019s approval of any mitigation measures that may be required, in each case, in connection with the Merger and the other Contemplated Transactions; and (B) respond as\npromptly as practicable to (1) any inquiries or requests received from the FTC or the DOJ for additional information or documentation and (2) any inquiries or requests received from any state attorney general, foreign antitrust authority\nor other Governmental Body in connection with antitrust, foreign direct investment, security clearance, or related matters; and (ii) the Company and Parent shall (A) promptly (and in any event within 10 Business Days) after a Requesting\nAuthority asserts or attempts to assert jurisdiction over, or requests, requires or attempts to require a filing or submission relating to, the Merger or any of the other Contemplated Transactions, consult with one another in good faith to determine\nwhether such filing is required and, if Parent determines such filing is required to consummate the Merger or any of the other Contemplated Transactions, file and submit (in accordance with each Legal Requirement that may be applicable or that such\nRequesting Authority asserts to be applicable) all notices, reports and other documents required or requested by such Requesting Authority to be filed or submitted, in each case, promptly after Parent makes such determination; and (B) respond\nas promptly as practicable to any inquiries or requests received from such Requesting Authority for additional information or documentation. Notwithstanding anything to the contrary herein, the foregoing terms of this Section 5.7(a) shall not\napply with respect to CFIUS, which shall instead be governed by Section 5.7(b).\n\n(b) Parent and the Company shall jointly prepare and\nfile with CFIUS, as promptly as practicable, a draft Notice to CFIUS pursuant to 31 C.F.R. Subpart E (the \u201cCFIUS Notice\u201d) relating to the Contemplated Transactions, and then as promptly as practicable after receiving comments on the"
+    },
+    "5.7-p2": {
+     "label": "Section 5.7 Regulatory Approvals and Related Matters (part 2/7)",
+     "text": "draft CFIUS Notice from CFIUS, jointly file with CFIUS a formal CFIUS Notice pursuant to the DPA with respect to the Contemplated Transactions. Parent shall be solely responsible for paying the CFIUS filing fee in connection with the CFIUS Notice.\nFollowing submission of the CFIUS Notice, each of Parent and the Company shall cooperate (to the extent permitted by applicable law) and provide CFIUS with any additional or supplemental information requested by CFIUS regarding such party hereto as\npromptly as practicable, and in all cases within the amount of time allowed by CFIUS pursuant to the DPA. Parent and the Company shall respond to any request for information from CFIUS in the timeframe set\n\n43\n\nforth in 31 C.F.R. Part 800; provided, that (i) a party hereto, after consultation with each other party hereto, may request in good faith an extension of time pursuant to 31 C.F.R. \u00a7\n800.504(a)(3) to respond to CFIUS requests for follow-up information and (ii) under no circumstance may a party hereto request any extension that would reasonably be expected to cause CFIUS to reject the\nCFIUS Notice filed by the parties hereto for failure to provide the requested information. Notwithstanding the foregoing, Parent and the Company shall use reasonable best efforts to (x) provide as promptly as practicable to each other\u2019s\ncounsel and to CFIUS any additional or supplemental information and documentary material as may be necessary, proper or advisable in connection with preparation and submission of the filing and thereafter to achieve CFIUS Approval and permit\nconsummation of the Transactions; (y) permit the other party to review reasonably in advance any communication (subject to appropriate redactions to maintain confidentiality of business information as mutually agreed to by the parties) proposed\nto be given by it to CFIUS, and consult with each other in advance of any meeting or conference with CFIUS, and, to the extent permitted by CFIUS, give the other party the opportunity to attend and participate in any such meeting or conference; and\n(z) keep each other timely apprised of the status and content of any communications with, and any inquiries or requests for additional information or documentary material from, CFIUS, in each case of clauses (x) \u2013 (z), to the extent\npermitted by applicable law and subject to customary confidentiality and all applicable privileges (including the attorney-client privilege).\n\n(c) Subject to the confidentiality provisions of the Confidentiality Agreement, Parent and the Company each shall promptly supply the other\nwith any information which may be required in order to effectuate any filings (including applications) or submissions pursuant to (and to otherwise comply with its obligations set forth in) Section 5.7(a);\nprovided, however, that, notwithstanding anything to the contrary contained in this Section 5.7, each of Parent and the Company may reasonably designate material provided to the other party pursuant to this\nSection 5.7 as \u201coutside counsel only\u201d or \u201ccounsel only\u201d (i) as necessary to comply with legal or contractual arrangements and/or (ii) as necessary to address reasonable privilege, legal,\nconfidentiality or competitive sensitivity concerns, and such materials and the information contained therein shall only be provided to the outside and in-house legal counsel and advisors of the receiving"
+    },
+    "5.7-p4": {
+     "label": "Section 5.7 Regulatory Approvals and Related Matters (part 4/7)",
+     "text": "any applicable Foreign Investment Law, as the case may be, or refile any of them, or (C) commit to or agree with any Governmental Body to delay or not to consummate the Merger or any of the other Contemplated Transactions.\n\n44\n\n(d) Except where prohibited by applicable Legal Requirements or any Governmental Body, and\nsubject to Section 5.7(c) and the confidentiality provisions of the Confidentiality Agreement, each of Parent and the Company shall: (i) consult with the other party in good faith prior to taking a position with\nrespect to any filing or submission required by Section 5.7(a); (ii) provide the other party a reasonable opportunity to review, comment and discuss in advance, and consider in good faith the views of the other party\nin connection with, all written, substantive communications with a Governmental Body (including any Requesting Authority) in connection with any filing or submission required by Section 5.7(a) (including any\nanalyses, appearances, presentations, memoranda, briefs, white papers, arguments, opinions or proposals) before making or submitting any such written communication to any Governmental Body on behalf of any party hereto in connection with any filing\nor submission required by Section 5.7(a) or any Legal Proceeding involving a Governmental Body with regulatory authority related to this Agreement or any of the Contemplated Transactions; (iii) coordinate with\nthe other party in preparing and exchanging such information; (iv) promptly provide the other party (and its counsel) with copies of all filings, notices, analyses, presentations, memoranda, briefs, white papers, opinions, proposals and other\nsubmissions (and a summary of any oral presentations) made or submitted by such party with or to any Governmental Body in connection with any filing or submission required by Section 5.7(a); and (v) not\nindependently participate in any meeting, hearing, proceeding or material discussions (whether in person, by telephone or otherwise) with or before any Governmental Body in respect of the Contemplated Transactions without giving the other party\nreasonable prior notice of such meeting or discussions and the opportunity to participate; provided, however, that materials required to be provided pursuant to Section 5.7(c) and this\nSection 5.7(d) may be redacted (A) to remove references concerning the valuation of Parent, the Company or any of their respective Subsidiaries, (B) as necessary to comply with contractual arrangements\nexisting as of the date of this Agreement and/or (C) as necessary to address reasonable privilege, legal, confidentiality or competitive sensitivity concerns.\n\n(e) Each of the Company and Parent shall notify the other party promptly upon the receipt of: (i) any communication from any official of\nany Governmental Body in connection with any filing or submission made pursuant to this Agreement; (ii) knowledge of the commencement or threat of commencement of any judicial or administrative proceeding by or before any Governmental Body with\nrespect to the Merger or any of the other Contemplated Transactions (and shall keep the other party informed as to the status of any such proceeding or threat); and (iii) any request by any official of any Governmental Body for any amendment or"
+    },
+    "5.7-p5": {
+     "label": "Section 5.7 Regulatory Approvals and Related Matters (part 5/7)",
+     "text": "supplement to any filing or submission made pursuant to this Agreement or any information required to comply with any Legal Requirement applicable to the Merger or any of the other Contemplated Transactions. Whenever any event occurs that is\nrequired to be set forth in an amendment or supplement to any filing or submission made pursuant to Section 5.7(a), each of the Company and Parent shall (promptly upon learning of the occurrence of such event) inform\nthe other party of the occurrence of such event and cooperate in filing with or submitting to the applicable Governmental Body such amendment or supplement.\n\n(f) Subject to Sections 5.7(c) and 5.7(g), each of Parent and the Company shall use reasonable best efforts to take, or cause to be taken, all\nactions necessary to consummate the Merger and make effective the other Contemplated Transactions on a timely basis. Without limiting the generality of the foregoing, but subject to Sections 5.7(c) and 5.7(g), each of Parent and the Company shall\nuse reasonable best efforts to: (i) make all filings (if any), give all notices (if any) and provide all information (if any) required to be made, given or provided by such party in connection with the Merger or any of the other Contemplated\nTransactions; (ii) consult with such party\u2019s employees to the extent required under any applicable Legal Requirement in connection with the Merger or any of the other Contemplated Transactions; and (iii) obtain each Consent (if any)\nrequired to be obtained (pursuant to any applicable Legal Requirement or Contract, or otherwise) by such party in connection with the Merger or any of the other Contemplated Transactions. Without limiting the generality of the foregoing, but subject\nto Sections 5.7(c) and 5.7(g), Parent\u2019s obligations under clause \u201c(iii)\u201d of the immediately preceding sentence with respect to any Consents referred to in Section 6.1(b), Section 6.1(c) and Section 6.1(d) shall\ninclude, in each case, to the extent necessary to obtain the Consents referred to in Section 6.1(b), Section 6.1(c) and Section 6.1(d), (A) proposing, negotiating, committing to and effecting (by consent decree, hold separate order or\notherwise) the sale, divestiture, disposition or license (or similar arrangement) of any of the businesses, product lines or assets of any Parent Entity or Acquired Company (a \u201cDivestiture Remedy\u201d), (B) proposing, negotiating,\ncommitting to and effecting (by consent decree, hold separate order or otherwise) any limitation on any Parent Entity\u2019s freedom of action with respect to, and otherwise proposing,\n\n45\n\nproffering and agreeing to any other requirement, obligation, condition, limitation or restriction on, any of the businesses, product lines or assets of any Parent Entity or Acquired Company (a\n\u201cBehavioral Remedy\u201d), (C) entering into any mitigation agreement, commitment letter, national security agreement, proxy agreement, trust agreement, special security agreement, security control agreement, security agreement or similar\nagreement with CFIUS, any member agency thereof or DCSA and (D) initiating any Legal Proceeding necessary to avoid entry of, or to have overturned, vacated, resolved or lifted, any Legal Requirement so as to permit consummation of the\nContemplated Transactions. In furtherance of the foregoing, to the extent necessary and practicable, Parent shall (1) negotiate in good faith with all applicable Governmental Bodies any Divestiture Remedy or Behavioral Remedy contemplated by"
+    },
+    "5.7-p6": {
+     "label": "Section 5.7 Regulatory Approvals and Related Matters (part 6/7)",
+     "text": "the immediately preceding sentence in connection with obtaining any Consent referred to in Section 6.1(b), Section 6.1(c) or Section 6.1(d) prior to the initiation of a Regulatory Proceeding by any Governmental Body and\n(2) continue such negotiations in the event a Regulatory Proceeding is initiated. Each of the Company and Parent shall consult with the other party in good faith with respect to the matters contemplated by clauses \u201c(i),\u201d\n\u201c(ii)\u201d and \u201c(iii)\u201d above, and shall use reasonable best efforts to keep the other party apprised of the status of matters relating to the consummation of the Contemplated Transactions. At the request of Parent, the Company\nshall cause the divestiture, holding separate or taking of any other action with respect to any of the businesses, product lines or assets of the Acquired Companies (provided that any such action is conditioned upon the consummation of the Merger).\nIf a Specified Governmental Body or a third party commences a judicial or administrative proceeding under any applicable antitrust or competition Legal Requirement or Foreign Investment Law challenging, or seeking to restrain or prohibit the\nconsummation of, the Merger or any of the other Contemplated Transactions (any such judicial or administrative proceeding, a \u201cRegulatory Proceeding\u201d), Parent and the Company shall contest, defend and/or appeal such proceeding on\nthe merits.\n\n(g) Notwithstanding anything to the contrary contained in Section 5.7(f) or elsewhere in\nthis Agreement: (i) none of the Acquired Companies shall, except with the prior written consent of Parent, agree, commit or propose, or encourage any Governmental Body, to take any Divestiture Remedy or Behavioral Remedy, (ii) no Parent\nEntity or Acquired Company shall be required to agree to, commit to or effect any action that is not conditioned upon the consummation of the Merger, (iii) with respect to any Consent required under any Contract, neither the Company nor any of\nits Subsidiaries shall be required or permitted to pay any consent fee or other consideration, incur any material liability, amend or modify any Contract, provide any guaranty or other financial accommodation or make any other material concession in\nconnection with obtaining such Consent without Parent\u2019s prior written consent and (iv) Parent shall not be required to agree to, commit to or effect any Divestiture Remedy, Behavioral Remedy or other action (A) that would,\nindividually or in the aggregate, reasonably be expected to result in (1) more than an immaterial impact on the financial condition, business, assets or continuing results of operations of Parent and its Subsidiaries, taken as a whole (other\nthan the Acquired Companies, at or after the Effective Time) or (2) a material adverse effect on Parent, the Company and their respective Subsidiaries, taken as a whole, after giving effect to the Merger, including the synergies and other\nbenefits expected to be realized from the Merger (assuming, for the purpose of determining whether such action would have such a material adverse effect, that Parent and its post-Closing Subsidiaries (including the Acquired Companies) were the same\nsize as, and had the same financial and operating metrics as, the Acquired Companies, taken as a whole, as of the date hereof) or (B) that is proposed in connection with the review by CFIUS of the Contemplated Transactions, or in relation to"
+    },
+    "5.7-p7": {
+     "label": "Section 5.7 Regulatory Approvals and Related Matters (part 7/7)",
+     "text": "the receipt of CFIUS Approval, and that would require all or a significant portion of the business of the Acquired Companies or a line of business of the Acquired Companies to be held or governed separate from the business of the Parent Entities\n(other than, following the Closing, the Acquired Companies), including through a proxy agreement, voting trust or similar arrangement (any such action described in the foregoing prongs (A) and (B), a \u201cBurdensome Condition\u201d)."
+    },
+    "6.1": {
+     "label": "Section 6.1 Conditions to Obligations of Each Party",
+     "text": "6.1 Conditions to Obligations of Each Party. The obligations of Parent, Merger Sub and the Company to effect the Merger and\notherwise consummate the Contemplated Transactions are subject to the satisfaction (or waiver by written agreement of Parent and the Company), at or prior to the Closing, of each of the following conditions:\n\n(a) This Agreement shall have been duly approved at the Company Shareholders\u2019 Meeting by the Required Company Shareholder Vote.\n\n53\n\n(b) The waiting period (and any extension thereof) applicable to the consummation of the\nMerger under the HSR Act shall have expired or otherwise been terminated, and any period of time (and any extension thereof) agreed to in accordance with the terms of this Agreement with a Governmental Body in the United States not to consummate the\nMerger shall have expired or been terminated.\n\n(c) Any waiting period (and any extension thereof) applicable to the consummation of the\nMerger under any applicable foreign antitrust law or regulation in each jurisdiction identified in Part 6.1(c) of the Parent Disclosure Letter shall have expired or otherwise been terminated, and any period of time (and\nany extension thereof) agreed to in accordance with the terms of this Agreement with a Governmental Body in any jurisdiction identified in Part 6.1(c) of the Parent Disclosure Letter not to consummate the Merger shall\nhave expired or been terminated.\n\n(d) (i) Any Governmental Authorization or other Consent required under any applicable foreign antitrust\nlaw or regulation or Foreign Investment Law, in connection with the Merger in each jurisdiction identified on Part 6.1(c) of the Parent Disclosure Letter, and (ii) the CFIUS Approval shall have been obtained and shall be in full\nforce and effect.\n\n(e) (i) No temporary restraining order, preliminary or permanent\ninjunction or other Order preventing the consummation of the Merger shall have been issued by any Governmental Body and remain in effect, and (ii) there shall not be any Legal Requirement enacted or deemed applicable to the Merger by any\nGovernmental Body that makes consummation of the Merger illegal, in the case of each of clauses (i) and (ii), if such temporary restraining order, preliminary or permanent injunction or other Order or Legal Requirement represents a Material\nConstraint."
+    },
+    "6.2": {
+     "label": "Section 6.2 Additional Conditions to Obligations of Parent and Merger Sub (part 1/2)",
+     "text": "6.2 Additional Conditions to Obligations of Parent and Merger Sub. The obligations of Parent and Merger\nSub to effect the Merger and otherwise consummate the Contemplated Transactions are subject to the satisfaction (or waiver by Parent), at or prior to the Closing, of each of the following conditions:\n\n(a) The representations and warranties of the Company: (i) contained in this Agreement, other than in the first sentence of Sections\n2.1(b) (with respect to the Company only), 2.3(a), 2.3(b), 2.3(c), 2.3(d), 2.3(e), 2.3(f), 2.20, 2.21, 2.22, 2.24, 2.25 and clause \u201c(a)\u201d\nof Section 2.5 of the Agreement, shall have been accurate in all respects as of the date of this Agreement and shall be accurate in all respects as of the Closing Date as if made on and as of the Closing Date (other than any such representation\nor warranty made as of a specific earlier date, which shall have been accurate in all respects as of such earlier date), except to the extent that any inaccuracies in such representations and warranties (at any such time) do not have, and would not\nreasonably be expected to have, a Material Adverse Effect on the Company; (ii) contained in the first sentence of Sections 2.1(b) (with respect to the Company only), 2.3(c), 2.3(e), 2.3(f), 2.20,\n2.21, 2.22, 2.24 and 2.25 shall have been accurate in all material respects as of the date of this Agreement and shall be accurate in all material respects as of the Closing Date as if made on and as of the Closing Date\n(other than any such representation or warranty made as of a specific earlier date, which shall have been accurate in all material respects as of such earlier date); (iii) contained in Section 2.3(a),\nSection 2.3(b) and Section 2.3(d) shall have been accurate in all respects as of the date of this Agreement and shall be accurate in all respects as of the Closing Date as if made on\nand as of the Closing Date (other than any such representation or warranty made as of a specific earlier date, which shall have been accurate in all respects as of such earlier date), except that any inaccuracies in such representations and\nwarranties that are, in the aggregate, de minimis will be disregarded; and (iv) contained in clause \u201c(a)\u201d of Section 2.5 shall have been accurate in all respects as of the date of this Agreement;\nprovided, however, that (A) in the case of each of clauses \u201c(i)\u201d and \u201c(ii)\u201d, for purposes of determining the accuracy of such representations and warranties as of the foregoing dates, all \u201cMaterial Adverse\nEffect\u201d and other materiality and similar qualifications limiting the scope of such representations and warranties (other than dollar thresholds) shall be disregarded, and (B) in the case of each of clauses \u201c(i)\u201d,\n\u201c(ii)\u201d, \u201c(iii)\u201d and \u201c(iv)\u201d, any update of or modification to the Company Disclosure Letter made or purported to have been made after the execution and delivery of this Agreement shall be disregarded.\n\n(b) The covenants and obligations in this Agreement that the Company is required to comply with or to perform at or prior to the Closing shall\nhave been complied with and performed in all material respects.\n\n54\n\n(c) Parent shall have received a certificate executed on behalf of the Company by the Chief\nExecutive Officer and Chief Financial Officer of the Company confirming that the conditions set forth in Sections 6.2(a), 6.2(b) and 6.2(d) have been duly satisfied.\n"
+    },
+    "6.3": {
+     "label": "Section 6.3 Additional Conditions to Obligations of the Company",
+     "text": "6.3 Additional Conditions to Obligations of the Company. The obligations of the Company to effect the Merger and otherwise\nconsummate the Contemplated Transactions are subject to the satisfaction (or waiver by the Company), at or prior to the Closing, of each of the following conditions:\n\n(a) The representations and warranties of Parent: (i) contained in this Agreement, other than Sections 3.1 and 3.3, shall\nhave been accurate in all respects as of the date of this Agreement and shall be accurate in all respects as of the Closing Date as if made on and as of the Closing Date (other than any such representation or warranty made as of a specific earlier\ndate, which shall have been accurate in all respects as of such earlier date), except to the extent that any inaccuracies in such representations and warranties (at any such time) do not have, and would not reasonably be expected to have, a Material\nAdverse Effect on Parent and (ii) contained in Sections 3.1 and 3.3, shall have been accurate in all material respects as of the date of this Agreement and shall be accurate in all material respects as of the\nClosing Date as if made on and as of the Closing Date (other than any such representation or warranty made as of a specific earlier date, which shall have been accurate in all material respects as of such earlier date); provided, however,\nthat in the case of each of clauses \u201c(i)\u201d and \u201c(ii)\u201d, for purposes of determining the accuracy of such representations and warranties as of the foregoing dates, all \u201cMaterial Adverse Effect\u201d and other materiality\nand similar qualifications limiting the scope of such representations and warranties (other than dollar thresholds) shall be disregarded and any update of or modification to the Parent Disclosure Letter made or purported to have been made after the\nexecution and delivery of this Agreement shall be disregarded.\n\n(b) The covenants and obligations in this Agreement that Parent and Merger\nSub are required to comply with or to perform at or prior to the Closing shall have been complied with and performed in all material respects.\n\n(c) The Company shall have received a certificate executed on behalf of Parent by an executive officer of Parent confirming that the\nconditions set forth in Sections 6.3(a) and 6.3(b) have been duly satisfied.\n\nSection 7.\nTERMINATION"
+    },
+    "7.1": {
+     "label": "Section 7.1 Termination (part 1/3)",
+     "text": "7.1 Termination. This Agreement may be terminated prior to the Effective Time (whether before or after the\napproval of this Agreement by the Required Company Shareholder Vote) by written notice of the terminating party to the other parties:\n\n(a)\nby mutual written consent of Parent and the Company;\n\n(b) by either Parent or the Company if the Merger shall not have been consummated by\n11:59 p.m. (Eastern Time) on April 4, 2027 (the \u201cInitial End Date\u201d and, as extended in accordance with this Section 7.1(b), the \u201cEnd Date\u201d); provided, however, that: (i) if,\nat 11:59 p.m. (Eastern Time) on the Initial End Date, any of the conditions set forth in Section 6.1(b), Section 6.1(c), Section 6.1(d) or\nSection 6.1(e) (solely in connection with any applicable antitrust law or regulation, CFIUS or Foreign Investment Law in the jurisdictions identified on Part 6.1(c) of the Parent Disclosure Letter) has not\nbeen satisfied or waived, then the End Date shall be automatically extended, without any further action on the part of any party hereto, to the day that is three months after the Initial End Date, (ii) if, at 11:59 p.m. (Eastern Time) on the\nday that is three months after the Initial End Date, any of the conditions set forth in Section 6.1(b), Section 6.1(c), Section 6.1(d) or Section 6.1(e) (solely in connection with any applicable antitrust law or regulation, CFIUS\nor Foreign Investment Law in the jurisdictions identified on Part 6.1(c) of the Parent Disclosure Letter) has not been satisfied or waived, then the End Date, as extended pursuant to clause (i) of this proviso, shall be automatically\nextended, without any further action on the part of any party hereto, to the day that is six months after the Initial End Date, (iii) if, at 11:59 p.m. (Eastern Time) on the day that is six months after the Initial End Date, any of the\nconditions set forth in Section 6.1(b), Section 6.1(c), Section 6.1(d) or Section 6.1(e) (solely in\n\n55\n\nconnection with any applicable antitrust law or regulation, CFIUS or Foreign Investment Law in the jurisdictions identified on Part 6.1(c) of the Parent Disclosure Letter) has not been\nsatisfied or waived, then the End Date, as extended pursuant to clauses (i) and (ii) of this proviso, shall automatically be extended, without any further action on the part of any party hereto, to the day that is nine months after the Initial\nEnd Date, and (iv) a party shall not be permitted to terminate this Agreement pursuant to this Section 7.1(b) if the failure to consummate the Merger by the End Date is primarily attributable to a failure on the part\nof such party to perform any covenant or obligation in this Agreement required to be performed by such party at or prior to the Effective Time in breach of such party\u2019s obligations hereunder;\n\n(c) by either Parent or the Company if: (i) a Governmental Body shall have issued a final and nonappealable Order having the effect of\npermanently restraining, enjoining or otherwise prohibiting the Merger; or (ii) there shall be any applicable Legal Requirement enacted, enforced or deemed applicable to the Merger by any Governmental Body that would make consummation of the\nMerger illegal and such Legal Requirement shall have become final and non-appealable, in the case of each of clauses (i) and (ii), if such Order or applicable Legal Requirement represents a Material\nConstraint;\n\n(d) by either Parent or the Company if: (i) the Company Shareholders\u2019 Meeting (including any adjournments and"
+    },
+    "7.1-p2": {
+     "label": "Section 7.1 Termination (part 2/3)",
+     "text": "postponements thereof) shall have been held and completed and the Company\u2019s shareholders shall have taken a final vote on a proposal to approve this Agreement; and (ii) this Agreement shall not have been approved at the Company\nShareholders\u2019 Meeting (and shall not have been approved at any adjournment or postponement thereof) by the Required Company Shareholder Vote;\n\n(e) by Parent (at any time prior to the approval of this Agreement by the Required Company Shareholder Vote) if a Triggering Event shall have\noccurred;\n\n(f) by Parent if: (i) any of the Company\u2019s representations or warranties contained in this Agreement shall be\ninaccurate as of the date of this Agreement or shall have become inaccurate as of a date subsequent to the date of this Agreement (as if made on such subsequent date) such that any of the conditions set forth in\nSection 6.2(a) would not be satisfied; or (ii) any of the Company\u2019s covenants or obligations contained in this Agreement shall have been breached such that the condition set forth in\nSection 6.2(b) would not be satisfied; provided, however, that: (A) if an inaccuracy in any of the Company\u2019s representations or warranties as of a date subsequent to the date of this\nAgreement or a breach of a covenant or obligation by the Company is curable by the Company prior to the End Date and the Company is continuing to exercise its reasonable best efforts to cure such inaccuracy or breach, then Parent may not terminate\nthis Agreement under this Section 7.1(f) on account of such inaccuracy or breach unless such inaccuracy or breach shall not have been cured by the Company on or prior to the earlier of (1) the Business Day\nimmediately prior to the End Date and (2) 30 days after the date on which Parent gives the Company written notice of such inaccuracy or breach; and (B) Parent shall not be permitted to terminate this Agreement pursuant to this\nSection 7.1(f) if Parent is then in breach of any of its representations, warranties, covenants or obligations contained in this Agreement, which breach would give rise to the failure of a condition set forth in\nSection 6.3(a) or Section 6.3(b) to be satisfied;\n\n(g) by the Company\n(at any time prior to the approval of this Agreement by the Required Company Shareholder Vote) in order to accept a Superior Offer and enter into a definitive agreement providing for the consummation of the transaction contemplated by such Superior\nOffer that has been executed on behalf of the Person that made such Superior Offer (an \u201cAlternative Acquisition Agreement\u201d), only if: (i) the Company shall have complied with Section 4.3 in all\nmaterial respects; (ii) the Company\u2019s board of directors, after satisfying the requirements set forth in Section 5.2(e)(i), shall have authorized the Company to enter into such Alternative\nAcquisition Agreement; (iii) the Company shall have delivered to Parent a written notice (that includes a copy of the Alternative Acquisition Agreement as an attachment) confirming that the Company will enter into the Alternative Acquisition\nAgreement in the form attached to such notice concurrently with the termination of this Agreement pursuant to this Section 7.1(g); (iv) concurrently with the termination of this Agreement pursuant to this\nSection 7.1(g), the Company enters into the Alternative Acquisition Agreement with respect to such Superior Offer; and (v) immediately prior to or concurrently with such termination, the Company shall have paid"
+    },
+    "7.1-p3": {
+     "label": "Section 7.1 Termination (part 3/3)",
+     "text": "to Parent or its designee the Termination Fee; or\n\n56\n\n(h) by the Company if: (i) any of Parent\u2019s representations or warranties\ncontained in this Agreement shall be inaccurate as of the date of this Agreement, or shall have become inaccurate as of a date subsequent to the date of this Agreement (as if made on such subsequent date) such that the conditions set\nforth in Section 6.3(a) would not be satisfied; or (ii) if any of Parent\u2019s covenants or obligations contained in this Agreement shall have been breached such that the condition set forth in\nSection 6.3(b) would not be satisfied; provided, however, that: (A) if an inaccuracy in any of Parent\u2019s representations or warranties as of a date subsequent to the date of this Agreement or\na breach of a covenant or obligation by Parent is curable by Parent prior to the End Date (as it may be extended in accordance with Section 7.1(b)) and Parent is continuing to exercise its reasonable best efforts to cure such inaccuracy\nor breach, then the Company may not terminate this Agreement under this Section 7.1(h) on account of such inaccuracy or breach unless such inaccuracy or breach shall not have been cured by Parent on or prior to the earlier\nof (1) the Business Day immediately prior to the End Date and (2) 30 days after the date on which the Company gives Parent written notice of such inaccuracy or breach; and (B) the Company shall not be permitted to terminate this Agreement\npursuant to this Section 7.1(h) if the Company is then in breach of any of its representations, warranties, covenants or obligations contained in this Agreement, which breach would give rise to the failure of a\ncondition set forth in Section 6.2(a) or Section 6.2(b) to be satisfied."
+    },
+    "7.2": {
+     "label": "Section 7.2 Effect of Termination",
+     "text": "7.2 Effect of Termination. If this Agreement is terminated as provided in Section 7.1, all further\nobligations of the parties under this Agreement shall terminate, this Agreement shall be of no further force or effect and there shall be no liability on the part of the Company, Parent, Merger Sub or any of their respective shareholders or\nRepresentatives; provided, however, that: (a) this Section 7.2, Section 7.3 and Section 8 shall survive the termination of this Agreement and shall\nremain in full force and effect; (b) the Confidentiality Agreement (as modified pursuant to Section 4.1(b)) shall survive the termination of this Agreement and shall remain in full force and effect in accordance with\nits terms; and (c) the termination of this Agreement shall not relieve any party from any liability for fraud or any knowing and intentional breach of any covenant or obligation contained in this Agreement (which liability the parties\nacknowledge and agree may, in the event of a termination as a result of a knowing and intentional breach of this Agreement, and specific performance is not sought or granted as a remedy, include damages based on the loss of the premium and/or\neconomic benefits of the Contemplated Transactions that holders of Company Common Stock and Company RSUs would be entitled to receive pursuant to the terms of this Agreement if the Merger were consummated in accordance with its terms). For purposes\nof this Agreement, \u201cknowing and intentional breach\u201d means a material breach or failure to perform a covenant or obligation that is a consequence of an intentional act undertaken by the breaching party with the actual knowledge\nthat the taking of such act would reasonably be expected to cause a material breach of this Agreement."
+    },
+    "7.3": {
+     "label": "Section 7.3 Expenses; Termination Fees (part 1/3)",
+     "text": "7.3 Expenses;\nTermination Fees.\n\n(a) Except as set forth in this Section 7.3, all fees and expenses incurred in connection\nwith this Agreement or any of the Contemplated Transactions shall be paid by the party incurring such fees and expenses, whether or not the Merger is consummated.\n\n(b) If: (i) this Agreement is terminated by Parent or the Company pursuant to Section 7.1(b) (prior to\nthe satisfaction of the condition set forth in Section 6.1(a)) or Section 7.1(d); (ii) at or prior to the time of the termination of this Agreement, but on or after the date of this\nAgreement, an Acquisition Proposal shall have been publicly disclosed, announced, commenced, submitted or made and such Acquisition Proposal shall not have been publicly withdrawn at least 10 calendar days prior to the Company Shareholders\u2019\nMeeting (or, in the case of a termination pursuant to Section 7.1(b), an Acquisition Proposal shall otherwise exist and shall not have been withdrawn); and (iii) within 12 months after the date of such\ntermination of this Agreement, an Acquisition Transaction (whether or not relating to such Acquisition Proposal) is consummated or a definitive agreement providing for an Acquisition Transaction (whether or not related to such Acquisition Proposal)\nis executed, then the Company shall pay to Parent a non-refundable fee in the amount of $700,000,000 (the \u201cTermination Fee\u201d) in cash; provided, however, that, for purposes of\nthis Section 7.3(b), all references to \u201c20%\u201d and \u201c80%\u201d in the definition of \u201cAcquisition Transaction\u201d shall be deemed to be references to \u201c50%\u201d.\n\n(c) If this Agreement is terminated: (i) pursuant to Section 7.1(e); (ii) pursuant to\nSection 7.1(d) at any time after the occurrence of a Triggering Event; or (iii) pursuant to Section 7.1(g), then the Company shall pay to Parent the Termination Fee in cash.\n\n57\n\n(d) Any Termination Fee required to be paid to Parent pursuant to\nSection 7.3(b) shall be paid by the Company within two Business Days after the earlier to occur of the consummation of, or entry into a definitive agreement relating to, the Acquisition Transaction contemplated by\nSection 7.3(b). Any Termination Fee required to be paid to Parent pursuant to Section 7.3(c)(i) or Section 7.3(c)(ii) shall be paid by\nthe Company (i) in the case of a termination of this Agreement by the Company, at or prior to the time of such termination, and (ii) in the case of a termination of this Agreement by Parent, within two Business Days after such termination.\nAny Termination Fee required to be paid to Parent pursuant to Section 7.3(c)(iii) shall be paid immediately prior to or concurrently with, and as a condition to, the termination of this Agreement.\n\n(e) Each of the parties acknowledges and agrees that in no event shall the Company be required to pay the Termination Fee under this\nSection 7.3 on more than one occasion, whether or not such fee may be payable under more than one provision of this Agreement at the same or at different times and upon the occurrence of different events. Each of the\nparties acknowledges and agrees that (i) the covenants and obligations contained in this Section 7.3 are an integral part of the Contemplated Transactions, and that, without these covenants and obligations, the parties"
+    },
+    "7.3-p2": {
+     "label": "Section 7.3 Expenses; Termination Fees (part 2/3)",
+     "text": "would not have entered into this Agreement, and (ii) the Termination Fee is not a penalty, but rather is liquidated damages in a reasonable amount that will compensate Parent in the circumstances in which the Termination Fee is payable for the\nefforts and resources expended and opportunities foregone while negotiating this Agreement and in reliance on this Agreement and on the expectation of the consummation of the Merger, which amount would otherwise be impossible to calculate with\nprecision. Notwithstanding anything to the contrary contained in this Agreement, except in the case of fraud or a knowing and intentional breach of any of the Company\u2019s covenants or obligations contained in this Agreement, if this Agreement is\nvalidly terminated in accordance with Section 7.1, Parent\u2019s right to receive the Termination Fee from the Company in the circumstances under which such fee is payable pursuant to this\nSection 7.3 (plus, if the Termination Fee is not timely paid, the interest, costs and expenses described in Section 7.3(f)) shall be the sole and exclusive remedy of Parent against the\nAcquired Companies and any of their respective former, current or future officers, directors, partners, shareholders, managers, members, Affiliates or agents (each such Person, a \u201cCompany Related Party\u201d) for the loss suffered as a\nresult of the failure of the Merger to be consummated or any loss suffered as a result of any breach of any covenant or agreement in this Agreement, and upon payment of such amount, none of the Acquired Companies or any other Company Related Party\nshall have any further liability or obligation relating to or arising out of this Agreement. Nothing in this Section 7.3(e) shall limit the rights of Parent or Merger Sub under Section 8.11\n(or otherwise with respect to injunctive or similar relief), in each case prior to the termination of this Agreement.\n\n(f) If the Company\nfails to pay when due any amount payable under this Section 7.3, then (i) the Company shall reimburse Parent for all costs and expenses (including reasonable fees and disbursements of counsel) incurred in connection\nwith the collection of such overdue amount and the enforcement by Parent of its rights under this Section 7.3 (it being understood and agreed that the Company shall not be required to reimburse Parent for any premium,\nsuccess fee, contingent fee or other similar fee, commission or payment incurred by Parent in connection with the collection of such overdue amount or the enforcement by Parent of its rights under this Section 7.3) and\n(ii) the Company shall pay interest on such overdue amount (for the period commencing as of the date such overdue amount was originally required to be paid and ending on the date such overdue amount is actually paid to Parent in full) at a rate\nper annum equal to the sum of the Prime Rate in effect on the date such overdue amount was originally required to be paid plus 2% (or the maximum lawful rate, if lower).\n\n(g) Any fee or other amount payable pursuant to this Section 7.3 shall be paid free and clear of all deductions and\nwithholdings.\n\n(h) Without limiting the rights of Parent under the Debt Commitment Letter or the rights of any of the Parent Entities\nunder any Definitive Debt Financing Agreements, the Company agrees that none of (i) the Financing Sources or (ii) any of their respective Affiliates or any of such Financing Sources\u2019 or their Affiliates\u2019 respective former,"
+    },
+    "7.3-p3": {
+     "label": "Section 7.3 Expenses; Termination Fees (part 3/3)",
+     "text": "current or future general or limited partners, shareholders, managers, members, agents, officers, directors, employees, accountants, advisors or representatives or any of their respective successors or assigns (the Persons described in this clause\n\u201c(ii)\u201d being collectively referred to as the \u201cFinancing Source Related Parties\u201d) shall have any liability or obligation to Parent, the Company, any of their respective shareholders, Affiliates, Representatives,\ncurrent, former or future officers, directors, employees, agents, representatives, shareholders, managers or members relating to or arising out of this Agreement or any of the Contemplated Transactions (including the Debt Financing and Debt\nCommitment Letter), whether at law, in equity, in contract, in tort or otherwise. This Section 7.3(h) shall not affect, alter or amend in any way the covenants and agreements between the Company and Parent, or the obligations of the Company and\nParent, provided for in this Agreement.\n\n58\n\nSection 8. MISCELLANEOUS PROVISIONS"
+    },
+    "8.11": {
+     "label": "Section 8.11 Remedies",
+     "text": "8.11 Remedies. The parties acknowledge and agree that irreparable damage would\noccur in the event any of the provisions of this Agreement required to be performed by any of the parties were not performed in accordance with their specific terms or were otherwise breached, and that monetary damages, even if available, would not\nbe an adequate remedy therefor. Accordingly, in the event of any breach or threatened breach by any party of any covenant or obligation contained in this Agreement, any non-breaching party shall be entitled to\nobtain, without proof of actual damages (and in addition to any other remedy to which such non-breaching party may be entitled at law or in equity): (a) a decree or order of specific performance to enforce the\nobservance and performance of such covenant or obligation; and (b) an injunction restraining such breach or threatened breach. Each of the parties hereby waives any requirement for the securing or posting of any bond in connection with any such\nremedy. The parties further agree not to assert that (i) a remedy of specific performance or an injunction is unenforceable, invalid, contrary to law or inequitable for any reason or (ii) a remedy of monetary damages would provide an\nadequate remedy."
+    },
+    "8.12-p21": {
+     "label": "Section 8.12 Construction (definitions \u201cTermination Fee\u201d to \u201cWARN Act\u201d) (part 21/21)",
+     "text": "\u201cTermination Fee\u201d has the meaning assigned to such term in Section 7.3(b) of the Agreement.\n\nA-14\n\nA \u201cTriggering Event\u201d shall be deemed to have occurred if: (a) the\nCompany\u2019s board of directors or any committee thereof shall have: (i) withdrawn the Company Board Recommendation; (ii) modified the Company Board Recommendation in a manner adverse to Parent; or (iii) taken, authorized or\npublicly proposed any of the actions referred to in Section 5.2(d) of the Agreement; (b) the Company shall have failed to include the Company Board Recommendation in the Proxy Statement; (c) Parent shall have\nrequested, after an Acquisition Proposal has been publicly disclosed, commenced, announced or made, that the Company Board Recommendation be reaffirmed publicly, and the Company\u2019s board of directors shall have failed to reaffirm, unanimously\nand publicly, the Company Board Recommendation within 10 Business Days after such request was made (or, if earlier, prior to the Company Shareholders\u2019 Meeting); (d) a tender or exchange offer relating to shares of Company Common Stock shall\nhave been commenced and the Company shall not have sent to its securityholders, within 10 Business Days after the commencement of such tender or exchange offer, if such offer has not been withdrawn prior to the end of such 10 Business Day period\n(or, if earlier, prior to the Company Shareholders\u2019 Meeting), a statement disclosing that the Company recommends rejection of such tender or exchange offer and reaffirming the Company Board Recommendation; (e) the Company shall have\ncalled or convened a meeting of the Company\u2019s shareholders to consider an Acquisition Proposal; or (f) at any time prior to the receipt of the Required Company Shareholder Vote, any Acquired Company or any Representative of any Acquired\nCompany shall have breached (or be deemed to have breached pursuant to Section 4.3(f)) the provisions set forth in Section 4.3 or Section 5.2 in any material respect and such breach is not curable or, if curable, is not cured prior to\nthe earlier of (A) the fifth Business Day after written notice thereof is given by Parent to the Company and (B) the date that is three Business Days prior to the End Date.\n\n\u201cUncertificated Company Share\u201d has the meaning assigned to such term in Section 1.6 of the\nAgreement.\n\n\u201cWARN\u201d means, collectively, the WARN Act and all similar foreign, state, or local \u201cmass\nlayoff,\u201d \u201crelocation,\u201d \u201cplant closing\u201d or \u201ctermination\u201d Legal Requirements.\n\n\u201cWARN\nAct\u201d means the U.S. federal Worker Adjustment and Retraining Notification Act of 1988, as amended.\n\nA-15"
+    },
+    "PR-1": {
+     "label": "Press release (1/12)",
+     "text": "EX-99.1\n\nExhibit 99.1\n\nSchneider Electric to acquire PTC, creating the next level of Energy and Industrial Intelligence\n\nRueil-Malmaison, France and Boston, United States \u2014 October 5, 2026 \u2014 Schneider Electric, a global energy technology leader, and PTC Inc.\n(\u201cPTC\u201d) (NASDAQ: PTC), a leader in complex industrial product design, engineering and data management, today announced that they have signed a definitive agreement under which Schneider Electric will acquire PTC (\u201cthe\ntransaction\u201d).\n\nKey Highlights\n\n\u2022\n\nAll-cash acquisition at $205 per share for 100% of the share capital\nof PTC, valuing PTC\u2019s equity at approximately $22.6 billion (\u20ac20.1 billion)\n\n\u2022\n\nImplied Enterprise Value of $23.7 billion (\u20ac21.1 billion), representing a multiple of 21x EV/ Adj.\nEBITA 2027E and 13x EV/ Adj. EBITA 2027E including full run-rate synergies\n\n\u2022\n\nRepresents a 42.3% premium to the last closing price and a 46.1% premium to the previous 30-trading days\nvolume-weighted average share price prior to announcement\n\n\u2022\n\nCreates a leading, scaled, open and interoperable industrial software and AI franchise, driving business\noutcomes for customers from any system of design, control, data and intelligence\n\n\u2022\n\nBridges the physical and digital worlds across the lifecycle, from design and build to operate and maintain\n\n\u2022\n\nEstablishes a unified digital thread fuelled with a contextualized AI Data Foundation across\nproducts & machines and processes & energy systems, accelerating Energy & Industrial Intelligence\n\n\u2022\n\nAdds strong growth, high-quality recurring revenues supporting Digital Flywheel ambition, attractive margins\nand robust cash generation, driving compelling shareholder value creation\n\n\u2022\n\n\u20ac250 million of highly executable annual run-rate cost\nsynergies expected to be achieved by Year 3 and approximately \u20ac800 million of expected revenue synergies\n\n\u2022\n\nFully aligned with the capital allocation framework set out at the 2025 Capital Markets Day\n\nPage | 1\n\nOlivier Blum, Chief Executive Officer of Schneider Electric, said:\n\n\u201cThe acquisition of PTC represents an important step forward in our ambition to lead the new era of Energy and Industrial Intelligence. Together, we\nare creating the industry\u2019s most complete Software & AI powerhouse and highest-quality portfolio bridging the physical and digital worlds. By connecting and contextualizing data across the lifecycle of products and assets, we will"
+    },
+    "PR-2": {
+     "label": "Press release (2/12)",
+     "text": "create a unique digital thread for the next generation of Industrial AI, helping customers to optimize their systems with greater intelligence from design and build to operate and maintain. Neil Barua and the PTC teams have established an\noutstanding track record of growth, innovation and customer success. At Schneider Electric, we have built a strong leadership position in industrial software with AVEVA under the leadership of Caspar Herzberg. Together, with Cognite\u2019s1 unique AI capabilities, we will accelerate innovation, unlock new opportunities and create long-term value for our customers, employees and shareholders as we shape the future of Energy and\nIndustrial Intelligence.\u201d\n\nNeil Barua, President and CEO of PTC, said:\n\n\u201cPTC provides the software the world\u2019s leading manufacturers and product companies rely on to design, build, and maintain great products and\nunlock more value from their product data in an increasingly AI-driven world. Joining Schneider Electric is an incredible opportunity to elevate the scope and impact of what we deliver for our customers\nglobally. We gain substantial scale and resources to accelerate innovation, advance our Intelligent Product Lifecycle vision, and expand our business into more geographies and end markets to serve more customers. This\nall-cash transaction is the culmination of the PTC Board\u2019s commitment to maximize shareholder value. It delivers certain and compelling value to our shareholders and reflects the strength of PTC\u2019s\nbusiness, our strategy, and our outstanding team. I am deeply grateful to our talented and dedicated employees around the world for everything they have done to make PTC what it is today. We look forward to building on this strong foundation and\nbeginning an exciting new chapter with Schneider Electric.\u201d\n\nA new Tech era of Intelligence\n\nThe world is entering a new era of Energy and Industrial Intelligence, driven by the convergence of the New Energy Landscape and the acceleration of\nDigitalization & AI, fundamentally reshaping customer needs. As industrial AI moves beyond digital applications and is increasingly embedded in physical products and machines, processes and energy systems, new customer opportunities are"
+    },
+    "PR-3": {
+     "label": "Press release (3/12)",
+     "text": "created across the lifecycle. By bridging the physical and digital worlds, from design and build to operate and maintain, trusted and contextualized industrial data can increasingly be transformed into actionable intelligence and AI-driven outcomes. This delivers greater value for customers across any system of design, control, data and intelligence.\n\n1\n\nThe completion of the Cognite transaction remains subject to customary closing conditions, including the\nreceipt of required regulatory approvals\n\nPage | 2\n\nPTC: a high-quality industrial software & intelligence platform bringing product design and\nengineering expertise\n\nPTC is a global leader in complex industrial product design, engineering and data management, serving more than 30,000 customers\nglobally. Its leading computer-aided design (CAD), product lifecycle management (PLM), application lifecycle management (ALM) and service lifecycle management (SLM) capabilities help customers design complex physical products and manage their\nproduct and engineering data throughout the entire lifecycle, from initial definition and design through to service and optimization. It generated \u20ac2.4 billion revenue and ~40% Adj. EBITA margin in CY25, with revenue and ARR expected to\ngrow by ~10% annually through 2029.2 With particular strengths in discrete and hybrid manufacturing, PTC is a high-quality industrial software and intelligence platform with strong growth, margins\nand cash generation.\n\nPTC complements the unique portfolio Schneider Electric has built step by step\n\nPTC complements Schneider Electric\u2019s industrial AI data foundation, which will be further enhanced following its proposed acquisition of Cognite3, by adding the critical product and engineering data fabric to its existing foundation of process and energy data. By connecting engineering intent with real-world operational context, the\ncombination strengthens Schneider Electric\u2019s Energy & Industrial Intelligence capabilities and provides the trusted context which AI agents need in order to deliver productivity, resiliency, efficiency and sustainability for\ncustomers.\n\nThe transaction extends Schneider Electric\u2019s proven asset lifecycle platform upstream into product design and engineering, creating an end-to-end industrial software and intelligence platform that helps customers drive continuous improvement. Schneider Electric\u2019s global reach, market access and deep"
+    },
+    "PR-4": {
+     "label": "Press release (4/12)",
+     "text": "Energy and Industry expertise will broaden PTC\u2019s customer base, expand end-market exposure and unlock significant bi-directional cross-selling opportunities.\n\nStrong strategic rationale\n\n\u2022\n\nCreating a leading, scaled, open and interoperable industrial software and AI franchise, driving business\noutcomes for customers from any system of design, control, data and intelligence: The transaction with PTC creates one of the largest and most differentiated industrial software portfolios, scaling Software & Services revenues to an\nestimated 24% of Group revenues on a proforma basis4, with 15,000+ software employees and addressing 50,000+ software customers. Beyond scale, the transaction closes a portfolio gap in product\nlifecycle and industrial software while preserving an open-by-design approach across vendors and hardware.\n\n2\n\nPTC CY25 financials, excludes ThingWorx and Kepware (revenue only); ARR / revenue growth as per broker\nconsensus CY26E-29E CAGR; Adj. EBITA calculated as non-GAAP Operating Income (excluding amortization) minus stock-based compensation, net. EUR/USD FX rate of 1.1255 as\nof October 2, 2026\n\n3\n\nThe completion of the Cognite transaction remains subject to customary closing conditions, including the\nreceipt of required regulatory approvals\n\n4\n\nProforma for Software & Services revenue as percentage of proforma Group revenue (including Schneider\nElectric, Cognite and PTC). The completion of the Cognite transaction remains subject to customary closing conditions, including the receipt of required regulatory approvals\n\nPage | 3\n\n\u2022\n\nBridging the physical and digital worlds across the lifecycle, from design and build to operate and\nmaintain: The combination allows Schneider Electric to incorporate upstream resources into its model, bridging the physical and digital worlds, from design and build to operate and maintain. The combination will position Schneider Electric to\nhelp customers design faster, build right the first time, operate more efficiently and continuously improve the next generation of products and systems.\n\n\u2022\n\nEstablishing a unified digital thread fuelled with a contextualized AI Data Foundation across\nproducts & machines and processes & energy systems, accelerating Energy & Industrial Intelligence: PTC brings the products and machines system of design through its CAD solutions and enriches the data fabric with its"
+    },
+    "PR-6": {
+     "label": "Press release (6/12)",
+     "text": "run-rate synergies. Transaction ROCE is expected to exceed WACC by Year 5 post-closing including full run-rate synergies.\n\nFinancing\n\nThe total cash consideration of approximately\n\u20ac22 billion is secured through a fully committed bridge facility provided by Morgan Stanley and Soci\u00e9t\u00e9 G\u00e9n\u00e9rale. Total consideration is expected to be funded via a combination of an equity issuance of\napproximately \u20ac5 to 6 billion and new debt issuance of approximately \u20ac16 to 17 billion. The equity issuance is expected to take the form of an Accelerated Bookbuild Offering (ABO) using the existing financial authorization given\nby the AGM to the Board, while the new debt issuance is expected to be conducted across several currencies.\n\nConfirmation of commitments taken on capital\nallocation at its 2025 Capital Markets Day:\n\n\u2022\n\nCredit ratings: Schneider Electric expects to retain Category A credit ratings. This remains subject to\nformal confirmation by the ratings agencies.\n\n\u2022\n\nProgressive dividends: Schneider Electric expects to continue its policy which has resulted in a\nprogressive dividend for the last 16 years.\n\n\u2022\n\nActive portfolio management: Schneider Electric intends to continue its\n\u20ac1.0-\u20ac1.5 billion revenue disposal program, to be completed by 2030, and will remain agile in acquisitions that accelerate its strategy, while leveraging partnerships and alliances to drive\nvalue creation.\n\n\u2022\n\nShare buyback: Schneider Electric remains committed to its share buyback program of \u20ac2.5-\u20ac3.5 billion through 2030. The Group expects to complete \u20ac600 million of share buyback in 2026 in accordance with its systematic program previously announced, with the expectation for a\npause in 2027 and 2028 with acceleration thereafter, before completion of the program by the end of 2030 within the envelope previously announced.\n\n5\n\nPurchase Price Accounting impacts as per Schneider Electric definition\n\nPage | 5\n\nClosing and next steps\n\nThe transaction has been unanimously approved by the Boards of Directors of both companies. Closing of the transaction is anticipated by Q3 2027, subject to\ncustomary closing conditions, including approval by PTC\u2019s shareholders holding at least a majority of outstanding PTC shares at a special shareholder meeting and receipt of required regulatory approvals. The PTC Board of Directors resolved to\nrecommend that the Company\u2019s shareholders approve the Merger Agreement.\n\nSchneider Electric Third Quarter revenues\n"
+    },
+    "PR-7": {
+     "label": "Press release (7/12)",
+     "text": "As a result of the transaction, Schneider Electric will bring forward the release of its Third Quarter 2026 revenues to October 16, 2026.\n\nInvestor call and further information\n\nSchneider Electric\nwill host a call for investors and financial analysts at 8:00 a.m. Central European Time on October 5, 2026. Participants are advised to join at least 10-15 minutes prior to the commencement of the call\nto register. Presentation materials will be available ahead of the call on the Schneider Electric website. Please connect to the call via the following link: https://edge.media-server.com/mmc/p/wnakhtk8\n\nAdvisors\n\nMorgan Stanley & Co. International Plc\nis serving as lead financial advisor to Schneider Electric. Goldman Sachs Bank Europe SE is also serving as financial advisor, with Debevoise & Plimpton LLP serving as legal counsel. Evercore is serving as financial advisor to PTC, with\nPaul, Weiss, Rifkind, Wharton & Garrison LLP serving as legal counsel.\n\nImportant information\n\nThis press release does not constitute or form any part of an offer to sell, exchange or purchase, or solicitation of an offer to buy or exchange, any\nsecurities in the United States, Australia, Canada, Japan and/or South Africa or in any state or jurisdiction in which such an offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such\nstate or jurisdiction.\n\nThe distribution of this press release may, in certain states or jurisdictions, be restricted by local legislations. Persons into\nwhose possession this press release comes are required to inform themselves about and to observe any such potential local restrictions.\n\nPage | 6\n\nAny securities referred to herein have not been and will not be registered under the U.S. Securities Act of\n1933, as amended (the \u201cSecurities Act\u201d), and may not be offered or sold in the United States except pursuant to an exemption from, or in a transaction not subject to, the registration requirements of the Securities Act. There will be no\npublic offering of securities in the United States.\n\nThis press release is not a prospectus, information document or other offering documents for purposes\nof Regulation (EU) 2017/1129 of the European Parliament and of the Council of June 14, 2017, as amended.\n\nForward-Looking Statements about Schneider\nElectric\n\nThis press release contains forward-looking statements, which reflect Schneider Electric management\u2019s present expectations of future"
+    },
+    "PR-8": {
+     "label": "Press release (8/12)",
+     "text": "events and are subject to a number of factors and uncertainties that could cause actual results to differ materially from those described in the forward-looking statements. For a detailed description of these factors and uncertainties, please refer\nto the section \u201cRisk Factors\u201d in our Universal Registration Document. Any forward-looking statements contained herein are made as of the date of this press release and are not guarantees of future performance. Schneider Electric\nundertakes no obligation to publicly update or revise any of these forward-looking statements.\n\nCautionary Statement Regarding Forward-Looking\nStatements about PTC\n\nThis document contains statements that constitute \u201cforward-looking statements\u201d within the meaning of the Private\nSecurities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934, each as amended. All statements other than statements of historical fact, including statements\nregarding the expected timing of the closing of the proposed transaction, and PTC future operating, financial and growth expectations made in this document are forward-looking. In many cases, you can identify forward-looking statements by\nterminology, such as \u201cmay,\u201d \u201cshould,\u201d \u201cexpects,\u201d \u201cintends,\u201d \u201cplans,\u201d \u201canticipates,\u201d \u201cbelieves,\u201d \u201cestimates,\u201d \u201cpredicts,\u201d\n\u201cpotential,\u201d \u201ccontinue\u201d or the negative of such terms and other comparable terminology. There may also be other statements of expectations, beliefs, future plans and strategies, anticipated events or trends and similar\nexpressions concerning matters that are not historical facts. Readers are cautioned that any such forward-looking statements are not guarantees of future performance and involve risks and uncertainties, many of which are difficult to predict and are\ngenerally outside PTC and Schneider Electric\u2019s control, that could cause actual performance or results to differ materially from those expressed in, or implied or projected by, the forward-looking statements. Such risks and uncertainties\ninclude, but are not limited to, the occurrence of any event, change or other circumstance that could give rise to the termination of the merger agreement, including circumstances requiring PTC to pay the other party a termination fee; the failure"
+    },
+    "PR-9": {
+     "label": "Press release (9/12)",
+     "text": "to obtain applicable regulatory or PTC shareholder approval in a timely manner or otherwise; the risk that the proposed transaction may not close in the anticipated timeframe or at all due to one or more of the other closing conditions to the\ntransaction not being satisfied or waived; the risk that there may be unexpected costs, charges or expenses resulting from the proposed transaction; risks that the proposed transaction disrupts PTC\u2019s current plans and operations; the risk that\ncertain restrictions during the pendency of the proposed transaction may impact PTC\u2019s ability to pursue certain business opportunities or strategic transactions; risks related to disruption of management\u2019s time and attention from ongoing\nbusiness operations due to the proposed transaction; the risk that any announcements relating to the proposed transaction could have adverse effects on the market price of PTC\u2019s common stock, credit ratings or operating results; the risk that\nthe proposed transaction and its announcement could have an adverse effect on PTC\u2019s ability to retain and hire key personnel, retain customers and maintain relationships with its respective business partners, suppliers and customers; and the\nrisk of litigation that could be instituted against the parties to the merger agreement or their respective directors, managers or officers and/or regulatory actions related to the proposed transaction. In addition, the macroeconomic and/or global\nmanufacturing climates may not improve or may deteriorate due to, among other factors, the effects of import tariffs, threats of additional and reciprocal import tariffs, global trade and geopolitical tensions and uncertainty, including\n\nPage | 7\n\nthe recent military conflict in Iran, volatile foreign exchange rates, high interest rates or increases in interest rates, inflation, and tightening of credit standards and availability, any of\nwhich could cause customers to delay or reduce purchases of new software, adopt competing software solutions, reduce the number of subscriptions they carry, or delay payments to us, which would adversely affect PTC\u2019s Annual Run Rate\n(\u201cARR\u201d) and/or financial results and cash flow and growth; PTC\u2019s investments in its software solutions, including the integration of artificial intelligence (\u201cAI\u201d) capabilities into its software solutions, may not drive"
+    },
+    "PRE": {
+     "label": "Preamble Parties and recitals (part 1/2)",
+     "text": "AGREEMENT AND PLAN OF MERGER\n\nby and among:\n\nSCHNEIDER\nELECTRIC SE,\n\na soci\u00e9t\u00e9 europ\u00e9enne organized under the laws of France;\n\nGRAND SLAM MERGER SUB, INC.\n\na Massachusetts corporation;\n\nand\n\nPTC INC.,\n\na\nMassachusetts corporation\n\nDated as of October 4, 2026\n\nTABLE OF CONTENTS\n\nPage\n\nSection 1.\n\nTHE TRANSACTION\n\n1\n\n1.1\n\nThe Merger\n\n1\n\n1.2\n\nEffects of the Merger\n\n1\n\n1.3\n\nClosing; Effective Time\n\n1\n\n1.4\n\nArticles of Organization and Bylaws of the Surviving Corporation; Directors and Officers of the\nSurviving Corporation\n\n1\n\n1.5\n\nConversion of Shares\n\n2\n\n1.6\n\nClosing of the Company\u2019s Transfer Books\n\n2\n\n1.7\n\nExchange of Company Stock Certificates\n\n2\n\n1.8\n\nDissenting Shares\n\n4\n\n1.9\n\nFurther Action\n\n5\n\nSection 2.\n\nREPRESENTATIONS AND WARRANTIES OF THE COMPANY\n\n5\n\n2.1\n\nSubsidiaries; Due Organization; Etc.\n\n5\n\n2.2\n\nArticles of Organization and Bylaws\n\n5\n\n2.3\n\nCapitalization, Etc.\n\n5\n\n2.4\n\nSEC Filings; Financial Statements\n\n7\n\n2.5\n\nAbsence of Changes\n\n8\n\n2.6\n\nTitle to Tangible Assets\n\n8\n\n2.7\n\nReal Property; Equipment; Leasehold\n\n8\n\n2.8\n\nIntellectual Property; Data Privacy and Security\n\n8\n\n2.9\n\nMaterial Contracts\n\n12\n\n2.10\n\nCompany Products\n\n14\n\n2.11\n\nMajor Customers and Suppliers\n\n14\n\n2.12\n\nLiabilities\n\n14\n\n2.13\n\nCompliance with Legal Requirements\n\n14\n\n2.14\n\nGovernmental Authorizations\n\n15\n\n2.15\n\nTax Matters\n\n16\n\n2.16\n\nEmployee and Labor Matters; Benefit Plans\n\n17\n\n2.17\n\nEnvironmental Matters\n\n20\n\n2.18\n\nInsurance\n\n20\n\n2.19\n\nLegal Proceedings; Orders\n\n21\n\n2.20\n\nAuthority; Binding Nature of Agreement\n\n21\n\n2.21\n\nTakeover Statutes; No Rights Plan\n\n21\n\n2.22\n\nVote Required\n\n21\n\n2.23\n\nNon-Contravention; Consents\n\n21\n\n2.24\n\nFairness Opinion\n\n22\n\n2.25\n\nAdvisors\u2019 Fees\n\n22\n\n2.26\n\nRelated Person Transactions\n\n22\n\n2.27\n\nGovernment Contracts\n\n22\n\n2.28\n\nDisclosure\n\n25\n\n2.29\n\nNo Other Representations\n\n25\n\nSection 3.\n\nREPRESENTATIONS AND WARRANTIES OF PARENT\n\n26\n\n3.1\n\nDue Organization\n\n26\n\n3.2\n\nLegal Proceedings; Orders\n\n26\n\n3.3\n\nAuthority; Binding Nature of Agreement\n\n26\n\n3.4\n\nNon-Contravention; Consents\n\n26\n\n3.5\n\nStock Ownership\n\n27\n\n3.6\n\nCapitalization and Operations of Merger Sub\n\n27\n\n3.7\n\nFinancing\n\n27\n\n3.8\n\nDisclosure\n\n28\n\n3.9\n\nNo Other Representations\n\n28\n\ni\n\nSection 4.\n\nCERTAIN COVENANTS OF THE COMPANY AND PARENT\n\n29\n\n4.1\n\nAccess and Investigation\n\n29\n\n4.2\n\nOperation of the Company\u2019s Business and Parent\u2019s Business\n\n29\n\n4.3\n\nNo Solicitation\n\n33\n\nSection 5.\n\nADDITIONAL COVENANTS OF THE PARTIES\n\n35\n\n5.1\n\nProxy Statement\n\n35\n\n5.2\n\nCompany Shareholders\u2019 Meeting\n\n35\n\n5.3\n\nTreatment of Company Equity Awards\n\n38\n\n5.4\n\nTreatment of Company ESPP\n\n39\n\n5.5\n\nEmployee Benefits and Employee Matters\n\n40\n\n5.6\n\nIndemnification of Officers and Directors\n\n42\n\n5.7\n\nRegulatory Approvals and Related Matters\n\n43\n\n5.8\n\nDisclosure\n\n46\n\n5.9\n\nResignation of Officers and Directors\n\n47\n\n5.10\n\nDelisting\n\n47\n\n5.11\n\nSection 16 Matters\n\n47\n\n5.12\n\nShareholder Litigation\n\n47\n\n5.13\n\nTakeover Statutes and Rights\n\n47\n\n5.14\n\nCooperation as to Certain Indebtedness\n\n48\n\n5.15\n\nFinancing\n\n49\n\nSection 6.\n\nCONDITIONS PRECEDENT TO CONSUMMATION OF THE MERGER\n\n53\n\n6.1\n\nConditions to Obligations of Each Party\n\n53\n\n6.2\n\nAdditional Conditions to Obligations of Parent and Merger Sub\n\n54\n\n6.3\n\nAdditional Conditions to Obligations of the Company\n\n55\n\nSection 7.\n\nTERMINATION\n\n55\n\n7.1\n\nTermination\n\n55\n\n7.2\n\nEffect of Termination\n\n57\n\n7.3\n\nExpenses; Termination Fees\n\n57\n\nSection 8.\n\nMISCELLANEOUS PROVISIONS\n\n59\n\n8.1\n\nAmendment\n\n59\n\n8.2\n\nWaiver\n\n59\n\n8.3\n\nNo Survival of Representations and Warranties\n\n59\n\n8.4\n"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-10-05",
+    "forecast_close": "2027-06-02",
+    "forecast_days": 240.0,
+    "remaining_days": 240.0,
+    "stated_closing": "by Q3 2027",
+    "price_source": "yfinance close of PTC on 2026-10-05",
+    "offer_value": 205.0,
+    "price": 192.25999450683594,
+    "spread": 0.06626446404434438,
+    "annualized_spread": 0.10077720573410709,
+    "p_break": 0.029652434453234785,
+    "break_even_p_break": 0.17511543953820535,
+    "expected_return": 0.05715313755745803,
+    "expected_annualized_return": 0.08622130637647836
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6822,
+    "output_tokens": 425,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000992,
+    "llm_seconds": 4.93,
+    "cached_calls": 1,
+    "wall_seconds": 1.3
+   },
+   "calls": [
+    {
+     "tag": "triage",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 425,
+     "cache_read_input_tokens": 636,
+     "cache_creation_input_tokens": 6182,
+     "cost_usd": 0.000992,
+     "seconds": 4.93,
+     "cached": true,
+     "stop_reason": "end_turn"
+    }
+   ]
+  },
+  {
+   "accession": "0001193125-26-413128",
+   "form": "DEFA14A",
+   "filing_date": "2026-10-05",
+   "acceptance": "2026-10-05T11:24:41.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000119312526413128/0001193125-26-413128-index.htm",
+   "filed_by": [
+    "PTC INC."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g174191dsp100.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g174191dsp100a.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g174191dsp108.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "PTC Inc. filed its 8-K furnished as soliciting material to disclose the Merger Agreement signed October 4, 2026 with Schneider Electric SE, under which each PTC share converts into $205 in cash, with the Board recommending shareholder approval.",
+    "evidence": "each share of common stock, par value $0.01 per share, of the Company (\u201cCompany Common Stock\u201d) outstanding immediately prior to the Effective Time will be converted into the right to receive $205 in cash, without interest",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": false
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-10-05",
+    "forecast_close": "2027-06-02",
+    "forecast_days": 240.0,
+    "remaining_days": 240.0,
+    "stated_closing": "by Q3 2027",
+    "price_source": "yfinance close of PTC on 2026-10-05",
+    "offer_value": 205.0,
+    "price": 192.25999450683594,
+    "spread": 0.06626446404434438,
+    "annualized_spread": 0.10077720573410709,
+    "p_break": 0.029652434453234785,
+    "break_even_p_break": 0.17511543953820535,
+    "expected_return": 0.05715313755745803,
+    "expected_annualized_return": 0.08622130637647836
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3851,
+    "output_tokens": 846,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000831,
+    "llm_seconds": 5.22,
+    "cached_calls": 1,
+    "wall_seconds": 0.0
+   },
+   "calls": [
+    {
+     "tag": "triage",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 846,
+     "cache_read_input_tokens": 636,
+     "cache_creation_input_tokens": 3211,
+     "cost_usd": 0.000831,
+     "seconds": 5.22,
+     "cached": true,
+     "stop_reason": "end_turn"
+    }
+   ]
+  },
+  {
+   "accession": "0001950047-26-010030",
+   "form": "144",
+   "filing_date": "2026-10-05",
+   "acceptance": "2026-10-05T20:37:47.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000195004726010030/0001950047-26-010030-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0000950142-26-002678",
+   "form": "DEFA14A",
+   "filing_date": "2026-10-05",
+   "acceptance": "2026-10-05T20:41:34.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000095014226002678/0000950142-26-002678-index.htm",
+   "filed_by": [
+    "PTC INC."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_002.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_003.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_004.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "header.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This DEFA14A is soliciting material (LinkedIn posts, employee letters and an employee FAQ) about the already-announced Schneider Electric merger; it repeats deal communications and does not report new terms, approvals, votes, or other material developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3866,
+    "output_tokens": 337,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000579,
+    "llm_seconds": 3.14,
+    "cached_calls": 1,
+    "wall_seconds": 0.0
+   },
+   "calls": [
+    {
+     "tag": "triage",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 337,
+     "cache_read_input_tokens": 636,
+     "cache_creation_input_tokens": 3226,
+     "cost_usd": 0.000579,
+     "seconds": 3.14,
+     "cached": true,
+     "stop_reason": "end_turn"
+    }
+   ]
+  },
+  {
+   "accession": "0001714701-26-000005",
+   "form": "4",
+   "filing_date": "2026-10-06",
+   "acceptance": "2026-10-06T21:10:24.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000171470126000005/0001714701-26-000005-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001210231-26-000003",
+   "form": "4",
+   "filing_date": "2026-10-16",
+   "acceptance": "2026-10-16T20:02:42.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000121023126000003/0001210231-26-000003-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001140361-26-041824",
+   "form": "PREM14A",
+   "filing_date": "2026-11-03",
+   "acceptance": "2026-11-03T21:28:55.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000114036126041824/0001140361-26-041824-index.htm",
+   "filed_by": [
+    "PTC INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-FILING FEES",
+     "filename": "ny20084401x1_ex107.htm",
+     "description": "FILING FEES TABLE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20084401x1_pc01.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20084401x1_pc02.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "sig_naveennataraj.jpg",
+     "description": ""
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R2.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R3.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-26-041824-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ny20084401x1_ex107_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "trace": [
+     {
+      "step": "search",
+      "query": "special meeting of PTC shareholders vote on merger date",
+      "hits": [
+       "D1-23",
+       "D1-3",
+       "D1-36",
+       "D1-37",
+       "D1-4"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "tender offer expiration date",
+      "hits": [
+       "D1-247",
+       "D1-144",
+       "D1-130",
+       "D1-19",
+       "D1-114"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "expected to close transaction expected closing",
+      "hits": [
+       "D1-34",
+       "D1-261",
+       "D1-29",
+       "D1-104",
+       "D1-265"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-36"
+     },
+     {
+      "step": "read",
+      "id": "D1-19"
+     },
+     {
+      "step": "read",
+      "id": "D1-130"
+     },
+     {
+      "step": "search",
+      "query": "Merger expected to be completed in",
+      "hits": [
+       "D1-18",
+       "D1-94",
+       "D1-143",
+       "D1-140",
+       "D1-58"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "Special Meeting will be held on 2026 virtual",
+      "hits": [
+       "D1-36",
+       "D1-23",
+       "D1-39",
+       "D1-3",
+       "D1-21"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-18"
+     },
+     {
+      "step": "read",
+      "id": "D1-21"
+     },
+     {
+      "step": "search",
+      "query": "parties currently expect the Merger to close",
+      "hits": [
+       "D1-18",
+       "D1-4",
+       "D1-6",
+       "D1-145",
+       "D1-94"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "Schneider tender offer commenced expire one business day",
+      "hits": [
+       "D1-144",
+       "D1-130",
+       "D1-114",
+       "D1-143",
+       "D1-140"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "anticipate closing of the Merger timing second half 2027",
+      "hits": [
+       "D1-18",
+       "D1-19",
+       "D1-43",
+       "D1-58",
+       "D1-94"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "Merger is expected to be consummated",
+      "hits": [
+       "D1-94",
+       "D1-43",
+       "D1-25",
+       "D1-19",
+       "D1-13"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-94"
+     },
+     {
+      "step": "read",
+      "id": "D1-3"
+     },
+     {
+      "step": "search",
+      "query": "Schneider and PTC expect the Merger to close in",
+      "hits": [
+       "D1-4",
+       "D1-18",
+       "D1-21",
+       "D1-6",
+       "D1-43",
+       "D1-59",
+       "D1-10",
+       "D1-42"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-4"
+     },
+     {
+      "step": "search",
+      "query": "when do you expect the Merger to be completed",
+      "hits": [
+       "D1-18",
+       "D1-140",
+       "D1-94",
+       "D1-99",
+       "D1-143"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-13"
+     },
+     {
+      "step": "search",
+      "query": "Merger expected to close later than or by calendar year",
+      "hits": [
+       "D1-96",
+       "D1-34",
+       "D1-99",
+       "D1-29",
+       "D1-12"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-34"
+     },
+     {
+      "step": "submit",
+      "n": 1,
+      "pass": 0,
+      "fail": []
+     }
+    ],
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "PTC files its first preliminary proxy statement for the special meeting to approve the $205-per-share cash merger with Schneider Electric; the meeting date, time and record date are still blank, so no vote date is set yet.",
+    "evidence": "PRELIMINARY PROXY STATEMENT SUBJECT TO COMPLETION DATED AS OF NOVEMBER 3, 2026",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-10-05",
+    "forecast_close": "2027-06-02",
+    "forecast_days": 240.0,
+    "remaining_days": 240.0,
+    "stated_closing": "by Q3 2027",
+    "price_source": "yfinance close of PTC on 2026-10-05",
+    "offer_value": 205.0,
+    "price": 192.25999450683594,
+    "spread": 0.06626446404434438,
+    "annualized_spread": 0.10077720573410709,
+    "p_break": 0.029652434453234785,
+    "break_even_p_break": 0.17511543953820535,
+    "expected_return": 0.05715313755745803,
+    "expected_annualized_return": 0.08622130637647836
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 145591,
+    "output_tokens": 3130,
+    "cache_read_tokens": 122548,
+    "cost_usd": 0.005669,
+    "llm_seconds": 37.52,
+    "cached_calls": 13,
+    "wall_seconds": 0.15
+   },
+   "calls": [
+    {
+     "tag": "triage",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 762,
+     "cache_read_input_tokens": 636,
+     "cache_creation_input_tokens": 3210,
+     "cost_usd": 0.000789,
+     "seconds": 4.58,
+     "cached": true,
+     "stop_reason": "end_turn"
+    },
+    {
+     "tag": "update:0",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 172,
+     "cache_read_input_tokens": 512,
+     "cache_creation_input_tokens": 844,
+     "cost_usd": 0.000197,
+     "seconds": 2.4,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:1",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 200,
+     "cache_read_input_tokens": 1356,
+     "cache_creation_input_tokens": 1924,
+     "cost_usd": 0.000354,
+     "seconds": 2.18,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:2",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 177,
+     "cache_read_input_tokens": 3280,
+     "cache_creation_input_tokens": 3079,
+     "cost_usd": 0.000506,
+     "seconds": 2.41,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:3",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 163,
+     "cache_read_input_tokens": 6359,
+     "cache_creation_input_tokens": 1264,
+     "cost_usd": 0.000303,
+     "seconds": 2.37,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:4",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 198,
+     "cache_read_input_tokens": 7623,
+     "cache_creation_input_tokens": 2226,
+     "cost_usd": 0.000454,
+     "seconds": 4.2,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:5",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 176,
+     "cache_read_input_tokens": 9849,
+     "cache_creation_input_tokens": 1389,
+     "cost_usd": 0.00036,
+     "seconds": 2.62,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:6",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 168,
+     "cache_read_input_tokens": 11238,
+     "cache_creation_input_tokens": 1323,
+     "cost_usd": 0.000362,
+     "seconds": 2.25,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:7",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 186,
+     "cache_read_input_tokens": 12561,
+     "cache_creation_input_tokens": 2531,
+     "cost_usd": 0.000535,
+     "seconds": 3.35,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:8",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 251,
+     "cache_read_input_tokens": 15092,
+     "cache_creation_input_tokens": 1141,
+     "cost_usd": 0.000419,
+     "seconds": 2.77,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:9",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 276,
+     "cache_read_input_tokens": 16233,
+     "cache_creation_input_tokens": 1846,
+     "cost_usd": 0.000531,
+     "seconds": 3.07,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:10",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 85,
+     "cache_read_input_tokens": 18079,
+     "cache_creation_input_tokens": 1651,
+     "cost_usd": 0.00043,
+     "seconds": 2.27,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:11",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 316,
+     "cache_read_input_tokens": 19730,
+     "cache_creation_input_tokens": 583,
+     "cost_usd": 0.000429,
+     "seconds": 3.05,
+     "cached": true,
+     "stop_reason": "tool_use"
+    }
+   ]
+  },
+  {
+   "accession": "0001193125-26-447186",
+   "form": "8-K",
+   "filing_date": "2026-11-04",
+   "acceptance": "2026-11-04T21:03:52.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000119312526447186/0001193125-26-447186-index.htm",
+   "filed_by": [
+    "PTC INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "ptc-ex99_1.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "img145146150_0.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "ptc-20261104.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-26-447186-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ptc-20261104_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "PTC's 8-K furnishes its fiscal Q4 and full-year 2026 earnings release, which only restates that the Schneider Electric deal was announced October 5, 2026, and notes suspended earnings calls and guidance. It reports no new deal event.",
+    "evidence": "As previously announced on October 5th, 2026, PTC entered into a definitive agreement to be acquired by Schneider Electric.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3433,
+    "output_tokens": 320,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000516,
+    "llm_seconds": 3.89,
+    "cached_calls": 1,
+    "wall_seconds": 0.0
+   },
+   "calls": [
+    {
+     "tag": "triage",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 320,
+     "cache_read_input_tokens": 636,
+     "cache_creation_input_tokens": 2793,
+     "cost_usd": 0.000516,
+     "seconds": 3.89,
+     "cached": true,
+     "stop_reason": "end_turn"
+    }
+   ]
+  },
+  {
+   "accession": "0001140361-26-043760",
+   "form": "DEFM14A",
+   "filing_date": "2026-11-13",
+   "acceptance": "2026-11-13T21:17:54.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000114036126043760/0001140361-26-043760-index.htm",
+   "filed_by": [
+    "PTC INC."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20084401x2_pc01.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20084401x2_pc02.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "sig_naveennataraj.jpg",
+     "description": ""
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_date",
+     "name": "Shareholder meeting",
+     "before": null,
+     "after": "2026-12-17",
+     "quote": "the Special Meeting to be held on December 17, 2026, at 11:00 a.m., Eastern Time or at any adjournment or postponement thereof.",
+     "section": "DEFM14A (main document) DEFM14A (part 36/307)",
+     "source": {
+      "accession": "0001140361-26-043760",
+      "form": "DEFM14A",
+      "filing_date": "2026-11-13",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "PTC definitive proxy sets December 17 shareholder vote",
+     "what_changed": "PTC filed its definitive proxy (DEFM14A) on 2026-11-13, setting the Special Meeting for 2026-12-17 at 11:00 a.m. Eastern, or any adjournment or postponement. The meeting date was previously not stated. The forecast close stays 2027-06-02 and the stated expected closing stays by Q3 2027.",
+     "so_what": "The vote date is now fixed, and the price has risen to $196.00 against the $205.00 offer, so the spread has narrowed from 6.63% to 4.59% and the expected annualized return has dropped from 8.6% to 6.9%."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "PTC INC.",
+      "buyer": "Schneider Electric SE",
+      "announced": "2026-10-05"
+     },
+     "filing": {
+      "form": "DEFM14A",
+      "filed": "2026-11-13",
+      "filed_by": [
+       "PTC INC."
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder meeting",
+       "before": "not stated",
+       "after": "2026-12-17",
+       "quote": "the Special Meeting to be held on December 17, 2026, at 11:00 a.m., Eastern Time or at any adjournment or postponement thereof."
+      }
+     ],
+     "before": {
+      "forecast_close": "2027-06-02",
+      "price": "$192.26",
+      "offer_value": "$205.00",
+      "spread": "6.63%",
+      "annualized_spread": "10.1%",
+      "expected_annualized_return": "8.6%",
+      "stated_expected_closing": "by Q3 2027"
+     },
+     "after": {
+      "forecast_close": "2027-06-02",
+      "price": "$196.00",
+      "offer_value": "$205.00",
+      "spread": "4.59%",
+      "annualized_spread": "8.3%",
+      "expected_annualized_return": "6.9%",
+      "stated_expected_closing": "by Q3 2027"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2026-12-17",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A (part 36/307)",
+      "quote": "the Special Meeting to be held on December 17, 2026, at 11:00 a.m., Eastern Time or at any adjournment or postponement thereof.",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "trace": [
+     {
+      "step": "search",
+      "query": "special meeting of stockholders vote date merger",
+      "hits": [
+       "D1-23",
+       "D1-36",
+       "D1-38",
+       "D1-7",
+       "D1-22"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "tender offer expiration date",
+      "hits": [
+       "D1-247",
+       "D1-144",
+       "D1-19",
+       "D1-130",
+       "D1-114"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "expected to close",
+      "hits": [
+       "D1-34",
+       "D1-35",
+       "D1-29",
+       "D1-261",
+       "D1-6"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "stockholders approved adjourned vote result",
+      "hits": [
+       "D1-3",
+       "D1-147",
+       "D1-39",
+       "D1-7",
+       "D1-36"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-36"
+     },
+     {
+      "step": "search",
+      "query": "merger expected to be completed timing closing",
+      "hits": [
+       "D1-18",
+       "D1-143",
+       "D1-142",
+       "D1-94",
+       "D1-130"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "Schneider commence tender offer for shares of Company common stock",
+      "hits": [
+       "D1-144",
+       "D1-130",
+       "D1-97",
+       "D1-101",
+       "D1-114"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-130"
+     },
+     {
+      "step": "search",
+      "query": "anticipate the Merger will close in",
+      "hits": [
+       "D1-43",
+       "D1-96",
+       "D1-19",
+       "D1-6",
+       "D1-34"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-19"
+     },
+     {
+      "step": "search",
+      "query": "Merger is expected to close in calendar year 2027",
+      "hits": [
+       "D1-19",
+       "D1-156",
+       "D1-34",
+       "D1-6",
+       "D1-139"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "Company and Schneider currently expect the Merger to be completed",
+      "hits": [
+       "D1-136",
+       "D1-143",
+       "D1-142",
+       "D1-18",
+       "D1-124"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-18"
+     },
+     {
+      "step": "search",
+      "query": "timing of completion of the Merger expected second quarter 2027",
+      "hits": [
+       "D1-19",
+       "D1-12",
+       "D1-96",
+       "D1-94",
+       "D1-59"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-94"
+     },
+     {
+      "step": "read",
+      "id": "D1-34"
+     },
+     {
+      "step": "search",
+      "query": "anticipated closing date of the Merger",
+      "hits": [
+       "D1-137",
+       "D1-139",
+       "D1-138",
+       "D1-99",
+       "D1-58"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "Merger expected to be consummated during",
+      "hits": [
+       "D1-94",
+       "D1-43",
+       "D1-19",
+       "D1-25",
+       "D1-126"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "When do you expect the Merger to be completed?",
+      "hits": [
+       "D1-18",
+       "D1-140",
+       "D1-94",
+       "D1-99",
+       "D1-143"
+      ]
+     },
+     {
+      "step": "read",
+      "id": "D1-25"
+     },
+     {
+      "step": "search",
+      "query": "Merger is expected to close",
+      "hits": [
+       "D1-34",
+       "D1-18",
+       "D1-6",
+       "D1-126",
+       "D1-4",
+       "D1-19",
+       "D1-96",
+       "D1-29"
+      ]
+     },
+     {
+      "step": "search",
+      "query": "we currently anticipate closing the transaction in the timeframe",
+      "hits": [
+       "D1-34",
+       "D1-230",
+       "D1-232",
+       "D1-80",
+       "D1-114"
+      ]
+     },
+     {
+      "step": "submit",
+      "n": 1,
+      "pass": 1,
+      "fail": []
+     }
+    ],
+    "passages": {
+     "D1-36": {
+      "label": "DEFM14A (main document) DEFM14A (part 36/307)",
+      "text": "This proxy statement is being furnished to Company shareholders as a part of the solicitation of proxies by the Board for use at the Special Meeting to be held on December 17, 2026, at 11:00 a.m., Eastern Time or at any adjournment or postponement thereof. PTC will hold the Special Meeting in a virtual format only at www.virtualshareholdermeeting.com/PTC2026SM.\n\nPurpose of the Special Meeting\n\nAt the Special Meeting, Company shareholders will be asked to consider and vote to approve:\n\n\u2022\n\nthe Merger Proposal; and\n\n\u2022\n\nthe Merger-Related Compensation Proposal.\n\nRecord Date; Shares Entitled to Vote; Quorum\n\nOnly Company shareholders of record as of the close of business on the Record Date are entitled to notice of the Special Meeting and to vote at the Special Meeting or at any adjournment or postponement thereof. Company shareholders may also contact the Company\u2019s Investor Relations to inspect the list of shareholders of record entitled to vote at the Special Meeting for any legally valid purpose beginning two business days after such notice of the Special Meeting is given. Such list will also be available for inspection at the Special Meeting to participating shareholders of record.\n\nInvestor Relations\n\nPTC Inc.\n\n121 Seaport Boulevard\n\nBoston, MA 02210\n\n(781) 370-5000\n\nInvestor@ptc.com\n\nThe inspector of elections appointed for the Special Meeting will tabulate votes cast by proxy or by ballot at the Special Meeting. The inspector of elections will also determine whether a quorum is present. The presence of a majority of the outstanding shares of Company common stock entitled to vote at the Special Meeting constitutes a quorum. Shares that abstain from voting on any proposal will be treated as shares that are present and entitled to vote at the Special Meeting for purposes of determining whether a quorum is present.\n\nWith respect to shares held in street name, your broker, bank, trust or other nominee generally has the discretionary authority to vote uninstructed shares on \u201croutine\u201d matters but cannot vote such uninstructed shares on \u201cnon-routine\u201d matters. Each of the proposals to be presented at the Special Meeting is a \u201cnon-routine matter.\u201d Therefore, your broker, bank, trust or other nominee does not have discretionary authority to vote your shares on the proposals. As a result, there will not be any broker non-votes at the Special Meeting. Broker non-votes (if any) will be considered present for the purposes of establishing a quorum but will not count as votes cast at the Special Meeting, and will have the same effect as votes \u201cAGAINST\u201d the Merger Proposal and no effect on the Merger-Related Compensation Proposal. If you hold your shares in street name and do not give any instruction to your broker, bank, trust or other nominee, those shares will not be counted for purposes of determining whether a quorum is present.\n\nVote Required; Abstentions and Broker Non-Votes\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "PTC filed its definitive proxy statement for the $205-per-share cash merger with Schneider Electric and set the special shareholder meeting for December 17, 2026.",
+    "evidence": "to be held on December 17, 2026, at 11:00 a.m., Eastern Time online at www.virtualshareholdermeeting.com/PTC2026SM.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-11-13",
+    "forecast_close": "2027-06-02",
+    "forecast_days": 240.0,
+    "remaining_days": 201.0,
+    "stated_closing": "by Q3 2027",
+    "price_source": "yfinance close of PTC on 2026-11-13",
+    "offer_value": 205.0,
+    "price": 196.0,
+    "spread": 0.04591836734693877,
+    "annualized_spread": 0.08338409990862017,
+    "p_break": 0.0261807347698183,
+    "break_even_p_break": 0.12824268760195293,
+    "expected_return": 0.0386534232793144,
+    "expected_annualized_return": 0.0691600447026495
+   },
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 148829,
+    "output_tokens": 3314,
+    "cache_read_tokens": 127056,
+    "cost_usd": 0.009962,
+    "llm_seconds": 39.58,
+    "cached_calls": 14,
+    "wall_seconds": 0.25
+   },
+   "calls": [
+    {
+     "tag": "triage",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 524,
+     "cache_read_input_tokens": 636,
+     "cache_creation_input_tokens": 3161,
+     "cost_usd": 0.000664,
+     "seconds": 3.66,
+     "cached": true,
+     "stop_reason": "end_turn"
+    },
+    {
+     "tag": "update:0",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 218,
+     "cache_read_input_tokens": 1115,
+     "cache_creation_input_tokens": 282,
+     "cost_usd": 0.000156,
+     "seconds": 2.44,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:1",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 241,
+     "cache_read_input_tokens": 1397,
+     "cache_creation_input_tokens": 2660,
+     "cost_usd": 0.000467,
+     "seconds": 2.66,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:2",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 280,
+     "cache_read_input_tokens": 4057,
+     "cache_creation_input_tokens": 2372,
+     "cost_usd": 0.000477,
+     "seconds": 2.8,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:3",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 283,
+     "cache_read_input_tokens": 6429,
+     "cache_creation_input_tokens": 2753,
+     "cost_usd": 0.00055,
+     "seconds": 2.82,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:4",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 170,
+     "cache_read_input_tokens": 9182,
+     "cache_creation_input_tokens": 1401,
+     "cost_usd": 0.000352,
+     "seconds": 2.24,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:5",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 139,
+     "cache_read_input_tokens": 10583,
+     "cache_creation_input_tokens": 1882,
+     "cost_usd": 0.000411,
+     "seconds": 2.36,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:6",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 218,
+     "cache_read_input_tokens": 12465,
+     "cache_creation_input_tokens": 1786,
+     "cost_usd": 0.000457,
+     "seconds": 2.75,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:7",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 112,
+     "cache_read_input_tokens": 14251,
+     "cache_creation_input_tokens": 1275,
+     "cost_usd": 0.000358,
+     "seconds": 2.34,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:8",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 51,
+     "cache_read_input_tokens": 15526,
+     "cache_creation_input_tokens": 632,
+     "cost_usd": 0.00026,
+     "seconds": 3.77,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:9",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 211,
+     "cache_read_input_tokens": 16158,
+     "cache_creation_input_tokens": 918,
+     "cost_usd": 0.000382,
+     "seconds": 2.75,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:10",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "output_tokens": 230,
+     "cache_read_input_tokens": 17076,
+     "cache_creation_input_tokens": 1105,
+     "cost_usd": 0.000424,
+     "seconds": 2.89,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "update:11",
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "output_tokens": 396,
+     "cache_read_input_tokens": 18181,
+     "cache_creation_input_tokens": 661,
+     "cost_usd": 0.000463,
+     "seconds": 3.34,
+     "cached": true,
+     "stop_reason": "tool_use"
+    },
+    {
+     "tag": "note:1",
+     "model": "claude-sonnet-5-5",
+     "input_tokens": 4,
+     "output_tokens": 241,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 849,
+     "cost_usd": 0.004541,
+     "seconds": 2.76,
+     "cached": true,
+     "stop_reason": "end_turn"
+    }
+   ]
+  },
+  {
+   "accession": "0001897612-26-000711",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2026-11-16",
+   "acceptance": "2026-11-16T15:02:21.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000189761226000711/0001897612-26-000711-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001389250-26-000005",
+   "form": "4",
+   "filing_date": "2026-11-16",
+   "acceptance": "2026-11-16T21:06:50.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000138925026000005/0001389250-26-000005-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0002007480-26-000006",
+   "form": "4",
+   "filing_date": "2026-11-16",
+   "acceptance": "2026-11-16T21:08:55.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000200748026000006/0002007480-26-000006-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001671728-26-000001",
+   "form": "4",
+   "filing_date": "2026-11-16",
+   "acceptance": "2026-11-16T21:10:25.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000167172826000001/0001671728-26-000001-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0002035847-26-000006",
+   "form": "4",
+   "filing_date": "2026-11-16",
+   "acceptance": "2026-11-16T21:11:26.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000203584726000006/0002035847-26-000006-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001252191-26-000003",
+   "form": "4",
+   "filing_date": "2026-11-16",
+   "acceptance": "2026-11-16T21:12:30.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000125219126000003/0001252191-26-000003-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0002098061-26-000001",
+   "form": "4",
+   "filing_date": "2026-11-16",
+   "acceptance": "2026-11-16T21:13:33.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000209806126000001/0002098061-26-000001-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001193125-26-470217",
+   "form": "10-K",
+   "filing_date": "2026-11-20",
+   "acceptance": "2026-11-20T21:02:25.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000119312526470217/0001193125-26-470217-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-K: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001389250-26-000006",
+   "form": "4",
+   "filing_date": "2026-11-23",
+   "acceptance": "2026-11-23T21:02:29.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000138925026000006/0001389250-26-000006-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0002007480-26-000007",
+   "form": "4",
+   "filing_date": "2026-11-23",
+   "acceptance": "2026-11-23T21:04:05.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000200748026000007/0002007480-26-000007-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001671728-26-000002",
+   "form": "4",
+   "filing_date": "2026-11-23",
+   "acceptance": "2026-11-23T21:05:02.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000167172826000002/0001671728-26-000002-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0002035847-26-000007",
+   "form": "4",
+   "filing_date": "2026-11-23",
+   "acceptance": "2026-11-23T21:05:51.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000203584726000007/0002035847-26-000007-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001252191-26-000004",
+   "form": "4",
+   "filing_date": "2026-11-23",
+   "acceptance": "2026-11-23T21:06:40.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000125219126000004/0001252191-26-000004-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0002098061-26-000002",
+   "form": "4",
+   "filing_date": "2026-11-23",
+   "acceptance": "2026-11-23T21:07:39.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000209806126000002/0002098061-26-000002-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001969223-26-001212",
+   "form": "144",
+   "filing_date": "2026-11-24",
+   "acceptance": "2026-11-24T19:50:11.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000196922326001212/0001969223-26-001212-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  },
+  {
+   "accession": "0001252191-26-000006",
+   "form": "4",
+   "filing_date": "2026-11-25",
+   "acceptance": "2026-11-25T21:02:22.000Z",
+   "role": "target",
+   "cik": "0000857005",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000125219126000006/0001252191-26-000006-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   },
+   "calls": []
+  }
+ ],
+ "totals": {
+  "filings": 25,
+  "to_model": 6,
+  "relevant": 4,
+  "action": 0,
+  "info": 3,
+  "notes": 1,
+  "llm_calls": 31,
+  "cost_usd": 0.018549,
+  "cached_calls": 31,
+  "by_step": {
+   "triage": {
+    "calls": 6,
+    "cost_usd": 0.004371
+   },
+   "update": {
+    "calls": 24,
+    "cost_usd": 0.009637
+   },
+   "note": {
+    "calls": 1,
+    "cost_usd": 0.004541
+   }
+  },
+  "llm_seconds": 94.3,
+  "base_cost_usd": 0.02606
+ }
+}

@@ -1,0 +1,2561 @@
+{
+ "deal_id": "E13",
+ "company": "GUARANTY BANCSHARES INC /TX/",
+ "cik": "0001058867",
+ "announce_date": "2025-06-25",
+ "end": "2025-10-01",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 221.2,
+ "entry": {
+  "deal": "E13",
+  "target_cik": "0001058867",
+  "buyer_ciks": [],
+  "target": "GUARANTY BANCSHARES INC /TX/",
+  "buyer": "Glacier Bancorp, Inc.",
+  "announce_date": "2025-06-25",
+  "last_accession": {
+   "0001058867": "0000876661-25-000730"
+  },
+  "last_check": "2026-11-26T17:54:54",
+  "stage": "agreement",
+  "base": {
+   "slug": "GNTY_2025-06-25",
+   "accession": "0001193125-25-147029",
+   "sic": "6021",
+   "fiscal_year_end": "1231",
+   "ticker": "GNTY",
+   "deal_value_usd": 486077452.7820282,
+   "unaffected_price": null,
+   "acquirer_price": 42.86000061035156,
+   "verify": {
+    "pass": 13,
+    "fail": 1,
+    "missing": 0,
+    "not_stated": 12,
+    "given": 14,
+    "pass_rate": 0.929
+   },
+   "usage": {
+    "llm_calls": 15,
+    "input_tokens": 407532,
+    "output_tokens": 13681,
+    "cache_read_tokens": 361360,
+    "cost_usd": 0.016226,
+    "llm_seconds": 88.59,
+    "cached_calls": 15,
+    "wall_seconds": 0.16
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "Glacier Bancorp, Inc.",
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "Glacier Bancorp, Inc. (\u201cGlacier\u201d or the \u201cCompany\u201d) (NYSE: GBCI) and Guaranty Bancshares, Inc. (\u201cGuaranty\u201d)",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 41.58,
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "and value of $41.58 per Guaranty share",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": null,
+    "status": "fail",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "Guaranty shareholders are to receive 1.0000 share of Glacier stock for each Guaranty share",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": 1.0,
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "Guaranty shareholders are to receive 1.0000 share of Glacier stock for each Guaranty share",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "stock",
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "pursuant to which Glacier will acquire Guaranty in an all-stock transaction",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": "No fixed collar stated. Per Share Stock Consideration is reduced if GNTY Closing Capital falls short of the Closing Capital Requirement (Section 4.14.2).",
+    "status": "pass",
+    "section_id": "4.14.2",
+    "section_label": "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+    "quote": "then the Per Share Stock Consideration will be reduced on a per share basis by an amount",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "one_step_merger",
+    "status": "pass",
+    "section_id": "5.3.9",
+    "section_label": "Section 5.3.9 Approval of GNTY Shareholders",
+    "quote": "The shareholders of GNTY will have approved this Agreement and the Merger by the requisite vote under Texas Law",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": true,
+    "status": "pass",
+    "section_id": "5.3.9",
+    "section_label": "Section 5.3.9 Approval of GNTY Shareholders",
+    "quote": "The shareholders of GNTY will have approved this Agreement and the Merger by the requisite vote under Texas Law",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": [
+     "FDIC",
+     "Federal Reserve",
+     "OCC",
+     "Montana Commissioner",
+     "Texas Department of Banking"
+    ],
+    "status": "pass",
+    "section_id": "4.3",
+    "section_label": "Section 4.3 Submission to Regulatory Authorities",
+    "quote": "an interagency bank merger application to be filed with the FDIC, a waiver to be sought from the Federal Reserve",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 18500000.0,
+    "status": "pass",
+    "section_id": "7.3",
+    "section_label": "Section 7.3 Break-Up Fee",
+    "quote": "then GNTY will immediately pay to GBCI an amount equal to $18,500,000, (the \u201cBreak-Up Fee\u201d)",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2026-06-30",
+    "status": "pass",
+    "section_id": "7.1",
+    "section_label": "Section 7.1 Termination by Reason of Lapse of Time",
+    "quote": "If Closing does not occur on or before June 30, 2026 (the \u201cOutside Date\u201d)",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "Extended to September 30, 2026 if the Section 5.1 required-approvals condition is unsatisfied at the Outside Date and either party elects in writing on or before the Outside Date.",
+    "status": "pass",
+    "section_id": "7.1",
+    "section_label": "Section 7.1 Termination by Reason of Lapse of Time",
+    "quote": "then the Outside Date will be extended to on or before September 30, 2026, if either GNTY or GBCI notifies the other party in writing on or prior to the Outside Date",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "on October 1, 2025",
+    "status": "pass",
+    "section_id": "D2-1",
+    "section_label": "EX-99.1",
+    "quote": "The Company and GBCI expect the closing of the Merger to occur on October 1, 2025.",
+    "source": {
+     "accession": "0001193125-25-206250",
+     "form": "8-K",
+     "filing_date": "2025-09-17",
+     "by": "update"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "8.10",
+    "section_label": "Section 8.10 Specific Performance",
+    "quote": "the parties shall be entitled to seek specific performance of the terms of this Agreement",
+    "source": {
+     "accession": "0001193125-25-147029",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "base run"
+    }
+   },
+   "vote_date": {
+    "value": "2025-09-17",
+    "status": "pass",
+    "section_id": "D1-9",
+    "section_label": "DEFM14A (main document) DEFM14A (part 9/175)",
+    "quote": "Guaranty will hold a special meeting of its shareholders on September 17, 2025, at 10:00 a.m. Central Time at Guaranty Bank & Trust",
+    "source": {
+     "accession": "0001193125-25-180887",
+     "form": "DEFM14A",
+     "filing_date": "2025-08-14",
+     "by": "update"
+    }
+   },
+   "competing_bid": {
+    "value": "Company A, an unnamed party, delivered a non-binding letter of intent for a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options",
+    "status": "pass",
+    "section_id": "D1-3",
+    "section_label": "Section 8-K (main document) 8-K (part 3/9)",
+    "quote": "The Company A LOI described the material financial components of a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options",
+    "source": {
+     "accession": "0000950170-25-113569",
+     "form": "8-K",
+     "filing_date": "2025-09-08",
+     "by": "update"
+    }
+   },
+   "vote_result": {
+    "value": "approved",
+    "status": "pass",
+    "section_id": "D2-1",
+    "section_label": "EX-99.1 (part 1/2)",
+    "quote": "The Company\u2019s shareholders approved the Merger Agreement at the special meeting of shareholders of the Company held on September 17, 2025.",
+    "source": {
+     "accession": "0001193125-25-206250",
+     "form": "8-K",
+     "filing_date": "2025-09-17",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2025-10-01",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K (part 2/3)",
+    "quote": "On October 1, 2025, pursuant to the terms of the Merger Agreement, GNTY merged with and into GBCI, with GBCI surviving the Merger.",
+    "source": {
+     "accession": "0001193125-25-225756",
+     "form": "8-K",
+     "filing_date": "2025-10-01",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2025-10-01",
+   "closing_date": "2025-10-01"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2025-10-01",
+   "prose": {
+    "headline": "Glacier Bancorp completes Guaranty Bancshares merger on October 1, 2025",
+    "what_changed": "Guaranty Bancshares filed an 8-K stating that on October 1, 2025, it merged with and into Glacier Bancorp, with Glacier surviving. The closing date was not previously stated, and our forecast had been 2025-10-24, so the deal closed ahead of that forecast.",
+    "so_what": "The deal is closed, so the position no longer carries spread or timing risk; the $42.86 offer value was the last reference for the terms."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2025-06-25",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001193125-25-147029",
+   "form": "8-K",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T20:58:16.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000119312525147029/0001193125-25-147029-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "d746641dex21.htm",
+     "description": "EX-2.1"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "d746641dex101.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-10.2",
+     "filename": "d746641dex102.htm",
+     "description": "EX-10.2"
+    },
+    {
+     "type": "EX-10.3",
+     "filename": "d746641dex103.htm",
+     "description": "EX-10.3"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "gnty-20250624.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "gnty-20250624_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "gnty-20250624_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-147029-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d746641d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "5.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 13,
+     "fail": 1,
+     "missing": 0,
+     "not_stated": 12,
+     "given": 14,
+     "pass_rate": 0.929
+    },
+    "slug": "GNTY_2025-06-25",
+    "cached_calls": 15,
+    "base_cost_usd": 0.016226,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Guaranty Bancshares and Glacier Bancorp signed a merger agreement on June 24, 2025, under which each GNTY share converts into 1.0000 GBCI share (subject to a closing-capital adjustment), with closing expected in Q4 2025, subject to regulatory and GNTY shareholder approval, and an $18.5 million termination fee payable by GNTY in certain cases.",
+    "evidence": "entered into a Plan and Agreement of Merger (the \u201cMerger Agreement\u201d) with Glacier Bancorp, Inc., a Montana corporation (\u201cGBCI\u201d)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "Glacier Bancorp, Inc.",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "Glacier Bancorp, Inc. (\u201cGlacier\u201d or the \u201cCompany\u201d) (NYSE: GBCI) and Guaranty Bancshares, Inc. (\u201cGuaranty\u201d)"
+    },
+    "agreement_date": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "offer_price_per_share": {
+     "value": 41.58,
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "and value of $41.58 per Guaranty share"
+    },
+    "cash_per_share": {
+     "value": null,
+     "status": "fail",
+     "section_label": "Press release",
+     "quote": "Guaranty shareholders are to receive 1.0000 share of Glacier stock for each Guaranty share"
+    },
+    "exchange_ratio": {
+     "value": 1.0,
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "Guaranty shareholders are to receive 1.0000 share of Glacier stock for each Guaranty share"
+    },
+    "consideration_type": {
+     "value": "stock",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "pursuant to which Glacier will acquire Guaranty in an all-stock transaction"
+    },
+    "collar": {
+     "value": "No fixed collar stated. Per Share Stock Consideration is reduced if GNTY Closing Capital falls short of the Closing Capital Requirement (Section 4.14.2).",
+     "status": "pass",
+     "section_label": "Section 4.14.2 Adjustment to Per Share Stock Consideration",
+     "quote": "then the Per Share Stock Consideration will be reduced on a per share basis by an amount"
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "one_step_merger",
+     "status": "pass",
+     "section_label": "Section 5.3.9 Approval of GNTY Shareholders",
+     "quote": "The shareholders of GNTY will have approved this Agreement and the Merger by the requisite vote under Texas Law"
+    },
+    "target_shareholder_vote": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 5.3.9 Approval of GNTY Shareholders",
+     "quote": "The shareholders of GNTY will have approved this Agreement and the Merger by the requisite vote under Texas Law"
+    },
+    "acquirer_shareholder_vote": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "hsr_required": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cfius_required": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "sector_regulators": {
+     "value": [
+      "FDIC",
+      "Federal Reserve",
+      "OCC",
+      "Montana Commissioner",
+      "Texas Department of Banking"
+     ],
+     "status": "pass",
+     "section_label": "Section 4.3 Submission to Regulatory Authorities",
+     "quote": "an interagency bank merger application to be filed with the FDIC, a waiver to be sought from the Federal Reserve"
+    },
+    "financing_condition": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "target_termination_fee_usd": {
+     "value": 18500000.0,
+     "status": "pass",
+     "section_label": "Section 7.3 Break-Up Fee",
+     "quote": "then GNTY will immediately pay to GBCI an amount equal to $18,500,000, (the \u201cBreak-Up Fee\u201d)"
+    },
+    "reverse_termination_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "reverse_fee_trigger": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "outside_date": {
+     "value": "2026-06-30",
+     "status": "pass",
+     "section_label": "Section 7.1 Termination by Reason of Lapse of Time",
+     "quote": "If Closing does not occur on or before June 30, 2026 (the \u201cOutside Date\u201d)"
+    },
+    "outside_date_extension": {
+     "value": "Extended to September 30, 2026 if the Section 5.1 required-approvals condition is unsatisfied at the Outside Date and either party elects in writing on or before the Outside Date.",
+     "status": "pass",
+     "section_label": "Section 7.1 Termination by Reason of Lapse of Time",
+     "quote": "then the Outside Date will be extended to on or before September 30, 2026, if either GNTY or GBCI notifies the other party in writing on or prior to the Outside Date"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "in the fourth quarter of 2025",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "which is anticipated to take place in the fourth quarter of 2025"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 8.10 Specific Performance",
+     "quote": "the parties shall be entitled to seek specific performance of the terms of this Agreement"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-06-25",
+    "forecast_close": "2025-11-05",
+    "forecast_days": 133.2,
+    "remaining_days": 133.2,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 42.86000061035156,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5911,
+    "output_tokens": 555,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000943,
+    "llm_seconds": 4.18,
+    "cached_calls": 0,
+    "wall_seconds": 5.17
+   }
+  },
+  {
+   "accession": "0001193125-25-147034",
+   "form": "425",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T21:00:55.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000119312525147034/0001193125-25-147034-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Guaranty Bancshares (GNTY) and Glacier Bancorp (GBCI) signed a Plan and Agreement of Merger on June 24, 2025, under which each GNTY share converts into 1.0000 GBCI share, subject to a capital-based adjustment, with closing expected in Q4 2025.",
+    "evidence": "On June 24, 2025, Guaranty Bancshares, Inc., a Texas corporation (\u201cGNTY\u201d), and its wholly owned subsidiary",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-06-25",
+    "forecast_close": "2025-11-05",
+    "forecast_days": 133.2,
+    "remaining_days": 133.2,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 42.86000061035156,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3889,
+    "output_tokens": 1230,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001028,
+    "llm_seconds": 6.0,
+    "cached_calls": 0,
+    "wall_seconds": 6.02
+   }
+  },
+  {
+   "accession": "0000950170-25-097074",
+   "form": "8-K",
+   "filing_date": "2025-07-21",
+   "acceptance": "2025-07-21T11:00:07.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000095017025097074/0000950170-25-097074-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "gnty-ex99_1.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "gnty-ex99_2.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s1.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s2.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s3.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s4.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s5.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s6.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s7.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s8.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s9.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "gnty-ex99_2s10.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "gnty-20250721.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950170-25-097074-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "gnty-20250721_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K furnishes a routine second-quarter 2025 earnings press release and an investor presentation from Guaranty Bancshares. Neither document, as excerpted, reports any development in the pending Glacier Bancorp merger.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5287,
+    "output_tokens": 190,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000683,
+    "llm_seconds": 3.12,
+    "cached_calls": 0,
+    "wall_seconds": 3.15
+   }
+  },
+  {
+   "accession": "0000950170-25-104142",
+   "form": "10-Q",
+   "filing_date": "2025-08-06",
+   "acceptance": "2025-08-06T20:31:46.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000095017025104142/0000950170-25-104142-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001974078-25-000252",
+   "form": "144",
+   "filing_date": "2025-08-14",
+   "acceptance": "2025-08-14T16:41:53.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000197407825000252/0001974078-25-000252-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-180887",
+   "form": "DEFM14A",
+   "filing_date": "2025-08-14",
+   "acceptance": "2025-08-14T20:55:29.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000119312525180887/0001193125-25-180887-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp1a.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp1b.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp1c.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp1d.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp1e.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp1f.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp1g.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp1i.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp1j.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp2a.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp2b.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp2c.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp2d.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622dsp2e.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622g00v09.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622g05v05.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622g14v14.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g45622g18v18.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_date",
+     "name": "Shareholder meeting",
+     "before": null,
+     "after": "2025-09-17",
+     "quote": "Guaranty will hold a special meeting of its shareholders on September 17, 2025, at 10:00 a.m. Central Time at Guaranty Bank & Trust",
+     "section": "DEFM14A (main document) DEFM14A (part 9/175)",
+     "source": {
+      "accession": "0001193125-25-180887",
+      "form": "DEFM14A",
+      "filing_date": "2025-08-14",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Guaranty files definitive proxy; shareholder vote set for September 17, 2025",
+     "what_changed": "Guaranty filed its definitive proxy (DEFM14A) on 2025-08-14 and set a special shareholder meeting for 2025-09-17, up from not stated before. The offer value is unchanged at $42.86, and closing is still expected in the fourth quarter of 2025.",
+     "so_what": "The vote date is now fixed and the forecast close is unchanged at 2025-11-05, so the timeline stays on track; no market price is in the data, so spread and return can't be updated."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "GUARANTY BANCSHARES INC /TX/",
+      "buyer": "Glacier Bancorp, Inc.",
+      "announced": "2025-06-25"
+     },
+     "filing": {
+      "form": "DEFM14A",
+      "filed": "2025-08-14",
+      "filed_by": [
+       "GUARANTY BANCSHARES INC /TX/"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder meeting",
+       "before": "not stated",
+       "after": "2025-09-17",
+       "quote": "Guaranty will hold a special meeting of its shareholders on September 17, 2025, at 10:00 a.m. Central Time at Guaranty Bank & Trust"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-11-05",
+      "price": null,
+      "offer_value": "$42.86",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-11-05",
+      "price": null,
+      "offer_value": "$42.86",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-09-17",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A (part 9/175)",
+      "quote": "Guaranty will hold a special meeting of its shareholders on September 17, 2025, at 10:00 a.m. Central Time at Guaranty Bank & Trust",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "during the fourth quarter of 2025",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A",
+      "quote": "We presently expect to complete the merger during the fourth quarter of 2025.",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-8": {
+      "label": "DEFM14A (main document) DEFM14A (part 8/175)",
+      "text": "share (without interest) in an amount determined by multiplying the fractional share interest to which you would otherwise be entitled by the Glacier average closing price.\n\nHow soon after the merger is completed can I expect to receive my merger consideration?\n\nGlacier will work with its exchange agent, Equiniti Trust Company, LLC, to complete the exchange of your Guaranty stock certificates for\nconsideration payable in the merger as promptly as practicable following the completion of the merger.\n\nWill I be able to trade the Glacier common\nshares that I receive in the merger?\n\nYou may freely trade the Glacier common shares issued in the merger, unless you are an\n\u201caffiliate\u201d of Glacier as defined by Rule 144 under the Securities Act of 1933, as amended. Affiliates consist of individuals or entities that control, are controlled by or are under common control with Glacier, and include the\nexecutive officers and directors of Glacier after the merger and may include significant shareholders of Glacier.\n\n3\n\nTable of Contents\n\nWhen will the merger occur?\n\nWe presently expect to complete the merger during the fourth quarter of 2025. The actual timing of the transaction is subject to a number of\nfactors (primarily regulatory approvals), many of which are beyond the control of Glacier and Guaranty. The merger is conditioned upon and will occur after the approval of the merger agreement by the affirmative vote of holders of at least two-thirds of the outstanding Guaranty common shares entitled to vote on the matter at the special meeting, after the merger has received all required regulatory approvals, and following the satisfaction or waiver\nof the other conditions to the merger described in the merger agreement and summarized under \u201cThe Merger\u201d below.\n\nThe merger\nagreement provides that, subject to certain exceptions, the merger will be completed effective as of the last day of the month occurring at least five business days after the fulfillment or waiver of each condition to the merger and receipt of all\nrequired approvals; provided that Glacier will not be required to consummate the merger on a date other than the last day of the first month immediately following a quarter end (including fiscal year-end\n2025). The merger agreement provides for a targeted closing date of October 31, 2025, but closing may occur on October 1, 2025, or on a later date, based on the timing of regulatory and shareholder approvals and satisfaction of other\nconditions to closing.\n\nIf the merger does not occur by June 30, 2026, either Glacier or Guaranty may unilaterally terminate the\nmerger agreement; provided, however, if as of June 30, 2026, all required regulatory approvals have not been obtained, then the deadline for consummation of the merger will be extended to on or before September 30, 2026, if either Glacier\nor Guaranty notifies the other party in writing on or prior June 30, 2026, of its election to extend such date.\n\nWhy am I being asked to vote on a\nproposal to approve, by advisory (non-binding) vote, merger-related compensation arrangements for the Guaranty named executive officers?\n\nUnder SEC rules, Guaranty is required to seek an advisory (non-binding) vote with respect to the\ncompensation that may be paid or become payable to Guaranty\u2019s named executive officers that is based on or otherwise relates to the merger, or so called \u201cgolden parachute\u201d compensation.\n\nWhen and where will the special meeting take place?\n"
+     },
+     "D1-9": {
+      "label": "DEFM14A (main document) DEFM14A (part 9/175)",
+      "text": "Guaranty will hold a special meeting of its shareholders on September 17, 2025, at 10:00 a.m. Central Time at Guaranty Bank & Trust,\n100 West Arkansas Street, Mount Pleasant, Texas 75455.\n\nWho may vote at the special meeting?\n\nThe Guaranty Board has set August 11, 2025 as the record date for the special meeting. If you were the owner of Guaranty common shares at the\nclose of business on August 11, 2025, you may vote at the special meeting. Each holder of Guaranty common shares is entitled to one vote for each Guaranty common share owned as of the record date.\n\nWhat constitutes a quorum for the special meeting?\n\nThe holders of a majority of the votes entitled to be cast by the Guaranty shareholders entitled to vote, represented in person or by proxy,\nwill constitute a quorum at the special meeting.\n\nWhat vote is required to approve each proposal?\n\nThe proposal to approve the merger agreement will be approved if it receives the affirmative vote of the holders of at least two-thirds of the outstanding Guaranty common shares. The proposal to approve merger-\n\n4\n\nTable of Contents\n\nrelated named executive officer compensation will be approved if the votes cast in favor of the proposal exceed the votes cast opposing the proposal, assuming a quorum is present. The\nproposal to adjourn the special meeting, if necessary or appropriate, including adjournments to solicit additional proxies, will be approved if the votes cast in favor of the proposal exceed the votes cast opposing the proposal.\n\nAs described in this proxy statement/prospectus, Guaranty\u2019s directors and certain executive officers have agreed to vote the Guaranty\ncommon shares they are entitled to vote in favor of approval of the merger agreement and any proposal to adjourn the special meeting if there are not sufficient votes to approve the merger agreement. As of the record date, such persons were entitled\nto vote 2,291,668 Guaranty common shares (including shares underlying unvested Guaranty restricted stock and Guaranty common shares held in the Guaranty KSOP), representing approximately 20.2% of all outstanding Guaranty common shares. See\n\u201cGuaranty Special Shareholders\u2019 Meeting\u201d and \u201cThe Merger \u2013 Voting Agreement.\u201d\n\nCan I vote in person?\n\nYes. Although the Guaranty Board requests that you submit a proxy through the Internet, by telephone or by returning the proxy card\naccompanying this proxy statement/prospectus, all shareholders are invited to attend the special meeting. Shareholders of record on August 11, 2025 can vote in person at the special meeting.\n\nHow do I vote?\n\nIf you were a shareholder\nof record on August 11, 2025, you may vote on the proposals presented at the special meeting in person or by proxy. We urge you to vote promptly by submitting a proxy to vote through the Internet, by telephone, or by completing the enclosed proxy\ncard. Even if you plan to attend the special meeting, we recommend that you vote your shares in advance as described below so that your vote will be counted if you later decide not to attend the special meeting.\n\nYou may cast your vote by submitting a proxy through the Internet or by telephone by following the instructions included on the enclosed proxy\ncard or by mail by completing, signing and dating the enclosed proxy card and returning it to us promptly in the enclosed envelope. Submitting a proxy through the Internet or by telephone or returning the proxy card will not affect your right to\nattend the special meeting and vote.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "Guaranty files its definitive joint proxy statement/prospectus for the Glacier merger, setting the special shareholder meeting for September 17, 2025, with a record date of August 11, 2025, and a fixed exchange ratio of 1.0000 Glacier share per Guaranty share, subject to a closing capital adjustment.",
+    "evidence": "Guaranty will hold a special shareholders\u2019 meeting to vote on the merger agreement on September 17, 2025, at 10:00 a.m. Central Time",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-08-14",
+    "forecast_close": "2025-11-05",
+    "forecast_days": 133.2,
+    "remaining_days": 83.2,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 42.86000061035156,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 37607,
+    "output_tokens": 2202,
+    "cache_read_tokens": 23701,
+    "cost_usd": 0.007067,
+    "llm_seconds": 20.71,
+    "cached_calls": 0,
+    "wall_seconds": 35.77
+   }
+  },
+  {
+   "accession": "0000950170-25-109424",
+   "form": "4",
+   "filing_date": "2025-08-15",
+   "acceptance": "2025-08-15T20:30:21.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000095017025109424/0000950170-25-109424-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-112258",
+   "form": "4",
+   "filing_date": "2025-08-29",
+   "acceptance": "2025-08-29T21:00:05.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000095017025112258/0000950170-25-112258-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-112259",
+   "form": "4",
+   "filing_date": "2025-08-29",
+   "acceptance": "2025-08-29T21:00:09.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000095017025112259/0000950170-25-112259-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-113569",
+   "form": "8-K",
+   "filing_date": "2025-09-08",
+   "acceptance": "2025-09-08T20:29:52.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000095017025113569/0000950170-25-113569-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "gnty-20250908.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950170-25-113569-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "gnty-20250908_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01"
+   ],
+   "changes": [
+    {
+     "field": "competing_bid",
+     "name": "Competing bid",
+     "before": null,
+     "after": "Company A, an unnamed party, delivered a non-binding letter of intent for a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options",
+     "quote": "The Company A LOI described the material financial components of a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options",
+     "section": "Section 8-K (main document) 8-K (part 3/9)",
+     "source": {
+      "accession": "0000950170-25-113569",
+      "form": "8-K",
+      "filing_date": "2025-09-08",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "action",
+   "urgency_reasons": [
+    "competing bid"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Guaranty 8-K discloses unnamed Company A's $525 million all-cash competing letter of intent",
+     "what_changed": "Guaranty's 8-K, filed 2025-09-08 alongside proxy and litigation items, says Company A, an unnamed party, delivered a non-binding letter of intent for a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options. Previously no competing bid was stated. The Glacier offer value remains $42.86, and the forecast close stays 2025-11-05, with closing still expected in the fourth quarter of 2025.",
+     "so_what": "A rival proposal now exists against the Glacier deal, but it is non-binding and no market price or spread is in the facts, so the effect on the position cannot be quantified yet."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "GUARANTY BANCSHARES INC /TX/",
+      "buyer": "Glacier Bancorp, Inc.",
+      "announced": "2025-06-25"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-09-08",
+      "filed_by": [
+       "GUARANTY BANCSHARES INC /TX/"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "litigation",
+      "competing bid"
+     ],
+     "changes": [
+      {
+       "field": "Competing bid",
+       "before": "not stated",
+       "after": "Company A, an unnamed party, delivered a non-binding letter of intent for a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options",
+       "quote": "The Company A LOI described the material financial components of a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-11-05",
+      "price": null,
+      "offer_value": "$42.86",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-11-05",
+      "price": null,
+      "offer_value": "$42.86",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "urgency": "action",
+     "urgency_reasons": [
+      "competing bid"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-09-17",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/9)",
+      "quote": "with respect to the special meeting of Guaranty shareholders scheduled to be held on September 17, 2025",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "competing_bid": {
+      "value": "Company A, an unnamed party, delivered a non-binding letter of intent for a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 3/9)",
+      "quote": "The Company A LOI described the material financial components of a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/9)",
+      "text": "In connection with the Proposed Transaction, Glacier filed with the Securities and Exchange Commission (the \u201cSEC\u201d) on August 1, 2025, a registration statement on Form S-4, File No. 333-289156 (the \"S-4 Registration Statement\"), as amended on August 12, 2025, and which was declared effective by the SEC on August 14, 2025, containing a preliminary prospectus of Glacier that also constitutes a preliminary proxy statement of Guaranty, and Guaranty filed a definitive proxy statement and Glacier filed a final prospectus with the SEC, dated August 14, 2025 (the \u201cproxy statement/prospectus\u201d), with respect to the special meeting of Guaranty shareholders scheduled to be held on September 17, 2025. Guaranty first mailed the proxy statement/prospectus to its shareholders on or about August 15, 2025.\n\nIn connection with the Proposed Transaction, from August 5, 2025, to September 5, 2025, Guaranty received seven demand letters from purported Guaranty shareholders (\u201cDemand Letters\u201d) alleging that the proxy statement/prospectus omits material information in violation of federal securities laws and state law disclosure requirements and demanding that Guaranty and Glacier provide additional disclosures in an amendment or supplement to the proxy statement/prospectus.\n\nGuaranty and Glacier deny all allegations in the Demand Letters and believe that no additional disclosure is required in the proxy statement/prospectus. However, in order to moot the disclosure claims Guaranty and Glacier hereby make additional disclosures (the \u201cSupplemental Disclosures\u201d) to supplement the disclosures contained in the proxy statement/prospectus. Guaranty and the Guaranty board of directors deny that they have violated any laws or breached any duties to their shareholders in connection with the proxy statement/prospectus, and none of the Supplemental Disclosures nor any other disclosure in this Current Report on Form 8-K should be construed as an admission of the legal necessity or materiality under applicable laws of any Supplemental Disclosures. This decision to make the Supplemental Disclosures will not affect the merger consideration to be paid in connection with the Proposed Transaction or the timing of the special meeting of Guaranty\u2019s shareholders. The Supplemental Disclosures are included below and should be read in conjunction with the proxy statement/prospectus.\n\nSUPPLEMENT TO PROXY STATEMENT/PROSPECTUS\n\nThe information set forth below supplements the proxy statement/prospectus and should be read in conjunction with the proxy statement/prospectus, which should be read in its entirety. To the extent that information herein differs from or updates information contained in the proxy statement/prospectus, the information contained herein supersedes the information contained in the proxy statement/prospectus. All page references below are to pages in the proxy statement/prospectus, and terms used below shall have the meanings set forth in the proxy statement/prospectus (unless otherwise defined below).\n\nThe second full paragraph on page 31 of the proxy statement/prospectus under the Section \u201cBackground and Reasons for the Merger\u2014Background of the Merger\u201d is hereby amended and restated as follows (supplemental disclosure is underlined):\n"
+     },
+     "D1-3": {
+      "label": "Section 8-K (main document) 8-K (part 3/9)",
+      "text": "On January 6, 2025, Guaranty entered into a confidentiality agreement, which did not contain any standstill or \u201cdon\u2019t ask, don\u2019t waive\u201d provisions, with Company A and Company A was given access to preliminary diligence materials regarding Guaranty.\n\nThe eighth full paragraph on page 31 of the proxy statement/prospectus under the Section \u201cBackground and Reasons for the Merger\u2014Background of the Merger\u201d is hereby amended and restated as follows (supplemental disclosure is underlined):\n\nOn February 10, 2025, Company A delivered to Guaranty a non-binding letter of intent with respect to a potential business combination between Guaranty and Company A (the \u201cCompany A LOI\u201d). The Company A LOI described the material financial components of a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options, and included other merger expectations and assumptions.\n\nThe tenth full paragraph on page 31 of the proxy statement/prospectus under the Section \u201cBackground and Reasons for the Merger\u2014Background of the Merger\u201d is hereby amended and restated as follows (supplemental disclosure is underlined):\n\nOn February 24, 2025, Guaranty and Glacier entered into a mutual confidentiality agreement, which did not contain any standstill or \u201cdon\u2019t ask, don\u2019t waive\u201d provisions, and Glacier was given access to confidential diligence materials regarding Guaranty and Guaranty was given access to confidential information regarding Glacier.\n\nThe last paragraph on page 31 of the proxy statement/prospectus under the Section \u201cBackground and Reasons for the Merger\u2014Background of the Merger\u201d is hereby amended and restated as follows (supplemental disclosure is underlined):\n\nOn March 31, 2025, Guaranty received an initial non-binding indication of interest letter (the \u201cMarch 31 LOI\u201d) from Glacier that contemplated Glacier acquiring 100 percent of the outstanding Guaranty common shares through the merger of Guaranty with and into Glacier, with Glacier surviving. The March 31 LOI contemplated that upon consummation of the proposed transaction, all of the outstanding Guaranty common shares would be converted into the right to receive Glacier common shares, based on a fixed exchange ratio of 0.9300x. The March 31 LOI also contemplated that, consistent with Glacier\u2019s model, the Bank\u2019s operations would be conducted through a new bank division to be known as, \u201cGuaranty Bank & Trust, Division of Glacier Bank\u201d and that the current management team of the Bank would continue to manage and operate the new division with guidance from a locally-based bank division board, consisting initially of the existing directors on the Bank and Mr. Chesler. Pursuant to the March 31 LOI, Glacier expressed its desire that Mr. Abston would enter into a new employment agreement with Glacier substantially similar to his existing employment agreement with Guaranty but did not include any specific terms. The March 31 LOI provided for an exclusivity period of 90 days and that the March 31 LOI will expire at the close of business on April 8, 2025, if not accepted by Guaranty.\n\nThe fifth full paragraph on page 32 of the proxy statement/prospectus under the Section \u201cBackground and Reasons for the Merger\u2014Background of the Merger\u201d is hereby amended and restated as follows (supplemental disclosure is underlined):\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation",
+     "competing_bid"
+    ],
+    "summary": "Guaranty files supplemental disclosures to its merger proxy statement/prospectus to moot seven shareholder demand letters, and discloses that a rival bidder (Company A) had proposed a non-binding $525 million all-cash deal in a February 10, 2025 letter of intent, which the proxy previously described less fully.",
+    "evidence": "The Company A LOI described the material financial components of a proposed all-cash transaction of $525 million, inclusive of Guaranty stock options",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-08",
+    "forecast_close": "2025-11-05",
+    "forecast_days": 133.2,
+    "remaining_days": 58.2,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 42.86000061035156,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 51074,
+    "output_tokens": 4744,
+    "cache_read_tokens": 33664,
+    "cost_usd": 0.00953,
+    "llm_seconds": 31.29,
+    "cached_calls": 0,
+    "wall_seconds": 53.71
+   }
+  },
+  {
+   "accession": "0000950170-25-113578",
+   "form": "425",
+   "filing_date": "2025-09-08",
+   "acceptance": "2025-09-08T20:32:54.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000095017025113578/0000950170-25-113578-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-09-17",
+      "status": "pass",
+      "section_label": "Section 425 (main document) 425 (part 2/9)",
+      "quote": "with respect to the special meeting of Guaranty shareholders scheduled to be held on September 17, 2025.",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 425 (main document) 425 (part 2/9)",
+      "text": "In connection with the Proposed Transaction, Glacier filed with the Securities and Exchange Commission (the \u201cSEC\u201d) on August 1, 2025, a registration statement on Form S-4, File No. 333-289156 (the \"S-4 Registration Statement\"), as amended on August 12, 2025, and which was declared effective by the SEC on August 14, 2025, containing a preliminary prospectus of Glacier that also constitutes a preliminary proxy statement of Guaranty, and Guaranty filed a definitive proxy statement and Glacier filed a final prospectus with the SEC, dated August 14, 2025 (the \u201cproxy statement/prospectus\u201d), with respect to the special meeting of Guaranty shareholders scheduled to be held on September 17, 2025. Guaranty first mailed the proxy statement/prospectus to its shareholders on or about August 15, 2025.\n\nIn connection with the Proposed Transaction, from August 5, 2025, to September 5, 2025, Guaranty received seven demand letters from purported Guaranty shareholders (\u201cDemand Letters\u201d) alleging that the proxy statement/prospectus omits material information in violation of federal securities laws and state law disclosure requirements and demanding that Guaranty and Glacier provide additional disclosures in an amendment or supplement to the proxy statement/prospectus.\n\nGuaranty and Glacier deny all allegations in the Demand Letters and believe that no additional disclosure is required in the proxy statement/prospectus. However, in order to moot the disclosure claims Guaranty and Glacier hereby make additional disclosures (the \u201cSupplemental Disclosures\u201d) to supplement the disclosures contained in the proxy statement/prospectus. Guaranty and the Guaranty board of directors deny that they have violated any laws or breached any duties to their shareholders in connection with the proxy statement/prospectus, and none of the Supplemental Disclosures nor any other disclosure in this Current Report on Form 8-K should be construed as an admission of the legal necessity or materiality under applicable laws of any Supplemental Disclosures. This decision to make the Supplemental Disclosures will not affect the merger consideration to be paid in connection with the Proposed Transaction or the timing of the special meeting of Guaranty\u2019s shareholders. The Supplemental Disclosures are included below and should be read in conjunction with the proxy statement/prospectus.\n\nSUPPLEMENT TO PROXY STATEMENT/PROSPECTUS\n\nThe information set forth below supplements the proxy statement/prospectus and should be read in conjunction with the proxy statement/prospectus, which should be read in its entirety. To the extent that information herein differs from or updates information contained in the proxy statement/prospectus, the information contained herein supersedes the information contained in the proxy statement/prospectus. All page references below are to pages in the proxy statement/prospectus, and terms used below shall have the meanings set forth in the proxy statement/prospectus (unless otherwise defined below).\n\nThe second full paragraph on page 31 of the proxy statement/prospectus under the Section \u201cBackground and Reasons for the Merger\u2014Background of the Merger\u201d is hereby amended and restated as follows (supplemental disclosure is underlined):\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "Guaranty received seven shareholder demand letters alleging proxy omissions and, to moot them, supplements the proxy statement/prospectus with additional background disclosures, while stating the merger consideration and the September 17 special meeting timing are unchanged.",
+    "evidence": "in order to moot the disclosure claims Guaranty and Glacier hereby make additional disclosures (the \u201cSupplemental Disclosures\u201d) to supplement the disclosures contained in the proxy statement/prospectus.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-08",
+    "forecast_close": "2025-11-05",
+    "forecast_days": 133.2,
+    "remaining_days": 58.2,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 42.86000061035156,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 53551,
+    "output_tokens": 3074,
+    "cache_read_tokens": 37533,
+    "cost_usd": 0.003914,
+    "llm_seconds": 24.43,
+    "cached_calls": 0,
+    "wall_seconds": 25.42
+   }
+  },
+  {
+   "accession": "0001058867-25-000005",
+   "form": "8-K",
+   "filing_date": "2025-09-09",
+   "acceptance": "2025-09-09T20:30:29.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000105886725000005/0001058867-25-000005-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "gnty-ex99_1.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "gnty-20250909.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001058867-25-000005-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "gnty-20250909_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Guaranty's board fixed September 19, 2025 as the record date for a conditional special cash dividend that the merger agreement permits if closing capital exceeds a set threshold. The dividend has not been declared, and its amount and payment date remain undetermined.",
+    "evidence": "the Board of Directors of the Company (the \u201cBoard\u201d) has fixed September 19, 2025 as the record date for determining the holders of the Company common stock entitled to be paid the Special Dividend",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-08",
+    "forecast_close": "2025-11-05",
+    "forecast_days": 133.2,
+    "remaining_days": 58.2,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 42.86000061035156,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 8,
+    "input_tokens": 58420,
+    "output_tokens": 1663,
+    "cache_read_tokens": 41989,
+    "cost_usd": 0.003304,
+    "llm_seconds": 20.6,
+    "cached_calls": 0,
+    "wall_seconds": 42.85
+   }
+  },
+  {
+   "accession": "0001058867-25-000006",
+   "form": "425",
+   "filing_date": "2025-09-09",
+   "acceptance": "2025-09-09T20:33:58.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000105886725000006/0001058867-25-000006-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "gnty-ex99_1.htm",
+     "description": "EX-99.1"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Guaranty set a September 19, 2025 record date for a conditional special cash dividend under the merger agreement, but the Board has not yet declared the dividend or fixed its amount or payment date.",
+    "evidence": "the Board of Directors of the Company (the \u201cBoard\u201d) has fixed September 19, 2025 as the record date for determining the holders of the Company common stock entitled to be paid the Special Dividend",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-08",
+    "forecast_close": "2025-11-05",
+    "forecast_days": 133.2,
+    "remaining_days": 58.2,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 42.86000061035156,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 36793,
+    "output_tokens": 1573,
+    "cache_read_tokens": 22179,
+    "cost_usd": 0.002834,
+    "llm_seconds": 16.04,
+    "cached_calls": 0,
+    "wall_seconds": 16.97
+   }
+  },
+  {
+   "accession": "0001193125-25-206250",
+   "form": "8-K",
+   "filing_date": "2025-09-17",
+   "acceptance": "2025-09-17T20:30:28.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000119312525206250/0001193125-25-206250-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "gnty-ex99_1.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "gnty-20250917.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-206250-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "gnty-20250917_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "vote_result",
+     "name": "Shareholder vote",
+     "before": null,
+     "after": "approved",
+     "quote": "The Company\u2019s shareholders approved the Merger Agreement at the special meeting of shareholders of the Company held on September 17, 2025.",
+     "section": "EX-99.1 (part 1/2)",
+     "source": {
+      "accession": "0001193125-25-206250",
+      "form": "8-K",
+      "filing_date": "2025-09-17",
+      "by": "update"
+     }
+    },
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": "in the fourth quarter of 2025",
+     "after": "on October 1, 2025",
+     "quote": "The Company and GBCI expect the closing of the Merger to occur on October 1, 2025.",
+     "section": "EX-99.1",
+     "source": {
+      "accession": "0001193125-25-206250",
+      "form": "8-K",
+      "filing_date": "2025-09-17",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote",
+    "other"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Guaranty shareholders approve Glacier merger; closing now expected October 1",
+     "what_changed": "Guaranty Bancshares shareholders approved the merger agreement at the September 17, 2025 special meeting. The company and Glacier now expect closing on October 1, 2025, versus the earlier guidance of the fourth quarter of 2025. Our forecast close moved from 2025-11-05 to 2025-10-24.",
+     "so_what": "The shareholder vote is done and the stated closing date is earlier than before, which shortens the expected time to close; no market price is in FACTS, so spread and return effects cannot be assessed."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "GUARANTY BANCSHARES INC /TX/",
+      "buyer": "Glacier Bancorp, Inc.",
+      "announced": "2025-06-25"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-09-17",
+      "filed_by": [
+       "GUARANTY BANCSHARES INC /TX/"
+      ]
+     },
+     "events": [
+      "shareholder vote",
+      "other"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder vote",
+       "before": "not stated",
+       "after": "approved",
+       "quote": "The Company\u2019s shareholders approved the Merger Agreement at the special meeting of shareholders of the Company held on September 17, 2025."
+      },
+      {
+       "field": "Stated expected closing",
+       "before": "in the fourth quarter of 2025",
+       "after": "on October 1, 2025",
+       "quote": "The Company and GBCI expect the closing of the Merger to occur on October 1, 2025."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-11-05",
+      "price": null,
+      "offer_value": "$42.86",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-10-24",
+      "price": null,
+      "offer_value": "$42.86",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "shareholder vote",
+      "other"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-09-17",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/3)",
+      "quote": "On September 17, 2025, Guaranty Bancshares, Inc. (the \u201cCompany\u201d) held a special meeting of shareholders (the \u201cSpecial Meeting\u201d) to consider certain proposals",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "EX-99.1 (part 1/2)",
+      "quote": "The Company\u2019s shareholders approved the Merger Agreement at the special meeting of shareholders of the Company held on September 17, 2025.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "on October 1, 2025",
+      "status": "pass",
+      "section_label": "EX-99.1",
+      "quote": "The Company and GBCI expect the closing of the Merger to occur on October 1, 2025.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 3,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/3)",
+      "text": "8-K\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPURSUANT TO SECTION 13 or 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934\n\nDate of Report:\n\n(Date of earliest event reported)\n\nSeptember 17, 2025\n\nGUARANTY BANCSHARES, INC.\n\n(Exact name of registrant as specified in its charter)\n\nTexas\n\n001-38087\n\n75-1656431\n\n(State or Other Jurisdiction of Incorporation)\n\n(Commission File Number)\n\n(IRS Employer Identification No.)\n\n16475 Dallas Parkway, Suite 600\n\nAddison, Texas\n\n75001\n\n(Address of Principal Executive Offices)\n\n(Zip Code)\n\n(888) 572-9881\n\n(Registrant\u2019s Telephone Number, Including Area Code)\n\nNot Applicable\n\n(Former Name or Former Address, if Changed Since Last Report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading symbol\n\nName of each exchange on which registered\n\nCommon Stock, par value $1.00 per share\n\nGNTY\n\nNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 5.07 Submission of Matters to a Vote of Security Holders.\n\nOn September 17, 2025, Guaranty Bancshares, Inc. (the \u201cCompany\u201d) held a special meeting of shareholders (the \u201cSpecial Meeting\u201d) to consider certain proposals related to the Plan and Agreement Merger, dated as of June 24, 2025 (the \u201cMerger Agreement\u201d), by and among the Company, Guaranty Bank & Trust, N.A. (the \u201cBank\u201d), Glacier Bancorp, Inc. (\u201cGBCI\u201d), and Glacier Bank, pursuant to which, subject to the satisfaction or waiver of certain conditions set forth in the Merger Agreement, the Company will merge with and into GBCI (the \u201cMerger\u201d), with GBCI surviving the Merger.\n\nAs of August 11, 2025, the record date for shareholders entitled to notice of, and to vote at, the Special Meeting, there were 11,355,900 shares of common stock, par value $1.00 per share, of the Company (\u201cCommon Stock\u201d) issued and outstanding (including shares underlying unvested Company restricted stock). The holders of 8,703,655 shares of Common Stock were present in person or represented by proxy at the Special Meeting, constituting a quorum.\n\nThe following are the final results of the vote on the proposals considered and voted upon at the Special Meeting. For more information on each of these proposals, see the definitive proxy statement filed by the Company with the U.S. Securities and Exchange Commission on August 14, 2025.\n"
+     },
+     "D2-1": {
+      "label": "EX-99.1 (part 1/2)",
+      "text": "EX-99.1\n\nExhibit 99.1\n\nPress Release\n\nFor Immediate Release\n\nGuaranty Bancshares, Inc.\n\nDeclares Special Cash Dividend and Announces Approval of Merger Agreement\n\nAddison, Texas \u2013 September 17, 2025 / Business Wire / \u2013 Guaranty Bancshares, Inc. (NYSE: GNTY) (the \u201cCompany\u201d), the parent company of Guaranty Bank & Trust, N.A. (the \u201cBank\u201d), today announced that its Board of Directors has declared a special cash dividend on its common stock in the amount of $2.30 per share of common stock (the \u201cSpecial Dividend\u201d). The Special Dividend will be paid on September 23, 2025, to shareholders of record as of the close of business on September 19, 2025. The Special Dividend is being paid in connection with the previously announced Plan and Agreement of Merger, dated as of June 24, 2025 (the \u201cMerger Agreement\u201d), by and among the Company, the Bank, Glacier Bancorp, Inc. (\u201cGBCI\u201d) and its wholly owned subsidiary, Glacier Bank, pursuant to which, subject to the satisfaction or waiver of certain conditions set forth in the Merger Agreement, the Company will merge with and into GBCI (the \u201cMerger\u201d), with GBCI surviving the Merger.\n\nThe Company\u2019s shareholders approved the Merger Agreement at the special meeting of shareholders of the Company held on September 17, 2025. The Company and GBCI expect the closing of the Merger to occur on October 1, 2025. The closing of the Merger remains subject to satisfaction or waiver of the closing conditions set forth in the Merger Agreement.\n\nAbout Guaranty Bancshares\n\nGuaranty Bancshares, Inc. is the parent company for Guaranty Bank & Trust, N.A. Guaranty Bank & Trust has 33 banking locations across 26 Texas communities located within the East Texas, Dallas/Fort Worth, Houston and Central Texas regions of the state. As of June 30, 2025, Guaranty Bancshares, Inc. had total assets of $3.1 billion, total loans of $2.1 billion and total deposits of $2.7 billion. Visit www.gnty.com for more information.\n\nForward-Looking Statements\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote",
+     "other"
+    ],
+    "summary": "Guaranty Bancshares shareholders approved the Glacier merger agreement at the September 17, 2025 special meeting, and the company declared a $2.30 per share special cash dividend payable September 23, 2025 to holders of record on September 19, 2025, with closing expected October 1, 2025.",
+    "evidence": "The Company\u2019s shareholders approved the Merger Agreement at the special meeting of shareholders of the Company held on September 17, 2025.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-17",
+    "forecast_close": "2025-10-24",
+    "forecast_days": 120.8,
+    "remaining_days": 36.8,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 42.86000061035156,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 18730,
+    "output_tokens": 1756,
+    "cache_read_tokens": 6095,
+    "cost_usd": 0.006739,
+    "llm_seconds": 14.98,
+    "cached_calls": 0,
+    "wall_seconds": 15.54
+   }
+  },
+  {
+   "accession": "0001193125-25-225756",
+   "form": "8-K",
+   "filing_date": "2025-10-01",
+   "acceptance": "2025-10-01T10:01:58.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000119312525225756/0001193125-25-225756-index.htm",
+   "filed_by": [
+    "GUARANTY BANCSHARES INC /TX/"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "gnty-20250930.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "gnty-20250930_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "gnty-20250930_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-225756-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d944109d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.02",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2025-10-01",
+     "quote": "On October 1, 2025, pursuant to the terms of the Merger Agreement, GNTY merged with and into GBCI, with GBCI surviving the Merger.",
+     "section": "Section 8-K (main document) 8-K (part 2/3)",
+     "source": {
+      "accession": "0001193125-25-225756",
+      "form": "8-K",
+      "filing_date": "2025-10-01",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Glacier Bancorp completes Guaranty Bancshares merger on October 1, 2025",
+     "what_changed": "Guaranty Bancshares filed an 8-K stating that on October 1, 2025, it merged with and into Glacier Bancorp, with Glacier surviving. The closing date was not previously stated, and our forecast had been 2025-10-24, so the deal closed ahead of that forecast.",
+     "so_what": "The deal is closed, so the position no longer carries spread or timing risk; the $42.86 offer value was the last reference for the terms."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "GUARANTY BANCSHARES INC /TX/",
+      "buyer": "Glacier Bancorp, Inc.",
+      "announced": "2025-06-25"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-10-01",
+      "filed_by": [
+       "GUARANTY BANCSHARES INC /TX/"
+      ]
+     },
+     "events": [
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2025-10-01",
+       "quote": "On October 1, 2025, pursuant to the terms of the Merger Agreement, GNTY merged with and into GBCI, with GBCI surviving the Merger."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-10-24",
+      "price": null,
+      "offer_value": "$42.86",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2025-10-01"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2025-10-01",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/3)",
+      "quote": "On October 1, 2025, pursuant to the terms of the Merger Agreement, GNTY merged with and into GBCI, with GBCI surviving the Merger.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/3)",
+      "text": "On October 1, 2025, pursuant to the terms of the Merger Agreement, GNTY merged with and into GBCI, with GBCI surviving the Merger. Immediately after the Merger, the Bank merged with and into GBCI\u2019s wholly owned bank subsidiary, Glacier Bank, a Montana state-chartered bank (\u201cGlacier Bank\u201d), with Glacier Bank surviving as a wholly owned subsidiary of GBCI (the \u201cBank Merger\u201d).\n\nPursuant to the Merger Agreement, at the effective time of the Merger (the \u201cEffective Time\u201d), each share of common stock, par value $1.00 per share, of GNTY (\u201cGNTY common stock\u201d) issued and outstanding was converted into the right to receive from GBCI 1.0000 share of GBCI common stock, par value $0.01 per share (the \u201cPer Share Stock Consideration\u201d).\n\nIn addition, pursuant to the Merger Agreement, each outstanding share of restricted stock under the Guaranty Bancshares, Inc. 2015 Equity Incentive Plan, as amended (the \u201cGNTY Stock Plan\u201d), automatically vested and was settled through the issuance of unrestricted shares of GNTY common stock in accordance with the terms of each award agreement and the GNTY Stock Plan, and each such share of GNTY common stock was converted into the right to receive the Per Share Stock Consideration at the Effective Time. At the Effective Time, outstanding options to purchase shares of GNTY common stock (the \u201cGNTY Options\u201d) under the GNTY Stock Plan became fully vested and were assumed by GBCI and automatically converted into an option (a \u201cConverted Option\u201d) to purchase GBCI common stock on the same terms and conditions as were then in effect with respect to the GNTY Option, except that the number of shares of GBCI common stock subject to such Converted Option and the per-share exercise price were adjusted in accordance with the terms of the Merger Agreement.\n\nThe foregoing description of the Merger and the Merger Agreement does not purport to be complete and is qualified in its entirety by reference to the Merger Agreement, which was previously filed with the SEC and is incorporated herein by reference as Exhibit 2.1 to this Current Report on Form 8-K.\n\nItem 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing.\n\nOn September 30, 2025, GNTY notified the New York Stock Exchange (the \u201cNYSE\u201d) that the consummation of the Merger would be effective as of October 1, 2025 and requested that trading in GNTY common stock be halted prior to market open on October 1, 2025 and that the listing of the GNTY common stock be withdrawn. GNTY has also requested that the NYSE file a notification on Form 25 with the SEC to report the delisting of its shares from the NYSE and to deregister its shares under Section 12(b) of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d). GBCI, as successor by merger to GNTY, intends to file with the SEC a Form 15 requesting the deregistration of the GNTY common stock under Section 12 of the Exchange Act and the suspension of its reporting obligations under Sections 13 and 15(d) of the Exchange Act.\n\nItem 3.03. Material Modification to Rights of Security Holders.\n\nThe information set forth under the Introductory Note, Item 2.01 and Item 3.01 is incorporated into this Item 3.03 by reference.\n\nItem 5.01. Changes in Control of Registrant.\n\nThe information set forth under the Introductory Note and Item 2.01 is incorporated into this Item 5.01 by reference.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "The merger closed on October 1, 2025: Guaranty Bancshares merged into Glacier Bancorp, each GNTY share converted into 1.0000 GBCI share, and GNTY requested NYSE delisting and deregistration.",
+    "evidence": "This Current Report on Form 8-K is being filed in connection with the consummation on October 1, 2025 of the transactions contemplated by the Plan and Agreement of Merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2025-10-01",
+    "closing_date": "2025-10-01"
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 11027,
+    "output_tokens": 1077,
+    "cache_read_tokens": 4853,
+    "cost_usd": 0.004947,
+    "llm_seconds": 12.05,
+    "cached_calls": 0,
+    "wall_seconds": 12.47
+   }
+  },
+  {
+   "accession": "0001193125-25-225848",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-01",
+   "acceptance": "2025-10-01T11:00:02.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000119312525225848/0001193125-25-225848-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-225847",
+   "form": "POS AM",
+   "filing_date": "2025-10-01",
+   "acceptance": "2025-10-01T11:00:26.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000119312525225847/0001193125-25-225847-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000876661-25-000730",
+   "form": "25-NSE",
+   "filing_date": "2025-10-01",
+   "acceptance": "2025-10-01T16:19:45.000Z",
+   "role": "target",
+   "cik": "0001058867",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058867/000087666125000730/0000876661-25-000730-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 18,
+  "to_model": 10,
+  "relevant": 10,
+  "action": 1,
+  "info": 7,
+  "notes": 4,
+  "llm_calls": 48,
+  "cost_usd": 0.040989,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 10,
+    "cost_usd": 0.008687
+   },
+   "update": {
+    "calls": 34,
+    "cost_usd": 0.01499
+   },
+   "note": {
+    "calls": 4,
+    "cost_usd": 0.017312
+   }
+  },
+  "llm_seconds": 153.4,
+  "base_cost_usd": 0.016226
+ }
+}

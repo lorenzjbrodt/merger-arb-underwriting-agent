@@ -1,0 +1,2820 @@
+{
+ "deal_id": "E02",
+ "company": "AssetMark Financial Holdings, Inc.",
+ "cik": "0001591587",
+ "announce_date": "2024-04-25",
+ "end": "2024-09-05",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 206.5,
+ "entry": {
+  "deal": "E02",
+  "target_cik": "0001591587",
+  "buyer_ciks": [],
+  "target": "AssetMark Financial Holdings, Inc.",
+  "buyer": "GTCR Everest Borrower, LLC",
+  "announce_date": "2024-04-25",
+  "last_accession": {
+   "0001591587": "0000950103-24-013246"
+  },
+  "last_check": "2026-11-26T17:29:51",
+  "stage": "agreement",
+  "base": {
+   "slug": "AMK_2024-04-25",
+   "accession": "0000950103-24-005705",
+   "sic": "6282",
+   "fiscal_year_end": "1231",
+   "ticker": "AMK",
+   "deal_value_usd": 2621777617.5,
+   "unaffected_price": null,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 17,
+    "fail": 1,
+    "missing": 0,
+    "not_stated": 8,
+    "given": 18,
+    "pass_rate": 0.944
+   },
+   "usage": {
+    "llm_calls": 15,
+    "input_tokens": 468490,
+    "output_tokens": 15983,
+    "cache_read_tokens": 419752,
+    "cost_usd": 0.01828,
+    "llm_seconds": 90.59,
+    "cached_calls": 15,
+    "wall_seconds": 0.26
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "GTCR Everest Borrower, LLC",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "GTCR Everest Borrower, LLC, a Delaware limited liability company (\u201cParent\u201d)",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2024-04-25",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "dated as of April 25, 2024 by and among AssetMark Financial Holdings, Inc.",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 35.25,
+    "status": "pass",
+    "section_id": "2.02",
+    "section_label": "Section 2.02 Conversion of Shares",
+    "quote": "converted into the right to receive $35.25 in cash, without interest",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 35.25,
+    "status": "pass",
+    "section_id": "2.02",
+    "section_label": "Section 2.02 Conversion of Shares",
+    "quote": "converted into the right to receive $35.25 in cash, without interest",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "cash",
+    "status": "pass",
+    "section_id": "2.02",
+    "section_label": "Section 2.02 Conversion of Shares",
+    "quote": "converted into the right to receive $35.25 in cash, without interest",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "one_step_merger",
+    "status": "pass",
+    "section_id": "2.01",
+    "section_label": "Section 2.01 The Merger",
+    "quote": "Merger Sub shall be merged (the \u201cMerger\u201d) with and into the Company",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.01",
+    "section_label": "Section 9.01 Conditions to the Obligations of Each Party",
+    "quote": "the Company Stockholder Approval shall have been obtained and, if obtained by Written Consent, the Information Statement shall have been mailed",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.01",
+    "section_label": "Section 9.01 Conditions to the Obligations of Each Party",
+    "quote": "any applicable waiting period (and any extension thereof) under the HSR Act relating to the Merger shall have expired or been terminated",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": [
+     "China Securities Regulatory Commission",
+     "Department of Finance of Jiangsu Province"
+    ],
+    "status": "pass",
+    "section_id": "8.01-p4",
+    "section_label": "Section 8.01 Regulatory Undertakings",
+    "quote": "an appropriate filing or report of the Merger with the China Securities Regulatory Commission of the People\u2019s Republic of China (the \u201cPRC\u201d)",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "5.18",
+    "section_label": "Section 5.18 Not a Foreign Person",
+    "quote": "Parent is not a foreign Person as defined at 31 CFR \u00a7 800.224",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": false,
+    "status": "pass",
+    "section_id": "5.08-p2",
+    "section_label": "Section 5.08 Financing",
+    "quote": "the consummation of any debt or equity financing in connection with the transactions contemplated hereby shall not be a condition",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 80760870.0,
+    "status": "pass",
+    "section_id": "11.04",
+    "section_label": "Section 11.04 Expenses",
+    "quote": "the Company shall pay (or cause to be paid on its behalf) to Parent (or its designees) in immediately available funds $80,760,870",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": 161521740.0,
+    "status": "pass",
+    "section_id": "11.04",
+    "section_label": "Section 11.04 Expenses",
+    "quote": "Parent shall pay or cause to be paid to the Company in immediately available funds $161,521,740",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": null,
+    "status": "fail",
+    "section_id": "11.04",
+    "section_label": "Section 11.04 Expenses",
+    "quote": "then Parent shall pay or cause to be paid to the Company in immediately available funds $161,521,740",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2025-05-01",
+    "status": "pass",
+    "section_id": "10.01",
+    "section_label": "Section 10.01 Termination",
+    "quote": "the Merger has not been consummated on or before May 1, 2025",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "May be extended pursuant to Section 11.03 or the written agreement of the Parties; no automatic extension stated",
+    "status": "pass",
+    "section_id": "10.01",
+    "section_label": "Section 10.01 Termination",
+    "quote": "or the written agreement of the Parties",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "in Q4 2024",
+    "status": "pass",
+    "section_id": "PR-2",
+    "section_label": "Press release",
+    "quote": "is expected to close in Q4 2024",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "11.13",
+    "section_label": "Section 11.13 Specific Performance",
+    "quote": "the Parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement",
+    "source": {
+     "accession": "0000950103-24-005705",
+     "form": "8-K",
+     "filing_date": "2024-04-25",
+     "by": "base run"
+    }
+   },
+   "vote_result": {
+    "value": "approved",
+    "status": "pass",
+    "section_id": "D1-7",
+    "section_label": "PREM14C (main document) PREM14C (part 7/224)",
+    "quote": "constituting the Company Stockholder Approval, adopting the Merger Agreement in all respects and approving the transactions contemplated thereby, including the Merger",
+    "source": {
+     "accession": "0001193125-24-146023",
+     "form": "PREM14C",
+     "filing_date": "2024-05-23",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2024-09-05",
+    "status": "pass",
+    "section_id": "D1-4",
+    "section_label": "Section 8-K (main document) 8-K (part 4/4)",
+    "quote": "On September 5, 2024, the Company and Parent issued a joint press release announcing the completion of the Merger.",
+    "source": {
+     "accession": "0001591587-24-000062",
+     "form": "8-K",
+     "filing_date": "2024-09-05",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2024-09-05",
+   "closing_date": "2024-09-05"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2024-09-05",
+   "prose": {
+    "headline": "AssetMark merger closed on September 5, 2024",
+    "what_changed": "AssetMark and GTCR Everest Borrower, LLC announced completion of the merger on 2024-09-05, per an 8-K filed that day. The closing date had not been stated before; the stated expected closing was in Q4 2024, and the forecast close was 2024-10-06.",
+    "so_what": "The deal has closed, so the merger arbitrage position is no longer exposed to deal risk, and the offer value was $35.25."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2024-04-25",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0000950103-24-005705",
+   "form": "8-K",
+   "filing_date": "2024-04-25",
+   "acceptance": "2024-04-25T11:11:49.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000095010324005705/0000950103-24-005705-index.htm",
+   "filed_by": [
+    "AssetMark Financial Holdings, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "dp210197_ex0201.htm",
+     "description": "EXHIBIT 2.1"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "dp210197_ex9901.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "amk-20240425.xsd",
+     "description": "XBRL SCHEMA FILE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "amk-20240425_lab.xml",
+     "description": "XBRL LABEL FILE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "amk-20240425_pre.xml",
+     "description": "XBRL PRESENTATION FILE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950103-24-005705-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "dp210197_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 17,
+     "fail": 1,
+     "missing": 0,
+     "not_stated": 8,
+     "given": 18,
+     "pass_rate": 0.944
+    },
+    "slug": "AMK_2024-04-25",
+    "cached_calls": 15,
+    "base_cost_usd": 0.01828,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement",
+     "shareholder_vote"
+    ],
+    "summary": "AssetMark signed a merger agreement with GTCR entities at $35.25 per share in cash, and majority stockholder Huatai delivered a written consent that supplies the required stockholder approval, so no further stockholder vote is needed.",
+    "evidence": "On April 25, 2024, AssetMark Financial Holdings, Inc., a Delaware corporation (the \u201cCompany\u201d), entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "GTCR Everest Borrower, LLC",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "GTCR Everest Borrower, LLC, a Delaware limited liability company (\u201cParent\u201d)"
+    },
+    "agreement_date": {
+     "value": "2024-04-25",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "dated as of April 25, 2024 by and among AssetMark Financial Holdings, Inc."
+    },
+    "offer_price_per_share": {
+     "value": 35.25,
+     "status": "pass",
+     "section_label": "Section 2.02 Conversion of Shares",
+     "quote": "converted into the right to receive $35.25 in cash, without interest"
+    },
+    "cash_per_share": {
+     "value": 35.25,
+     "status": "pass",
+     "section_label": "Section 2.02 Conversion of Shares",
+     "quote": "converted into the right to receive $35.25 in cash, without interest"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "cash",
+     "status": "pass",
+     "section_label": "Section 2.02 Conversion of Shares",
+     "quote": "converted into the right to receive $35.25 in cash, without interest"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "one_step_merger",
+     "status": "pass",
+     "section_label": "Section 2.01 The Merger",
+     "quote": "Merger Sub shall be merged (the \u201cMerger\u201d) with and into the Company"
+    },
+    "target_shareholder_vote": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.01 Conditions to the Obligations of Each Party",
+     "quote": "the Company Stockholder Approval shall have been obtained and, if obtained by Written Consent, the Information Statement shall have been mailed"
+    },
+    "acquirer_shareholder_vote": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "hsr_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.01 Conditions to the Obligations of Each Party",
+     "quote": "any applicable waiting period (and any extension thereof) under the HSR Act relating to the Merger shall have expired or been terminated"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": [
+      "China Securities Regulatory Commission",
+      "Department of Finance of Jiangsu Province"
+     ],
+     "status": "pass",
+     "section_label": "Section 8.01 Regulatory Undertakings",
+     "quote": "an appropriate filing or report of the Merger with the China Securities Regulatory Commission of the People\u2019s Republic of China (the \u201cPRC\u201d)"
+    },
+    "cfius_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 5.18 Not a Foreign Person",
+     "quote": "Parent is not a foreign Person as defined at 31 CFR \u00a7 800.224"
+    },
+    "sector_regulators": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "financing_condition": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 5.08 Financing",
+     "quote": "the consummation of any debt or equity financing in connection with the transactions contemplated hereby shall not be a condition"
+    },
+    "target_termination_fee_usd": {
+     "value": 80760870.0,
+     "status": "pass",
+     "section_label": "Section 11.04 Expenses",
+     "quote": "the Company shall pay (or cause to be paid on its behalf) to Parent (or its designees) in immediately available funds $80,760,870"
+    },
+    "reverse_termination_fee_usd": {
+     "value": 161521740.0,
+     "status": "pass",
+     "section_label": "Section 11.04 Expenses",
+     "quote": "Parent shall pay or cause to be paid to the Company in immediately available funds $161,521,740"
+    },
+    "reverse_fee_trigger": {
+     "value": null,
+     "status": "fail",
+     "section_label": "Section 11.04 Expenses",
+     "quote": "then Parent shall pay or cause to be paid to the Company in immediately available funds $161,521,740"
+    },
+    "outside_date": {
+     "value": "2025-05-01",
+     "status": "pass",
+     "section_label": "Section 10.01 Termination",
+     "quote": "the Merger has not been consummated on or before May 1, 2025"
+    },
+    "outside_date_extension": {
+     "value": "May be extended pursuant to Section 11.03 or the written agreement of the Parties; no automatic extension stated",
+     "status": "pass",
+     "section_label": "Section 10.01 Termination",
+     "quote": "or the written agreement of the Parties"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "in Q4 2024",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "is expected to close in Q4 2024"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 11.13 Specific Performance",
+     "quote": "the Parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-04-25",
+    "forecast_close": "2024-10-06",
+    "forecast_days": 163.9,
+    "remaining_days": 163.9,
+    "stated_closing": "in Q4 2024",
+    "price_source": null,
+    "offer_value": 35.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6810,
+    "output_tokens": 549,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001053,
+    "llm_seconds": 4.32,
+    "cached_calls": 0,
+    "wall_seconds": 7.37
+   }
+  },
+  {
+   "accession": "0001591587-24-000016",
+   "form": "8-K",
+   "filing_date": "2024-05-01",
+   "acceptance": "2024-05-01T20:19:43.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000016/0001591587-24-000016-index.htm",
+   "filed_by": [
+    "AssetMark Financial Holdings, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "a1q24earningsrelease.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "amk-20240501.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "amk-20240501_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "amk-20240501_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001591587-24-000016-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "amk-20240501_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is AssetMark's Q1 2024 earnings release, which only restates the previously announced GTCR transaction, its required regulatory approvals, and an expected Q4 2024 close, and notes there will be no earnings call because of the deal.",
+    "evidence": "The Transaction is subject to customary closing conditions and required regulatory approvals and is expected to close in Q4 2024.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3792,
+    "output_tokens": 393,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000597,
+    "llm_seconds": 3.41,
+    "cached_calls": 0,
+    "wall_seconds": 3.42
+   }
+  },
+  {
+   "accession": "0001535865-24-000008",
+   "form": "13F-NT",
+   "filing_date": "2024-05-07",
+   "acceptance": "2024-05-06T22:26:45.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000153586524000008/0001535865-24-000008-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 13F-NT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-24-021139",
+   "form": "10-Q",
+   "filing_date": "2024-05-07",
+   "acceptance": "2024-05-07T20:34:40.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000162828024021139/0001628280-24-021139-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000017",
+   "form": "8-K",
+   "filing_date": "2024-05-22",
+   "acceptance": "2024-05-22T20:03:56.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000017/0001591587-24-000017-index.htm",
+   "filed_by": [
+    "AssetMark Financial Holdings, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-10.1",
+     "filename": "assetmark2019equityincenti.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "amk-20240520.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "amk-20240520_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "amk-20240520_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001591587-24-000017-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "amk-20240520_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.02",
+    "5.07",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K reports results of AssetMark's May 20, 2024 annual meeting (director elections, KPMG ratification, and an equity plan approval) and says nothing about the pending GTCR merger.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3231,
+    "output_tokens": 189,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000425,
+    "llm_seconds": 3.02,
+    "cached_calls": 0,
+    "wall_seconds": 3.03
+   }
+  },
+  {
+   "accession": "0001193125-24-146023",
+   "form": "PREM14C",
+   "filing_date": "2024-05-23",
+   "acceptance": "2024-05-23T20:32:47.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000119312524146023/0001193125-24-146023-index.htm",
+   "filed_by": [
+    "AssetMark Financial Holdings, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-FILING FEES",
+     "filename": "d813700dexfilingfees.htm",
+     "description": "EX-FILING FEES"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g813700g77g94.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_result",
+     "name": "Shareholder vote",
+     "before": null,
+     "after": "approved",
+     "quote": "constituting the Company Stockholder Approval, adopting the Merger Agreement in all respects and approving the transactions contemplated thereby, including the Merger",
+     "section": "PREM14C (main document) PREM14C (part 7/224)",
+     "source": {
+      "accession": "0001193125-24-146023",
+      "form": "PREM14C",
+      "filing_date": "2024-05-23",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "AssetMark stockholder approval obtained in preliminary information statement",
+     "what_changed": "AssetMark filed a PREM14C on 2024-05-23 stating that the Company Stockholder Approval has been obtained, adopting the Merger Agreement and approving the Merger. The vote was previously not stated. The offer value remains $35.25, and the stated expected closing remains in Q4 2024.",
+     "so_what": "The shareholder vote is no longer an open item, and the forecast close is unchanged at 2024-10-06; no price or spread is available in the facts to assess returns."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "AssetMark Financial Holdings, Inc.",
+      "buyer": "GTCR Everest Borrower, LLC",
+      "announced": "2024-04-25"
+     },
+     "filing": {
+      "form": "PREM14C",
+      "filed": "2024-05-23",
+      "filed_by": [
+       "AssetMark Financial Holdings, Inc."
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder vote",
+       "before": "not stated",
+       "after": "approved",
+       "quote": "constituting the Company Stockholder Approval, adopting the Merger Agreement in all respects and approving the transactions contemplated thereby, including the Merger"
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-06",
+      "price": null,
+      "offer_value": "$35.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in Q4 2024"
+     },
+     "after": {
+      "forecast_close": "2024-10-06",
+      "price": null,
+      "offer_value": "$35.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in Q4 2024"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "PREM14C (main document) PREM14C (part 7/224)",
+      "quote": "constituting the Company Stockholder Approval, adopting the Merger Agreement in all respects and approving the transactions contemplated thereby, including the Merger",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-7": {
+      "label": "PREM14C (main document) PREM14C (part 7/224)",
+      "text": "following the execution and delivery of the Merger Agreement, Huatai International Investment Holdings Limited (the \u201cMajority Stockholder\u201d), representing approximately 68.4% of the voting power of outstanding shares of Company\nCommon Stock as of such date (which was the record date for determining stockholders entitled to consent to the adoption of the Merger Agreement), delivered a written consent (the \u201cWritten Consent\u201d), which is attached to this\ninformation statement as Annex B, constituting the Company Stockholder Approval, adopting the Merger Agreement in all respects and approving the transactions contemplated thereby, including the Merger, in accordance with the DGCL and the\nCompany\u2019s amended and restated certificate of incorporation, as amended by the certificate of amendment thereto (the \u201cCharter\u201d).\n\nAs a result, no further action by any other stockholder of the Company is required under applicable law or the Merger Agreement to adopt the\nMerger Agreement, and we are not, and will not be, soliciting your vote to consent to the adoption of the Merger Agreement and will not call a stockholders\u2019 meeting for that purpose. No action by the stockholders of Parent is required to\nconsummate the Merger, and all requisite corporate action by and on behalf of Merger Sub required to consummate the Merger has been taken.\n\nWhen actions are taken by written consent of less than all of the stockholders entitled to vote on a matter, Section 228(e) of the DGCL\nrequires notice of such actions be given to those stockholders who did not consent in writing and who, if the actions had been taken at a meeting, would have been entitled to notice of the meeting. This information statement and the notice attached\nhereto constitute notice, pursuant to Section 228(e) of the DGCL, to the persons who have not consented in writing to the actions set forth in the Written Consent and who, if the actions had been taken at a meeting, would have been entitled to\nnotice of the meeting if the record date for notice of such meeting had been April 25, 2024, the record date for determining the stockholders entitled to consent to the adoption of the Merger Agreement.\n\nOpinion of Morgan Stanley & Co. LLC\n\nPursuant to an engagement letter dated as of February 27, 2024, the Company retained Morgan Stanley & Co. LLC (\u201cMorgan\nStanley\u201d) to act as its financial advisor and render a financial opinion in connection with the proposed Merger. The Company Board selected Morgan Stanley to act as the Company\u2019s financial adviser based\n\n3\n\nTable of Contents\n\non, among other things, Morgan Stanley\u2019s qualifications, extensive expertise and international reputation, its knowledge of and involvement in recent transactions in the Company\u2019s\nindustry and its knowledge of the Company, its business and the industries in which the Company conducts its business.\n\nAt the meeting of\nthe Company Board on April 24, 2024, Morgan Stanley rendered its oral opinion, subsequently confirmed in writing delivered April 25, 2024, that, as of April 24, 2024, and based upon and subject to the qualifications, assumptions,\nlimitations and other matters as set forth in its written opinion, the per share price of $35.25 in cash to be received by the holders of shares of Company Common Stock (other than the holders of Excluded Shares or the Majority Stockholder) pursuant"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "The preliminary information statement reports that Huatai International Investment Holdings Limited, holding about 68.4% of the voting power, delivered a written consent on April 25, 2024 that constitutes the Company Stockholder Approval, so no stockholder vote or special meeting will be held.",
+    "evidence": "Huatai International Investment Holdings Limited (the \u201cMajority Stockholder\u201d), representing approximately 68.4% of the voting power of the outstanding shares of Company Common Stock",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-05-23",
+    "forecast_close": "2024-10-06",
+    "forecast_days": 163.9,
+    "remaining_days": 135.9,
+    "stated_closing": "in Q4 2024",
+    "price_source": null,
+    "offer_value": 35.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 10,
+    "input_tokens": 84833,
+    "output_tokens": 3406,
+    "cache_read_tokens": 65304,
+    "cost_usd": 0.00868,
+    "llm_seconds": 33.44,
+    "cached_calls": 0,
+    "wall_seconds": 53.3
+   }
+  },
+  {
+   "accession": "0001193125-24-153022",
+   "form": "DEFM14C",
+   "filing_date": "2024-06-03",
+   "acceptance": "2024-06-03T20:06:57.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000119312524153022/0001193125-24-153022-index.htm",
+   "filed_by": [
+    "AssetMark Financial Holdings, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g813700g77g94.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "DEFM14C (main document) DEFM14C (part 21/224)",
+      "quote": "Such Company Stockholder Approval was obtained on April 25, 2024, when, effective following the execution and delivery of the Merger Agreement, the Majority Stockholder",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-21": {
+      "label": "DEFM14C (main document) DEFM14C (part 21/224)",
+      "text": "Parent, and (3) the Company Common Stock will no longer be publicly traded and will be delisted from the NYSE. In addition, Company Common Stock will be deregistered under the Exchange Act, and we will no longer file periodic reports, current\nreports and proxy and information statements with the SEC.\n\nQ:\n\nWhat will I receive if the Merger is consummated?\n\nA:\n\nUpon consummation of the Merger and subject to the terms and conditions of the Merger Agreement, each\nstockholder will be entitled to receive $35.25 per share in cash, without interest and subject to any required withholding taxes, for each share of Company Common Stock outstanding immediately prior to the Effective Time, unless you properly and\ntimely exercise, and do not effectively withdraw or fail to perfect, appraisal rights under Section 262. For example, if you own 100 shares of Company Common Stock, you will receive $3,525 in cash in exchange for your shares of Company Common\nStock, without interest and less any applicable withholding taxes. Upon the consummation of the Merger, you will not own shares of the Surviving Corporation.\n\nQ:\n\nHow does the Merger Consideration compare to the market price of the Company\u2019s Common Stock?\n\nA:\n\nThe Merger Consideration of $35.25 constitutes a premium of approximately 33% to the unaffected closing price\nof Company Common Stock on December 15, 2023, which was the last full trading day prior to the Press Report (as defined in the section of this information statement captioned \u201cThe Merger\u2014Background of the Merger\u201d).\n\n15\n\nTable of Contents\n\nQ:\n\nWhy am I not being asked to vote on the Merger?\n\nA:\n\nUnder the Merger Agreement and applicable Delaware law, the adoption of the Merger Agreement by our\nstockholders required the affirmative vote or written consent of the holders of a majority of the voting power of the outstanding shares of Company Common Stock entitled to vote on the Merger. Such Company Stockholder Approval was obtained on\nApril 25, 2024, when, effective following the execution and delivery of the Merger Agreement, the Majority Stockholder (representing approximately 68.4% of the voting power of outstanding shares of Company Common Stock as of the record date for\ndetermining stockholders entitled to consent to the adoption of the Merger Agreement), delivered the Written Consent. Therefore, your vote is not required and is not being sought. We are not asking you for a proxy, and you are requested not to send\nus a proxy.\n\nQ:\n\nDid the Company Board approve and recommend the Merger Agreement?\n\nA:\n\nYes. The Company Board unanimously: (1) determined that the Merger Agreement, the other Transaction\nDocuments and the Merger are advisable, fair to, and in the best interests of, the Company and our stockholders, (2) approved the Merger Agreement, the other Transaction Documents and the Merger and (3) recommended the adoption and\napproval of the Merger Agreement, the other Transaction Documents and the Merger to the stockholders of the Company.\n\nQ:\n\nWhat happens if I sell my shares before the consummation of the Merger?\n\nA:\n\nIf you transfer your shares of Company Common Stock before the Effective Time, you will have transferred the\nright to receive the Merger Consideration and will lose your appraisal rights for those shares. For more information, see the section of this information statement captioned \u201cThe Merger\u2014Appraisal Rights.\u201d In order to receive"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "The definitive information statement reports that the majority holder, Huatai International (about 68.4% of voting power), approved the merger by written consent on April 25, 2024, so no stockholder vote is needed, and it mails appraisal-rights notice on June 3, 2024 with the $35.25 cash consideration unchanged.",
+    "evidence": "delivered a written consent (the \u201cWritten Consent\u201d), which is attached to this information statement as Annex B, constituting the Company Stockholder Approval",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-05-23",
+    "forecast_close": "2024-10-06",
+    "forecast_days": 163.9,
+    "remaining_days": 135.9,
+    "stated_closing": "in Q4 2024",
+    "price_source": null,
+    "offer_value": 35.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 161150,
+    "output_tokens": 3800,
+    "cache_read_tokens": 136407,
+    "cost_usd": 0.006356,
+    "llm_seconds": 39.55,
+    "cached_calls": 0,
+    "wall_seconds": 84.5
+   }
+  },
+  {
+   "accession": "0001591587-24-000025",
+   "form": "4",
+   "filing_date": "2024-06-11",
+   "acceptance": "2024-06-12T00:12:15.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000025/0001591587-24-000025-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000026",
+   "form": "4",
+   "filing_date": "2024-06-11",
+   "acceptance": "2024-06-12T00:12:58.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000026/0001591587-24-000026-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000027",
+   "form": "4",
+   "filing_date": "2024-06-11",
+   "acceptance": "2024-06-12T00:13:38.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000027/0001591587-24-000027-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000028",
+   "form": "4",
+   "filing_date": "2024-06-11",
+   "acceptance": "2024-06-12T00:14:12.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000028/0001591587-24-000028-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000030",
+   "form": "4",
+   "filing_date": "2024-06-11",
+   "acceptance": "2024-06-12T00:16:12.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000030/0001591587-24-000030-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000031",
+   "form": "4",
+   "filing_date": "2024-06-11",
+   "acceptance": "2024-06-12T00:16:43.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000031/0001591587-24-000031-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000032",
+   "form": "4",
+   "filing_date": "2024-06-11",
+   "acceptance": "2024-06-12T00:17:10.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000032/0001591587-24-000032-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000033",
+   "form": "8-K",
+   "filing_date": "2024-06-20",
+   "acceptance": "2024-06-20T13:20:08.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000033/0001591587-24-000033-index.htm",
+   "filed_by": [
+    "AssetMark Financial Holdings, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "pressrelease_20240620.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "amk-20240620.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "amk-20240620_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "amk-20240620_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001591587-24-000033-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "amk-20240620_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K announces a separate Asset Purchase Agreement under which AssetMark's subsidiary will acquire about $12 billion of client advisory agreements from Morningstar's TAMP business. The GTCR merger is only restated in boilerplate and no new merger terms, timing, approvals or conditions are reported.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3379,
+    "output_tokens": 557,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000628,
+    "llm_seconds": 3.99,
+    "cached_calls": 0,
+    "wall_seconds": 4.01
+   }
+  },
+  {
+   "accession": "0000000000-24-007574",
+   "form": "UPLOAD",
+   "filing_date": "2024-07-03",
+   "acceptance": "2024-07-03T12:36:02.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000000000024007574/0000000000-24-007574-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950103-24-009991",
+   "form": "CORRESP",
+   "filing_date": "2024-07-15",
+   "acceptance": "2024-07-15T10:03:34.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000095010324009991/0000950103-24-009991-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form CORRESP: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000035",
+   "form": "8-K",
+   "filing_date": "2024-07-18",
+   "acceptance": "2024-07-18T21:04:00.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000035/0001591587-24-000035-index.htm",
+   "filed_by": [
+    "AssetMark Financial Holdings, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "a2q24earningsrelease.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "amk-20240718.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "amk-20240718_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "amk-20240718_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "imagea.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001591587-24-000035-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "amk-20240718_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is a Q2 2024 earnings release that only reiterates the pending GTCR deal and its expected Q4 2024 closing, with no new deal event.",
+    "evidence": "The transaction is subject to customary closing conditions and required regulatory approvals and is still expected to close in Q4 2024.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3792,
+    "output_tokens": 376,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000589,
+    "llm_seconds": 3.45,
+    "cached_calls": 0,
+    "wall_seconds": 3.47
+   }
+  },
+  {
+   "accession": "0001591587-24-000037",
+   "form": "4",
+   "filing_date": "2024-07-23",
+   "acceptance": "2024-07-23T21:38:04.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000037/0001591587-24-000037-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000000000-24-008467",
+   "form": "UPLOAD",
+   "filing_date": "2024-07-25",
+   "acceptance": "2024-07-25T22:36:07.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000000000024008467/0000000000-24-008467-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000041",
+   "form": "4/A",
+   "filing_date": "2024-07-29",
+   "acceptance": "2024-07-29T22:06:16.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000041/0001591587-24-000041-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000042",
+   "form": "4",
+   "filing_date": "2024-07-29",
+   "acceptance": "2024-07-29T22:06:44.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000042/0001591587-24-000042-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000043",
+   "form": "4",
+   "filing_date": "2024-07-29",
+   "acceptance": "2024-07-29T22:07:25.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000043/0001591587-24-000043-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000045",
+   "form": "4",
+   "filing_date": "2024-07-31",
+   "acceptance": "2024-07-31T21:49:39.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000045/0001591587-24-000045-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-24-035238",
+   "form": "10-Q",
+   "filing_date": "2024-08-06",
+   "acceptance": "2024-08-06T20:38:57.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000162828024035238/0001628280-24-035238-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950103-24-011821",
+   "form": "CORRESP",
+   "filing_date": "2024-08-07",
+   "acceptance": "2024-08-07T10:05:25.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000095010324011821/0000950103-24-011821-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form CORRESP: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000047",
+   "form": "4",
+   "filing_date": "2024-08-07",
+   "acceptance": "2024-08-07T23:06:16.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000047/0001591587-24-000047-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000049",
+   "form": "13F-NT",
+   "filing_date": "2024-08-13",
+   "acceptance": "2024-08-13T15:51:57.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000049/0001591587-24-000049-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 13F-NT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000051",
+   "form": "4",
+   "filing_date": "2024-08-15",
+   "acceptance": "2024-08-15T23:44:40.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000051/0001591587-24-000051-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000000000-24-009448",
+   "form": "UPLOAD",
+   "filing_date": "2024-08-16",
+   "acceptance": "2024-08-16T22:36:02.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000000000024009448/0000000000-24-009448-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000053",
+   "form": "4",
+   "filing_date": "2024-08-21",
+   "acceptance": "2024-08-21T23:40:05.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000053/0001591587-24-000053-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000055",
+   "form": "4",
+   "filing_date": "2024-08-30",
+   "acceptance": "2024-08-30T23:07:24.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000055/0001591587-24-000055-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000057",
+   "form": "4",
+   "filing_date": "2024-09-03",
+   "acceptance": "2024-09-03T21:09:57.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000057/0001591587-24-000057-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000059",
+   "form": "4",
+   "filing_date": "2024-09-03",
+   "acceptance": "2024-09-03T21:29:41.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000059/0001591587-24-000059-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001143362-24-000272",
+   "form": "25-NSE",
+   "filing_date": "2024-09-05",
+   "acceptance": "2024-09-05T12:54:04.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000114336224000272/0001143362-24-000272-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-05-23",
+    "forecast_close": "2024-10-06",
+    "forecast_days": 163.9,
+    "remaining_days": 135.9,
+    "stated_closing": "in Q4 2024",
+    "price_source": null,
+    "offer_value": 35.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001591587-24-000062",
+   "form": "8-K",
+   "filing_date": "2024-09-05",
+   "acceptance": "2024-09-05T19:30:02.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000159158724000062/0001591587-24-000062-index.htm",
+   "filed_by": [
+    "AssetMark Financial Holdings, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "secondarcertificateofincor.htm",
+     "description": "EX-3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "secondarbylaws-assetmarkfi.htm",
+     "description": "EX-3.2"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "assetmarkandgtcrpressrelea.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "amk-20240905.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "amk-20240905_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "amk-20240905_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "imagea.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001591587-24-000062-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "amk-20240905_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.02",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2024-09-05",
+     "quote": "On September 5, 2024, the Company and Parent issued a joint press release announcing the completion of the Merger.",
+     "section": "Section 8-K (main document) 8-K (part 4/4)",
+     "source": {
+      "accession": "0001591587-24-000062",
+      "form": "8-K",
+      "filing_date": "2024-09-05",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "AssetMark merger closed on September 5, 2024",
+     "what_changed": "AssetMark and GTCR Everest Borrower, LLC announced completion of the merger on 2024-09-05, per an 8-K filed that day. The closing date had not been stated before; the stated expected closing was in Q4 2024, and the forecast close was 2024-10-06.",
+     "so_what": "The deal has closed, so the merger arbitrage position is no longer exposed to deal risk, and the offer value was $35.25."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "AssetMark Financial Holdings, Inc.",
+      "buyer": "GTCR Everest Borrower, LLC",
+      "announced": "2024-04-25"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-09-05",
+      "filed_by": [
+       "AssetMark Financial Holdings, Inc."
+      ]
+     },
+     "events": [
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2024-09-05",
+       "quote": "On September 5, 2024, the Company and Parent issued a joint press release announcing the completion of the Merger."
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-06",
+      "price": null,
+      "offer_value": "$35.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in Q4 2024"
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2024-09-05"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2024-09-05",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 4/4)",
+      "quote": "On September 5, 2024, the Company and Parent issued a joint press release announcing the completion of the Merger.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-4": {
+      "label": "Section 8-K (main document) 8-K (part 4/4)",
+      "text": "At the Effective Time, the following persons became directors of the Company: Louis Maiuri, Gary Zyla and Michael Lomio. Additionally, Michael Kim, who was a director of the Company immediately prior to the Merger, continued to be a director of the Company. In connection with the Merger, effective as of the Effective Time, Rohit Bhagat, Patricia Guinn, Bryan Lin, Xiaoning Jiao, Ying Sun, Joseph Velli, Yi Zhou and Lei Wang ceased to be directors of the Company.\n\nAt the Effective Time, the following persons became officers of the Company: Louis Maiuri. Additionally, Michael Kim, Gary Zyla and Carrie Hansen will continue as officers of the Company following the Merger until their successors are duly appointed, if applicable.\n\nThe information in the Introductory Note and in Item 2.01 of this Current Report on Form 8-K is incorporated by reference into this Item 5.02.\n\nItem 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year.\n\nPursuant to the terms of the Merger Agreement, at the Effective Time, the certificate of incorporation of the Company, as in effect immediately prior to the Effective Time, was amended and restated in its entirety to be in the form of the certificate of incorporation attached as Exhibit 3.1, which is incorporated herein by reference and the bylaws of the Company were amended and restated to be in the form of the bylaws attached as Exhibit 3.2, which is incorporated herein by reference.\n\nItem 8.01 Other Events.\n\nOn September 5, 2024, the Company and Parent issued a joint press release announcing the completion of the Merger. A copy of the joint press release is attached as Exhibit 99.1 and incorporated herein by reference.\n\nItem 9.01 Financial Statements and Exhibits.\n\n(d) \u2013 Exhibits\n\nExhibit\nNumber Description of Exhibit\n\n2.1*\nAgreement and Plan of Merger by and among AssetMark Financial Holdings, Inc., GTCR Everest Borrower, LLC and GTCR Everest Merger Sub, Inc., dated as of April 25, 2024 (incorporated by reference to Exhibit 2.1 of the Current Report on Form 8-K filed by AssetMark Financial Holdings, Inc. on April 25, 2024).\n\n3.1\nSecond Amended and Restated Certificate of Incorporation of AssetMark Financial Holdings, Inc.\n\n3.2\nSecond Amended and Restated Bylaws of AssetMark Financial Holdings, Inc.\n\n99.1\nJoint Press release, dated September 5, 2024.\n\n104 Cover Page Interactive Data File (embedded within the Inline XBRL document).\n\n* Schedules and exhibits have been omitted pursuant to Item 601(a)(5) of Regulation S-K. A copy of any omitted schedule and or exhibit will be furnished supplementally to the SEC upon request.\n\nSIGNATURE\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nAssetMark Financial Holdings, Inc.\n\nDate: September 5, 2024 /s/ Gary Zyla\n\nGary Zyla\n\nChief Financial Officer"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "AssetMark Financial Holdings reports that the GTCR merger closed on September 5, 2024, at $35.25 per share in cash, making the company a wholly owned subsidiary of GTCR Everest Borrower, LLC, with its NYSE listing suspended and delisting requested.",
+    "evidence": "As a result of the Merger, the Company is now a wholly owned subsidiary of Parent.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2024-09-05",
+    "closing_date": "2024-09-05"
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 16345,
+    "output_tokens": 1460,
+    "cache_read_tokens": 5763,
+    "cost_usd": 0.005483,
+    "llm_seconds": 14.05,
+    "cached_calls": 0,
+    "wall_seconds": 40.04
+   }
+  },
+  {
+   "accession": "0000950103-24-013245",
+   "form": "S-8 POS",
+   "filing_date": "2024-09-05",
+   "acceptance": "2024-09-05T19:43:45.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000095010324013245/0000950103-24-013245-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950103-24-013246",
+   "form": "POS AM",
+   "filing_date": "2024-09-05",
+   "acceptance": "2024-09-05T19:46:27.000Z",
+   "role": "target",
+   "cik": "0001591587",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591587/000095010324013246/0000950103-24-013246-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 38,
+  "to_model": 8,
+  "relevant": 5,
+  "action": 0,
+  "info": 5,
+  "notes": 2,
+  "llm_calls": 33,
+  "cost_usd": 0.023811,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.005802
+   },
+   "update": {
+    "calls": 23,
+    "cost_usd": 0.010371
+   },
+   "note": {
+    "calls": 2,
+    "cost_usd": 0.007638
+   }
+  },
+  "llm_seconds": 105.2,
+  "base_cost_usd": 0.01828
+ }
+}

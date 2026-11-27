@@ -1,0 +1,4234 @@
+{
+ "deal_id": "E14",
+ "company": "Olo Inc.",
+ "cik": "0001431695",
+ "announce_date": "2025-07-03",
+ "end": "2025-09-12",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 393.4,
+ "entry": {
+  "deal": "E14",
+  "target_cik": "0001431695",
+  "buyer_ciks": [],
+  "target": "Olo Inc.",
+  "buyer": "Project Hospitality Parent, LLC",
+  "announce_date": "2025-07-03",
+  "last_accession": {
+   "0001431695": "0001140361-25-034894"
+  },
+  "last_check": "2026-11-26T17:57:46",
+  "stage": "agreement",
+  "base": {
+   "slug": "OLO_2025-07-03",
+   "accession": "0001140361-25-024753",
+   "sic": "7389",
+   "fiscal_year_end": "1231",
+   "ticker": "OLO",
+   "deal_value_usd": null,
+   "unaffected_price": 6.2,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 17,
+    "fail": 0,
+    "missing": 0,
+    "not_stated": 9,
+    "given": 17,
+    "pass_rate": 1.0
+   },
+   "usage": {
+    "llm_calls": 15,
+    "input_tokens": 517990,
+    "output_tokens": 11353,
+    "cache_read_tokens": 458105,
+    "cost_usd": 0.017741,
+    "llm_seconds": 70.25,
+    "cached_calls": 15,
+    "wall_seconds": 0.13
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "Project Hospitality Parent, LLC",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Olo Inc., a Delaware corporation (the \u201cCompany\u201d), Project Hospitality Parent, LLC, a Delaware limited liability company (\u201cParent\u201d)",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2025-07-03",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "dated July 3, 2025, is entered into by and among Olo Inc.",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 10.25,
+    "status": "pass",
+    "section_id": "2.03",
+    "section_label": "Section 2.03 Conversion of Shares",
+    "quote": "right to receive $10.25 in cash without interest",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 10.25,
+    "status": "pass",
+    "section_id": "2.03",
+    "section_label": "Section 2.03 Conversion of Shares",
+    "quote": "right to receive $10.25 in cash without interest",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "cash",
+    "status": "pass",
+    "section_id": "2.03",
+    "section_label": "Section 2.03 Conversion of Shares",
+    "quote": "right to receive $10.25 in cash without interest",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": 6.2,
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "unaffected share price of $6.20 as of April 30, 2025",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "one_step_merger",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Merger Sub shall be merged with and into the Company (the \u201cMerger\u201d)",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": true,
+    "status": "pass",
+    "section_id": "7.01",
+    "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+    "quote": "the Stockholder Approval shall have been obtained;",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": false,
+    "status": "pass",
+    "section_id": "5.06",
+    "section_label": "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+    "quote": "No vote or consent of the holders of any class or series of capital stock of Parent or the holders of any other securities of Parent (equity or otherwise) is necessary to adopt this Agreement",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "7.01",
+    "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+    "quote": "the applicable waiting period (and any extension thereof, subject to Section 6.12) applicable to the Merger under the HSR Act shall have expired or been terminated",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "all consents required under any other Antitrust Law of the jurisdictions set forth on Section 7.01(c) of the Company Disclosure Schedule shall have been obtained",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "7.01",
+    "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+    "quote": "all consents required under any other Antitrust Law of the jurisdictions set forth on Section 7.01(c) of the Company Disclosure Schedule shall have been obtained",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "the Stockholder Approval shall have been obtained;",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": false,
+    "status": "pass",
+    "section_id": "6.17-p2",
+    "section_label": "Section 6.17 Financing",
+    "quote": "Parent and Merger Sub acknowledge and agree that the obtaining of the Equity Financing, or any alternative financing (including any Debt Financing contemplated by Section 6.17(c)), is not a condition to Closing.",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 73725000.0,
+    "status": "pass",
+    "section_id": "1.01-p6",
+    "section_label": "Section 1.01 Definitions (definition of \u201cCompany Termination Fee\u201d)",
+    "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $73,725,000",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2026-01-03",
+    "status": "pass",
+    "section_id": "8.01",
+    "section_label": "Section 8.01 Termination",
+    "quote": "if the Closing Date has not occurred on or before January 3, 2026 (the \u201cEnd Date\u201d)",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "Automatically extended to April 3, 2026 if the antitrust-related Order condition in Section 7.01(b) or the HSR/antitrust condition in Section 7.01(c) is not satisfied as of the business day before the End Date",
+    "status": "pass",
+    "section_id": "8.01",
+    "section_label": "Section 8.01 Termination",
+    "quote": "the End Date shall be automatically extended until April 3, 2026 if the condition set forth in Section 7.01(b)",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "as soon as practicable, and in any event within three business days following the satisfaction or waiver of all conditions to the Closing",
+    "status": "pass",
+    "section_id": "D1-126",
+    "section_label": "DEFM14A (main document) DEFM14A",
+    "quote": "The Closing will take place as soon as practicable (and, in any event, within three business days, following the satisfaction or waiver of all conditions to the Closing",
+    "source": {
+     "accession": "0001140361-25-029741",
+     "form": "DEFM14A",
+     "filing_date": "2025-08-08",
+     "by": "update"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.09",
+    "section_label": "Section 9.09 Specific Performance",
+    "quote": "the parties hereto shall be entitled to an injunction or injunctions from a court of competent jurisdiction as set forth in Section 9.07 to prevent breaches",
+    "source": {
+     "accession": "0001140361-25-024753",
+     "form": "8-K",
+     "filing_date": "2025-07-03",
+     "by": "base run"
+    }
+   },
+   "vote_date": {
+    "value": "2025-09-09",
+    "status": "pass",
+    "section_id": "D1-9",
+    "section_label": "DEFM14A (main document) DEFM14A (part 9/309)",
+    "quote": "The Special Meeting will take place virtually on September 9, 2025, at 9:00 a.m., Eastern Time.",
+    "source": {
+     "accession": "0001140361-25-029741",
+     "form": "DEFM14A",
+     "filing_date": "2025-08-08",
+     "by": "update"
+    }
+   },
+   "approvals_received": {
+    "value": [
+     "HSR waiting period early termination granted by FTC",
+     "HSR waiting period expired (FTC granted early termination on August 15, 2025)"
+    ],
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "DEFA14A (main document) DEFA14A (part 2/4)",
+    "quote": "On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period.",
+    "source": {
+     "accession": "0001140361-25-031770",
+     "form": "DEFA14A",
+     "filing_date": "2025-08-18",
+     "by": "update"
+    }
+   },
+   "litigation": {
+    "value": "Stockholder complaints (Conners, Thompson and Herzog) in New York state court against Olo, its board, Thoma Bravo and the Project Hospitality entities allege misleading or omitted proxy disclosures and seek to enjoin the stockholder vote or closing; Herzog is in Supreme Court, Westchester County. Olo says the claims lack merit and it intends to defend vigorously; it supplemented proxy disclosures to moot them.",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K (part 2/9)",
+    "quote": "in the Supreme Court of New York, Westchester County, captioned Herzog v. Cancel, et al., No. 69023/2025",
+    "source": {
+     "accession": "0001140361-25-033224",
+     "form": "8-K",
+     "filing_date": "2025-08-28",
+     "by": "update"
+    }
+   },
+   "vote_result": {
+    "value": "approved",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K (part 2/4)",
+    "quote": "the Merger Proposal was approved by the requisite votes of the Company\u2019s stockholders",
+    "source": {
+     "accession": "0001140361-25-034459",
+     "form": "8-K",
+     "filing_date": "2025-09-09",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2025-09-12",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) 8-K (part 1/7)",
+    "quote": "On September 12, 2025 (the \u201cClosing Date\u201d), Olo Parent, Inc. f/k/a Project Hospitality Parent, LLC, a Delaware corporation (\u201cParent\u201d), completed the previously announced acquisition of Olo Inc.",
+    "source": {
+     "accession": "0001140361-25-034771",
+     "form": "8-K",
+     "filing_date": "2025-09-12",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2025-09-12",
+   "closing_date": "2025-09-12"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2025-09-12",
+   "prose": {
+    "headline": "Olo acquisition closed on September 12, 2025",
+    "what_changed": "Olo Inc.'s 8-K filed 2025-09-12 states that Olo Parent, Inc. (f/k/a Project Hospitality Parent, LLC) completed the previously announced acquisition on September 12, 2025. The closing date was previously not stated, and our forecast close was 2025-09-06.",
+    "so_what": "The deal is now closed, so the position no longer carries spread or timing risk; the offer value was $10.25."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2025-07-03",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001140361-25-024753",
+   "form": "8-K",
+   "filing_date": "2025-07-03",
+   "acceptance": "2025-07-03T13:29:05.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024753/0001140361-25-024753-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "ef20051581_ex2-1.htm",
+     "description": "EXHIBIT 2.1"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "ef20051581_ex10-1.htm",
+     "description": "EXHIBIT 10.1"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "ef20051581_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "olo-20250703.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "olo-20250703_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "olo-20250703_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-024753-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20051581_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 17,
+     "fail": 0,
+     "missing": 0,
+     "not_stated": 9,
+     "given": 17,
+     "pass_rate": 1.0
+    },
+    "slug": "OLO_2025-07-03",
+    "cached_calls": 15,
+    "base_cost_usd": 0.017741,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Olo filed the merger agreement and press release announcing a definitive deal to be acquired by Thoma Bravo for $10.25 per share in cash, which identifies the previously unknown buyer and gives the deal terms.",
+    "evidence": "Under the terms of the agreement, Olo shareholders will receive $10.25 per share in cash.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "Project Hospitality Parent, LLC",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Olo Inc., a Delaware corporation (the \u201cCompany\u201d), Project Hospitality Parent, LLC, a Delaware limited liability company (\u201cParent\u201d)"
+    },
+    "agreement_date": {
+     "value": "2025-07-03",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "dated July 3, 2025, is entered into by and among Olo Inc."
+    },
+    "offer_price_per_share": {
+     "value": 10.25,
+     "status": "pass",
+     "section_label": "Section 2.03 Conversion of Shares",
+     "quote": "right to receive $10.25 in cash without interest"
+    },
+    "cash_per_share": {
+     "value": 10.25,
+     "status": "pass",
+     "section_label": "Section 2.03 Conversion of Shares",
+     "quote": "right to receive $10.25 in cash without interest"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "cash",
+     "status": "pass",
+     "section_label": "Section 2.03 Conversion of Shares",
+     "quote": "right to receive $10.25 in cash without interest"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": 6.2,
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "unaffected share price of $6.20 as of April 30, 2025"
+    },
+    "structure": {
+     "value": "one_step_merger",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Merger Sub shall be merged with and into the Company (the \u201cMerger\u201d)"
+    },
+    "target_shareholder_vote": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+     "quote": "the Stockholder Approval shall have been obtained;"
+    },
+    "acquirer_shareholder_vote": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+     "quote": "No vote or consent of the holders of any class or series of capital stock of Parent or the holders of any other securities of Parent (equity or otherwise) is necessary to adopt this Agreement"
+    },
+    "hsr_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+     "quote": "the applicable waiting period (and any extension thereof, subject to Section 6.12) applicable to the Merger under the HSR Act shall have expired or been terminated"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "all consents required under any other Antitrust Law of the jurisdictions set forth on Section 7.01(c) of the Company Disclosure Schedule shall have been obtained"
+    },
+    "cfius_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+     "quote": "all consents required under any other Antitrust Law of the jurisdictions set forth on Section 7.01(c) of the Company Disclosure Schedule shall have been obtained"
+    },
+    "sector_regulators": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "the Stockholder Approval shall have been obtained;"
+    },
+    "financing_condition": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 6.17 Financing",
+     "quote": "Parent and Merger Sub acknowledge and agree that the obtaining of the Equity Financing, or any alternative financing (including any Debt Financing contemplated by Section 6.17(c)), is not a condition to Closing."
+    },
+    "target_termination_fee_usd": {
+     "value": 73725000.0,
+     "status": "pass",
+     "section_label": "Section 1.01 Definitions (definition of \u201cCompany Termination Fee\u201d)",
+     "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $73,725,000"
+    },
+    "reverse_termination_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "reverse_fee_trigger": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "outside_date": {
+     "value": "2026-01-03",
+     "status": "pass",
+     "section_label": "Section 8.01 Termination",
+     "quote": "if the Closing Date has not occurred on or before January 3, 2026 (the \u201cEnd Date\u201d)"
+    },
+    "outside_date_extension": {
+     "value": "Automatically extended to April 3, 2026 if the antitrust-related Order condition in Section 7.01(b) or the HSR/antitrust condition in Section 7.01(c) is not satisfied as of the business day before the End Date",
+     "status": "pass",
+     "section_label": "Section 8.01 Termination",
+     "quote": "the End Date shall be automatically extended until April 3, 2026 if the condition set forth in Section 7.01(b)"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "by the end of calendar year 2025",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "is expected to close by the end of calendar year 2025, subject to customary closing conditions"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.09 Specific Performance",
+     "quote": "the parties hereto shall be entitled to an injunction or injunctions from a court of competent jurisdiction as set forth in Section 9.07 to prevent breaches"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-07-03",
+    "forecast_close": "2025-09-08",
+    "forecast_days": 66.5,
+    "remaining_days": 66.5,
+    "stated_closing": "by the end of calendar year 2025",
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6843,
+    "output_tokens": 652,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001108,
+    "llm_seconds": 4.97,
+    "cached_calls": 0,
+    "wall_seconds": 5.71
+   }
+  },
+  {
+   "accession": "0001140361-25-024755",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-03",
+   "acceptance": "2025-07-03T13:29:54.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024755/0001140361-25-024755-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Olo Inc. reports that on July 3, 2025 it entered into a merger agreement with Project Hospitality Parent, LLC, under which each share of Class A and Class B common stock converts into the right to receive $10.25 in cash, and describes the treatment of equity awards.",
+    "evidence": "will be automatically canceled and converted into the right to receive $10.25 in cash without interest (the \u201cMerger Consideration\u201d)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-07-03",
+    "forecast_close": "2025-09-08",
+    "forecast_days": 66.5,
+    "remaining_days": 66.5,
+    "stated_closing": "by the end of calendar year 2025",
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3863,
+    "output_tokens": 1003,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000911,
+    "llm_seconds": 5.8,
+    "cached_calls": 0,
+    "wall_seconds": 5.82
+   }
+  },
+  {
+   "accession": "0001140361-25-024914",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:45.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024914/0001140361-25-024914-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Olo's DEFA14A soliciting material, filed 2025-07-07, is a social-media and press-release pointer that repeats the Thoma Bravo deal announced 2025-07-03 and notes that a proxy statement will be filed later. It adds no new terms, filings, approvals, or other deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3811,
+    "output_tokens": 398,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000602,
+    "llm_seconds": 3.45,
+    "cached_calls": 0,
+    "wall_seconds": 3.47
+   }
+  },
+  {
+   "accession": "0001140361-25-024915",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:46.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024915/0001140361-25-024915-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Olo filed an employee Slack message as soliciting material that repeats the already-announced agreement to be acquired by Thoma Bravo, adds no new deal terms, and points to the earlier press release.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3800,
+    "output_tokens": 247,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000525,
+    "llm_seconds": 2.71,
+    "cached_calls": 0,
+    "wall_seconds": 2.73
+   }
+  },
+  {
+   "accession": "0001140361-25-024916",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:47.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024916/0001140361-25-024916-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "An employee memo filed as soliciting material restates the previously announced Thoma Bravo acquisition and its expected end-2025 closing, with no new terms, timing, approvals, or deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3649,
+    "output_tokens": 495,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00063,
+    "llm_seconds": 3.75,
+    "cached_calls": 0,
+    "wall_seconds": 3.77
+   }
+  },
+  {
+   "accession": "0001140361-25-024917",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:48.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024917/0001140361-25-024917-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is a customer letter from Olo's CEO, filed as soliciting material, that repeats the already-announced Thoma Bravo acquisition and says closing is expected by end of 2025, with no new terms, approvals, votes, or other deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3673,
+    "output_tokens": 331,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000551,
+    "llm_seconds": 2.99,
+    "cached_calls": 0,
+    "wall_seconds": 3.0
+   }
+  },
+  {
+   "accession": "0001140361-25-024918",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:48.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024918/0001140361-25-024918-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The CEO's LinkedIn post, filed as soliciting material, repeats the already-announced Thoma Bravo acquisition and reports no new terms, approvals, or deal milestones.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3832,
+    "output_tokens": 292,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000552,
+    "llm_seconds": 3.01,
+    "cached_calls": 0,
+    "wall_seconds": 3.04
+   }
+  },
+  {
+   "accession": "0001140361-25-024919",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:49.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024919/0001140361-25-024919-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The DEFA14A is a soliciting-material communication from Olo's CEO that references the Thoma Bravo deal in general terms and links to a social media post. It adds no new deal terms, timing, approvals, or other material developments beyond the announced merger and standard forward-looking and proxy-solicitation boilerplate.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3751,
+    "output_tokens": 335,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000563,
+    "llm_seconds": 3.65,
+    "cached_calls": 0,
+    "wall_seconds": 3.67
+   }
+  },
+  {
+   "accession": "0001140361-25-024920",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:50.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024920/0001140361-25-024920-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This is an employee FAQ filed as soliciting material that repeats the already-announced deal terms (Thoma Bravo, $10.25 all-cash, expected close by year-end, stockholder vote required) and gives no new deal milestone, date, or term.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3572,
+    "output_tokens": 557,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000652,
+    "llm_seconds": 4.15,
+    "cached_calls": 0,
+    "wall_seconds": 4.17
+   }
+  },
+  {
+   "accession": "0001140361-25-024921",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:51.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024921/0001140361-25-024921-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The DEFA14A is soliciting material that reposts the July 3, 2025 announcement of the Thoma Bravo acquisition and its boilerplate forward-looking and proxy-solicitation language, without new deal terms, timing, approvals, or filings about the merger.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3870,
+    "output_tokens": 252,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000537,
+    "llm_seconds": 2.83,
+    "cached_calls": 0,
+    "wall_seconds": 2.85
+   }
+  },
+  {
+   "accession": "0001140361-25-024922",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:51.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024922/0001140361-25-024922-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is a soliciting letter to Olo's partners repeating the already-announced Thoma Bravo acquisition and the expected end-of-2025 closing, with no new terms, approvals, votes or other deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3673,
+    "output_tokens": 371,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000571,
+    "llm_seconds": 3.32,
+    "cached_calls": 0,
+    "wall_seconds": 3.35
+   }
+  },
+  {
+   "accession": "0001140361-25-024923",
+   "form": "DEFA14A",
+   "filing_date": "2025-07-07",
+   "acceptance": "2025-07-03T23:44:52.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125024923/0001140361-25-024923-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This DEFA14A is an internal employee FAQ filed as soliciting material, restating the already-announced terms of the all-cash $10.25 per share acquisition by Thoma Bravo, the expected year-end closing, and the required stockholder vote, with no new date, amendment, financing change, or regulatory development.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3567,
+    "output_tokens": 499,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000622,
+    "llm_seconds": 3.98,
+    "cached_calls": 0,
+    "wall_seconds": 4.0
+   }
+  },
+  {
+   "accession": "0001140361-25-027600",
+   "form": "PREM14A",
+   "filing_date": "2025-07-28",
+   "acceptance": "2025-07-28T20:29:58.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125027600/0001140361-25-027600-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-FILING FEES",
+     "filename": "ny20051506x1_exfees.htm",
+     "description": "FILING FEES TABLE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_goldmansachs.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_olo.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20051506x1_pc01.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20051506x1_pc02.jpg",
+     "description": ""
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Olo filed its first preliminary proxy statement for a special stockholder meeting to vote on the $10.25-per-share cash merger with Thoma Bravo affiliate Project Hospitality Parent, LLC; the meeting, record date and current share price are still blank.",
+    "evidence": "You are cordially invited to attend a special meeting of the stockholders of Olo Inc., a Delaware corporation",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-07-03",
+    "forecast_close": "2025-09-08",
+    "forecast_days": 66.5,
+    "remaining_days": 66.5,
+    "stated_closing": "by the end of calendar year 2025",
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 138213,
+    "output_tokens": 3142,
+    "cache_read_tokens": 116197,
+    "cost_usd": 0.005484,
+    "llm_seconds": 36.07,
+    "cached_calls": 0,
+    "wall_seconds": 63.34
+   }
+  },
+  {
+   "accession": "0001431695-25-000022",
+   "form": "8-K",
+   "filing_date": "2025-08-04",
+   "acceptance": "2025-08-04T20:12:39.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000143169525000022/0001431695-25-000022-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "oloq22025exhibit991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "olo-20250804.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "olo-20250804_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "olo-20250804_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001431695-25-000022-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "olo-20250804_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This 8-K furnishes Olo's Q2 2025 earnings release and restates the previously announced Thoma Bravo merger terms ($10.25 cash, expected close by end of 2025, subject to shareholder and regulatory approvals), along with boilerplate proxy-solicitation legends that reference the July 28, 2025 preliminary proxy filing; it reports no new deal-specific development.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4723,
+    "output_tokens": 712,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000873,
+    "llm_seconds": 4.94,
+    "cached_calls": 0,
+    "wall_seconds": 4.96
+   }
+  },
+  {
+   "accession": "0001431695-25-000024",
+   "form": "10-Q",
+   "filing_date": "2025-08-04",
+   "acceptance": "2025-08-04T20:21:32.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000143169525000024/0001431695-25-000024-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000315066-25-002183",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-08-07",
+   "acceptance": "2025-08-07T14:16:27.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000031506625002183/0000315066-25-002183-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-029741",
+   "form": "DEFM14A",
+   "filing_date": "2025-08-08",
+   "acceptance": "2025-08-08T12:00:19.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125029741/0001140361-25-029741-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_goldmansachs.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_olo.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20051506x2_pc01.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20051506x2_pc02.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "sig_noahhglass.jpg",
+     "description": ""
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_date",
+     "name": "Shareholder meeting",
+     "before": null,
+     "after": "2025-09-09",
+     "quote": "The Special Meeting will take place virtually on September 9, 2025, at 9:00 a.m., Eastern Time.",
+     "section": "DEFM14A (main document) DEFM14A (part 9/309)",
+     "source": {
+      "accession": "0001140361-25-029741",
+      "form": "DEFM14A",
+      "filing_date": "2025-08-08",
+      "by": "update"
+     }
+    },
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": "by the end of calendar year 2025",
+     "after": "as soon as practicable, and in any event within three business days following the satisfaction or waiver of all conditions to the Closing",
+     "quote": "The Closing will take place as soon as practicable (and, in any event, within three business days, following the satisfaction or waiver of all conditions to the Closing",
+     "section": "DEFM14A (main document) DEFM14A",
+     "source": {
+      "accession": "0001140361-25-029741",
+      "form": "DEFM14A",
+      "filing_date": "2025-08-08",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Olo definitive proxy sets September 9 shareholder vote",
+     "what_changed": "Olo's DEFM14A says the virtual Special Meeting will take place on September 9, 2025, at 9:00 a.m., Eastern Time; the meeting date was not stated before. The closing language changed from \"by the end of calendar year 2025\" to \"as soon as practicable, and in any event within three business days following the satisfaction or waiver of all conditions to the Closing\". The forecast close moved from 2025-09-08 to 2025-09-06.",
+     "so_what": "The vote date is now fixed, and the forecast close of 2025-09-06 sits ahead of the previously stated year-end target; no price or spread is in FACTS, so returns cannot be updated."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Olo Inc.",
+      "buyer": "Project Hospitality Parent, LLC",
+      "announced": "2025-07-03"
+     },
+     "filing": {
+      "form": "DEFM14A",
+      "filed": "2025-08-08",
+      "filed_by": [
+       "Olo Inc."
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder meeting",
+       "before": "not stated",
+       "after": "2025-09-09",
+       "quote": "The Special Meeting will take place virtually on September 9, 2025, at 9:00 a.m., Eastern Time."
+      },
+      {
+       "field": "Stated expected closing",
+       "before": "by the end of calendar year 2025",
+       "after": "as soon as practicable, and in any event within three business days following the satisfaction or waiver of all conditions to the Closing",
+       "quote": "The Closing will take place as soon as practicable (and, in any event, within three business days, following the satisfaction or waiver of all conditions to the Closing"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-09-08",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "by the end of calendar year 2025"
+     },
+     "after": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-09-09",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A (part 9/309)",
+      "quote": "The Special Meeting will take place virtually on September 9, 2025, at 9:00 a.m., Eastern Time.",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "as soon as practicable, and in any event within three business days following the satisfaction or waiver of all conditions to the Closing",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A",
+      "quote": "The Closing will take place as soon as practicable (and, in any event, within three business days, following the satisfaction or waiver of all conditions to the Closing",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-9": {
+      "label": "DEFM14A (main document) DEFM14A (part 9/309)",
+      "text": "The Special Meeting will take place virtually on September 9, 2025, at 9:00 a.m., Eastern Time. There will not be a physical meeting location. Company Stockholders will be able to virtually attend and vote at the Special Meeting by visiting www.virtualshareholdermeeting.com/OLO2025SM and by using the 16-digit control number included in their proxy materials. For purposes of attendance at the Special Meeting, all references in this proxy statement to \u201cpresent\u201d shall mean virtually present at the Special Meeting.\n\nQ:\n\nWho is entitled to vote at the Special Meeting?\n\nA:\n\nOnly stockholders of record of Company Shares as of the close of business on August 4, 2025 will be entitled to notice of, and to vote at, the Special Meeting. As of the close of business on the Record Date, there were 169,700,960 Company Shares outstanding. Each outstanding Company Share on that date will entitle its holder to one vote, virtually or by proxy, on all matters to be voted on at the Special Meeting.\n\nQ:\n\nWhat are Company Stockholders being asked to vote on at the Special Meeting?\n\nA:\n\nYou are being asked to consider and vote on the following proposals:\n\n\u2022\n\nThe Merger Proposal\u037e\n\n\u2022\n\nA proposal to approve, on a non-binding, advisory basis, certain compensation that may be paid or become payable to the Company\u2019s named executive officers in connection with the Merger (the \u201cCompensation Proposal\u201d)\u037e and\n\n\u2022\n\nA proposal to approve the adjournment of the Special Meeting to a later date or dates, if necessary or appropriate, to solicit additional proxies if there are insufficient votes virtually or by proxy to adopt the Merger Proposal at the time of the Special Meeting (the \u201cAdjournment Proposal\u201d).\n\nPursuant to Olo\u2019s amended and restated bylaws (the \u201cBylaws\u201d), the only business that will be transacted at the Special Meeting are the Merger Proposal, the Compensation Proposal and the Adjournment Proposal, as stated in the accompanying notice of the Special Meeting.\n\nQ:\n\nHave any Company Stockholders agreed to vote for the Merger Proposal?\n\nA:\n\nOn July 3, 2025, certain of the Company Stockholders (the \u201cSupporting Stockholders\u201d), who beneficially owned, collectively, approximately 30% (without giving effect to any exercise or vesting of Olo Stock Options, Olo RSUs or Olo PSUs, each as described under \u201cThe Merger Agreement\u2014Treatment of Equity Awards\u201d) of the outstanding Company Shares and approximately 78.5% (without giving effect to any exercise or vesting of Olo Stock Options, Olo RSUs or Olo PSUs) of the total voting power of the Company as of July 3, 2025, entered into support agreements with Olo, Project Hospitality Parent, and Merger Sub (the \u201cSupport Agreements\u201d), pursuant to which each of the Supporting Stockholders agreed, among other things, to vote all of their Company Shares in favor of the Merger Proposal, subject to the terms and conditions contained in the Support Agreements. Our directors and executive officers have informed us that they currently intend to vote all of their Company Shares \u201cFOR\u201d the Merger Proposal.\n\n2\n\nTABLE OF CONTENTS\n\nQ:\n\nWhat vote is required to approve the proposal to adopt the Merger Agreement?\n\nA:\n"
+     },
+     "D1-126": {
+      "label": "DEFM14A (main document) DEFM14A (part 126/309)",
+      "text": "The Closing will take place as soon as practicable (and, in any event, within three business days, following the satisfaction or waiver of all conditions to the Closing (as described in the section of this proxy statement captioned \u201c\u2014Conditions to the Closing of the Merger\u201d)) (other than those conditions that by their nature are to be satisfied at the Closing, but subject to the satisfaction or waiver of such conditions), unless the Merger Agreement has been terminated pursuant to its terms or unless another time or date is agreed to in writing by the parties to the Merger Agreement. On the Closing Date, the parties will execute and deliver a certificate of merger with the Secretary of State for the State of Delaware for filing as provided under the DGCL. The Merger will become effective upon the filing and acceptance for record of the certificate of merger, or at such other time as may be agreed by the parties in writing and specified in the certificate of merger.\n\nDirectors and Officers\u037e Certificate of Incorporation\u037e Bylaws\n\nFrom and after the Effective Time, all rights, privileges, immunities, powers and franchises of Olo and Merger Sub will vest in the Surviving Corporation, and all of the debts, liabilities and duties of Olo and Merger Sub will become the debts, liabilities and duties of the Surviving Corporation.\n\n76\n\nTABLE OF CONTENTS\n\nUnder the Merger Agreement, the directors of Merger Sub immediately prior to the Effective Time will be the directors of the Surviving Corporation from and after the Effective Time, and the officers of Olo immediately prior to the Effective Time will be the officers of the Surviving Corporation from and after the Effective Time, each to hold office until the earlier of their death, resignation, removal or until their respective successors are duly elected and qualified in accordance with the certificate of incorporation and bylaws of the Surviving Corporation and applicable law. At the Effective Time, the certificate of incorporation of Olo will be amended and restated to read in its entirety as set forth in Exhibit A to the Merger Agreement, and the by-laws of Olo will be amended and restated to read in their entirety as set forth in Exhibit B to the Merger Agreement, and each will govern the Surviving Corporation until, subject to the indemnification requirements provided by the Merger Agreement, amended in accordance with applicable law.\n\nMerger Consideration\n\nCompany Shares\n\nAt the Effective Time, other than the Excluded Shares, each Company Share issued and outstanding immediately prior to the Effective Time will be automatically canceled and converted into the right to receive the Merger Consideration. As of the Effective Time, all such Company Shares will no longer be issued and outstanding and will automatically be canceled and will cease to exist, and each holder of such Company Shares will cease to have any rights with respect thereto, except the right to receive the Merger Consideration in accordance with the Merger Agreement.\n\nAt the Effective Time, each Company Share held in the treasury of Olo or any of its subsidiaries and any Company Shares owned by Project Hospitality Parent or Merger Sub immediately prior to the Effective Time will automatically be canceled and cease to exist and no consideration will be delivered in exchange therefor.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "Olo's definitive proxy statement sets a virtual special meeting for September 9, 2025 to vote on the $10.25 cash merger with Thoma Bravo-affiliated Project Hospitality Parent, with an August 4, 2025 record date.",
+    "evidence": "to be held virtually on September 9, 2025 at 9:00 a.m., Eastern Time (including any adjournments or postponements thereof, the \u201cSpecial Meeting\u201d)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-08-08",
+    "forecast_close": "2025-09-06",
+    "forecast_days": 64.6,
+    "remaining_days": 28.6,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 152933,
+    "output_tokens": 3932,
+    "cache_read_tokens": 128870,
+    "cost_usd": 0.010967,
+    "llm_seconds": 42.81,
+    "cached_calls": 0,
+    "wall_seconds": 69.6
+   }
+  },
+  {
+   "accession": "0001140361-25-031259",
+   "form": "4",
+   "filing_date": "2025-08-14",
+   "acceptance": "2025-08-14T20:30:33.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125031259/0001140361-25-031259-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-031746",
+   "form": "8-K",
+   "filing_date": "2025-08-18",
+   "acceptance": "2025-08-18T20:13:29.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125031746/0001140361-25-031746-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "olo-20250815.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "olo-20250815_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "olo-20250815_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-031746-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20054137_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01"
+   ],
+   "changes": [
+    {
+     "field": "approvals_received",
+     "name": "Approvals received",
+     "before": null,
+     "after": [
+      "HSR waiting period early termination granted by FTC"
+     ],
+     "quote": "On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period.",
+     "section": "Section 8-K (main document) 8-K (part 1/4)",
+     "source": {
+      "accession": "0001140361-25-031746",
+      "form": "8-K",
+      "filing_date": "2025-08-18",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Olo receives FTC early termination of HSR waiting period",
+     "what_changed": "In an 8-K filed 2025-08-18, Olo Inc. disclosed that on August 15, 2025, the FTC granted early termination of the HSR waiting period. Before this filing, no approvals were stated.",
+     "so_what": "The HSR antitrust waiting period is cleared, but the forecast close stays 2025-09-06 and no price or spread is available to show a return impact."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Olo Inc.",
+      "buyer": "Project Hospitality Parent, LLC",
+      "announced": "2025-07-03"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-08-18",
+      "filed_by": [
+       "Olo Inc."
+      ]
+     },
+     "events": [
+      "approval received"
+     ],
+     "changes": [
+      {
+       "field": "Approvals received",
+       "before": "not stated",
+       "after": "HSR waiting period early termination granted by FTC",
+       "quote": "On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "approval received"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period early termination granted by FTC"
+      ],
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/4)",
+      "quote": "On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/4)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d)\n\nof the Securities Exchange Act of 1934\n\nDate of Report (Date of Earliest Event Reported): August 15, 2025\n\nOLO INC.\n\n(Exact name of registrant as specified in its charter)\n\nDelaware\n\n001-40213\n\n20-2971562\n\n(State or other jurisdiction of incorporation)\n\n(Commission File Number)\n\n(I.R.S. Employer Identification No.)\n\nOlo Inc.\n\n285 Fulton Street\n\nOne World Trade Center, 82nd Floor\n\nNew York, New York 10007\n\n(Address of principal executive offices, including zip code)\n\n(212) 260-0895\n\nRegistrant\u2019s telephone number, including area code\n\nNot Applicable\n\n(Former name or former address, if changed since last report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions\n(see General Instruction A.2. below):\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading Symbol(s)\n\nName of each exchange on which registered\n\nClass A Common Stock, $0.001 par value per share\n\nOLO\n\nThe New York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2\nof the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised\nfinancial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 8.01.\n\nOther Events.\n\nAs previously disclosed, on July 3, 2025, Olo Inc., a Delaware corporation (the \u201cCompany\u201d), entered into an Agreement\nand Plan of Merger (the \u201cMerger Agreement\u201d) with Project Hospitality Parent, LLC, a Delaware limited liability company (\u201cParent\u201d), and Project Hospitality Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of Parent (\u201cMerger\nSub\u201d), pursuant to which Merger Sub will merge with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a wholly-owned subsidiary of Parent.\n\nThe completion of the Merger is conditioned upon, among other things, the expiration or termination of the required waiting period applicable to the\nconsummation of the Merger under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended (the \u201cHSR Waiting Period\u201d). On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period.\n\nThe completion of the Merger remains subject to the satisfaction or waiver of other customary closing conditions specified in the Merger Agreement,\nincluding the adoption of the Merger Agreement by the Company\u2019s stockholders. As previously disclosed, the special stockholder meeting to consider adoption of the Merger Agreement has been scheduled to be held virtually on September 9, 2025 at 9:00 a.m. Eastern Time.\n\nForward Looking Statements\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received"
+    ],
+    "summary": "The FTC granted early termination of the HSR Waiting Period on August 15, 2025, removing a key regulatory condition to closing; the stockholder meeting on September 9, 2025 was already disclosed.",
+    "evidence": "On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-08-18",
+    "forecast_close": "2025-09-06",
+    "forecast_days": 64.6,
+    "remaining_days": 18.6,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 21087,
+    "output_tokens": 1527,
+    "cache_read_tokens": 10768,
+    "cost_usd": 0.005536,
+    "llm_seconds": 18.29,
+    "cached_calls": 0,
+    "wall_seconds": 18.8
+   }
+  },
+  {
+   "accession": "0001140361-25-031770",
+   "form": "DEFA14A",
+   "filing_date": "2025-08-18",
+   "acceptance": "2025-08-18T20:49:51.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125031770/0001140361-25-031770-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "approvals_received",
+     "name": "Approvals received",
+     "before": [
+      "HSR waiting period early termination granted by FTC"
+     ],
+     "after": [
+      "HSR waiting period early termination granted by FTC",
+      "HSR waiting period expired (FTC granted early termination on August 15, 2025)"
+     ],
+     "quote": "On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period.",
+     "section": "DEFA14A (main document) DEFA14A (part 2/4)",
+     "source": {
+      "accession": "0001140361-25-031770",
+      "form": "DEFA14A",
+      "filing_date": "2025-08-18",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Olo: FTC grants early termination of HSR waiting period",
+     "what_changed": "Olo Inc. said in a DEFA14A filed 2025-08-18 that the FTC granted early termination of the HSR waiting period on August 15, 2025. The approvals field already listed early termination, and now also shows the HSR waiting period as expired.",
+     "so_what": "The U.S. antitrust waiting period no longer stands in the way of the $10.25 offer, and the forecast close is unchanged at 2025-09-06; no price or spread was available to update returns."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Olo Inc.",
+      "buyer": "Project Hospitality Parent, LLC",
+      "announced": "2025-07-03"
+     },
+     "filing": {
+      "form": "DEFA14A",
+      "filed": "2025-08-18",
+      "filed_by": [
+       "Olo Inc."
+      ]
+     },
+     "events": [
+      "approval received"
+     ],
+     "changes": [
+      {
+       "field": "Approvals received",
+       "before": "HSR waiting period early termination granted by FTC",
+       "after": "HSR waiting period early termination granted by FTC, HSR waiting period expired (FTC granted early termination on August 15, 2025)",
+       "quote": "On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "approval received"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired (FTC granted early termination on August 15, 2025)"
+      ],
+      "status": "pass",
+      "section_label": "DEFA14A (main document) DEFA14A (part 2/4)",
+      "quote": "On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "DEFA14A (main document) DEFA14A (part 2/4)",
+      "text": "the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a wholly-owned subsidiary of Parent.\n\nThe completion of the Merger is conditioned upon, among other things, the expiration or termination of the required waiting period applicable to the consummation of the Merger under the\nHart-Scott-Rodino Antitrust Improvements Act of 1976, as amended (the \u201cHSR Waiting Period\u201d). On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period.\n\nThe completion of the Merger remains subject to the satisfaction or waiver of other customary closing conditions specified in the Merger Agreement, including the adoption of the Merger\nAgreement by the Company\u2019s stockholders. As previously disclosed, the special stockholder meeting to consider adoption of the Merger Agreement has been scheduled to be held virtually on September 9, 2025 at 9:00 a.m. Eastern Time.\n\nForward Looking Statements\n\nThis communication contains and the Company\u2019s other filings and press releases may contain forward-looking statements, which include all statements that do not relate solely to historical or current facts,\nsuch as statements regarding our expectations, intentions or strategies regarding the future. In some cases, you can identify forward-looking statements by the following words: \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cwould,\u201d \u201cshould,\u201d \u201cexpect,\u201d\n\u201cintend,\u201d \u201cplan,\u201d \u201canticipate,\u201d \u201cbelieve,\u201d \u201cestimate,\u201d \u201cpredict,\u201d \u201cproject,\u201d \u201caim,\u201d \u201cpotential,\u201d \u201ccontinue,\u201d \u201congoing,\u201d \u201cgoal,\u201d \u201ccan,\u201d \u201cseek,\u201d \u201ctarget\u201d or the negative of these terms or other similar expressions, although not all\nforward-looking statements contain these words. These forward-looking statements are based on management\u2019s current beliefs, as well as assumptions made by, and information currently available to, the Company, all of which are subject to\nchange. Because such statements are based on expectations as to future financial and operating results and are not statements of fact, actual results may differ materially from those projected and are subject to a number of known and\nunknown risks and uncertainties, including: (i) the risk that the proposed Merger may not be completed in a timely manner or at all, which may adversely affect the Company\u2019s business and the price of the Company\u2019s Class A Common Stock and\nClass B Common Stock; (ii) the failure to satisfy any of the conditions to the consummation of the Merger, including the receipt of certain regulatory approvals; (iii) the occurrence of any fact, event, change, development or circumstance\nthat could give rise to the termination of the Merger Agreement with Parent and Merger Sub, including in circumstances requiring the Company to pay a termination fee; (iv) the effect of the announcement or pendency of the proposed\ntransaction on the Company\u2019s business relationships, operating results and business generally; (v) risks that the proposed transaction disrupts the Company\u2019s current plans and operations; (vi) the Company\u2019s ability to retain and hire key\npersonnel and maintain relationships with key business partners and customers, and others with whom it does business, in light of the proposed transaction; (vii) risks related to diverting management\u2019s attention from the Company\u2019s ongoing\nbusiness operations; (viii) unexpected costs, charges or expenses resulting from the proposed Merger; (ix) potential litigation relating to the Merger that could be instituted against the parties to the Merger Agreement or their"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received"
+    ],
+    "summary": "Olo reports that the FTC granted early termination of the HSR waiting period on August 15, 2025, clearing a key regulatory condition, while the stockholder meeting on September 9, 2025 (previously disclosed) and other closing conditions remain.",
+    "evidence": "On August 15, 2025, the U.S. Federal Trade Commission granted early termination of the HSR Waiting Period.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-08-18",
+    "forecast_close": "2025-09-06",
+    "forecast_days": 64.6,
+    "remaining_days": 18.6,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 24979,
+    "output_tokens": 1299,
+    "cache_read_tokens": 14825,
+    "cost_usd": 0.005822,
+    "llm_seconds": 17.97,
+    "cached_calls": 0,
+    "wall_seconds": 18.52
+   }
+  },
+  {
+   "accession": "0001076809-25-000101",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-08-20",
+   "acceptance": "2025-08-20T21:22:40.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000107680925000101/0001076809-25-000101-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-110949",
+   "form": "4",
+   "filing_date": "2025-08-22",
+   "acceptance": "2025-08-22T20:05:17.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000095017025110949/0000950170-25-110949-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-033224",
+   "form": "8-K",
+   "filing_date": "2025-08-28",
+   "acceptance": "2025-08-28T21:20:43.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125033224/0001140361-25-033224-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "olo-20250828.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "olo-20250828_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "olo-20250828_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-033224-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20054803_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01"
+   ],
+   "changes": [
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": null,
+     "after": "Stockholder complaints (Conners, Thompson and Herzog) in New York state court against Olo, its board, Thoma Bravo and the Project Hospitality entities allege misleading or omitted proxy disclosures and seek to enjoin the stockholder vote or closing; Herzog is in Supreme Court, Westchester County. Olo says the claims lack merit and it intends to defend vigorously; it supplemented proxy disclosures to moot them.",
+     "quote": "in the Supreme Court of New York, Westchester County, captioned Herzog v. Cancel, et al., No. 69023/2025",
+     "section": "Section 8-K (main document) 8-K (part 2/9)",
+     "source": {
+      "accession": "0001140361-25-033224",
+      "form": "8-K",
+      "filing_date": "2025-08-28",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "litigation",
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Olo discloses stockholder suits over proxy; supplemental disclosures filed to moot them",
+     "what_changed": "Olo's 8-K discloses stockholder complaints (Conners, Thompson and Herzog) in New York state court against Olo, its board, Thoma Bravo and the Project Hospitality entities. They allege misleading or omitted proxy disclosures and seek to enjoin the stockholder vote or closing. Olo says the claims lack merit, intends to defend vigorously, and supplemented its proxy disclosures to moot them.",
+     "so_so": "x"
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Olo Inc.",
+      "buyer": "Project Hospitality Parent, LLC",
+      "announced": "2025-07-03"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-08-28",
+      "filed_by": [
+       "Olo Inc."
+      ]
+     },
+     "events": [
+      "litigation",
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Litigation",
+       "before": "not stated",
+       "after": "Stockholder complaints (Conners, Thompson and Herzog) in New York state court against Olo, its board, Thoma Bravo and the Project Hospitality entities allege misleading or omitted proxy disclosures and seek to enjoin the stockholder vote or closing; Herzog is in Supreme Court, Westchester County. Olo says the claims lack merit and it intends to defend vigorously; it supplemented proxy disclosures to moot them.",
+       "quote": "in the Supreme Court of New York, Westchester County, captioned Herzog v. Cancel, et al., No. 69023/2025"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "litigation",
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "litigation": {
+      "value": "Stockholder complaints (Conners, Thompson and Herzog) in New York state court against Olo, its board, Thoma Bravo and the Project Hospitality entities allege misleading or omitted proxy disclosures and seek to enjoin the stockholder vote or closing; Herzog is in Supreme Court, Westchester County. Olo says the claims lack merit and it intends to defend vigorously; it supplemented proxy disclosures to moot them.",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/9)",
+      "quote": "in the Supreme Court of New York, Westchester County, captioned Herzog v. Cancel, et al., No. 69023/2025",
+      "reasons": []
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/9)",
+      "text": "Directors, Thoma Bravo, L.P., Thoma Bravo Discover Fund IV, L.P., Project Hospitality Parent, LLC, and Project Hospitality Merger Sub, Inc. in the Supreme Court of New York, Westchester County, captioned Herzog v. Cancel, et al., No. 69023/2025 (the Conners, Thompson, and Herzog complaints collectively, the \u201cComplaints\u201d). The Complaints assert claims for negligent misrepresentation and\nconcealment and negligence in violation of New York State common law for purportedly misrepresenting and/or omitting material information from the definitive proxy statement on Schedule 14A filed with the Securities and Exchange Commission\n(\u201cSEC\u201d) on August 8, 2025 (as such may be supplemented from time to time, the \u201cDefinitive Proxy Statement\u201d). The Herzog complaint also asserts claims for violation of the Illinois Securities Act against Thoma Bravo, L.P., Thoma Bravo Discover\nFund IV, L.P., Project Hospitality Parent, LLC, and Project Hospitality Merger Sub, Inc. The Complaints generally seek, among other things, an injunction enjoining the stockholder vote or closing of the stockholder vote, an order requiring the\ndisclosure of additional information regarding the Merger, rescission of the Merger if consummated, costs of the action, including attorneys\u2019 fees and experts\u2019 fees and expenses, and/or damages and expenses in an unspecified amount.\n\nMoreover, in connection with the Merger, the Company has received demand letters from purported stockholders seeking additional disclosures in the Definitive Proxy\nStatement (the \u201cDemands\u201d).\n\nThe Company cannot predict the outcome of any litigation, the Complaints or the Demands. The Company and the individual defendants intend to vigorously defend\nagainst the Complaints, Demands and any subsequently filed complaints or similar actions. It is possible additional demand letters may be received or that other lawsuits may be filed arising from the Merger between August 28, 2025 and\nconsummation of the Merger. Absent new or significantly different allegations, the Company will not necessarily disclose such additional filings or demand letters.\n\nThe Company believes that the allegations in the Complaints and Demands are without merit and supplemental disclosures are not required or necessary under applicable\nlaws. Nevertheless, in order to moot the disclosure claims and avoid nuisance and possible expense and business delays, the Company has determined voluntarily to supplement certain disclosures in the Definitive Proxy Statement with the supplemental\ndisclosures set forth below (the \u201cSupplemental Disclosures\u201d). Nothing in the Supplemental Disclosures shall be deemed an admission of the legal merit of the Complaints or Demands described above or of the necessity or materiality under applicable\nlaws of any of the disclosures set forth herein. To the contrary, the Company specifically denies all allegations in the Complaints and Demands that any additional disclosure was or is required or is material.\n\nSupplemental Disclosures\n\nThe following supplemental disclosures should be read in conjunction with the Definitive Proxy Statement, which should be read in its entirety as supplemented. The\ninclusion in this supplement to the Definitive Proxy Statement of certain information should not be regarded as an indication that any of the Company or its directors, affiliates, officers, or other representatives, or any other recipient of this"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "litigation",
+     "proxy_or_tender_document"
+    ],
+    "summary": "Olo disclosed three stockholder complaints filed August 18-19, 2025, plus demand letters, alleging misstatements in the August 8 definitive proxy, and voluntarily supplemented that proxy to moot the disclosure claims. The complaints seek to enjoin the stockholder vote.",
+    "evidence": "The Complaints generally seek, among other things, an injunction enjoining the stockholder vote or closing of the stockholder vote",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-08-28",
+    "forecast_close": "2025-09-06",
+    "forecast_days": 64.6,
+    "remaining_days": 10.0,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 12,
+    "input_tokens": 136288,
+    "output_tokens": 5902,
+    "cache_read_tokens": 112343,
+    "cost_usd": 0.013752,
+    "llm_seconds": 47.46,
+    "cached_calls": 0,
+    "wall_seconds": 84.74
+   }
+  },
+  {
+   "accession": "0001140361-25-033226",
+   "form": "DEFA14A",
+   "filing_date": "2025-08-28",
+   "acceptance": "2025-08-28T21:21:55.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125033226/0001140361-25-033226-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "litigation",
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "litigation": {
+      "value": "Purported Olo stockholders filed complaints in New York State Supreme Court (New York County and Westchester County, the latter also naming Thoma Bravo entities and the buyer) alleging negligent misrepresentation and concealment in the definitive proxy statement, seeking among other things an injunction against the stockholder vote or closing. Company intends to vigorously defend; no ruling reported.",
+      "status": "pass",
+      "section_label": "DEFA14A (main document) DEFA14A (part 2/9)",
+      "quote": "On August 18, 2025 and August 19, 2025, purported Company stockholders filed complaints in the Supreme Court of the State of New York, New York County against the Company and the members of the Company\u2019s Board",
+      "reasons": []
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "DEFA14A (main document) DEFA14A (part 2/9)",
+      "text": "Hospitality Parent, LLC, a Delaware limited liability company (\u201cProject Hospitality Parent\u201d or \u201cParent\u201d) and Project Hospitality Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of Project Hospitality Parent (\u201cMerger\nSub\u201d), pursuant to which Merger Sub will be merged with and into Olo (the \u201cMerger\u201d), with Olo surviving the merger as a wholly-owned subsidiary of Project Hospitality Parent. Project Hospitality Parent and Merger Sub are each affiliated\nwith Thoma Bravo Discover Fund IV, L.P. (the \u201cThoma Bravo Fund\u201d), and Parent, Merger Sub and the Thoma Bravo Fund are each affiliated with Thoma Bravo, L.P. (\u201cThoma Bravo\u201d).\n\nCertain Litigation\n\nOn August 18, 2025 and August 19, 2025, purported Company stockholders filed complaints in the Supreme Court of the State of New York, New York County against the Company and the members of the Company\u2019s Board of Directors, captioned\nConners v. Olo Inc., et al., No. 654927/2025 and Thompson v. Olo Inc., et al., No. 161043/2025. On August 18, 2025, another purported Company stockholder\nfiled a complaint against the Company, the members of the Company\u2019s Board of Directors, Thoma Bravo, L.P., Thoma Bravo Discover Fund IV, L.P., Project Hospitality Parent, LLC, and Project Hospitality Merger Sub, Inc. in the Supreme\nCourt of New York, Westchester County, captioned Herzog v. Cancel, et al., No. 69023/2025 (the Conners, Thompson, and Herzog complaints collectively, the \u201cComplaints\u201d). The Complaints assert\nclaims for negligent misrepresentation and concealment and negligence in violation of New York State common law for purportedly misrepresenting and/or omitting material information from the definitive proxy statement on Schedule 14A\nfiled with the Securities and Exchange Commission (\u201cSEC\u201d) on August 8, 2025 (as such may be supplemented from time to time, the \u201cDefinitive Proxy Statement\u201d). The Herzog complaint also asserts claims for violation of the Illinois\nSecurities Act against Thoma Bravo, L.P., Thoma Bravo Discover Fund IV, L.P., Project Hospitality Parent, LLC, and Project Hospitality Merger Sub, Inc. The Complaints generally seek, among other things, an injunction enjoining the\nstockholder vote or closing of the stockholder vote, an order requiring the disclosure of additional information regarding the Merger, rescission of the Merger if consummated, costs of the action, including attorneys\u2019 fees and experts\u2019\nfees and expenses, and/or damages and expenses in an unspecified amount.\n\nMoreover, in connection with the Merger, the Company has received demand letters from purported stockholders seeking additional disclosures in the Definitive Proxy Statement (the \u201cDemands\u201d).\n\nThe Company cannot predict the outcome of any litigation, the Complaints or the Demands. The Company and the individual defendants intend to vigorously defend against the Complaints, Demands and any subsequently filed complaints or\nsimilar actions. It is possible additional demand letters may be received or that other lawsuits may be filed arising from the Merger between August 28, 2025 and consummation of the Merger. Absent new or significantly different\nallegations, the Company will not necessarily disclose such additional filings or demand letters.\n\nThe Company believes that the allegations in the Complaints and Demands are without merit and supplemental disclosures are not required or necessary under applicable laws. Nevertheless, in order to moot the"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "litigation",
+     "proxy_or_tender_document"
+    ],
+    "summary": "Olo's 8-K-style supplement reports new stockholder complaints (filed August 18-19, 2025) and demand letters over the Definitive Proxy Statement, and voluntarily supplements that proxy with additional disclosures to moot the disclosure claims.",
+    "evidence": "On August 18, 2025 and August 19, 2025, purported Company stockholders filed complaints in the Supreme Court of the State of New York, New York County against the Company",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-08-28",
+    "forecast_close": "2025-09-06",
+    "forecast_days": 64.6,
+    "remaining_days": 10.0,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 12,
+    "input_tokens": 147986,
+    "output_tokens": 4630,
+    "cache_read_tokens": 124882,
+    "cost_usd": 0.006451,
+    "llm_seconds": 40.23,
+    "cached_calls": 0,
+    "wall_seconds": 41.35
+   }
+  },
+  {
+   "accession": "0001921094-25-001098",
+   "form": "144",
+   "filing_date": "2025-09-05",
+   "acceptance": "2025-09-05T20:21:41.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000192109425001098/0001921094-25-001098-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001921094-25-001099",
+   "form": "144",
+   "filing_date": "2025-09-05",
+   "acceptance": "2025-09-05T20:22:58.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000192109425001099/0001921094-25-001099-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001921094-25-001100",
+   "form": "144",
+   "filing_date": "2025-09-05",
+   "acceptance": "2025-09-05T20:24:32.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000192109425001100/0001921094-25-001100-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001921094-25-001101",
+   "form": "144",
+   "filing_date": "2025-09-05",
+   "acceptance": "2025-09-05T20:25:46.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000192109425001101/0001921094-25-001101-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001921094-25-001102",
+   "form": "144",
+   "filing_date": "2025-09-05",
+   "acceptance": "2025-09-05T20:26:51.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000192109425001102/0001921094-25-001102-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034436",
+   "form": "4",
+   "filing_date": "2025-09-09",
+   "acceptance": "2025-09-09T20:30:21.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034436/0001140361-25-034436-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034432",
+   "form": "4",
+   "filing_date": "2025-09-09",
+   "acceptance": "2025-09-09T20:30:23.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034432/0001140361-25-034432-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034433",
+   "form": "4",
+   "filing_date": "2025-09-09",
+   "acceptance": "2025-09-09T20:30:24.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034433/0001140361-25-034433-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034434",
+   "form": "4",
+   "filing_date": "2025-09-09",
+   "acceptance": "2025-09-09T20:30:26.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034434/0001140361-25-034434-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034435",
+   "form": "4",
+   "filing_date": "2025-09-09",
+   "acceptance": "2025-09-09T20:30:28.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034435/0001140361-25-034435-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034459",
+   "form": "8-K",
+   "filing_date": "2025-09-09",
+   "acceptance": "2025-09-09T21:16:03.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034459/0001140361-25-034459-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "olo-20250909.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "olo-20250909_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "olo-20250909_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-034459-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20055297_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.07"
+   ],
+   "changes": [
+    {
+     "field": "vote_result",
+     "name": "Shareholder vote",
+     "before": null,
+     "after": "approved",
+     "quote": "the Merger Proposal was approved by the requisite votes of the Company\u2019s stockholders",
+     "section": "Section 8-K (main document) 8-K (part 2/4)",
+     "source": {
+      "accession": "0001140361-25-034459",
+      "form": "8-K",
+      "filing_date": "2025-09-09",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Olo stockholders approve the merger with Project Hospitality Parent",
+     "what_changed": "In an 8-K filed 2025-09-09, Olo Inc. reported that the Merger Proposal \"was approved by the requisite votes of the Company's stockholders.\" The shareholder vote status moves from not stated to approved. The offer value is unchanged at $10.25.",
+     "so_what": "The stockholder vote is now done, but the forecast close stays at 2025-09-06 and no market price is available in the facts, so spread and return can't be updated."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Olo Inc.",
+      "buyer": "Project Hospitality Parent, LLC",
+      "announced": "2025-07-03"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-09-09",
+      "filed_by": [
+       "Olo Inc."
+      ]
+     },
+     "events": [
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder vote",
+       "before": "not stated",
+       "after": "approved",
+       "quote": "the Merger Proposal was approved by the requisite votes of the Company\u2019s stockholders"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-09-09",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/4)",
+      "quote": "At a special meeting of stockholders of Olo Inc. (the \u201cCompany\u201d or \u201cOlo\u201d) held on September 9, 2025 (the \u201cSpecial Meeting\u201d), the Company\u2019s stockholders voted to adopt the Agreement and Plan of Merger",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/4)",
+      "quote": "the Merger Proposal was approved by the requisite votes of the Company\u2019s stockholders",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/4)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d)\n\nof the Securities Exchange Act of 1934\n\nDate of Report (Date of Earliest Event Reported): September 9, 2025\n\nOLO INC.\n\n(Exact name of registrant as specified in its charter)\n\nDelaware\n001-40213\n\n20-2971562\n\n(State or other jurisdiction of incorporation)\n\n(Commission File Number)\n\n(I.R.S. Employer Identification No.)\n\n285 Fulton Street\n\nOne World Trade Center, 82nd Floor\n\nNew York, NY\n\n(Address of principal executive offices)\n\n10007\n\n(Zip Code)\n\n(212) 260-0895\n\nRegistrant\u2019s telephone number, including area code\n\nNot Applicable\n\n(Former name or former address, if changed since last report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant\nunder any of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\n\nSymbol(s)\n\nName of each exchange\n\non which registered\n\nClass A Common Stock, $0.001 par value per share\n\nOLO\n\nNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this\nchapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new\nor revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 5.07.\n\nSubmission of Matters to a Vote of Security Holders.\n\nAt a special meeting of stockholders of Olo Inc. (the \u201cCompany\u201d or \u201cOlo\u201d) held on September 9, 2025 (the \u201cSpecial Meeting\u201d), the Company\u2019s stockholders voted to adopt the Agreement and Plan of Merger (as it may be amended from time to time, the \u201cMerger Agreement\u201d), dated as of July 3, 2025 by and among the Company, Olo Parent, Inc., a Delaware corporation (\"Parent\") (f/k/a Project Hospitality Parent, LLC),\nand Project Hospitality Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of Parent (\u201cMerger Sub\u201d). Pursuant to the Merger Agreement, Merger Sub will merge with and into the Company (the\n\u201cMerger\u201d), with the Company surviving the Merger as a wholly-owned subsidiary of Parent (the \u201cMerger Proposal\u201d).\n\nAs of the close of business on August 4, 2025, the record date for the Special Meeting, there were 121,063,645 shares of Class A Common Stock, par value of $0.001 per share\n(\u201cClass A Common Stock\u201d) and 48,637,315 shares of Class B Common Stock, par value of $0.001 per share (\u201cClass B Common Stock\u201d, together with the Class A Common Stock, \u201cCompany Shares\u201d) issued and outstanding entitled to vote at the Special Meeting. At the Special Meeting, the holders of a total of 84,127,769 shares of Class A Common Stock and 47,301,400"
+     },
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/4)",
+      "text": "shares of Class B Common Stock, representing 77.44% of the shares Company Shares entitled to vote at the Special Meeting, were represented virtually or by proxy, constituting a quorum.\n\nAt the Special Meeting, the Company\u2019s stockholders considered (i) the Merger Proposal and (ii) a proposal to approve an advisory\n(non-binding) resolution on specified compensation that may be paid or become payable to the named executive officers of Olo in connection with the Merger (the \u201cCompensation Proposal\u201d). The proposal to approve the adjournment of the Special Meeting\nto a later date or dates, if necessary or appropriate, to solicit additional proxies if there are insufficient votes virtually or by proxy to approve the proposal to adopt the Merger Agreement at the time of the Special Meeting (as described in the Company\u2019s definitive proxy statement for the Special Meeting filed with the Securities and Exchange Commission (the \u201cSEC\u201d) on August 8, 2025) was not voted on at the Special\nMeeting because there were sufficient votes to approve the Merger Proposal at the Special Meeting.\n\nThe results with respect to the Merger Proposal and the Compensation Proposal are set forth below.\n\nThe Merger Proposal\n\nThe proposal to approve the Merger requires the affirmative vote of the holders of (i) a majority of the voting power of the outstanding Company Shares,\nvoting together as a single class, pursuant to the General Corporation Law of the State of Delaware entitled to vote thereon (the \u201cMajority Vote\u201d) and (ii) (A) a majority of the voting power of the Class B Common Stock then outstanding, voting\ntogether as a single class, pursuant to Article IV(5) the Company\u2019s Amended and Restated Certificate of Incorporation (the \u201cCharter\u201d) entitled to vote thereon (the \u201cClass B Vote\u201d) and (B) at least 66 2/3% of the voting power of the outstanding\nCompany Shares entitled to vote in the election of directors, voting together as a single class, pursuant to Article VIII of the Charter (the \u201cCharter (Article VIII) Vote\u201d).\n\nThe following votes were cast at the Special Meeting (virtually or by proxy), and based on the results from the Inspector of Election, the Merger Proposal was approved by\nthe requisite votes of the Company\u2019s stockholders:\n\nVotes For\n\nVotes\n\nAgainst\n\nAbstentions\n\nBroker\n\nNon-Votes\n\nMajority Vote\n\n550,001,081\n\n6,905,566\n\n235,122\n\n-\n\nClass B Vote\n\n473,014,000\n\n0\n\n0\n\n-\n\nCharter (Article VIII) Vote\n\n550,001,081\n\n6,905,566\n\n235,122\n\n-\n\nThe Compensation Proposal\n\nThe following\nvotes were cast at the Special Meeting (virtually or by proxy), and based on the results from the Inspector of Election, the Compensation Proposal was approved by the requisite vote of the Company\u2019s\nstockholders:\n\nVotes For\n\nVotes\n\nAgainst\n\nAbstentions\n\nBroker\n\nNon-Votes\n\n549,698,818\n\n6,874,021\n\n568,930\n\n-\n\nCautionary Statement Regarding Forward-Looking Statements\n\nThis communication contains and the Company\u2019s other filings and press releases may contain forward-looking statements, which\ninclude all statements that do not relate solely to historical or current facts, such as statements regarding our expectations, intentions or strategies regarding the future. In some cases, you can identify forward-looking statements by the following\nwords: \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cwould,\u201d \u201cshould,\u201d \u201cexpect,\u201d \u201cintend,\u201d \u201cplan,\u201d \u201canticipate,\u201d \u201cbelieve,\u201d \u201cestimate,\u201d \u201cpredict,\u201d \u201cproject,\u201d \u201caim,\u201d \u201cpotential,\u201d \u201ccontinue,\u201d \u201congoing,\u201d \u201cgoal,\u201d \u201ccan,\u201d \u201cseek,\u201d \u201ctarget\u201d or the negative of these terms or"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote"
+    ],
+    "summary": "Olo's stockholders adopted the merger agreement with Project Hospitality Parent at the September 9, 2025 special meeting, meeting the required majority, Class B, and Article VIII votes, and approved the advisory compensation proposal.",
+    "evidence": "the Company\u2019s stockholders voted to adopt the Agreement and Plan of Merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-09",
+    "forecast_close": "2025-09-06",
+    "forecast_days": 64.6,
+    "remaining_days": 10.0,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 13861,
+    "output_tokens": 1640,
+    "cache_read_tokens": 5605,
+    "cost_usd": 0.008271,
+    "llm_seconds": 15.62,
+    "cached_calls": 0,
+    "wall_seconds": 16.09
+   }
+  },
+  {
+   "accession": "0000876661-25-000652",
+   "form": "25-NSE",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T12:49:48.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000087666125000652/0000876661-25-000652-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-09",
+    "forecast_close": "2025-09-06",
+    "forecast_days": 64.6,
+    "remaining_days": 10.0,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 10.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034771",
+   "form": "8-K",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T13:13:16.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034771/0001140361-25-034771-index.htm",
+   "filed_by": [
+    "Olo Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "ef20055522_ex3-1.htm",
+     "description": "EXHIBIT 3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "ef20055522_ex3-2.htm",
+     "description": "EXHIBIT 3.2"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "ef20055522_ex10-1.htm",
+     "description": "EXHIBIT 10.1"
+    },
+    {
+     "type": "EX-10.2",
+     "filename": "ef20055522_ex10-2.htm",
+     "description": "EXHIBIT 10.2"
+    },
+    {
+     "type": "EX-10.3",
+     "filename": "ef20055522_ex10-3.htm",
+     "description": "EXHIBIT 10.3"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "olo-20250911.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "olo-20250911_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "olo-20250911_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-034771-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20055522_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.02",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2025-09-12",
+     "quote": "On September 12, 2025 (the \u201cClosing Date\u201d), Olo Parent, Inc. f/k/a Project Hospitality Parent, LLC, a Delaware corporation (\u201cParent\u201d), completed the previously announced acquisition of Olo Inc.",
+     "section": "Section 8-K (main document) 8-K (part 1/7)",
+     "source": {
+      "accession": "0001140361-25-034771",
+      "form": "8-K",
+      "filing_date": "2025-09-12",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Olo acquisition closed on September 12, 2025",
+     "what_changed": "Olo Inc.'s 8-K filed 2025-09-12 states that Olo Parent, Inc. (f/k/a Project Hospitality Parent, LLC) completed the previously announced acquisition on September 12, 2025. The closing date was previously not stated, and our forecast close was 2025-09-06.",
+     "so_what": "The deal is now closed, so the position no longer carries spread or timing risk; the offer value was $10.25."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Olo Inc.",
+      "buyer": "Project Hospitality Parent, LLC",
+      "announced": "2025-07-03"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-09-12",
+      "filed_by": [
+       "Olo Inc."
+      ]
+     },
+     "events": [
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2025-09-12",
+       "quote": "On September 12, 2025 (the \u201cClosing Date\u201d), Olo Parent, Inc. f/k/a Project Hospitality Parent, LLC, a Delaware corporation (\u201cParent\u201d), completed the previously announced acquisition of Olo Inc."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-09-06",
+      "price": null,
+      "offer_value": "$10.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2025-09-12"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2025-09-12",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/7)",
+      "quote": "On September 12, 2025 (the \u201cClosing Date\u201d), Olo Parent, Inc. f/k/a Project Hospitality Parent, LLC, a Delaware corporation (\u201cParent\u201d), completed the previously announced acquisition of Olo Inc.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/7)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d)\n\nof the Securities Exchange Act of 1934\n\nDate of Report (Date of Earliest Event Reported): September 11, 2025\n\nOLO INC.\n\n(Exact name of registrant as specified in its charter)\n\nDELAWARE\n\n001-40213\n\n20-2971562\n\n(State or other jurisdiction of incorporation)\n\n(Commission File Number)\n\n(I.R.S. Employer Identification No.)\n\n285 Fulton Street\n\nOne World Trade Center, 82nd Floor,\nNew York, NY\n\n10007\n\n(Address of principal executive offices)\n\n(Zip Code)\n\n(212) 260-0895\n\nRegistrant\u2019s telephone number, including area code\n\nNot Applicable\n\n(Former name or former address, if changed since last report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant\nunder any of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\n\nSymbol(s)\n\nName of each exchange\n\non which registered\n\nClass A Common Stock, par value $0.001 per share\n\nOLO\n\nThe New York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933\n(\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for\ncomplying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nINTRODUCTORY NOTE\n\nOn September 12, 2025 (the \u201cClosing Date\u201d), Olo Parent, Inc. f/k/a Project Hospitality Parent, LLC, a Delaware corporation (\u201cParent\u201d), completed the previously announced\nacquisition of Olo Inc., a Delaware corporation (the \u201cCompany\u201d), pursuant to the Agreement and Plan of Merger, dated as of July 3, 2025 (the \u201cMerger Agreement\u201d), by and among the Company, Parent and Project\nHospitality Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of Parent (\u201cMerger Sub\u201d). Pursuant to the terms of the Merger Agreement, on the Closing Date, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the\nCompany surviving as a wholly-owned subsidiary of Parent (the \u201cSurviving Corporation\u201d).\n\nThe Merger Agreement and the transactions contemplated thereby, including the Merger, were previously described in the definitive proxy statement filed by the Company\nwith the Securities and Exchange Commission (the \u201cSEC\u201d) on August 8, 2025.\n\nItem 1.02.\n\nTermination of a Material Definitive Agreement.\n\nIn connection with the consummation of the Merger, on the Closing Date, the Company terminated all outstanding commitments, including commitments to issue letters of\ncredit, under the Second Amended and Restated Loan and Security Agreement, dated as of June 10, 2022, as amended (the \u201cLoan Agreement\u201d), by and"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Olo Inc. filed an 8-K reporting that the merger closed on September 12, 2025, with Merger Sub merging into Olo and Olo surviving as a wholly-owned subsidiary of Parent, and that holders receive $10.25 per share in cash.",
+    "evidence": "On September 12, 2025 (the \u201cClosing Date\u201d), Olo Parent, Inc. f/k/a Project Hospitality Parent, LLC, a Delaware corporation (\u201cParent\u201d), completed the previously announced acquisition of Olo Inc.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2025-09-12",
+    "closing_date": "2025-09-12"
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 14148,
+    "output_tokens": 1551,
+    "cache_read_tokens": 5699,
+    "cost_usd": 0.005382,
+    "llm_seconds": 13.51,
+    "cached_calls": 0,
+    "wall_seconds": 14.23
+   }
+  },
+  {
+   "accession": "0000950170-25-114398",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T14:37:14.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000095017025114398/0000950170-25-114398-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034860",
+   "form": "POS AM",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:42:07.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034860/0001140361-25-034860-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034875",
+   "form": "POSASR",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:46:04.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034875/0001140361-25-034875-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POSASR: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034877",
+   "form": "S-8 POS",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:53:45.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034877/0001140361-25-034877-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034878",
+   "form": "S-8 POS",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:53:46.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034878/0001140361-25-034878-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034879",
+   "form": "S-8 POS",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:53:47.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034879/0001140361-25-034879-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034880",
+   "form": "S-8 POS",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:53:47.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034880/0001140361-25-034880-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034881",
+   "form": "S-8 POS",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:53:48.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034881/0001140361-25-034881-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034882",
+   "form": "S-8 POS",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:53:49.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034882/0001140361-25-034882-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034886",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:35.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034886/0001140361-25-034886-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034887",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:37.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034887/0001140361-25-034887-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034889",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:37.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034889/0001140361-25-034889-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034893",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:40.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034893/0001140361-25-034893-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034888",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:41.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034888/0001140361-25-034888-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034895",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:42.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034895/0001140361-25-034895-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034890",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:43.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034890/0001140361-25-034890-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034896",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:44.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034896/0001140361-25-034896-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034897",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:45.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034897/0001140361-25-034897-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034891",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:46.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034891/0001140361-25-034891-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034898",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:47.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034898/0001140361-25-034898-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034892",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:48.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034892/0001140361-25-034892-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-034894",
+   "form": "4",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:56:50.000Z",
+   "role": "target",
+   "cik": "0001431695",
+   "url": "https://www.sec.gov/Archives/edgar/data/1431695/000114036125034894/0001140361-25-034894-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 59,
+  "to_model": 21,
+  "relevant": 11,
+  "action": 0,
+  "info": 10,
+  "notes": 6,
+  "llm_calls": 87,
+  "cost_usd": 0.070362,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 21,
+    "cost_usd": 0.01441
+   },
+   "update": {
+    "calls": 60,
+    "cost_usd": 0.026079
+   },
+   "note": {
+    "calls": 6,
+    "cost_usd": 0.029873
+   }
+  },
+  "llm_seconds": 281.5,
+  "base_cost_usd": 0.017741
+ }
+}

@@ -1,4 +1,4 @@
-# Status (2026-11-25)
+# Status (2026-11-26)
 
 ## What works
 
@@ -8,8 +8,27 @@
   (checked on 302 agreements), extraction v0-v3 on claude-haiku-5-5 through Parley (v3 with native tool use and one
   verifier retry), the deterministic verifier (with one meaning rule), the timing tool, the return calculator with
   P1's coefficients, and a Sonnet 5.5 memo behind a numbers check and, since 1.3, three break-risk rules. Replay mode
-  (CLI `--replay`, app toggle) works without a key or network. 12 offline tests pass (`python -m pytest -q`),
-  including the memo rules and the app in replay mode with its default deal.
+  (CLI `--replay`, app toggle) works without a key or network. 21 offline tests pass (`python -m pytest -q`),
+  including the memo rules, the monitor's triage rules, diff and urgency, and the app in replay mode with both tabs.
+- **Monitoring mode, frozen as pipeline 1.4** (tag `pipeline-1.4`; `mua/monitor.py`, `docs/monitoring.md`).
+  `python -m mua.monitor --deal PTC [--replay]` and the app's "Monitor" tab follow a deal from the announcement to the
+  closing: watchlist, `list_new_filings`, form rules plus Haiku triage (never given the 8-K item numbers), updates of the
+  changed fields through search and read tools with verified quotes, diff, timing and returns in code, a Sonnet note
+  only on a verified change or an action item, deterministic urgency, and a preliminary card ("agreement pending")
+  when a press release comes before the agreement. The base run is 1.3 unchanged: the 1.4 pass of the base extraction
+  on the 20 held-out deals equals 1.1 in all 80 run files, every call from the cache (`eval/compare_runs.py 1.1 1.4`).
+  Developed on EA, Cidara (the card: Merck's press release 76 minutes before the agreement), Kenvue, Couchbase and PTC.
+- **PTC monitored live** from 2026-10-05 to 2026-11-26 and recorded (`replays/monitor/PTC.json`; the app opens on it):
+  25 filings, 19 skipped by rule (Forms 4 and 144, a 13G/A, the 10-K), 6 read by the model. The agreement 8-K started
+  the base run; the PTC press release (DEFA14A) was relevant but nothing new; the employee DEFA14A and the earnings 8-K
+  were irrelevant; the preliminary proxy (PREM14A) changed no field; the definitive proxy (DEFM14A, 2026-11-13) set the
+  special meeting for **2026-12-17** (info; one note). No action item. Monitor LLM cost $0.019; Schneider Electric's CIK
+  has filed nothing since 2019.
+- **Monitor backtest** (`results/monitor_backtest_1.4.md`, 18 closed held-out deals, 1,158 filings, run once):
+  87% of 87 metadata events detected (closing 18/18, vote 9/14, tender amendment 47/51, amendment 2/3, termination
+  0/1); 2 of 12 earnings 8-Ks flagged (both carry deal news); 99% of 404 updated values verified; $2.30 ($0.13 per
+  deal, $0.005 per filing read by the model). Failures: a switch of buyer (E19) breaks the one-deal state, an old rival
+  bid in a proxy supplement raised an action item (E13), a parse failure counted as irrelevant (E16).
 - **Demo deals (Milestone 2):** EA, Cidara, Kenvue, all four versions plus memo, recorded again with pipeline 1.3
   (extraction unchanged, memos rewritten under the new rules) in `replays/`, memos in `results/memos/`, report and five
   failure examples in `results/prototype_runs.md`. v3 verified every value it gave on all three (52 of 52); v0 verified
@@ -67,7 +86,18 @@ versions 1.0 to 1.3 sit in separate folders and were each run once. The repeats 
 measurements of 1.1, not versions, and nothing was tuned on them. What was visible before the rule is listed in
 DECISIONS.md, decision 30.
 
+**Stage 0 and E20, said openly:** the preliminary card addresses the error class of E20 (no press release within the
+base run's two-day window, so no expected closing) and was designed after seeing that held-out result. The headline
+numbers stay those of 1.1. In the backtest the card fired on three deals and filled nothing, because E20's press release
+is not under the target's CIK before the agreement; the monitor did supply E20's expected closing later, from the
+approvals 8-K.
+
 ## What does not work yet
+
+- **Monitor** (found in the backtest, not fixed: held-out rule): one watched deal is one agreement with one buyer, so a
+  switch of buyer mixes the bidders' terms and the first agreement's termination stops the updates; an election
+  between two considerations flips the price; restated history reads as news; each contested tender amendment raises
+  a new action item; an unparseable triage reply counts as irrelevant.
 
 - **What the evaluation found** (no fix applied: held-out rule): condition fields have no rule for an implicit "no";
   schedule-only approvals cannot be named; the press-release search window is two days; the verifier cannot tell
@@ -84,10 +114,11 @@ DECISIONS.md, decision 30.
 ## Spend
 
 LLM spend for the whole project (ledger `data/logs/llm_calls.jsonl`, estimated from token usage at list prices):
-**$8.40**. This round $4.94: the Sonnet ablation $3.97, the two stability repeats $0.83, memo development and the
-1.3 re-recordings $0.14; the 1.3 evaluation pass was all cache hits. Earlier ($3.45): v1 (whole agreements) $2.48,
-v3 $0.59, v2 $0.17, memos $0.17, v0 and the model probe $0.03. Estimated Parley balance: about **$20.85** ($26.70 when the ledger
-stood at $2.55); the $8 reserve is intact and the budget guard stops at $20 in total.
+**$11.25**. This round (monitor, pipeline 1.4) $2.85 of the $8 allowed: the backtest $2.28 (estimated $1.58 beforehand
+from metadata and the dev deals' cost per filing), development on the five dev deals and the PTC recording $0.57, the
+1.4 base-extraction pass $0 (all cache hits). Earlier rounds: $4.94 (ablation, repeats, memo 1.3) and $3.45 (v0-v3,
+memos). Estimated Parley balance: about **$18.00** ($26.70 when the ledger stood at $2.55); the $8 reserve is intact
+and the budget guard stops at $20 in total.
 
 ## Open questions
 
@@ -105,4 +136,6 @@ stood at $2.55); the $8 reserve is intact and the budget guard stops at $20 in t
 3. Any fix that the evaluation motivates (implicit "no" for condition fields, a wider press-release search, a check
    that a quote supports a category or yes/no, a go-shop rule based on solicitation language) is "after seeing test
    failures" by the held-out rule: develop it on the demo and dev deals, freeze it under that name, run the 20 deals
-   once, and report it next to 1.1, never instead of it.
+   once, and report it next to 1.1, never instead of it. The same holds for the monitor's backtest findings (a
+   buyer-switch transition, structured election values, a "new or restated" date check, one alert per change of terms,
+   parse failures to review), reported next to 1.4.

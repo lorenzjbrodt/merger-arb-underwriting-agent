@@ -46,6 +46,7 @@ from mua import PIPELINE_VERSION, llm, monitor as M  # noqa: E402
 
 OUT = ROOT / "eval" / "runs" / f"monitor-{PIPELINE_VERSION}"
 REPORT = ROOT / "results" / f"monitor_backtest_{PIPELINE_VERSION}"
+REPORT_JSON = ROOT / "results" / f"monitor_backtest_{PIPELINE_VERSION}.json"
 GT_TYPES = ["vote", "closing", "termination", "amendment", "tender_amendment"]
 DETECT = {"vote": {"shareholder_vote"}, "closing": {"closing"}, "termination": {"termination"},
           "amendment": {"agreement_amendment", "price_change"}, "tender_amendment": set(M.EVENTS)}
@@ -117,6 +118,9 @@ def run_one(r: dict, stop_at: float) -> dict:
 def _slim(ev: dict) -> dict:
     ev = dict(ev)
     ev.pop("base_sections", None)
+    ev.pop("calls", None)                      # per-call logs stay in the ledger; usage totals stay here
+    if ev.get("update"):
+        ev["update"] = {k: v for k, v in ev["update"].items() if k != "trace"}
     sc = ev.get("stage_change")
     if sc and sc.get("memo"):
         ev["stage_change"] = {**sc, "memo": None}
@@ -132,7 +136,7 @@ def analyse() -> dict:
     for p in sorted(OUT.glob("E*.json")):
         d = json.loads(p.read_text())
         tl = d["timeline"]
-        base_acc = next((ev["accession"] for ev in tl if (ev.get("stage_change") or {}).get("to", "").startswith("agreement")), None)
+        base_acc = next((ev["accession"] for ev in tl if (ev.get("stage_change") or {}).get("to") == "agreement: base run"), None)
         for ev in tl:
             tri = ev["triage"]
             ev_types = set(tri["events"]) if tri["relevant"] else set()
@@ -191,8 +195,39 @@ def _pct(a: int, b: int) -> str:
     return f"{a / b:.0%} ({a}/{b})" if b else "n/a (0)"
 
 
+def hidden_deals() -> set[str]:
+    """The five deals of the blind hand spot check: their details stay out of the reports until it is filled in."""
+    tmpl = ROOT / "eval" / "spotcheck_template.csv"
+    done = ROOT / "eval" / "spotcheck_lorenz.csv"
+    ids = {r["deal_id"] for r in csv.DictReader(open(tmpl))} if tmpl.exists() else set()
+    if done.exists():
+        filled = [r for r in csv.DictReader(open(done)) if any(v.strip() for k, v in r.items() if k not in ("deal_id", "company", "notes"))]
+        if len(filled) == len(ids):
+            return set()
+    return ids
+
+
+def _hide(r: dict, hide: set[str]) -> int:
+    n = 0
+    for g in GT_TYPES:
+        keep = [m for m in r["gt"][g]["misses"] if m["deal"] not in hide]
+        n += len(r["gt"][g]["misses"]) - len(keep)
+        r["gt"][g]["misses"] = keep
+    for key in ("fails", "stage0"):
+        keep = [m for m in r[key] if m["deal"] not in hide]
+        n += len(r[key]) - len(keep)
+        r[key] = keep
+    keep = [m for m in r["fa"]["examples"] if m["deal"] not in hide]
+    n += len(r["fa"]["examples"]) - len(keep)
+    r["fa"]["examples"] = keep
+    return n
+
+
 def report() -> None:
     r = analyse()
+    hide = hidden_deals()
+    n_hidden = _hide(r, hide)
+    r["hidden_deals"], r["hidden_items"] = sorted(hide), n_hidden
     c = r["cost"]
     n_f = sum(x["filings"] for x in c.values()); n_m = sum(x["to_model"] for x in c.values()); cost = sum(x["cost_usd"] for x in c.values())
     steps = defaultdict(lambda: [0, 0.0])
@@ -232,6 +267,9 @@ def report() -> None:
           "Urgency: " + ", ".join(f"{k} {v}" for k, v in r["urgency"].most_common()) + ".", "",
           "## Stage 0 (preliminary cards)", ""]
     L += [f"- {s}" for s in r["stage0"]] or ["- none"]
+    if hide:
+        L += ["", f"Details of the five spot-check deals ({', '.join(sorted(hide))}) are left out of the lists below until the blind "
+                  f"hand spot check is in ({n_hidden} items); their counts are in every number above."]
     L += ["", "## Misses", ""]
     for g in GT_TYPES:
         for m in r["gt"][g]["misses"]:
@@ -241,11 +279,11 @@ def report() -> None:
     L += ["", "## Update fields that failed the verifier", ""] + [f"- {x['deal']} {x['form']} {x['filed']} {x['field']}: {'; '.join(x['reasons'])[:200]}"
                                                                   for x in r["fails"]]
     REPORT.parent.mkdir(exist_ok=True)
-    REPORT.with_suffix(".json").write_text(json.dumps(r, indent=1, default=str))
+    REPORT_JSON.write_text(json.dumps(r, indent=1, default=str))
     auto = REPORT.with_name(REPORT.name + "_numbers.md")
     auto.write_text("\n".join(L) + "\n")
     print("\n".join(L))
-    print(f"\nwrote {auto} and {REPORT.with_suffix('.json')}")
+    print(f"\nwrote {auto} and {REPORT_JSON}")
 
 
 def main() -> None:

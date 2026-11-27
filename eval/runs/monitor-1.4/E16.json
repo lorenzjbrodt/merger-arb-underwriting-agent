@@ -1,0 +1,2540 @@
+{
+ "deal_id": "E16",
+ "company": "POTBELLY CORP",
+ "cik": "0001195734",
+ "announce_date": "2025-09-10",
+ "end": "2025-10-23",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 234.4,
+ "entry": {
+  "deal": "E16",
+  "target_cik": "0001195734",
+  "buyer_ciks": [],
+  "target": "POTBELLY CORP",
+  "buyer": "RaceTrac, Inc. (acting through Hero Sub Inc., Merger Sub)",
+  "announce_date": "2025-09-10",
+  "last_accession": {
+   "0001195734": "0001193125-25-248638"
+  },
+  "last_check": "2026-11-26T17:58:33",
+  "stage": "agreement",
+  "base": {
+   "slug": "PBPB_2025-09-10",
+   "accession": "0001193125-25-199704",
+   "sic": "5812",
+   "fiscal_year_end": "1228",
+   "ticker": "PBPB",
+   "deal_value_usd": 518062704.64000005,
+   "unaffected_price": null,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 16,
+    "fail": 0,
+    "missing": 0,
+    "not_stated": 10,
+    "given": 16,
+    "pass_rate": 1.0
+   },
+   "usage": {
+    "llm_calls": 15,
+    "input_tokens": 581153,
+    "output_tokens": 13467,
+    "cache_read_tokens": 519226,
+    "cost_usd": 0.019666,
+    "llm_seconds": 86.6,
+    "cached_calls": 15,
+    "wall_seconds": 0.16
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "RaceTrac, Inc. (acting through Hero Sub Inc., Merger Sub)",
+    "status": "pass",
+    "section_id": "SIG",
+    "section_label": "Signatures",
+    "quote": "RACETRAC, INC. By: /s/ Natalie Bolch Morhous Name: Natalie Bolch Morhous Title: Chief Executive Officer HERO SUB INC.",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2025-09-09",
+    "status": "pass",
+    "section_id": "PR-5",
+    "section_label": "Press release",
+    "quote": "an Agreement and Plan of Merger, dated as of September 9, 2025, by and among the Company, RaceTrac and Merger Sub",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 17.12,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "at a price per share of Company Common Stock of $17.12",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 17.12,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "at a price per share of Company Common Stock of $17.12",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "cash",
+    "status": "pass",
+    "section_id": "2.6",
+    "section_label": "Section 2.6 Effect on Capital Stock",
+    "quote": "will automatically be cancelled, extinguished and converted into the right to receive the Per Share Price in cash",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "tender_offer",
+    "status": "pass",
+    "section_id": "2.1",
+    "section_label": "Section 2.1 The Offer",
+    "quote": "Merger Sub shall, and Parent shall cause Merger Sub to, commence (within the meaning of Rule 14d-2 promulgated under the Exchange Act) the Offer",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": false,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Merger shall be governed by and effected pursuant to Section 251(h) of the DGCL",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": false,
+    "status": "pass",
+    "section_id": "4.9",
+    "section_label": "Section 4.9 No Parent Vote or Approval Required",
+    "quote": "No vote or consent of the holders of any capital stock of, or other equity or voting interest in, Parent is necessary to approve this Agreement, the Offer or the Merger.",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "EXI1",
+    "section_label": "Annex I-1",
+    "quote": "the waiting periods applicable to the Offer pursuant to the HSR Act shall have expired or otherwise been terminated",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "subject to the satisfaction of the conditions set forth in clauses (a) through (h) below",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "EXI",
+    "section_label": "Annex I",
+    "quote": "subject to the satisfaction of the conditions set forth in clauses (a) through (h) below",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "subject to the satisfaction of the conditions set forth in clauses (a) through (h) below",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": false,
+    "status": "pass",
+    "section_id": "4.10",
+    "section_label": "Section 4.10 Available Funds",
+    "quote": "Parent or Merger Sub have access to sources of immediately available funds and will have available at the Closing Date immediately available funds",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 19800000.0,
+    "status": "pass",
+    "section_id": "1.1-p5",
+    "section_label": "Section 1.1 Certain Definitions (definition of \u201cCompany Termination Fee\u201d)",
+    "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $19,800,000.",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2026-03-09",
+    "status": "pass",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination",
+    "quote": "if the Closing has not occurred by 11:59 p.m., New York City time, on March 9, 2026",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "Automatically extended to 11:59 p.m. New York City time on July 9, 2026 if the Annex I condition in clause (f) (HSR) or (g) (no antitrust law/order, as to antitrust) is unsatisfied or unwaived at the Termination Date; the right does not apply to a party whose breach primarily caused the failure.",
+    "status": "pass",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination",
+    "quote": "the Termination Date shall automatically be extended until 11:59 p.m., New York City time, on July 9, 2026",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "in the fourth quarter of 2025",
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "The acquisition is expected to close in the fourth quarter of 2025",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.8",
+    "section_label": "Section 9.8 Remedies",
+    "quote": "the Parties will be entitled, in addition to any other remedy to which they are entitled at Law or in equity, to an injunction, specific performance",
+    "source": {
+     "accession": "0001193125-25-199704",
+     "form": "8-K",
+     "filing_date": "2025-09-10",
+     "by": "base run"
+    }
+   },
+   "tender_expiration": {
+    "value": "2025-10-22",
+    "status": "pass",
+    "section_id": "D5-2",
+    "section_label": "EX-99.(A)(1)(D) (part 2/3)",
+    "quote": "the Offer and withdrawal rights will expire at 5:00 p.m., New York City time, on Wednesday, October 22, 2025, unless the Offer is extended or earlier terminated.",
+    "source": {
+     "accession": "0001104659-25-092507",
+     "form": "SC TO-T",
+     "filing_date": "2025-09-23",
+     "by": "update"
+    }
+   },
+   "approvals_received": {
+    "value": [
+     "HSR waiting period expired"
+    ],
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+    "quote": "the waiting period under the HSR Act expired on October 14, 2025, at 11:59 p.m., New York City time.",
+    "source": {
+     "accession": "0001104659-25-100072",
+     "form": "SC TO-T/A",
+     "filing_date": "2025-10-16",
+     "by": "update"
+    }
+   },
+   "litigation": {
+    "value": "Two individual complaints, by Eric Miller and Thomas Lewis, against Potbelly Corporation and its board, filed in the Supreme Court of the State of New York, County of New York. They seek injunctive relief against the merger, rescission or punitive damages, and fees. Parent and Purchaser are not parties. No ruling is stated.",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+    "quote": "two complaints have been filed as individual actions in the Supreme Court of the State of New York, County of New York",
+    "source": {
+     "accession": "0001104659-25-100072",
+     "form": "SC TO-T/A",
+     "filing_date": "2025-10-16",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2025-10-23",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+    "quote": "The Company and Parent effected the Merger on October 23, 2025, promptly following the acceptance of all Shares validly tendered and not validly withdrawn pursuant to the Offer",
+    "source": {
+     "accession": "0001193125-25-248012",
+     "form": "SC 14D9/A",
+     "filing_date": "2025-10-23",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2025-10-23",
+   "closing_date": "2025-10-23"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2025-10-23",
+   "prose": {
+    "headline": "Potbelly merger closed October 23, 2025",
+    "what_changed": "Potbelly and RaceTrac's Hero Sub Inc. completed the merger on 2025-10-23, promptly after acceptance of all Shares validly tendered and not validly withdrawn in the Offer. The closing date had not been stated before, and the forecast close was 2025-10-20; the company had said it expected closing in the fourth quarter of 2025.",
+    "so_what": "The deal is done, so the position no longer carries deal risk and the offer value of $17.12 is the relevant outcome."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2025-09-10",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001193125-25-199704",
+   "form": "8-K",
+   "filing_date": "2025-09-10",
+   "acceptance": "2025-09-10T12:07:27.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525199704/0001193125-25-199704-index.htm",
+   "filed_by": [
+    "POTBELLY CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "d91739dex21.htm",
+     "description": "EX-2.1"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "d91739dex101.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "d91739dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "pbpb-20250909.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "pbpb-20250909_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "pbpb-20250909_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-199704-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d91739d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 16,
+     "fail": 0,
+     "missing": 0,
+     "not_stated": 10,
+     "given": 16,
+     "pass_rate": 1.0
+    },
+    "slug": "PBPB_2025-09-10",
+    "cached_calls": 15,
+    "base_cost_usd": 0.019666,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Potbelly's 8-K reports the September 10, 2025 announcement of a merger agreement with RaceTrac, under which RaceTrac's subsidiary will commence a cash tender offer at $17.12 per share, the first disclosure of the deal's terms.",
+    "evidence": "announced the execution of an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) with RaceTrac, Inc., a Georgia corporation",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "RaceTrac, Inc. (acting through Hero Sub Inc., Merger Sub)",
+     "status": "pass",
+     "section_label": "Signatures",
+     "quote": "RACETRAC, INC. By: /s/ Natalie Bolch Morhous Name: Natalie Bolch Morhous Title: Chief Executive Officer HERO SUB INC."
+    },
+    "agreement_date": {
+     "value": "2025-09-09",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "an Agreement and Plan of Merger, dated as of September 9, 2025, by and among the Company, RaceTrac and Merger Sub"
+    },
+    "offer_price_per_share": {
+     "value": 17.12,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "at a price per share of Company Common Stock of $17.12"
+    },
+    "cash_per_share": {
+     "value": 17.12,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "at a price per share of Company Common Stock of $17.12"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "cash",
+     "status": "pass",
+     "section_label": "Section 2.6 Effect on Capital Stock",
+     "quote": "will automatically be cancelled, extinguished and converted into the right to receive the Per Share Price in cash"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "tender_offer",
+     "status": "pass",
+     "section_label": "Section 2.1 The Offer",
+     "quote": "Merger Sub shall, and Parent shall cause Merger Sub to, commence (within the meaning of Rule 14d-2 promulgated under the Exchange Act) the Offer"
+    },
+    "target_shareholder_vote": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Merger shall be governed by and effected pursuant to Section 251(h) of the DGCL"
+    },
+    "acquirer_shareholder_vote": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 4.9 No Parent Vote or Approval Required",
+     "quote": "No vote or consent of the holders of any capital stock of, or other equity or voting interest in, Parent is necessary to approve this Agreement, the Offer or the Merger."
+    },
+    "hsr_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Annex I-1",
+     "quote": "the waiting periods applicable to the Offer pursuant to the HSR Act shall have expired or otherwise been terminated"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "subject to the satisfaction of the conditions set forth in clauses (a) through (h) below"
+    },
+    "cfius_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Annex I",
+     "quote": "subject to the satisfaction of the conditions set forth in clauses (a) through (h) below"
+    },
+    "sector_regulators": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "subject to the satisfaction of the conditions set forth in clauses (a) through (h) below"
+    },
+    "financing_condition": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 4.10 Available Funds",
+     "quote": "Parent or Merger Sub have access to sources of immediately available funds and will have available at the Closing Date immediately available funds"
+    },
+    "target_termination_fee_usd": {
+     "value": 19800000.0,
+     "status": "pass",
+     "section_label": "Section 1.1 Certain Definitions (definition of \u201cCompany Termination Fee\u201d)",
+     "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $19,800,000."
+    },
+    "reverse_termination_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "reverse_fee_trigger": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "outside_date": {
+     "value": "2026-03-09",
+     "status": "pass",
+     "section_label": "Section 8.1 Termination",
+     "quote": "if the Closing has not occurred by 11:59 p.m., New York City time, on March 9, 2026"
+    },
+    "outside_date_extension": {
+     "value": "Automatically extended to 11:59 p.m. New York City time on July 9, 2026 if the Annex I condition in clause (f) (HSR) or (g) (no antitrust law/order, as to antitrust) is unsatisfied or unwaived at the Termination Date; the right does not apply to a party whose breach primarily caused the failure.",
+     "status": "pass",
+     "section_label": "Section 8.1 Termination",
+     "quote": "the Termination Date shall automatically be extended until 11:59 p.m., New York City time, on July 9, 2026"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "in the fourth quarter of 2025",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "The acquisition is expected to close in the fourth quarter of 2025"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.8 Remedies",
+     "quote": "the Parties will be entitled, in addition to any other remedy to which they are entitled at Law or in equity, to an injunction, specific performance"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-10",
+    "forecast_close": "2025-10-20",
+    "forecast_days": 40.4,
+    "remaining_days": 40.4,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 17.12,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 7019,
+    "output_tokens": 588,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001098,
+    "llm_seconds": 4.2,
+    "cached_calls": 0,
+    "wall_seconds": 4.93
+   }
+  },
+  {
+   "accession": "0001193125-25-200179",
+   "form": "SC14D9C",
+   "filing_date": "2025-09-10",
+   "acceptance": "2025-09-10T21:06:33.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525200179/0001193125-25-200179-index.htm",
+   "filed_by": [
+    "POTBELLY CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d947202dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "d947202dex992.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "EX-99.3",
+     "filename": "d947202dex993.htm",
+     "description": "EX-99.3"
+    },
+    {
+     "type": "EX-99.4",
+     "filename": "d947202dex994.htm",
+     "description": "EX-99.4"
+    },
+    {
+     "type": "EX-99.5",
+     "filename": "d947202dex995.htm",
+     "description": "EX-99.5"
+    },
+    {
+     "type": "EX-99.6",
+     "filename": "d947202dex996.htm",
+     "description": "EX-99.6"
+    },
+    {
+     "type": "EX-99.7",
+     "filename": "d947202dex997.htm",
+     "description": "EX-99.7"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "On announcement day, Potbelly filed Schedule 14D-9 communications disclosing the September 9, 2025 merger agreement with RaceTrac, under which Merger Sub would commence a cash tender offer at $17.12 per share followed by a merger.",
+    "evidence": "as of this morning, Potbelly has entered into an agreement to be acquired by RaceTrac, one of the largest private companies and convenience retailers in the United States.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-10",
+    "forecast_close": "2025-10-20",
+    "forecast_days": 40.4,
+    "remaining_days": 40.4,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 17.12,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6591,
+    "output_tokens": 707,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001104,
+    "llm_seconds": 5.19,
+    "cached_calls": 0,
+    "wall_seconds": 5.21
+   }
+  },
+  {
+   "accession": "0001193125-25-201409",
+   "form": "SC14D9C",
+   "filing_date": "2025-09-11",
+   "acceptance": "2025-09-11T21:04:15.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525201409/0001193125-25-201409-index.htm",
+   "filed_by": [
+    "POTBELLY CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d80635dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g80635dsp06.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g80635dsp3.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g80635g0911084317320.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g80635g0911084317545.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This is an employee communication filed under Schedule 14D-9C the day after announcement. It repeats the announced terms ($17.12 per share cash tender offer by RaceTrac and Hero Sub, followed by a merger) and gives only a general Q4 closing expectation, with no new terms, dates, approvals, or filings.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5293,
+    "output_tokens": 507,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000842,
+    "llm_seconds": 4.29,
+    "cached_calls": 0,
+    "wall_seconds": 4.31
+   }
+  },
+  {
+   "accession": "0001193125-25-202280",
+   "form": "SC14D9C",
+   "filing_date": "2025-09-12",
+   "acceptance": "2025-09-12T20:42:30.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525202280/0001193125-25-202280-index.htm",
+   "filed_by": [
+    "POTBELLY CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d34265dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g34265dsp001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "A LinkedIn post filed as a Schedule 14D-9C repeats the previously announced $17.12 per share cash tender offer and merger terms, with the offer not yet commenced, so it adds no new deal information.",
+    "evidence": "The Offer described above has not yet commenced. This communication is for informational purposes only",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4025,
+    "output_tokens": 433,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000646,
+    "llm_seconds": 3.69,
+    "cached_calls": 0,
+    "wall_seconds": 3.71
+   }
+  },
+  {
+   "accession": "0001104659-25-092507",
+   "form": "SC TO-T",
+   "filing_date": "2025-09-23",
+   "acceptance": "2025-09-23T21:17:35.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000110465925092507/0001104659-25-092507-index.htm",
+   "filed_by": [
+    "RaceTrac, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(1)(A)",
+     "filename": "tm2526566d1_ex99-a1a.htm",
+     "description": "EX-99.(A)(1)(A)"
+    },
+    {
+     "type": "EX-99.(A)(1)(B)",
+     "filename": "tm2526566d1_ex99-a1b.htm",
+     "description": "EX-99.(A)(1)(B)"
+    },
+    {
+     "type": "EX-99.(A)(1)(C)",
+     "filename": "tm2526566d1_ex99-a1c.htm",
+     "description": "EX-99.(A)(1)(C)"
+    },
+    {
+     "type": "EX-99.(A)(1)(D)",
+     "filename": "tm2526566d1_ex99-a1d.htm",
+     "description": "EX-99.(A)(1)(D)"
+    },
+    {
+     "type": "EX-99.(A)(1)(E)",
+     "filename": "tm2526566d1_ex99-a1e.htm",
+     "description": "EX-99.(A)(1)(E)"
+    },
+    {
+     "type": "EX-99.(A)(1)(F)",
+     "filename": "tm2526566d2_ex99-a1f.htm",
+     "description": "EX-99.(A)(1)(F)"
+    },
+    {
+     "type": "EX-99.(D)(2)",
+     "filename": "tm2526566d2_ex99-d2.htm",
+     "description": "EXHIBIT 99.(D)(2)"
+    },
+    {
+     "type": "EX-FILING FEES",
+     "filename": "tm2526566d1_ex-filingfees.htm",
+     "description": "EX-FILING FEES"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "lg_eq-4c.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_racetracpage1-bwlr.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_racetracpage2-bwlr.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_racetracpage3-bwlr.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_racetracpage4-bwlr.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_racetracpage5-bwlr.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_racetracpage6-bwlr.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R2.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R3.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001104659-25-092507-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tm2526566d1_ex-filingfees_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "tender_expiration",
+     "name": "Tender offer expires",
+     "before": null,
+     "after": "2025-10-22",
+     "quote": "the Offer and withdrawal rights will expire at 5:00 p.m., New York City time, on Wednesday, October 22, 2025, unless the Offer is extended or earlier terminated.",
+     "section": "EX-99.(A)(1)(D) (part 2/3)",
+     "source": {
+      "accession": "0001104659-25-092507",
+      "form": "SC TO-T",
+      "filing_date": "2025-09-23",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "RaceTrac files tender offer for Potbelly, expiring October 22",
+     "what_changed": "RaceTrac, Inc. filed an SC TO-T on 2025-09-23, which sets the tender offer expiration at 5:00 p.m. New York City time on 2025-10-22, unless the offer is extended or earlier terminated. Before this filing no expiration was stated. The offer value is unchanged at $17.12.",
+     "so_what": "The initial expiration of 2025-10-22 falls two days after our forecast close of 2025-10-20, and the stated expected closing remains in the fourth quarter of 2025; no market price is in FACTS, so returns cannot be updated."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "POTBELLY CORP",
+      "buyer": "RaceTrac, Inc. (acting through Hero Sub Inc., Merger Sub)",
+      "announced": "2025-09-10"
+     },
+     "filing": {
+      "form": "SC TO-T",
+      "filed": "2025-09-23",
+      "filed_by": [
+       "RaceTrac, Inc."
+      ]
+     },
+     "events": [
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Tender offer expires",
+       "before": "not stated",
+       "after": "2025-10-22",
+       "quote": "the Offer and withdrawal rights will expire at 5:00 p.m., New York City time, on Wednesday, October 22, 2025, unless the Offer is extended or earlier terminated."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-10-20",
+      "price": null,
+      "offer_value": "$17.12",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-10-20",
+      "price": null,
+      "offer_value": "$17.12",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-10-22",
+      "status": "pass",
+      "section_label": "EX-99.(A)(1)(D) (part 2/3)",
+      "quote": "the Offer and withdrawal rights will expire at 5:00 p.m., New York City time, on Wednesday, October 22, 2025, unless the Offer is extended or earlier terminated.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D5-2": {
+      "label": "EX-99.(A)(1)(D) (part 2/3)",
+      "text": "We urge you to contact your clients as promptly as possible. Please note that the Offer and withdrawal rights will expire at 5:00 p.m., New York City time, on Wednesday, October 22, 2025, unless the Offer is extended or earlier terminated.\n\nThe Offer is being made in connection with the Agreement and Plan of Merger, dated as of September 9, 2025 (together with any amendments or supplements thereto, the \u201cMerger Agreement\u201d), by and among the Company, Parent and Purchaser, pursuant to which, as soon as practicable following the consummation of the Offer and upon the satisfaction or waiver of certain conditions, Purchaser will be merged with and into the Company (the \u201cMerger\u201d) without a vote of the stockholders of the Company to adopt the Merger Agreement and consummate the Merger in accordance with Section 251(h) of the General Corporation Law of the State of Delaware (the \u201cDGCL\u201d), with the Company continuing as the surviving corporation (the \u201csurviving corporation\u201d) in the Merger and thereby becoming a wholly owned subsidiary of Parent.\n\nAs a result of the Merger, each Share issued and outstanding immediately prior to the effective time of the Merger (the \u201ceffective time\u201d) (other than Shares that are (i) held by a holder who is entitled to demand appraisal and who has (or for which the \u201cbeneficial owner\u201d (as defined in Section 262(a) of the DGCL) has) properly exercised appraisal rights with respect thereto in accordance with, and who has (and, to the extent applicable, for which the applicable beneficial owner has) complied with, Section 262 of the DGCL with respect to any such Shares held by such holder (the \u201cDissenting Company Shares\u201d) or (ii) held by the Company as treasury stock or owned by Parent, Purchaser or any of Parent\u2019s other subsidiaries (including Shares acquired pursuant to the Offer)) will be cancelled and automatically converted into the right to receive the Offer Price in cash (without interest and less any applicable withholding taxes), which we refer to as the \u201cMerger Consideration.\u201d Shares described in clauses (i) and (ii) above will be cancelled at the effective time and will not be exchangeable for the Merger Consideration. The Dissenting Company Shares will entitle their holders only to the rights granted to them under Section 262 of the DGCL. Following the Merger, the Company will cease to be a publicly traded company.\n\nTHE BOARD OF DIRECTORS OF THE COMPANY HAS UNANIMOUSLY RECOMMENDED THAT COMPANY STOCKHOLDERS ACCEPT THE OFFER AND TENDER THEIR SHARES IN THE OFFER.\n\nFor Shares to be properly tendered pursuant to the Offer, (a) the share certificates or confirmation of receipt of such Shares under the procedure for book-entry transfer, together with a properly completed and duly executed Letter of Transmittal, including any required signature guarantees, or, in the case of book-entry transfers, either such Letter of Transmittal or an Agent\u2019s Message (as defined in Section 3 of the Offer to Purchase) in lieu of such Letter of Transmittal, and any other documents required in the Letter of Transmittal, must be timely received by the Depositary or (b) the tendering stockholder must comply with the guaranteed delivery procedures, all in accordance with the Offer to Purchase and the Letter of Transmittal.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "RaceTrac's subsidiary Hero Sub commenced its tender offer for all Potbelly shares at $17.12 per share in cash, with the offer set to expire on October 22, 2025 unless extended.",
+    "evidence": "THE OFFER AND WITHDRAWAL RIGHTS WILL EXPIRE AT 5:00 P.M., NEW YORK CITY TIME, ON WEDNESDAY, OCTOBER 22, 2025, UNLESS THE OFFER IS EXTENDED OR EARLIER TERMINATED.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-23",
+    "forecast_close": "2025-10-20",
+    "forecast_days": 40.4,
+    "remaining_days": 27.4,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 17.12,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 155762,
+    "output_tokens": 3742,
+    "cache_read_tokens": 129089,
+    "cost_usd": 0.010723,
+    "llm_seconds": 40.77,
+    "cached_calls": 0,
+    "wall_seconds": 83.13
+   }
+  },
+  {
+   "accession": "0001193125-25-213634",
+   "form": "SC 14D9",
+   "filing_date": "2025-09-23",
+   "acceptance": "2025-09-23T21:29:41.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525213634/0001193125-25-213634-index.htm",
+   "filed_by": [
+    "POTBELLY CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g936677g0920130611910.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g936677g0920130612131.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4118,
+    "output_tokens": 766,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000825,
+    "llm_seconds": 4.77,
+    "cached_calls": 0,
+    "wall_seconds": 4.79
+   }
+  },
+  {
+   "accession": "0001076809-25-000110",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-09-29",
+   "acceptance": "2025-09-29T20:40:22.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000107680925000110/0001076809-25-000110-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-25-044629",
+   "form": "4",
+   "filing_date": "2025-10-08",
+   "acceptance": "2025-10-08T21:46:14.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000162828025044629/0001628280-25-044629-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-237100",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-10-10",
+   "acceptance": "2025-10-10T20:13:47.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525237100/0001193125-25-237100-index.htm",
+   "filed_by": [
+    "POTBELLY CORP"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "litigation",
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "litigation": {
+      "value": "Two individual stockholder complaints were filed in the Supreme Court of the State of New York, County of New York: the Miller complaint (Eric Miller v. Potbelly Corporation, et al., Index No. 655857/2025, filed October 1, 2025) and a Lewis complaint (Thomas Lewis v. Potbelly Corporation, et al., filed October 2, 2025). They allege the Company and the Board omitted or misrepresented material facts in the Schedule 14D-9 and seek, among other relief, injunctive relief preventing consummation of the Merger. The Company believes the allegations lack merit.",
+      "status": "fail",
+      "section_label": "SC 14D9/A (main document) SC 14D9/A (part 8/9)",
+      "quote": "captioned Eric Miller v. Potbelly Corporation, et. al., Index No. 655857/2025 (filed October 1, 2025) (the \u201cMiller Complaint\u201d)",
+      "reasons": [
+       "value has 2025-10-02 but the quote does not"
+      ]
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 1,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-8": {
+      "label": "SC 14D9/A (main document) SC 14D9/A (part 8/9)",
+      "text": "6-month stub period ending December, all years discounted back to\n06/29/25 using a mid-period convention\n\n(3)\n\nRepresents EBITDA adjusted for certain non-recurring items and\nburdened for stock based compensation\n\n(4)\n\nInclusive of impairments and gain/loss on asset disposals\n\n(5)\n\nAssumes a 24.0% effective tax rate less use of $72.0M federal & state net operating loss balance as\nof FYE 2024 per Company management\n\n9.\n\nBy adding the bold text and deleting the strikethrough text to the below paragraphs under the section titled\n\u201cInformation About Piper Sandler\u201d on page 38 as follows:\n\nPiper Sandler acted as a financial advisor\nto the Company in connection with the Merger and will receive a fee, currently estimated to be approximately $6.9 million from the Company. A significant portion of Piper Sandler\u2019s fee (approximately $5.9 million) is contingent\nupon consummation of the Merger, and $1.0 million of such fee has been earned by Piper Sandler for rendering its fairness opinion and an additional $50,000 was earned by Piper Sandler in the form of a\nnon-refundable retainer fee, both of such amounts have been paid by the Company to Piper Sandler and is are creditable against the total fee. The opinion fee was not contingent upon the\nconsummation of the Merger or the conclusions reached in Piper Sandler\u2019s opinion. The Company has also agreed to indemnify Piper Sandler against certain liabilities and reimburse Piper Sandler for certain expenses in connection with its\nservices. Other than as described above, within the past three years, Piper Sandler has not performed any investment banking services or received investment banking fees from the Company, RaceTrac or Purchaser. Piper Sandler is\ncurrently engaged as financial advisor for the Company and the Board of Directors in connection with the Company\u2019s review of strategic alternatives. In addition, in the ordinary course of its business, Piper Sandler and its affiliates may\nactively trade securities of the Company for its own account or the account of its customers and, accordingly, may at any time hold a long or short position in such securities. Piper Sandler may also, in the future, provide investment banking and\nfinancial advisory services to the Company or the Parent or entities that are affiliated with the Company or the Parent, for which Piper Sandler would expect to receive compensation.\n\nItem 8.\n\nAdditional Information.\n\nItem 8 of the Schedule 14D-9 is hereby amended and supplemented as follows:\n\n1.\n\nBy deleting the sentence under the section titled \u201cLegal Proceedings\u201d on page 45 and\nreplacing it with the following paragraphs:\n\nIn connection with the Offer and Merger Agreement, two complaints have been\nfiled as individual actions in the Supreme Court of the State of New York, County of New York and are captioned Eric Miller v. Potbelly Corporation, et. al., Index No. 655857/2025 (filed October 1, 2025) (the \u201cMiller\nComplaint\u201d) and Thomas Lewis vs. Potbelly Corporation, et. al., Index 655886/2025 (filed October 2, 2025) (the \u201cLewis Complaint\u201d and, together with the Miller Complaint, the \u201cComplaints\u201d). The Complaints allege,\namong other things, that the defendants (the Company and the Board) omitted and/or misrepresented certain material facts relating to the transaction contemplated by the Merger Agreement from the Schedule 14D-9"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "litigation",
+     "proxy_or_tender_document"
+    ],
+    "summary": "The amended Schedule 14D-9 reports two stockholder complaints in New York Supreme Court and demand letters alleging the original 14D-9 omitted material facts, and the company makes voluntary supplemental disclosures to moot them, with the $17.12 offer price unchanged.",
+    "evidence": "two complaints have been filed as individual actions by purported stockholders of the Company in the Supreme Court of the State of New York, County of New York",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-23",
+    "forecast_close": "2025-10-20",
+    "forecast_days": 40.4,
+    "remaining_days": 27.4,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 17.12,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 213260,
+    "output_tokens": 6208,
+    "cache_read_tokens": 183936,
+    "cost_usd": 0.008609,
+    "llm_seconds": 54.18,
+    "cached_calls": 0,
+    "wall_seconds": 56.06
+   }
+  },
+  {
+   "accession": "0001104659-25-100072",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-10-16",
+   "acceptance": "2025-10-16T20:02:21.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000110465925100072/0001104659-25-100072-index.htm",
+   "filed_by": [
+    "RaceTrac, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "approvals_received",
+     "name": "Approvals received",
+     "before": null,
+     "after": [
+      "HSR waiting period expired"
+     ],
+     "quote": "the waiting period under the HSR Act expired on October 14, 2025, at 11:59 p.m., New York City time.",
+     "section": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+     "source": {
+      "accession": "0001104659-25-100072",
+      "form": "SC TO-T/A",
+      "filing_date": "2025-10-16",
+      "by": "update"
+     }
+    },
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": null,
+     "after": "Two individual complaints, by Eric Miller and Thomas Lewis, against Potbelly Corporation and its board, filed in the Supreme Court of the State of New York, County of New York. They seek injunctive relief against the merger, rescission or punitive damages, and fees. Parent and Purchaser are not parties. No ruling is stated.",
+     "quote": "two complaints have been filed as individual actions in the Supreme Court of the State of New York, County of New York",
+     "section": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+     "source": {
+      "accession": "0001104659-25-100072",
+      "form": "SC TO-T/A",
+      "filing_date": "2025-10-16",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received",
+    "litigation",
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Potbelly: HSR waiting period expired; two shareholder suits disclosed",
+     "what_changed": "RaceTrac's amended tender filing of 2025-10-16 says the HSR waiting period expired on October 14, 2025. It also discloses two individual complaints, by Eric Miller and Thomas Lewis, against Potbelly and its board in New York state court, seeking injunctive relief against the merger, rescission or punitive damages, and fees. Parent and Purchaser are not parties, and no ruling is stated.",
+     "so_what": "Antitrust clearance is now in hand, the forecast close stays 2025-10-20 (company guidance: fourth quarter of 2025) against the $17.12 offer value, and the lawsuits are disclosed with no ruling yet; no price or spread is available in the facts."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "POTBELLY CORP",
+      "buyer": "RaceTrac, Inc. (acting through Hero Sub Inc., Merger Sub)",
+      "announced": "2025-09-10"
+     },
+     "filing": {
+      "form": "SC TO-T/A",
+      "filed": "2025-10-16",
+      "filed_by": [
+       "RaceTrac, Inc."
+      ]
+     },
+     "events": [
+      "approval received",
+      "litigation",
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Approvals received",
+       "before": "not stated",
+       "after": "HSR waiting period expired",
+       "quote": "the waiting period under the HSR Act expired on October 14, 2025, at 11:59 p.m., New York City time."
+      },
+      {
+       "field": "Litigation",
+       "before": "not stated",
+       "after": "Two individual complaints, by Eric Miller and Thomas Lewis, against Potbelly Corporation and its board, filed in the Supreme Court of the State of New York, County of New York. They seek injunctive relief against the merger, rescission or punitive damages, and fees. Parent and Purchaser are not parties. No ruling is stated.",
+       "quote": "two complaints have been filed as individual actions in the Supreme Court of the State of New York, County of New York"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-10-20",
+      "price": null,
+      "offer_value": "$17.12",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-10-20",
+      "price": null,
+      "offer_value": "$17.12",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "approval received",
+      "litigation",
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+      "quote": "the waiting period under the HSR Act expired on October 14, 2025, at 11:59 p.m., New York City time.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Two individual complaints, by Eric Miller and Thomas Lewis, against Potbelly Corporation and its board, filed in the Supreme Court of the State of New York, County of New York. They seek injunctive relief against the merger, rescission or punitive damages, and fees. Parent and Purchaser are not parties. No ruling is stated.",
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+      "quote": "two complaints have been filed as individual actions in the Supreme Court of the State of New York, County of New York",
+      "reasons": []
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+      "text": "The Schedule TO is hereby amended and supplemented as follows:\n\nItems 1 through 9 and Item 11.\n\nItems 1 through 9 and Item 11 of the Schedule TO are hereby amended\nand supplemented as follows:\n\nThe information set forth\nin \u201cSummary Term Sheet\u201d of the Offer to Purchase is hereby amended by adding the following paragraph as the new last\nparagraph under the question entitled \u201c\u2014 What are the most significant conditions of the Offer\u201d on page 3:\n\n\u201cThe\nHSR Condition was satisfied due to the expiration of the applicable waiting period under the HSR Act as of 11:59 p.m., New York City time,\non October 14, 2025.\u201d\n\nThe information set forth\nin Section 11 \u2014 \u201cThe Merger Agreement; Other Agreements\u201d of the Offer to Purchase is hereby amended by adding\nthe following paragraph as the new last paragraph in the section entitled \u201c\u2014 The Merger Agreement \u2014 Additional\nCovenants \u2014 Efforts to Complete the Merger; Regulatory Approvals\u201d on page 48:\n\n\u201cThe\nCompany and Parent filed their respective Premerger Notification and Report Forms with the FTC and the Antitrust Division on September 26,\n2025 and the waiting period under the HSR Act expired on October 14, 2025, at 11:59 p.m., New York City time.\u201d\n\nThe information set forth\nin Section 15 \u2014 \u201cConditions of the Offer\u201d of the Offer to Purchase is hereby amended by adding the following\nparagraph as the new last paragraph on page 62:\n\n\u201cThe\nHSR Condition was satisfied due to the expiration of the applicable waiting period under the HSR Act as of 11:59 p.m., New York City time,\non October 14, 2025.\u201d\n\nThe information set forth\nin Section 16 \u2014 \u201cCertain Legal Matters; Regulatory Approvals\u201d of the Offer to Purchase is hereby amended\nby deleting the paragraphs under the section entitled \u201c\u2014 Antitrust Compliance\u201d on pages 65 and 66 in their\nentirety and replacing them with the following paragraph:\n\n\u201cUnder\nthe HSR Act, Purchaser\u2019s purchase of Company Common Stock in the Offer may not be consummated until the expiration of a 15-calendar\nday waiting period following the filing by each of Company and Parent of a Premerger Notification and Report Form concerning the\nOffer with the FTC and the Antitrust Division, unless the waiting period is earlier terminated. Each of the Company and Parent made such\nfilings on September 26, 2025. As of 11:59 p.m., New York City time, on October 14, 2025, the waiting period under the HSR Act\napplicable to the Offer expired. Accordingly, the HSR Condition has been satisfied.\u201d\n\nThe information set forth\nin Section 16 \u2014 \u201cCertain Legal Matters; Regulatory Approvals\u201d of the Offer to Purchase is hereby amended\nby deleting the sentence under the section entitled \u201c\u2014 Legal Proceedings Relating to the Tender Offer\u201d on page 66\nand replacing it with the following paragraphs:\n\n\u201cIn\nconnection with the Offer and Merger Agreement, two complaints have been filed as individual actions in the Supreme Court of the State\nof New York, County of New York and are captioned Eric Miller v. Potbelly Corporation, et. al., Index No. 655857/2025 (filed\nOctober 1, 2025) (the \u201cMiller Complaint\u201d) and Thomas Lewis vs. Potbelly Corporation, et. al., Index 655886/2025\n(filed October 2, 2025) (the \u201cLewis Complaint\u201d and, together with the Miller Complaint, the \u201cComplaints\u201d).\nThe Complaints allege, among other things, that the defendants (the Company and the Company Board) omitted and/or misrepresented certain\nmaterial facts relating to the transactions contemplated by the Merger Agreement from the Schedule 14D-9 filed by the Company"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received",
+     "litigation",
+     "proxy_or_tender_document"
+    ],
+    "summary": "The HSR waiting period expired at 11:59 p.m. on October 14, 2025, satisfying the HSR Condition, and two New York state complaints were filed against Potbelly and its board over the Schedule 14D-9 disclosures, with the tender offer documents amended to reflect both.",
+    "evidence": "As of 11:59 p.m., New York City time, on October 14, 2025, the waiting period under the HSR Act applicable to the Offer expired.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-10-16",
+    "forecast_close": "2025-10-20",
+    "forecast_days": 40.4,
+    "remaining_days": 10.0,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 17.12,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 37221,
+    "output_tokens": 3790,
+    "cache_read_tokens": 24163,
+    "cost_usd": 0.008879,
+    "llm_seconds": 25.95,
+    "cached_calls": 0,
+    "wall_seconds": 26.6
+   }
+  },
+  {
+   "accession": "0001193125-25-241386",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-10-16",
+   "acceptance": "2025-10-16T20:03:08.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525241386/0001193125-25-241386-index.htm",
+   "filed_by": [
+    "POTBELLY CORP"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "quote": "The waiting period under the HSR Act expired on October 14, 2025, at 11:59 p.m., New York City time.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "text": "in this Amendment No. 2, the information set forth in the Schedule 14D-9 remains unchanged and is incorporated herein by reference to the extent relevant to the items in this Amendment No. 2.\n\nItem 8.\n\nAdditional Information.\n\nItem 8 of the Schedule 14D-9 is hereby amended and supplemented as follows:\n\n1.\n\nBy deleting the second paragraph under the section titled \u201cAntitrust Compliance\u201d on page 46\nin its entirety and replacing them with the following paragraph:\n\nEach of the Company and Parent filed a Notification and\nReport Form under the HSR Act with respect to the Transactions with the Antitrust Division and the FTC on September 26, 2025. The waiting period under the HSR Act expired on October 14, 2025, at 11:59 p.m., New York City time. Accordingly,\nthe condition to the Offer requiring that the waiting period (or any extension thereof) applicable to the Offer under the HSR Act shall have expired or been terminated has been satisfied. The Offer continues to be subject to the remaining conditions\nset forth in the Offer to Purchase.\n\nSIGNATURE\n\nAfter due inquiry and to the best of my knowledge and belief, I certify that the information set forth in this statement is true, complete and\ncorrect.\n\nPOTBELLY CORPORATION\n\nBy:\n\n/s/ Steven Cirulis\n\nName:\n\nSteven Cirulis\n\nTitle:\n\nSenior Vice President, Chief Financial Officer & Chief Strategy Officer\n\nDated: October 16, 2025"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received"
+    ],
+    "summary": "The HSR Act waiting period for the RaceTrac tender offer for Potbelly expired on October 14, 2025, so that offer condition is satisfied, though the offer remains subject to other conditions.",
+    "evidence": "The waiting period under the HSR Act expired on October 14, 2025, at 11:59 p.m., New York City time.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-10-16",
+    "forecast_close": "2025-10-20",
+    "forecast_days": 40.4,
+    "remaining_days": 10.0,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 17.12,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 23215,
+    "output_tokens": 1274,
+    "cache_read_tokens": 16603,
+    "cost_usd": 0.001629,
+    "llm_seconds": 17.32,
+    "cached_calls": 0,
+    "wall_seconds": 17.69
+   }
+  },
+  {
+   "accession": "0001354457-25-001054",
+   "form": "25-NSE",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T13:14:48.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000135445725001054/0001354457-25-001054-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-10-16",
+    "forecast_close": "2025-10-20",
+    "forecast_days": 40.4,
+    "remaining_days": 10.0,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 17.12,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-101702",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T13:23:33.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000110465925101702/0001104659-25-101702-index.htm",
+   "filed_by": [
+    "RaceTrac, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(5)(A)",
+     "filename": "tm2528884d2_ex99-a5a.htm",
+     "description": "EXHIBIT (A)(5)(A)"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5127,
+    "output_tokens": 635,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000885,
+    "llm_seconds": 3.91,
+    "cached_calls": 0,
+    "wall_seconds": 3.93
+   }
+  },
+  {
+   "accession": "0001193125-25-248012",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T13:52:08.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248012/0001193125-25-248012-index.htm",
+   "filed_by": [
+    "POTBELLY CORP"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2025-10-23",
+     "quote": "The Company and Parent effected the Merger on October 23, 2025, promptly following the acceptance of all Shares validly tendered and not validly withdrawn pursuant to the Offer",
+     "section": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+     "source": {
+      "accession": "0001193125-25-248012",
+      "form": "SC 14D9/A",
+      "filing_date": "2025-10-23",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Potbelly merger closed October 23, 2025",
+     "what_changed": "Potbelly and RaceTrac's Hero Sub Inc. completed the merger on 2025-10-23, promptly after acceptance of all Shares validly tendered and not validly withdrawn in the Offer. The closing date had not been stated before, and the forecast close was 2025-10-20; the company had said it expected closing in the fourth quarter of 2025.",
+     "so_what": "The deal is done, so the position no longer carries deal risk and the offer value of $17.12 is the relevant outcome."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "POTBELLY CORP",
+      "buyer": "RaceTrac, Inc. (acting through Hero Sub Inc., Merger Sub)",
+      "announced": "2025-09-10"
+     },
+     "filing": {
+      "form": "SC 14D9/A",
+      "filed": "2025-10-23",
+      "filed_by": [
+       "POTBELLY CORP"
+      ]
+     },
+     "events": [
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2025-10-23",
+       "quote": "The Company and Parent effected the Merger on October 23, 2025, promptly following the acceptance of all Shares validly tendered and not validly withdrawn pursuant to the Offer"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-10-20",
+      "price": null,
+      "offer_value": "$17.12",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2025-10-23"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2025-10-23",
+      "status": "pass",
+      "section_label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "quote": "The Company and Parent effected the Merger on October 23, 2025, promptly following the acceptance of all Shares validly tendered and not validly withdrawn pursuant to the Offer",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "text": "Item 8. Additional Information.\n\nItem 8 \u201cAdditional Information\u201d of the\nSchedule 14D-9 is hereby amended and supplemented as follows:\n\nBy adding a new section\ntitled \u201c \u2014Expiration of the Offer Period; Completion of the Merger\u201d immediately before the section titled \u201c\u2014Cautionary Statement Regarding Forward-Looking Statements\u201d on page 46 of the Schedule 14D-9 as follows:\n\n\u201cExpiration of the Offer Period; Completion of the Merger\n\nThe Offer and related withdrawal rights expired as scheduled at 5:00 p.m., New York City time, on Wednesday, October 22, 2025 (such date\nand time, the \u201cExpiration Time\u201d). Equiniti Trust Company, LLC, in its capacity as depositary for the Offer (the \u201cDepositary\u201d), advised Purchaser that, as of the Expiration Time, 28,280,576 Shares (excluding, for\nthe avoidance of doubt, Shares presented pursuant to guaranteed delivery procedures which have not yet been \u201creceived,\u201d as such term is defined by Section 251(h) of the General Corporation Law of the State of Delaware) had been\nvalidly tendered and not validly withdrawn pursuant to the Offer, representing approximately 90.7% of the issued and outstanding Shares as of the Expiration Time. Accordingly, the Minimum Condition was satisfied. As a result of the satisfaction of\nthe Minimum Condition and each of the other conditions to the Offer, Purchaser accepted for payment the Shares that were validly tendered and not validly withdrawn pursuant to the Offer prior to the Expiration Time. Parent has transmitted payment\nfor such Shares to the Depositary, which will disburse the Offer consideration to tendering Company stockholders whose Shares have been accepted for payment in accordance with the terms of the Offer.\n\nThe Company and Parent effected the Merger on October 23, 2025, promptly following the acceptance of all Shares validly tendered and not\nvalidly withdrawn pursuant to the Offer, with Purchaser merging with and into the Company, and the Company surviving as a wholly owned subsidiary of Parent.\n\nFollowing the consummation of the Merger, the Shares will be delisted and will cease to\ntrade on The Nasdaq Global Select Market. Parent and Purchaser intend to take steps to cause the termination of the registration of the Shares under the Exchange Act and suspend all of the Company\u2019s reporting obligations under\nthe Exchange Act as promptly as practicable.\u201d\n\nItem 9. Exhibits.\n\nItem 9 \u201cExhibits\u201d of the Schedule 14D-9 is\nhereby amended and supplemented by adding the following Exhibit to the list of Exhibits:\n\nExhibit No.\n\nDescription\n\n(a)(18)\n\nPress Release issued by RaceTrac, Inc., dated October\n23, 2025 (incorporated by reference to Exhibit (a)(5)(A) to Amendment No. 2 to the Schedule TO filed by Parent on October 23, 2025).\n\nSIGNATURE\n\nAfter due inquiry and to the best of my knowledge and belief, I certify that the information set forth in this statement is true, complete and\ncorrect.\n\nPOTBELLY CORPORATION\n\nBy:\n\n/s/ Steven Cirulis\n\nName:\n\nSteven Cirulis\n\nTitle:\n\nSenior Vice President, Chief Financial Officer & Chief Strategy Officer\n\nDated: October 23, 2025"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "The tender offer expired on October 22, 2025 with the Minimum Condition satisfied (about 90.7% of shares tendered), RaceTrac's subsidiary accepted the shares for payment, and the merger was effected on October 23, 2025, making Potbelly a wholly owned subsidiary of RaceTrac.",
+    "evidence": "The Company and Parent effected the Merger on October 23, 2025, promptly following the acceptance of all Shares validly tendered and not validly withdrawn pursuant to the Offer",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2025-10-23",
+    "closing_date": "2025-10-23"
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 10852,
+    "output_tokens": 1171,
+    "cache_read_tokens": 5190,
+    "cost_usd": 0.005024,
+    "llm_seconds": 12.46,
+    "cached_calls": 0,
+    "wall_seconds": 12.76
+   }
+  },
+  {
+   "accession": "0001193125-25-248610",
+   "form": "8-K",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:17:26.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248610/0001193125-25-248610-index.htm",
+   "filed_by": [
+    "POTBELLY CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "d73150dex31.htm",
+     "description": "EX-3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "d73150dex32.htm",
+     "description": "EX-3.2"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "d73150dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "pbpb-20251023.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "pbpb-20251023_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "pbpb-20251023_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-248610-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d73150d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "RaceTrac's acquisition of Potbelly closed on October 23, 2025, after the tender offer at $17.12 per share expired with about 90.7% of shares tendered, and Merger Sub merged into Potbelly under DGCL Section 251(h), making Potbelly a wholly owned subsidiary of RaceTrac.",
+    "evidence": "The acquisition was completed on October 23, 2025 through a merger of Merger Sub with and into Potbelly under Section 251(h) of the Delaware General Corporation Law without a stockholder vote.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5514,
+    "output_tokens": 664,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000948,
+    "llm_seconds": 4.6,
+    "cached_calls": 0,
+    "wall_seconds": 4.62
+   }
+  },
+  {
+   "accession": "0001193125-25-248613",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:19:10.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248613/0001193125-25-248613-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248615",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:19:38.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248615/0001193125-25-248615-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248616",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:20:17.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248616/0001193125-25-248616-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248618",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:21:06.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248618/0001193125-25-248618-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248623",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:22:01.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248623/0001193125-25-248623-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248625",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:22:31.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248625/0001193125-25-248625-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248626",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:23:16.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248626/0001193125-25-248626-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248633",
+   "form": "POS AM",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:25:31.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248633/0001193125-25-248633-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248635",
+   "form": "POS AM",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:26:12.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248635/0001193125-25-248635-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248638",
+   "form": "POS AM",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T19:26:49.000Z",
+   "role": "target",
+   "cik": "0001195734",
+   "url": "https://www.sec.gov/Archives/edgar/data/1195734/000119312525248638/0001193125-25-248638-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 25,
+  "to_model": 12,
+  "relevant": 9,
+  "action": 0,
+  "info": 7,
+  "notes": 3,
+  "llm_calls": 54,
+  "cost_usd": 0.041212,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 12,
+    "cost_usd": 0.010071
+   },
+   "update": {
+    "calls": 39,
+    "cost_usd": 0.017438
+   },
+   "note": {
+    "calls": 3,
+    "cost_usd": 0.013703
+   }
+  },
+  "llm_seconds": 181.3,
+  "base_cost_usd": 0.019666
+ }
+}

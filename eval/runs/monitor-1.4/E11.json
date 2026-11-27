@@ -1,0 +1,4140 @@
+{
+ "deal_id": "E11",
+ "company": "Regulus Therapeutics Inc.",
+ "cik": "0001505512",
+ "announce_date": "2025-04-30",
+ "end": "2025-06-25",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 288.9,
+ "entry": {
+  "deal": "E11",
+  "target_cik": "0001505512",
+  "buyer_ciks": [],
+  "target": "Regulus Therapeutics Inc.",
+  "buyer": "Novartis AG",
+  "announce_date": "2025-04-30",
+  "last_accession": {
+   "0001505512": "0001104659-25-062442"
+  },
+  "last_check": "2026-11-26T17:51:13",
+  "stage": "agreement",
+  "base": {
+   "slug": "RGLS_2025-04-30",
+   "accession": "0001193125-25-105845",
+   "sic": "2834",
+   "fiscal_year_end": "1231",
+   "ticker": "RGLS",
+   "deal_value_usd": 463703688.0,
+   "unaffected_price": null,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 18,
+    "fail": 0,
+    "missing": 0,
+    "not_stated": 8,
+    "given": 18,
+    "pass_rate": 1.0
+   },
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 474390,
+    "output_tokens": 12452,
+    "cache_read_tokens": 419274,
+    "cost_usd": 0.017307,
+    "llm_seconds": 76.42,
+    "cached_calls": 14,
+    "wall_seconds": 2.25
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "Novartis AG",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "by and among Novartis AG, a company limited by shares (Aktiengesellschafl) incorporated under the laws of Switzerland (\u201cParent\u201d), Redwood Merger Sub Inc.",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2025-04-29",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "is made and entered into as of April 29, 2025, by and among Novartis AG",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 7.0,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "(i) $7.00 in cash per Company Share, subject to any applicable withholding, without interest thereon",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 7.0,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "(i) $7.00 in cash per Company Share, subject to any applicable withholding, without interest thereon",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "cash",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "(i) $7.00 in cash per Company Share, subject to any applicable withholding, without interest thereon",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": "One non-tradeable CVR per Company Share, payable $7.00 per share in cash upon achievement of a milestone relating to FDA regulatory approval of farabursen",
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "Regulus shareholders will receive a contingent value right (CVR) providing for payment of $7.00 per share, contingent upon the achievement of a milestone with respect to regulatory approval of Regulus\u2019 lead product candidate, farabursen",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "tender_offer",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Merger Sub has agreed to, commence a tender offer (as it may be extended, amended or supplemented",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": false,
+    "status": "pass",
+    "section_id": "4.5",
+    "section_label": "Section 4.5 Stockholder Approval",
+    "quote": "the affirmative vote of the holders of a majority of the outstanding Company Shares entitled to vote thereon is the only vote",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "EXA",
+    "section_label": "Annex A",
+    "quote": "under the HSR Act shall have expired or been terminated",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "EXA",
+    "section_label": "Annex A",
+    "quote": "under the HSR Act shall have expired or been terminated",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": false,
+    "status": "pass",
+    "section_id": "5.7",
+    "section_label": "Section 5.7 Sufficient Funds",
+    "quote": "are not subject to a condition regarding Parent\u2019s or Merger Sub\u2019s obtaining of funds to consummate the transactions",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 27293938.0,
+    "status": "pass",
+    "section_id": "9.3",
+    "section_label": "Section 9.3 Fees and Expenses",
+    "quote": "The Company shall pay to Parent $27,293,938 (the \u201cCompany Termination Fee\u201d)",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": 41990674.0,
+    "status": "pass",
+    "section_id": "9.3-p3",
+    "section_label": "Section 9.3 Fees and Expenses",
+    "quote": "an amount equal to $41,990,674 (the \u201cRegulatory Termination Fee\u201d), without any offset, deduction, withholding or tax reduction",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": "Termination under Section 9.1(b)(i)(A) (Termination Date) or 9.1(b)(ii) where the failure is due to an antitrust law or order (HSR/antitrust condition unsatisfied) and all other Offer conditions are satisfied or waived",
+    "status": "pass",
+    "section_id": "9.3-p3",
+    "section_label": "Section 9.3 Fees and Expenses",
+    "quote": "Section 9.1(b)(ii) as a result of a final and non-appealable Order by a court of competent jurisdiction or other Governmental Authority having jurisdiction under any applicable Antitrust Laws",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2026-07-29",
+    "status": "pass",
+    "section_id": "9.1",
+    "section_label": "Section 9.1 Termination Prior to the Acceptance Time",
+    "quote": "on or before 5:00 p.m. New York City time on July 29, 2026",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "No automatic extension; the Termination Date may be extended only by mutual written consent of the parties (Section 9.1(b)(i)). Merger Sub is not required to extend the Offer beyond the Termination Date without Company consent (Section 2.1(d)(iv)).",
+    "status": "pass",
+    "section_id": "9.1",
+    "section_label": "Section 9.1 Termination Prior to the Acceptance Time",
+    "quote": "as such date may be extended pursuant to the immediately succeeding proviso or by the mutual written consent of the parties hereto",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "in the second half of 2025",
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "in the second half of 2025, subject to customary closing conditions",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "10.8",
+    "section_label": "Section 10.8 Remedies",
+    "quote": "hereby agree not to raise any objections to the availability of the equitable remedy of specific performance",
+    "source": {
+     "accession": "0001193125-25-105845",
+     "form": "8-K",
+     "filing_date": "2025-04-30",
+     "by": "base run"
+    }
+   },
+   "tender_expiration": {
+    "value": "2025-06-24",
+    "status": "pass",
+    "section_id": "D7-3",
+    "section_label": "EX-99.(A)(1)(F) EXHIBIT (A)(1)(F) (part 3/8)",
+    "quote": "on June 24, 2025, unless the Offer is otherwise extended or earlier terminated (such time, the \u201cExpiration Time\u201d)",
+    "source": {
+     "accession": "0001104659-25-052701",
+     "form": "SC TO-T",
+     "filing_date": "2025-05-27",
+     "by": "update"
+    }
+   },
+   "litigation": {
+    "value": "Arsh Saini, a purported Regulus stockholder, sued the Company and its board on May 29, 2025 in the U.S. District Court for the Southern District of California, alleging Exchange Act Sections 14 and 20(a) violations over Schedule 14D-9 disclosures and seeking to enjoin the Offer. Two more stockholders filed similar New York state complaints on June 3 and 4, 2025. The Company says the claims are without merit.",
+    "status": "pass",
+    "section_id": "D1-5",
+    "section_label": "SC 14D9/A (main document) SC 14D9/A (part 5/5)",
+    "quote": "On May 29, 2025, a purported stockholder of the Company filed a complaint (the \u201cSaini Complaint\u201d) against the Company and members of the Company Board in the United States District Court for the Southern District of California",
+    "source": {
+     "accession": "0001104659-25-060054",
+     "form": "SC 14D9/A",
+     "filing_date": "2025-06-17",
+     "by": "update"
+    }
+   },
+   "approvals_received": {
+    "value": [
+     "HSR waiting period expired"
+    ],
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+    "quote": "The waiting period under the HSR Act expired on June 20, 2025, at 11:59 p.m., Eastern Time.",
+    "source": {
+     "accession": "0001104659-25-061301",
+     "form": "SC TO-T/A",
+     "filing_date": "2025-06-23",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2025-06-25",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) FORM 8-K (part 2/7)",
+    "quote": "On June 25, 2025, following consummation of the Offer, Parent completed the acquisition of the Company by causing Merger Sub to merge with and into the Company",
+    "source": {
+     "accession": "0001104659-25-062408",
+     "form": "8-K",
+     "filing_date": "2025-06-25",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2025-06-25",
+   "closing_date": "2025-06-25"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2025-06-25",
+   "prose": {
+    "headline": "Novartis completed its acquisition of Regulus Therapeutics on June 25",
+    "what_changed": "Regulus filed an 8-K stating that on June 25, 2025, following consummation of the Offer, Novartis AG completed the acquisition by merging Merger Sub with and into the company. The closing date was previously not stated; the forecast close was 2025-07-18 and the stated expectation was the second half of 2025.",
+    "so_what": "The deal is closed, so the position no longer carries spread or timing risk, and the offer value of $7.00 is the relevant figure for settlement."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2025-04-30",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001193125-25-105845",
+   "form": "8-K",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T12:27:03.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000119312525105845/0001193125-25-105845-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "d873263dex21.htm",
+     "description": "EX-2.1"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "d873263dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "rgls-20250429.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "rgls-20250429_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "rgls-20250429_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g873263g0430101118423.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g873263g0430101118582.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-105845-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d873263d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 18,
+     "fail": 0,
+     "missing": 0,
+     "not_stated": 8,
+     "given": 18,
+     "pass_rate": 1.0
+    },
+    "slug": "RGLS_2025-04-30",
+    "cached_calls": 14,
+    "base_cost_usd": 0.017307,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Regulus Therapeutics signed a merger agreement with Novartis AG on April 29, 2025, under which Novartis will acquire Regulus by cash tender offer for $7.00 per share plus a $7.00 per share CVR tied to farabursen regulatory approval, and the 8-K and press release announce these terms.",
+    "evidence": "Novartis to acquire Regulus for $7.00 per share in cash, with potential to receive an additional $7.00 per share in cash through a contingent value right, for a total equity value of up to approximately $1.7 billion",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "Novartis AG",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "by and among Novartis AG, a company limited by shares (Aktiengesellschafl) incorporated under the laws of Switzerland (\u201cParent\u201d), Redwood Merger Sub Inc."
+    },
+    "agreement_date": {
+     "value": "2025-04-29",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "is made and entered into as of April 29, 2025, by and among Novartis AG"
+    },
+    "offer_price_per_share": {
+     "value": 7.0,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "(i) $7.00 in cash per Company Share, subject to any applicable withholding, without interest thereon"
+    },
+    "cash_per_share": {
+     "value": 7.0,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "(i) $7.00 in cash per Company Share, subject to any applicable withholding, without interest thereon"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "cash",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "(i) $7.00 in cash per Company Share, subject to any applicable withholding, without interest thereon"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": "One non-tradeable CVR per Company Share, payable $7.00 per share in cash upon achievement of a milestone relating to FDA regulatory approval of farabursen",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "Regulus shareholders will receive a contingent value right (CVR) providing for payment of $7.00 per share, contingent upon the achievement of a milestone with respect to regulatory approval of Regulus\u2019 lead product candidate, farabursen"
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "tender_offer",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Merger Sub has agreed to, commence a tender offer (as it may be extended, amended or supplemented"
+    },
+    "target_shareholder_vote": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 4.5 Stockholder Approval",
+     "quote": "the affirmative vote of the holders of a majority of the outstanding Company Shares entitled to vote thereon is the only vote"
+    },
+    "acquirer_shareholder_vote": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "hsr_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Annex A",
+     "quote": "under the HSR Act shall have expired or been terminated"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cfius_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Annex A",
+     "quote": "under the HSR Act shall have expired or been terminated"
+    },
+    "sector_regulators": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "financing_condition": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 5.7 Sufficient Funds",
+     "quote": "are not subject to a condition regarding Parent\u2019s or Merger Sub\u2019s obtaining of funds to consummate the transactions"
+    },
+    "target_termination_fee_usd": {
+     "value": 27293938.0,
+     "status": "pass",
+     "section_label": "Section 9.3 Fees and Expenses",
+     "quote": "The Company shall pay to Parent $27,293,938 (the \u201cCompany Termination Fee\u201d)"
+    },
+    "reverse_termination_fee_usd": {
+     "value": 41990674.0,
+     "status": "pass",
+     "section_label": "Section 9.3 Fees and Expenses",
+     "quote": "an amount equal to $41,990,674 (the \u201cRegulatory Termination Fee\u201d), without any offset, deduction, withholding or tax reduction"
+    },
+    "reverse_fee_trigger": {
+     "value": "Termination under Section 9.1(b)(i)(A) (Termination Date) or 9.1(b)(ii) where the failure is due to an antitrust law or order (HSR/antitrust condition unsatisfied) and all other Offer conditions are satisfied or waived",
+     "status": "pass",
+     "section_label": "Section 9.3 Fees and Expenses",
+     "quote": "Section 9.1(b)(ii) as a result of a final and non-appealable Order by a court of competent jurisdiction or other Governmental Authority having jurisdiction under any applicable Antitrust Laws"
+    },
+    "outside_date": {
+     "value": "2026-07-29",
+     "status": "pass",
+     "section_label": "Section 9.1 Termination Prior to the Acceptance Time",
+     "quote": "on or before 5:00 p.m. New York City time on July 29, 2026"
+    },
+    "outside_date_extension": {
+     "value": "No automatic extension; the Termination Date may be extended only by mutual written consent of the parties (Section 9.1(b)(i)). Merger Sub is not required to extend the Offer beyond the Termination Date without Company consent (Section 2.1(d)(iv)).",
+     "status": "pass",
+     "section_label": "Section 9.1 Termination Prior to the Acceptance Time",
+     "quote": "as such date may be extended pursuant to the immediately succeeding proviso or by the mutual written consent of the parties hereto"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "in the second half of 2025",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "in the second half of 2025, subject to customary closing conditions"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 10.8 Remedies",
+     "quote": "hereby agree not to raise any objections to the availability of the equitable remedy of specific performance"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-04-30",
+    "forecast_close": "2025-07-18",
+    "forecast_days": 79.2,
+    "remaining_days": 79.2,
+    "stated_closing": "in the second half of 2025",
+    "price_source": null,
+    "offer_value": 7.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6977,
+    "output_tokens": 593,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001095,
+    "llm_seconds": 4.17,
+    "cached_calls": 0,
+    "wall_seconds": 7.15
+   }
+  },
+  {
+   "accession": "0001193125-25-105857",
+   "form": "SC14D9C",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T12:30:04.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000119312525105857/0001193125-25-105857-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This SC14D9C is a same-day pre-commencement cover page that only incorporates by reference the April 30, 2025 Form 8-K announcing the Novartis deal, so it adds no new deal terms or events.",
+    "evidence": "The information set forth under [item], 5.02, 8.01 and 9.01 of the Current Report on Form 8-K filed by Regulus Therapeutics Inc. on April 30, 2025 (including all exhibits attached thereto) is incorporated herein by reference.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 1313,
+    "output_tokens": 992,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000587,
+    "llm_seconds": 5.74,
+    "cached_calls": 0,
+    "wall_seconds": 5.75
+   }
+  },
+  {
+   "accession": "0001193125-25-107128",
+   "form": "10-K/A",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T20:05:27.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000119312525107128/0001193125-25-107128-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-K/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-061111",
+   "form": "4",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T20:30:05.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025061111/0000950170-25-061111-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-061113",
+   "form": "4",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T20:30:06.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025061113/0000950170-25-061113-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-061114",
+   "form": "4",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T20:30:08.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025061114/0000950170-25-061114-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-061115",
+   "form": "4",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T20:30:09.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025061115/0000950170-25-061115-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-061117",
+   "form": "4",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T20:30:11.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025061117/0000950170-25-061117-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-061118",
+   "form": "4",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T20:30:12.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025061118/0000950170-25-061118-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-25-061119",
+   "form": "4",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T20:30:13.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025061119/0000950170-25-061119-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-042639",
+   "form": "SC TO-C",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T21:00:57.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925042639/0001104659-25-042639-index.htm",
+   "filed_by": [
+    "NOVARTIS AG"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "tm2513674d1_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "tm2513674d1_ex99-2.htm",
+     "description": "EXHIBIT 99.2"
+    },
+    {
+     "type": "EX-99.3",
+     "filename": "tm2513674d1_ex99-3.htm",
+     "description": "EXHIBIT 99.3"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2513674d1_ex99-1img001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2513674d1_ex99-1img002.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2513674d1_ex99-3img001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2513674d1_ex99-2img001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2513674d1_ex99-2img002.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Novartis and Redwood Merger Sub filed the press release announcing the agreement to acquire Regulus Therapeutics for USD 7 per share in cash plus a CVR worth up to USD 7 per share, with a tender offer planned under a merger agreement dated April 29, 2025.",
+    "evidence": "Novartis today announced that it has entered into an agreement to acquire Regulus Therapeutics",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-04-30",
+    "forecast_close": "2025-07-18",
+    "forecast_days": 79.2,
+    "remaining_days": 79.2,
+    "stated_closing": "in the second half of 2025",
+    "price_source": null,
+    "offer_value": 7.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6663,
+    "output_tokens": 664,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001092,
+    "llm_seconds": 4.74,
+    "cached_calls": 0,
+    "wall_seconds": 4.76
+   }
+  },
+  {
+   "accession": "0000950170-25-061298",
+   "form": "4",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T22:16:18.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025061298/0000950170-25-061298-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-108163",
+   "form": "SC14D9C",
+   "filing_date": "2025-05-01",
+   "acceptance": "2025-04-30T23:58:28.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000119312525108163/0001193125-25-108163-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d931104dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "d931104dex992.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "EX-99.3",
+     "filename": "d931104dex993.htm",
+     "description": "EX-99.3"
+    },
+    {
+     "type": "EX-99.4",
+     "filename": "d931104dex994.htm",
+     "description": "EX-99.4"
+    },
+    {
+     "type": "EX-99.5",
+     "filename": "d931104dex995.htm",
+     "description": "EX-99.5"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g931104g0501024228362.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This Schedule 14D-9C package contains employee, vendor, patient-advocacy, clinical-site and KOL communications dated the announcement day, repeating the already-announced $7.00 cash plus CVR terms and the expected second-half 2025 closing, with no new terms, timetable, or deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6660,
+    "output_tokens": 416,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000967,
+    "llm_seconds": 4.04,
+    "cached_calls": 0,
+    "wall_seconds": 4.05
+   }
+  },
+  {
+   "accession": "0001104659-25-043563",
+   "form": "SC TO-C",
+   "filing_date": "2025-05-01",
+   "acceptance": "2025-05-01T21:00:16.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925043563/0001104659-25-043563-index.htm",
+   "filed_by": [
+    "NOVARTIS AG"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "tm2513674d2_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Novartis's pre-commencement SC TO-C filing and its employee letter restate the already-announced plan for a Novartis-subsidiary tender offer under the April 29, 2025 merger agreement, with closing expected in the second half of 2025. The tender offer has not commenced, so no new terms, timing, approvals, or deal events are reported.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5475,
+    "output_tokens": 935,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001079,
+    "llm_seconds": 6.21,
+    "cached_calls": 0,
+    "wall_seconds": 6.23
+   }
+  },
+  {
+   "accession": "0001193125-25-115978",
+   "form": "8-K",
+   "filing_date": "2025-05-08",
+   "acceptance": "2025-05-08T20:15:59.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000119312525115978/0001193125-25-115978-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d904349dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "rgls-20250508.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "rgls-20250508_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "rgls-20250508_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g904349g0507205736235.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-115978-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d904349d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This 8-K furnishes Regulus's Q1 2025 earnings press release, which only restates the previously announced Novartis deal terms ($7.00 per share in cash plus a CVR, expected to close in 2H 2025) and reports no new deal development.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3499,
+    "output_tokens": 272,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.0005,
+    "llm_seconds": 2.83,
+    "cached_calls": 0,
+    "wall_seconds": 2.85
+   }
+  },
+  {
+   "accession": "0001628280-25-023872",
+   "form": "10-Q",
+   "filing_date": "2025-05-08",
+   "acceptance": "2025-05-08T20:38:01.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000162828025023872/0001628280-25-023872-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-116180",
+   "form": "SC14D9C",
+   "filing_date": "2025-05-09",
+   "acceptance": "2025-05-09T00:23:32.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000119312525116180/0001193125-25-116180-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d87415dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "d87415dex992.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g904349g0507205736235.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is a pre-commencement SC14D9C that furnishes Regulus's Q1 2025 earnings release and 10-Q excerpts, which restate the previously announced $7.00 cash plus CVR terms and the expected second-half 2025 closing without new deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6488,
+    "output_tokens": 341,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000908,
+    "llm_seconds": 3.52,
+    "cached_calls": 0,
+    "wall_seconds": 3.54
+   }
+  },
+  {
+   "accession": "0001213900-25-043729",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-05-15",
+   "acceptance": "2025-05-15T12:35:13.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000121390025043729/0001213900-25-043729-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-052701",
+   "form": "SC TO-T",
+   "filing_date": "2025-05-27",
+   "acceptance": "2025-05-27T10:56:25.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925052701/0001104659-25-052701-index.htm",
+   "filed_by": [
+    "NOVARTIS AG"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(1)(A)",
+     "filename": "tm2516065d1_ex99-a1a.htm",
+     "description": "EXHIBIT (A)(1)(A)"
+    },
+    {
+     "type": "EX-99.(A)(1)(B)",
+     "filename": "tm2516065d1_ex99-a1b.htm",
+     "description": "EXHIBIT (A)(1)(B)"
+    },
+    {
+     "type": "EX-99.(A)(1)(C)",
+     "filename": "tm2516065d1_ex99-a1c.htm",
+     "description": "EXHIBIT (A)(1)(C)"
+    },
+    {
+     "type": "EX-99.(A)(1)(D)",
+     "filename": "tm2516065d1_ex99-a1d.htm",
+     "description": "EXHIBIT (A)(1)(D)"
+    },
+    {
+     "type": "EX-99.(A)(1)(E)",
+     "filename": "tm2516065d1_ex99-a1e.htm",
+     "description": "EXHIBIT (A)(1)(E)"
+    },
+    {
+     "type": "EX-99.(A)(1)(F)",
+     "filename": "tm2516065d2_ex99-a1f.htm",
+     "description": "EXHIBIT (A)(1)(F)"
+    },
+    {
+     "type": "EX-99.(A)(1)(G)",
+     "filename": "tm2516065d2_ex99-a1g.htm",
+     "description": "EXHIBIT (A)(1)(G)"
+    },
+    {
+     "type": "EX-99.(A)(1)(H)",
+     "filename": "tm2516065d2_ex99-a1h.htm",
+     "description": "EXHIBIT (A)(1)(H)"
+    },
+    {
+     "type": "EX-FILING FEES",
+     "filename": "tm2516065d1_ex-filingfees.htm",
+     "description": "EX-FILING FEES"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2516065d2_exalfimg001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "lg_innisfree-4c.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "lg_computershare-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw1-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw2-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw3-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw4-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw5-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "pg_formw6-bw.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R2.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R3.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001104659-25-052701-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tm2516065d1_ex-filingfees_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "tender_expiration",
+     "name": "Tender offer expires",
+     "before": null,
+     "after": "2025-06-24",
+     "quote": "on June 24, 2025, unless the Offer is otherwise extended or earlier terminated (such time, the \u201cExpiration Time\u201d)",
+     "section": "EX-99.(A)(1)(F) EXHIBIT (A)(1)(F) (part 3/8)",
+     "source": {
+      "accession": "0001104659-25-052701",
+      "form": "SC TO-T",
+      "filing_date": "2025-05-27",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Novartis launches Regulus tender offer, expiring June 24, 2025",
+     "what_changed": "Novartis filed an SC TO-T on 2025-05-27 setting the tender offer expiration for 2025-06-24, unless extended or earlier terminated. The offer value is $7.00, and the stated expected closing remains in the second half of 2025.",
+     "so_what": "The forecast close stays at 2025-07-18, and no market price is available in the facts, so spread and return figures cannot be updated."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Regulus Therapeutics Inc.",
+      "buyer": "Novartis AG",
+      "announced": "2025-04-30"
+     },
+     "filing": {
+      "form": "SC TO-T",
+      "filed": "2025-05-27",
+      "filed_by": [
+       "NOVARTIS AG"
+      ]
+     },
+     "events": [
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Tender offer expires",
+       "before": "not stated",
+       "after": "2025-06-24",
+       "quote": "on June 24, 2025, unless the Offer is otherwise extended or earlier terminated (such time, the \u201cExpiration Time\u201d)"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-07-18",
+      "price": null,
+      "offer_value": "$7.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second half of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-07-18",
+      "price": null,
+      "offer_value": "$7.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second half of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-06-24",
+      "status": "pass",
+      "section_label": "EX-99.(A)(1)(F) EXHIBIT (A)(1)(F) (part 3/8)",
+      "quote": "on June 24, 2025, unless the Offer is otherwise extended or earlier terminated (such time, the \u201cExpiration Time\u201d)",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D7-3": {
+      "label": "EX-99.(A)(1)(F) EXHIBIT (A)(1)(F) (part 3/8)",
+      "text": "the DGCL), as of immediately prior to one minute past 11:59 p.m., New York City time, on June 24, 2025, unless the Offer is\notherwise extended or earlier terminated (such time, the \u201cExpiration Time\u201d), a\nnumber of Shares that, together with any Shares then owned by Parent, Purchaser or any of their direct or indirect wholly owned subsidiaries\n(excluding shares tendered pursuant to guaranteed delivery procedures that have not yet been \u201creceived\u201d by the \u201cdepository\u201d\nfor the Offer (as such terms are defined in Section 251(h) of the DGCL)), represents at least one more Share than 50% of the\ntotal number of outstanding Shares as of immediately prior to the Expiration Time (the \u201cMinimum Condition\u201d), (iii) the\nabsence of any law or order that prohibits or otherwise prevents the consummation of the Offer, the acquisition of the Shares by Parent\nor Purchaser or the Merger, or that has the effect of making the Offer or Merger illegal and the absence of certain other matters specified\nmatters (the \u201cIllegality Condition\u201d), (iv) the accuracy of the representations\nand warranties of Regulus contained in the Merger Agreement, subject to certain materiality\nstandards, (v) Regulus\u2019 compliance and performance in all material respects with\nits covenants and agreements contained in the Merger Agreement, (vi) the Merger Agreement will not have been validly terminated in\naccordance with its terms (the \u201cTermination Condition\u201d), and (vii) the absence of any Company Material Adverse\nEffect (as defined in the Merger Agreement) since the date of the Merger Agreement, as well as other customary conditions set forth in\nAnnex A to the Merger Agreement.\n\nRegulus\u2019 board of directors\nhas unanimously (i) determined that the Merger Agreement and the Transactions, including the Offer and the Merger, are advisable,\nfair to and in the best interests of Regulus and its stockholders, (ii) adopted, approved and declared advisable the Merger Agreement\nand the Transactions in accordance with the DGCL and approved the execution and delivery by Regulus of the Merger Agreement, the performance\nby Regulus of its covenants and agreements contained in the Merger Agreement and the consummation of the Offer and the Merger and the\nother Transactions upon the terms and subject to the conditions contained therein, (iii) resolved that the Merger be effected pursuant\nto Section 251(h) of the DGCL and that the Merger be effected as soon as practicable following the Acceptance Time, (iv) subject\nto the terms and conditions set forth in the Merger Agreement, recommended that the stockholders of the Company accept the Offer and tender\ntheir Shares to Purchaser pursuant to the Offer, and (v) established that the Merger Agreement and the Transactions will not be subject\nto any anti-takeover laws that might otherwise apply to the Transactions.\n\nThe Merger Agreement contains provisions that govern the circumstances\nunder which Purchaser is required or permitted to extend the Offer and under which Parent is required to cause Purchaser to extend the\nOffer. Specifically, the Merger Agreement provides that:\n\n\u00b7 Purchaser will (and Parent will cause Purchaser to) extend the Offer (i) for the minimum period required by any applicable law\nor order, or any rule, regulation, interpretation or position of the SEC or its staff or Nasdaq or its staff and (ii) as may be necessary\nto resolve any comments of the SEC or Nasdaq or their respective staff, in each case of clauses (i) and (ii), as applicable to the"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Novartis's subsidiary Redwood Merger Sub formally launched the tender offer for Regulus shares at $7.00 cash plus one CVR per share, with the offer set to expire June 24, 2025 unless extended.",
+    "evidence": "THE OFFER AND WITHDRAWAL RIGHTS WILL EXPIRE AT ONE MINUTE PAST 11:59 P.M., NEW YORK CITY TIME, ON JUNE 24, 2025, UNLESS THE OFFER IS EXTENDED OR EARLIER TERMINATED.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-27",
+    "forecast_close": "2025-07-18",
+    "forecast_days": 79.2,
+    "remaining_days": 52.2,
+    "stated_closing": "in the second half of 2025",
+    "price_source": null,
+    "offer_value": 7.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 142628,
+    "output_tokens": 3511,
+    "cache_read_tokens": 116961,
+    "cost_usd": 0.00969,
+    "llm_seconds": 40.2,
+    "cached_calls": 0,
+    "wall_seconds": 67.0
+   }
+  },
+  {
+   "accession": "0001104659-25-052756",
+   "form": "SC 14D9",
+   "filing_date": "2025-05-27",
+   "acceptance": "2025-05-27T12:48:58.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/0001104659-25-052756-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(E)(19)",
+     "filename": "tm2515290d2_ex99-e19.htm",
+     "description": "EXHIBIT 99.(E)(19)"
+    },
+    {
+     "type": "EX-99.(E)(20)",
+     "filename": "tm2515290d2_ex99-e20.htm",
+     "description": "EXHIBIT-99.(E)(20)"
+    },
+    {
+     "type": "EX-99.(E)(21)",
+     "filename": "tm2515290d2_ex99-e21.htm",
+     "description": "EXHIBIT-99.(E)(21)"
+    },
+    {
+     "type": "EX-99.(E)(22)",
+     "filename": "tm2515290d2_ex99-e22.htm",
+     "description": "EXHIBIT-99.(E)(22)"
+    },
+    {
+     "type": "EX-99.(E)(23)",
+     "filename": "tm2515290d2_ex99-e23.htm",
+     "description": "EXHIBIT-99.(E)(23)"
+    },
+    {
+     "type": "EX-99.(E)(24)",
+     "filename": "tm2515290d2_ex99-e24.htm",
+     "description": "EXHIBIT-99.(E)(24)"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "lg_evercore-4c.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Regulus filed its Schedule 14D-9 recommendation statement as Novartis's subsidiary Redwood Merger Sub launched a cash-plus-CVR tender offer ($7.00 cash plus one $7.00 contingent value right per share) under an Offer to Purchase dated May 27, 2025, and the exhibits add executive change-in-control employment amendments dated April 30, 2025.",
+    "evidence": "This Schedule 14D-9 relates to the offer by Redwood Merger Sub Inc., a Delaware corporation (\u201cMerger Sub\u201d) and an indirect wholly owned subsidiary of Novartis AG",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-27",
+    "forecast_close": "2025-07-18",
+    "forecast_days": 79.2,
+    "remaining_days": 52.2,
+    "stated_closing": "in the second half of 2025",
+    "price_source": null,
+    "offer_value": 7.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 175654,
+    "output_tokens": 3876,
+    "cache_read_tokens": 145004,
+    "cost_usd": 0.007216,
+    "llm_seconds": 38.36,
+    "cached_calls": 0,
+    "wall_seconds": 61.19
+   }
+  },
+  {
+   "accession": "0000950170-25-081715",
+   "form": "4",
+   "filing_date": "2025-06-04",
+   "acceptance": "2025-06-04T21:00:15.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025081715/0000950170-25-081715-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-060052",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-06-17",
+   "acceptance": "2025-06-17T10:30:56.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925060052/0001104659-25-060052-index.htm",
+   "filed_by": [
+    "NOVARTIS AG"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": null,
+     "after": "Arsh Saini, a purported stockholder, filed a complaint on May 29, 2025 in the U.S. District Court for the Southern District of California against Regulus and its board, alleging Exchange Act violations and seeking to enjoin the Offer. Two additional purported stockholder complaints were filed in the Supreme Court of the State of New York, County of New York, seeking injunctive relief.",
+     "quote": "On May 29, 2025, a purported stockholder of the Company filed a complaint (the \u201cSaini Complaint\u201d) against the Company and members of the Company Board in the United States District Court for the Southern District of California",
+     "section": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+     "source": {
+      "accession": "0001104659-25-060052",
+      "form": "SC TO-T/A",
+      "filing_date": "2025-06-17",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Novartis tender amendment discloses stockholder suits against Regulus board over the offer",
+     "what_changed": "Novartis's SC TO-T/A filed 2025-06-17 now discloses stockholder litigation. Arsh Saini filed a complaint on May 29, 2025 in the U.S. District Court for the Southern District of California against Regulus and its board, alleging Exchange Act violations and seeking to enjoin the Offer. Two more purported stockholder complaints were filed in New York state court seeking injunctive relief.",
+     "so_what": "The forecast close is unchanged at 2025-07-18 and the offer value stays at $7.00, but the suits seek to enjoin the Offer, so this is a risk to monitor; no spread or return can be computed because no price is in FACTS."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Regulus Therapeutics Inc.",
+      "buyer": "Novartis AG",
+      "announced": "2025-04-30"
+     },
+     "filing": {
+      "form": "SC TO-T/A",
+      "filed": "2025-06-17",
+      "filed_by": [
+       "NOVARTIS AG"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "litigation"
+     ],
+     "changes": [
+      {
+       "field": "Litigation",
+       "before": "not stated",
+       "after": "Arsh Saini, a purported stockholder, filed a complaint on May 29, 2025 in the U.S. District Court for the Southern District of California against Regulus and its board, alleging Exchange Act violations and seeking to enjoin the Offer. Two additional purported stockholder complaints were filed in the Supreme Court of the State of New York, County of New York, seeking injunctive relief.",
+       "quote": "On May 29, 2025, a purported stockholder of the Company filed a complaint (the \u201cSaini Complaint\u201d) against the Company and members of the Company Board in the United States District Court for the Southern District of California"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-07-18",
+      "price": null,
+      "offer_value": "$7.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second half of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-07-18",
+      "price": null,
+      "offer_value": "$7.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second half of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "litigation"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Arsh Saini, a purported stockholder, filed a complaint on May 29, 2025 in the U.S. District Court for the Southern District of California against Regulus and its board, alleging Exchange Act violations and seeking to enjoin the Offer. Two additional purported stockholder complaints were filed in the Supreme Court of the State of New York, County of New York, seeking injunctive relief.",
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+      "quote": "On May 29, 2025, a purported stockholder of the Company filed a complaint (the \u201cSaini Complaint\u201d) against the Company and members of the Company Board in the United States District Court for the Southern District of California",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC TO-T/A (main document) SC TO-T/A (part 2/3)",
+      "text": "Transmittal, copies of which are attached as Exhibits (a)(1)(A) and (a)(1)(B) to the Schedule TO, respectively.\n\nThis Amendment is being filed solely to amend\nand supplement items to the extent specifically provided herein. Except as otherwise set forth in this Amendment, the information set\nforth in the Schedule TO, including all exhibits thereto, remains unchanged and is incorporated herein by reference to the extent relevant\nto the items in this Amendment. This Amendment should be read together with the Schedule TO. Capitalized terms used but not defined herein\nhave the meanings ascribed to them in the Schedule TO, as amended by this Amendment.\n\nItems 1 through 9 and Item 11.\n\nItems 1 through 9 and Item 11 of the Schedule TO are hereby amended\nand supplemented as follows:\n\nThe information set forth in \u201cSection 16\u2014Certain\nLegal Matters; Regulatory Approvals\u201d of the Offer to Purchase is hereby amended and supplemented by adding at the end of the\nsection a subsection titled \u201cLitigation\u201d and the following paragraphs:\n\n\u201cOn\nMay 29, 2025, a purported stockholder of the Company filed a complaint (the \u201cSaini Complaint\u201d) against the Company\nand members of the Company Board in the United States District Court for the Southern District of California, in the matter captioned\nArsh Saini v. Regulus Therapeutics, Inc., Case No. 3:25-cv-01362-BJC-KSC (S.D. Cal.). The Saini Complaint generally alleges\nthat defendants violated Sections 14 and 20(a) of the Exchange Act and it asserts claims challenging the adequacy of disclosures\nin the Schedule 14D-9. Plaintiff seeks to enjoin the Offer, or in the event the Transactions are consummated, recission and to recover\ndamages and attorneys\u2019 fees and expenses, among other things. On June 3 and 4, 2025, two additional purported stockholders\nfiled complaints against the Company and members of the Company Board in the Supreme Court of the State of New York for the County of\nNew York (the \u201cNew York Complaints\u201d) in the matters captioned Weiss v. Regulus Therapeutics, Inc., Index\nNo. 653394/2025, and Kent v. Regulus Therapeutics, Inc., Index No. 653394/2025, respectively. The New York\nComplaints generally allege claims for negligent misrepresentation, concealment, and negligence under New York common law. The New York\nComplaints seek, among other things, injunctive relief to prevent the Company from taking steps to consummate the Transactions, or in\nthe event the Transactions are consummated, recission, damages, and attorneys\u2019 fees and expenses.\n\nIn addition, since\nthe initial filing of the Schedule TO, the Company has received a number of letters from purported stockholders of the Company,\nwhich generally challenge the sufficiency of disclosures in the Schedule 14D-9 and demand that certain allegedly omitted information in\nthe Schedule 14D-9 be disclosed. Additional letters may be received by, and additional complaints may be filed against, the Company, the\nCompany Board, Parent and/or Purchaser in connection with the transactions contemplated by the Merger Agreement, the Schedule TO and the\nSchedule 14D-9. If additional, similar demands or complaints are received by or filed against Parent or Purchaser, absent new or different\nallegations that are material, Parent and Purchaser will not necessarily announce such occurrences.\u201d\n\nSIGNATURES\n\nAfter due inquiry and to the\nbest knowledge and belief of the undersigned, each of the undersigned certifies that the information set forth in this statement is true,"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "Novartis's Schedule TO amendment discloses a federal complaint (Saini) and two New York state complaints (Weiss and Kent) seeking to enjoin the tender offer, plus stockholder demand letters challenging the Schedule 14D-9 disclosures.",
+    "evidence": "Plaintiff seeks to enjoin the Offer, or in the event the Transactions are consummated, recission and to recover damages and attorneys\u2019 fees and expenses, among other things.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-06-17",
+    "forecast_close": "2025-07-18",
+    "forecast_days": 79.2,
+    "remaining_days": 31.2,
+    "stated_closing": "in the second half of 2025",
+    "price_source": null,
+    "offer_value": 7.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 36571,
+    "output_tokens": 4095,
+    "cache_read_tokens": 23607,
+    "cost_usd": 0.008747,
+    "llm_seconds": 27.22,
+    "cached_calls": 0,
+    "wall_seconds": 28.0
+   }
+  },
+  {
+   "accession": "0001104659-25-060054",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-06-17",
+   "acceptance": "2025-06-17T10:32:28.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925060054/0001104659-25-060054-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": "Arsh Saini, a purported stockholder, filed a complaint on May 29, 2025 in the U.S. District Court for the Southern District of California against Regulus and its board, alleging Exchange Act violations and seeking to enjoin the Offer. Two additional purported stockholder complaints were filed in the Supreme Court of the State of New York, County of New York, seeking injunctive relief.",
+     "after": "Arsh Saini, a purported Regulus stockholder, sued the Company and its board on May 29, 2025 in the U.S. District Court for the Southern District of California, alleging Exchange Act Sections 14 and 20(a) violations over Schedule 14D-9 disclosures and seeking to enjoin the Offer. Two more stockholders filed similar New York state complaints on June 3 and 4, 2025. The Company says the claims are without merit.",
+     "quote": "On May 29, 2025, a purported stockholder of the Company filed a complaint (the \u201cSaini Complaint\u201d) against the Company and members of the Company Board in the United States District Court for the Southern District of California",
+     "section": "SC 14D9/A (main document) SC 14D9/A (part 5/5)",
+     "source": {
+      "accession": "0001104659-25-060054",
+      "form": "SC 14D9/A",
+      "filing_date": "2025-06-17",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Regulus tender offer: shareholder suits detailed in SC 14D9/A; timing unchanged",
+     "what_changed": "Regulus's SC 14D9/A, filed 2025-06-17, updates the litigation disclosure. Arsh Saini sued the Company and its board on May 29, 2025 in the Southern District of California, alleging Exchange Act Sections 14 and 20(a) violations over Schedule 14D-9 disclosures and seeking to enjoin the Offer. Two more stockholders filed similar New York state complaints on June 3 and 4, 2025, and the Company says the claims are without merit.",
+     "so_so": "",
+     "so_what": "The forecast close stays at 2025-07-18 and the offer value stays at $7.00, so the filing does not change the timing or terms, though the suits seek to enjoin the Offer."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Regulus Therapeutics Inc.",
+      "buyer": "Novartis AG",
+      "announced": "2025-04-30"
+     },
+     "filing": {
+      "form": "SC 14D9/A",
+      "filed": "2025-06-17",
+      "filed_by": [
+       "Regulus Therapeutics Inc."
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "litigation"
+     ],
+     "changes": [
+      {
+       "field": "Litigation",
+       "before": "Arsh Saini, a purported stockholder, filed a complaint on May 29, 2025 in the U.S. District Court for the Southern District of California against Regulus and its board, alleging Exchange Act violations and seeking to enjoin the Offer. Two additional purported stockholder complaints were filed in the Supreme Court of the State of New York, County of New York, seeking injunctive relief.",
+       "after": "Arsh Saini, a purported Regulus stockholder, sued the Company and its board on May 29, 2025 in the U.S. District Court for the Southern District of California, alleging Exchange Act Sections 14 and 20(a) violations over Schedule 14D-9 disclosures and seeking to enjoin the Offer. Two more stockholders filed similar New York state complaints on June 3 and 4, 2025. The Company says the claims are without merit.",
+       "quote": "On May 29, 2025, a purported stockholder of the Company filed a complaint (the \u201cSaini Complaint\u201d) against the Company and members of the Company Board in the United States District Court for the Southern District of California"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-07-18",
+      "price": null,
+      "offer_value": "$7.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second half of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-07-18",
+      "price": null,
+      "offer_value": "$7.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second half of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "litigation"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Arsh Saini, a purported Regulus stockholder, sued the Company and its board on May 29, 2025 in the U.S. District Court for the Southern District of California, alleging Exchange Act Sections 14 and 20(a) violations over Schedule 14D-9 disclosures and seeking to enjoin the Offer. Two more stockholders filed similar New York state complaints on June 3 and 4, 2025. The Company says the claims are without merit.",
+      "status": "pass",
+      "section_label": "SC 14D9/A (main document) SC 14D9/A (part 5/5)",
+      "quote": "On May 29, 2025, a purported stockholder of the Company filed a complaint (the \u201cSaini Complaint\u201d) against the Company and members of the Company Board in the United States District Court for the Southern District of California",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-5": {
+      "label": "SC 14D9/A (main document) SC 14D9/A (part 5/5)",
+      "text": "On May 29, 2025, a purported stockholder of the Company filed a complaint (the \u201cSaini Complaint\u201d) against the Company and members of the Company Board in the United States District Court for the Southern District of California, in the matter captioned Arsh Saini v. Regulus Therapeutics, Inc., Case No. 3:25-cv-01362-BJC-KSC (S.D. Cal.). The Saini Complaint generally alleges that defendants violated Sections 14 and 20(a) of the Exchange Act of 1934, as amended, and it asserts claims challenging the adequacy of disclosures in the Schedule 14D-9. Plaintiff seeks to enjoin the Offer, or in the event the transactions contemplated by the Merger Agreement are consummated, recission and to recover damages and attorneys\u2019 fees and expenses, among other things. On June 3 and 4, 2025, two additional purported stockholders filed complaints against the Company and members of the Company Board in the Supreme Court of the State of New York for the County of New York (the \u201cNew York Complaints\u201d) in the matters captioned Weiss v. Regulus Therapeutics, Inc., Index No. 653394/2025, and Kent v. Regulus Therapeutics, Inc., Index No. 653394/2025, respectively. The New York Complaints generally allege claims for negligent misrepresentation, concealment, and negligence under New York common law. The New York Complaints seek, among other things, injunctive relief to prevent the Company from taking steps to consummate the transactions contemplated by the Merger Agreement, or in the event such transactions are consummated, recission, damages, and attorneys\u2019 fees and expenses. The Company believes the claims asserted in the Saini and New York Complaints are without merit.\n\nIn addition, since the initial filing of the Schedule 14D-9, the Company has received a number of letters from purported stockholders of the Company, which generally challenge the sufficiency of disclosures in the Schedule 14D-9 and demand that certain allegedly omitted information in the Schedule 14D-9 be disclosed. Additional letters may be received by, and additional complaints may be filed against, the Company, the Company Board, Parent and/or Merger Sub in connection with the transactions contemplated by the\n\nMerger Agreement, the Schedule TO and the Schedule 14D-9. If additional, similar demands or complaints are received by or filed against the Company, absent new or different allegations that are material, the Company will not necessarily announce such occurrences.\n\nSIGNATURE\n\nAfter due inquiry and to the best of my knowledge and belief, I certify that the information set forth in this statement is true, complete and correct.\n\nRegulus Therapeutics Inc.\n\nBy:\n\n/s/ Joseph P. Hagan\n\nName: Joseph P. Hagan\nTitle: Chief Executive Officer\nDated: June 17, 2025"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "Amendment No. 1 to the target's Schedule 14D-9 voluntarily adds supplemental disclosures after three stockholder complaints and demand letters, including Novartis's April 4 indication of interest ($3.00 cash plus a $1.50 CVR), employment-compensation discussions, and Evercore's DCF inputs, while the offer terms ($7.00 cash plus a $7.00 CVR) are unchanged.",
+    "evidence": "Since the initial filing of the Schedule 14D-9, three complaints have been filed by purported stockholders of the Company, challenging certain disclosures in the Schedule 14D-9",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-06-17",
+    "forecast_close": "2025-07-18",
+    "forecast_days": 79.2,
+    "remaining_days": 31.2,
+    "stated_closing": "in the second half of 2025",
+    "price_source": null,
+    "offer_value": 7.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 8,
+    "input_tokens": 60011,
+    "output_tokens": 4257,
+    "cache_read_tokens": 42004,
+    "cost_usd": 0.012858,
+    "llm_seconds": 29.67,
+    "cached_calls": 0,
+    "wall_seconds": 30.36
+   }
+  },
+  {
+   "accession": "0000950170-25-087947",
+   "form": "4",
+   "filing_date": "2025-06-18",
+   "acceptance": "2025-06-18T21:00:04.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000095017025087947/0000950170-25-087947-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-061301",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T10:02:04.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925061301/0001104659-25-061301-index.htm",
+   "filed_by": [
+    "NOVARTIS AG"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(5)(E)",
+     "filename": "tm2516065d11_ex99-a5e.htm",
+     "description": "EXHIBIT (A)(5)(E)"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2516065d11_ex99-a5eimg2.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2516065d11_ex99-a5eimg1.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "approvals_received",
+     "name": "Approvals received",
+     "before": null,
+     "after": [
+      "HSR waiting period expired"
+     ],
+     "quote": "The waiting period under the HSR Act expired on June 20, 2025, at 11:59 p.m., Eastern Time.",
+     "section": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+     "source": {
+      "accession": "0001104659-25-061301",
+      "form": "SC TO-T/A",
+      "filing_date": "2025-06-23",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Novartis tender for Regulus clears HSR waiting period",
+     "what_changed": "Novartis's amended tender offer filing says the HSR Act waiting period expired on June 20, 2025, at 11:59 p.m., Eastern Time. Before this filing, no approvals were stated as received. The offer value is still $7.00 and the stated expected closing is still in the second half of 2025.",
+     "so_what": "Antitrust clearance is now in hand and the forecast close stays at 2025-07-18, but there is no market price in the data, so spread and return are not available."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Regulus Therapeutics Inc.",
+      "buyer": "Novartis AG",
+      "announced": "2025-04-30"
+     },
+     "filing": {
+      "form": "SC TO-T/A",
+      "filed": "2025-06-23",
+      "filed_by": [
+       "NOVARTIS AG"
+      ]
+     },
+     "events": [
+      "approval received"
+     ],
+     "changes": [
+      {
+       "field": "Approvals received",
+       "before": "not stated",
+       "after": "HSR waiting period expired",
+       "quote": "The waiting period under the HSR Act expired on June 20, 2025, at 11:59 p.m., Eastern Time."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-07-18",
+      "price": null,
+      "offer_value": "$7.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second half of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-07-18",
+      "price": null,
+      "offer_value": "$7.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second half of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "approval received"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+      "quote": "The waiting period under the HSR Act expired on June 20, 2025, at 11:59 p.m., Eastern Time.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+      "text": "Transmittal, copies of which are attached as Exhibits (a)(1)(A) and (a)(1)(B) to the Schedule TO, respectively.\n\nThis Amendment is being filed solely to amend\nand supplement items to the extent specifically provided herein. Except as otherwise set forth in this Amendment, the information set\nforth in the Schedule TO, including all exhibits thereto, remains unchanged and is incorporated herein by reference to the extent relevant\nto the items in this Amendment. This Amendment should be read together with the Schedule TO. Capitalized terms used but not defined herein\nhave the meanings ascribed to them in the Schedule TO, as amended by this Amendment.\n\nItems 1 through 9 and Item 11.\n\nItems 1 through 9 and Item 11 of the Schedule TO are hereby amended\nand supplemented as follows:\n\nThe information set forth\nin Section 11 \u2014 \u201cThe Merger Agreement; The CVR Agreement\u201d of the Offer to Purchase is hereby amended by\nadding the following sentence as the last sentence of the first paragraph under the section entitled \u201cThe Merger Agreement \u2014\nAntitrust Filings\u201d on page 52:\n\n\u201cParent\nand the Company filed their respective Premerger Notification and Report Forms with the FTC and the Antitrust Division on May 20,\n2025 and the waiting period under the HSR Act expired on June 20, 2025, at 11:59 p.m., Eastern Time.\u201d\n\nThe information set forth\nin Section 16 \u2014 \u201cCertain Legal Matters; Regulatory Approvals\u201d of the Offer to Purchase is hereby amended\nby deleting the second paragraph under the section entitled \u201c\u2014 Antitrust Approvals\u201d on page 70 in its entirety\nand replacing it with the following paragraph:\n\n\u201cThe\nwaiting period under the HSR Act expired on June 20, 2025, at 11:59 p.m., Eastern Time. Accordingly, the condition to the Offer requiring\nthat any waiting period (and extensions thereof, including under any agreement between Parent, the Company or Purchaser and a governmental\nauthority agreeing not to consummate the Merger prior to a certain date entered into in compliance with the Merger Agreement) applicable\nto the transactions contemplated by the Merger Agreement under the HSR Act will have expired or been terminated, has been satisfied. The\nOffer continues to be subject to the remaining conditions set forth in the Offer to Purchase. See Section 15 \u2014 \u201cConditions\nto the Offer.\u201d\u201d\n\nItem 12. Exhibits.\n\nItem 12 of the Schedule TO is hereby amended and supplemented by adding\nthe following exhibit:\n\nExhibit No.\nDescription\n\n(a)(5)(E)\nPress Release issued by Novartis AG, dated June 23, 2025.\n\nSIGNATURES\n\nAfter due inquiry and to the\nbest knowledge and belief of the undersigned, each of the undersigned certifies that the information set forth in this statement is true,\ncomplete and correct.\n\nRedwood Merger Sub Inc.\n\n/s/ Jaime Huertas\n\nName:\nJaime Huertas\n\nTitle:\nSecretary\n\nNovartis AG\n\n/s/ Jonathan Emery\n\nName:\nJonathan Emery\n\nTitle:\nAs Attorney\n\n/s/ Tariq El Rafie\n\nName:\nTariq El Rafie\n\nTitle:\nAs Attorney\n\nDate: June 23, 2025"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received"
+    ],
+    "summary": "Amendment No. 2 to the tender offer statement reports that the HSR Act waiting period expired on June 20, 2025, so the HSR antitrust condition to the Offer is satisfied, while the offer's other conditions remain.",
+    "evidence": "the waiting period under the HSR Act expired on June 20, 2025, at 11:59 p.m., Eastern Time.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-06-23",
+    "forecast_close": "2025-07-18",
+    "forecast_days": 79.2,
+    "remaining_days": 25.2,
+    "stated_closing": "in the second half of 2025",
+    "price_source": null,
+    "offer_value": 7.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 8,
+    "input_tokens": 47783,
+    "output_tokens": 1782,
+    "cache_read_tokens": 30780,
+    "cost_usd": 0.007027,
+    "llm_seconds": 20.11,
+    "cached_calls": 0,
+    "wall_seconds": 20.77
+   }
+  },
+  {
+   "accession": "0001104659-25-061370",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-06-23",
+   "acceptance": "2025-06-23T11:00:12.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925061370/0001104659-25-061370-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received",
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "quote": "Under the HSR Act, Merger Sub\u2019s purchase of the Shares pursuant to the Offer is subject to an initial waiting period that will expired at 11:59 p.m., Eastern time, on June 20, 2025.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "text": "Unless stated otherwise, the new text in the supplemental information is bolded and underlined and any deleted text is bolded and denoted with a strikethrough to highlight the supplemental information being disclosed.\n\nItem 8. Additional Information.\n\nItem 8 of the Schedule 14D-9 is hereby amended and supplemented as follows:\n\nThe second paragraph under the heading entitled \u201cItem 8. Additional Information \u2014 Regulatory Approvals\u201d on page 48 of the Schedule 14D-9 is amended and supplemented as follows:\n\nParent and the Company filed their respective HSR Notification Forms with the FTC and the Antitrust Division on May 20, 2025. Under the HSR Act, Merger Sub\u2019s purchase of the Shares pursuant to the Offer is subject to an initial waiting period that will expired at 11:59 p.m., Eastern time, on June 20, 2025. Accordingly, the condition to the Offer requiring that any waiting period (and extensions thereof, including under any agreement between Parent, the Company or Merger Sub and a governmental authority agreeing not to consummate the Merger prior to a certain date entered into in compliance with the Merger Agreement) applicable to the transactions contemplated by the Merger Agreement under the HSR Act will have expired or been terminated, has been satisfied. The Offer continues to be subject to the remaining conditions set forth in the Offer to Purchase.\n\nSIGNATURE\n\nAfter due inquiry and to the best of my knowledge and belief, I certify that the information set forth in this statement is true, complete and correct.\n\nRegulus Therapeutics Inc.\n\nBy:\n\n/s/ Joseph P. Hagan\n\nName:\n\nJoseph P. Hagan\n\nTitle:\n\nChief Executive Officer\n\nDated:\n\nJune 23, 2025"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received",
+     "proxy_or_tender_document"
+    ],
+    "summary": "Amendment No. 2 to the target's Schedule 14D-9 reports that the HSR initial waiting period expired at 11:59 p.m. Eastern on June 20, 2025, so the HSR condition to the Novartis tender offer is satisfied, with other offer conditions still open.",
+    "evidence": "Under the HSR Act, Merger Sub's purchase of the Shares pursuant to the Offer is subject to an initial waiting period that will expired at 11:59 p.m., Eastern time, on June 20, 2025.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-06-23",
+    "forecast_close": "2025-07-18",
+    "forecast_days": 79.2,
+    "remaining_days": 25.2,
+    "stated_closing": "in the second half of 2025",
+    "price_source": null,
+    "offer_value": 7.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 4,
+    "input_tokens": 11351,
+    "output_tokens": 1931,
+    "cache_read_tokens": 5722,
+    "cost_usd": 0.001727,
+    "llm_seconds": 13.35,
+    "cached_calls": 0,
+    "wall_seconds": 13.64
+   }
+  },
+  {
+   "accession": "0001354457-25-000571",
+   "form": "25-NSE",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T12:37:30.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000135445725000571/0001354457-25-000571-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-06-23",
+    "forecast_close": "2025-07-18",
+    "forecast_days": 79.2,
+    "remaining_days": 25.2,
+    "stated_closing": "in the second half of 2025",
+    "price_source": null,
+    "offer_value": 7.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062408",
+   "form": "8-K",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:12:15.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062408/0001104659-25-062408-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.2",
+     "filename": "tm2518614d30_ex2-2.htm",
+     "description": "EXHIBIT 2.2"
+    },
+    {
+     "type": "EX-3.1",
+     "filename": "tm2518614d30_ex3-1.htm",
+     "description": "EXHIBIT 3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "tm2518614d30_ex3-2.htm",
+     "description": "EXHIBIT 3.2"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "rgls-20250624.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "rgls-20250624_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "rgls-20250624_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001104659-25-062408-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tm2518614d30_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2025-06-25",
+     "quote": "On June 25, 2025, following consummation of the Offer, Parent completed the acquisition of the Company by causing Merger Sub to merge with and into the Company",
+     "section": "Section 8-K (main document) FORM 8-K (part 2/7)",
+     "source": {
+      "accession": "0001104659-25-062408",
+      "form": "8-K",
+      "filing_date": "2025-06-25",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Novartis completed its acquisition of Regulus Therapeutics on June 25",
+     "what_changed": "Regulus filed an 8-K stating that on June 25, 2025, following consummation of the Offer, Novartis AG completed the acquisition by merging Merger Sub with and into the company. The closing date was previously not stated; the forecast close was 2025-07-18 and the stated expectation was the second half of 2025.",
+     "so_what": "The deal is closed, so the position no longer carries spread or timing risk, and the offer value of $7.00 is the relevant figure for settlement."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Regulus Therapeutics Inc.",
+      "buyer": "Novartis AG",
+      "announced": "2025-04-30"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-06-25",
+      "filed_by": [
+       "Regulus Therapeutics Inc."
+      ]
+     },
+     "events": [
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2025-06-25",
+       "quote": "On June 25, 2025, following consummation of the Offer, Parent completed the acquisition of the Company by causing Merger Sub to merge with and into the Company"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-07-18",
+      "price": null,
+      "offer_value": "$7.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second half of 2025"
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2025-06-25"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2025-06-25",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) FORM 8-K (part 2/7)",
+      "quote": "On June 25, 2025, following consummation of the Offer, Parent completed the acquisition of the Company by causing Merger Sub to merge with and into the Company",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 8-K (main document) FORM 8-K (part 2/7)",
+      "text": "The Offer and related withdrawal rights\nexpired as scheduled at one minute past 11:59 p.m., New York City time, on June 24, 2025 (such date and time, the\n\u201cOffer Expiration Time\u201d), and the Offer was not extended. Computershare Trust Company, N.A.\n(\u201cDepositary\u201d), the depositary for the Offer, advised Merger Sub that, as of the Offer Expiration Time, a total\nof 56,374,397 Shares (excluding Shares with respect to which Notices of Guaranteed Delivery were delivered but were not yet\n\u201creceived\u201d (as such term is defined in Section 251(h) of the DGCL)) had been validly tendered and not validly\nwithdrawn pursuant to the Offer, representing approximately 74.49% of the outstanding Shares as of immediately prior to the\nOffer Expiration Time. In addition, the Depositary has advised Merger Sub that, as of the Offer Expiration Time, Notices of\nGuaranteed Delivery had been delivered with respect to 5,584,804 additional Shares, representing approximately 7.38% of the\noutstanding Shares as of immediately prior to the Offer Expiration Time. As of the Offer Expiration Time, the number of Shares validly tendered and not validly withdrawn pursuant to\nthe Offer satisfied the Minimum Condition (as defined in the Merger Agreement), and all other conditions to the Offer were\nsatisfied. Promptly after the expiration of the Offer, Merger Sub irrevocably accepted for payment all Shares validly tendered and\nnot validly withdrawn pursuant to the Offer and will promptly pay for all Shares accepted pursuant to the Offer.\n\nOn June 25, 2025, following consummation\nof the Offer, Parent completed the acquisition of the Company by causing Merger Sub to merge with and into the Company (the \u201cMerger\u201d)\npursuant to the Merger Agreement without a vote of the Company\u2019s stockholders in accordance with Section 251(h) of the\nGeneral Corporation Law of the State of Delaware (the \u201cDGCL\u201d). At the effective time of the Merger (the \u201cEffective\nTime\u201d), Merger Sub was merged with and into the Company, with the Company continuing as the surviving corporation in the Merger\nand as an indirect wholly owned subsidiary of Parent (the \u201cSurviving Corporation\u201d). At the Effective Time, each Share\nthat was issued and outstanding immediately prior to the Effective Time (other than Shares (i) owned by the Company, Parent, Merger\nSub or any direct or indirect wholly owned subsidiary of Parent or Merger Sub, in each case, immediately prior to the Effective Time,\n(ii) irrevocably accepted for payment pursuant to the Offer, or (iii) held by any stockholder who is entitled to demand and\nhas properly and validly demanded their statutory right of appraisal of such Shares in accordance with, and in compliance in all respects\nwith, Section 262 of the DGCL) was automatically canceled and extinguished and converted into the right to receive an amount in cash\nequal to the Offer Price (including the CVR), without interest thereon and subject to applicable withholding, from Merger Sub.\n\nPursuant to the terms of the Merger Agreement,\nimmediately prior to the Effective Time, each Company stock option to purchase Shares (each, a \u201cCompany Option\u201d) that\nwas outstanding and unexercised as of immediately prior to the Effective Time was, by virtue of the Merger, automatically canceled and\nterminated and converted into the right to receive from the Surviving Corporation the following:\n\n\u00b7 with respect to each Company Option with a per"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Novartis's tender offer for Regulus expired on June 24, 2025 with the minimum condition met, and the merger closed on June 25, 2025, making Regulus a wholly owned subsidiary of Novartis with CVRs issued to former holders.",
+    "evidence": "On June 25, 2025, following consummation of the Offer, Parent completed the acquisition of the Company by causing Merger Sub to merge with and into the Company",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2025-06-25",
+    "closing_date": "2025-06-25"
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 15796,
+    "output_tokens": 1241,
+    "cache_read_tokens": 5827,
+    "cost_usd": 0.005542,
+    "llm_seconds": 13.68,
+    "cached_calls": 0,
+    "wall_seconds": 18.14
+   }
+  },
+  {
+   "accession": "0001104659-25-062409",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:14:54.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062409/0001104659-25-062409-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062410",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:16:38.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062410/0001104659-25-062410-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062411",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:16:42.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062411/0001104659-25-062411-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062413",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:17:23.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062413/0001104659-25-062413-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062414",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:18:07.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062414/0001104659-25-062414-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062415",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:18:26.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062415/0001104659-25-062415-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062416",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:18:43.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062416/0001104659-25-062416-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062417",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:19:19.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062417/0001104659-25-062417-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062418",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:19:24.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062418/0001104659-25-062418-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062419",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:19:55.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062419/0001104659-25-062419-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062420",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:20:34.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062420/0001104659-25-062420-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062421",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:20:44.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062421/0001104659-25-062421-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062422",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:21:13.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062422/0001104659-25-062422-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062423",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:21:48.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062423/0001104659-25-062423-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062425",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:24:07.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062425/0001104659-25-062425-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062424",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:24:17.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062424/0001104659-25-062424-index.htm",
+   "filed_by": [
+    "NOVARTIS AG"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(5)(F)",
+     "filename": "tm2516065d12_ex99-a5f.htm",
+     "description": "EXHIBIT (A)(5)(F)"
+    },
+    {
+     "type": "EX-99.(A)(5)(G)",
+     "filename": "tm2516065d12_ex99-a5g.htm",
+     "description": "EXHIBIT (A)(5)(G)"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2516065d12_ex99-a5fimg01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tm2516065d12_ex99-a5fimg02.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing",
+     "proxy_or_tender_document"
+    ],
+    "summary": "The tender offer expired on June 24, 2025 with the Minimum Condition met and no extension, shares were accepted for payment, and the merger was completed on June 25, 2025 under DGCL Section 251(h) without a shareholder vote, so the deal has closed.",
+    "evidence": "Novartis today announced that it has successfully completed its acquisition of Regulus Therapeutics Inc.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6467,
+    "output_tokens": 727,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001099,
+    "llm_seconds": 5.08,
+    "cached_calls": 0,
+    "wall_seconds": 5.1
+   }
+  },
+  {
+   "accession": "0001104659-25-062427",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:24:22.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062427/0001104659-25-062427-index.htm",
+   "filed_by": [
+    "Regulus Therapeutics Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "The tender offer expired on June 24, 2025 without extension with the minimum condition satisfied, and the merger was completed on June 25, 2025 under DGCL Section 251(h) without a stockholder vote, with the shares delisted from Nasdaq.",
+    "evidence": "Following acceptance for payment of the Shares, on June 25, 2025, Purchaser effected the Merger in accordance with Section 251(h) of the DGCL, without a meeting of the Company's stockholders",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3027,
+    "output_tokens": 516,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000563,
+    "llm_seconds": 3.36,
+    "cached_calls": 0,
+    "wall_seconds": 3.39
+   }
+  },
+  {
+   "accession": "0001104659-25-062428",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:24:42.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062428/0001104659-25-062428-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062429",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:25:14.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062429/0001104659-25-062429-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062430",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:25:49.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062430/0001104659-25-062430-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062431",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:26:24.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062431/0001104659-25-062431-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062434",
+   "form": "S-8 POS",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:28:35.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062434/0001104659-25-062434-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062435",
+   "form": "POS AM",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:30:19.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062435/0001104659-25-062435-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062436",
+   "form": "POS AM",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:30:49.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062436/0001104659-25-062436-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062437",
+   "form": "POS AM",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:30:56.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062437/0001104659-25-062437-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062438",
+   "form": "POS AM",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:31:27.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062438/0001104659-25-062438-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062439",
+   "form": "POS AM",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:31:32.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062439/0001104659-25-062439-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062440",
+   "form": "POS AM",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:32:48.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062440/0001104659-25-062440-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062441",
+   "form": "POS AM",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:33:24.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062441/0001104659-25-062441-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-25-062442",
+   "form": "POS AM",
+   "filing_date": "2025-06-25",
+   "acceptance": "2025-06-25T13:34:11.000Z",
+   "role": "target",
+   "cik": "0001505512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505512/000110465925062442/0001104659-25-062442-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 58,
+  "to_model": 16,
+  "relevant": 12,
+  "action": 0,
+  "info": 9,
+  "notes": 5,
+  "llm_calls": 68,
+  "cost_usd": 0.060697,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 16,
+    "cost_usd": 0.014478
+   },
+   "update": {
+    "calls": 47,
+    "cost_usd": 0.021186
+   },
+   "note": {
+    "calls": 5,
+    "cost_usd": 0.025033
+   }
+  },
+  "llm_seconds": 222.3,
+  "base_cost_usd": 0.017307
+ }
+}

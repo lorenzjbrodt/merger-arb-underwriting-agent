@@ -1,0 +1,5012 @@
+{
+ "deal_id": "E20",
+ "company": "HERITAGE COMMERCE CORP",
+ "cik": "0001053352",
+ "announce_date": "2025-12-23",
+ "end": "2026-04-21",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 289.3,
+ "entry": {
+  "deal": "E20",
+  "target_cik": "0001053352",
+  "buyer_ciks": [],
+  "target": "HERITAGE COMMERCE CORP",
+  "buyer": "CVB Financial Corp.",
+  "announce_date": "2025-12-23",
+  "last_accession": {
+   "0001053352": "0001193125-26-167257"
+  },
+  "last_check": "2026-11-26T18:03:37",
+  "stage": "agreement",
+  "base": {
+   "slug": "CIK1053352_2025-12-23",
+   "accession": "0001104659-25-124217",
+   "sic": "6022",
+   "fiscal_year_end": "1231",
+   "ticker": null,
+   "deal_value_usd": null,
+   "unaffected_price": null,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 15,
+    "fail": 1,
+    "missing": 0,
+    "not_stated": 10,
+    "given": 16,
+    "pass_rate": 0.938
+   },
+   "usage": {
+    "llm_calls": 19,
+    "input_tokens": 781323,
+    "output_tokens": 21181,
+    "cache_read_tokens": 711684,
+    "cost_usd": 0.02641,
+    "llm_seconds": 119.16,
+    "cached_calls": 19,
+    "wall_seconds": 0.26
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "CVB Financial Corp.",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "entered into by and among CVB Financial Corp., a California corporation (\u201cParent\u201d) and Heritage Commerce Corp, a California corporation",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2025-12-17",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "AND PLAN OF REORGANIZATION AND MERGER, dated as of December 17, 2025 (this \u201cAgreement\u201d)",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": null,
+    "status": "fail",
+    "section_id": "3.01",
+    "section_label": "Section 3.01 Effect on Capital Stock",
+    "quote": "the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock (the \u201cMerger Consideration\u201d)",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": 0.65,
+    "status": "pass",
+    "section_id": "3.01",
+    "section_label": "Section 3.01 Effect on Capital Stock",
+    "quote": "shall be converted into the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "stock",
+    "status": "pass",
+    "section_id": "3.01",
+    "section_label": "Section 3.01 Effect on Capital Stock",
+    "quote": "the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock (the \u201cMerger Consideration\u201d)",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "one_step_merger",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Company will merge with and into Parent (the \u201cMerger\u201d), with Parent continuing as the surviving corporation in the Merger",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": true,
+    "status": "pass",
+    "section_id": "7.01",
+    "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+    "quote": "The Company Shareholder Approval and Parent Shareholder Approval shall have been obtained.",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": true,
+    "status": "pass",
+    "section_id": "6.07",
+    "section_label": "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval",
+    "quote": "approve the Agreement and the Merger, including the Parent Share Issuance, in the case of the Parent Board",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "1.01-p12",
+    "section_label": "Section 1.01 Certain Definitions (definition of \u201cRequisite Regulatory Approvals\u201d)",
+    "quote": "the approvals of the Federal Reserve and OCC that are required to consummate the Merger and the Bank Merger.",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "no consents or approvals of, or filings or registrations with, any Governmental Authority, are necessary in connection with the consummation of the Mergers",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "1.01-p12",
+    "section_label": "Section 1.01 Certain Definitions (definition of \u201cRequisite Regulatory Approvals\u201d)",
+    "quote": "the approvals of the Federal Reserve and OCC that are required to consummate the Merger and the Bank Merger.",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": [
+     "Federal Reserve",
+     "OCC"
+    ],
+    "status": "pass",
+    "section_id": "1.01-p12",
+    "section_label": "Section 1.01 Certain Definitions (definition of \u201cRequisite Regulatory Approvals\u201d)",
+    "quote": "the approvals of the Federal Reserve and OCC that are required to consummate the Merger and the Bank Merger.",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 32450000.0,
+    "status": "pass",
+    "section_id": "8.02",
+    "section_label": "Section 8.02 Effect of Termination",
+    "quote": "a fee equal to $32,450,000 (the \u201cTermination Fee\u201d)",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": 32450000.0,
+    "status": "pass",
+    "section_id": "8.02",
+    "section_label": "Section 8.02 Effect of Termination",
+    "quote": "a fee equal to $32,450,000 (the \u201cTermination Fee\u201d)",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": "Parent Recommendation Change or Parent breach of its recommendation or no-shop covenants, with termination under Section 8.01(e); also an Acquisition Proposal followed by termination, per Section 8.02(c)",
+    "status": "pass",
+    "section_id": "8.02-p2",
+    "section_label": "Section 8.02 Effect of Termination",
+    "quote": "In the event that this Agreement is terminated by the Company pursuant to Section 8.01(e), then Parent shall pay the Company",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2027-01-15",
+    "status": "pass",
+    "section_id": "8.01",
+    "section_label": "Section 8.01 Termination",
+    "quote": "in the event that the Merger is not consummated by January 15, 2027 (the \u201cOutside Date\u201d)",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "April 17, 2026",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) 8-K",
+    "quote": "The closing of the Mergers is presently expected to occur on April 17, 2026, subject to the satisfaction or waiver of the remaining closing conditions",
+    "source": {
+     "accession": "0001193125-26-138261",
+     "form": "8-K",
+     "filing_date": "2026-04-01",
+     "by": "update"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.11",
+    "section_label": "Section 9.11 Enforcement of the Agreement",
+    "quote": "the Parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement and to enforce specifically the terms and provisions hereof",
+    "source": {
+     "accession": "0001104659-25-124217",
+     "form": "8-K",
+     "filing_date": "2025-12-23",
+     "by": "base run"
+    }
+   },
+   "vote_date": {
+    "value": "2026-03-26",
+    "status": "pass",
+    "section_id": "D1-54",
+    "section_label": "DEFM14A (main document) DEFM14A (part 54/321)",
+    "quote": "The Heritage special meeting is scheduled to be held virtually via the Internet on March 26, 2026 at 8:00 a.m., Pacific Time.",
+    "source": {
+     "accession": "0001193125-26-048925",
+     "form": "DEFM14A",
+     "filing_date": "2026-02-12",
+     "by": "update"
+    }
+   },
+   "litigation": {
+    "value": "Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), filed in New York Supreme Court, New York County on February 25, 2026; the filing reports three lawsuits and demand letters challenging the merger, which allege disclosure deficiencies in the joint proxy; the companies deny the claims and supplemented the proxy to moot them.",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 425 (main document) 425 (part 2/18)",
+    "quote": "The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026.",
+    "source": {
+     "accession": "0001193125-26-111649",
+     "form": "425",
+     "filing_date": "2026-03-18",
+     "by": "update"
+    }
+   },
+   "vote_result": {
+    "value": "approved",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K (part 2/2)",
+    "quote": "was approved by the votes set forth below",
+    "source": {
+     "accession": "0001193125-26-129189",
+     "form": "8-K",
+     "filing_date": "2026-03-27",
+     "by": "update"
+    }
+   },
+   "approvals_received": {
+    "value": [
+     "all requisite regulatory approvals"
+    ],
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) 8-K (part 1/3)",
+    "quote": "As of April 1, 2026, Heritage Commerce Corp (\u201cHeritage\u201d) and CVB Financial Corp. (\u201cCVBF\u201d) have received all requisite regulatory approvals for the previously announced merger",
+    "source": {
+     "accession": "0001193125-26-138261",
+     "form": "8-K",
+     "filing_date": "2026-04-01",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2026-04-17",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) 8-K (part 1/5)",
+    "quote": "in connection with the closing on April 17, 2026 (the \u201cClosing Date\u201d) of the previously announced Merger",
+    "source": {
+     "accession": "0001193125-26-167257",
+     "form": "8-K",
+     "filing_date": "2026-04-21",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2026-04-21",
+   "closing_date": "2026-04-17"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2026-04-21",
+   "prose": {
+    "headline": "Heritage Commerce merger with CVB Financial closed April 17, 2026",
+    "what_changed": "Heritage Commerce Corp's 8-K filed 2026-04-21 states the merger closed on April 17, 2026, the 'Closing Date.' Before this filing, no closing date was stated, and the forecast close was 2026-06-13.",
+    "so_what": "The deal has closed, so the position no longer carries spread or timing risk."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2025-12-23",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001104659-25-124217",
+   "form": "8-K",
+   "filing_date": "2025-12-23",
+   "acceptance": "2025-12-23T21:13:06.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465925124217/0001104659-25-124217-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "tm2533554d10_ex2-1.htm",
+     "description": "EXHIBIT 2.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "htbk-20251223.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "htbk-20251223_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "htbk-20251223_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001104659-25-124217-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tm2533554d10_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "5.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 15,
+     "fail": 1,
+     "missing": 0,
+     "not_stated": 10,
+     "given": 16,
+     "pass_rate": 0.938
+    },
+    "slug": "CIK1053352_2025-12-23",
+    "cached_calls": 19,
+    "base_cost_usd": 0.02641,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "The 8-K discloses the merger agreement under which Heritage Commerce Corp will merge into CVB Financial Corp. (the buyer) at 0.65 CVBF shares per Heritage share, with a January 15, 2027 outside date, and identifies CVB Financial as the buyer.",
+    "evidence": "On December 17, 2025, Heritage Commerce Corp, a California corporation (the \u201cCompany\u201d) and CVB Financial Corp., a California corporation (\u201cCVBF\u201d) entered into an Agreement and Plan of Reorganization and Merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "CVB Financial Corp.",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "entered into by and among CVB Financial Corp., a California corporation (\u201cParent\u201d) and Heritage Commerce Corp, a California corporation"
+    },
+    "agreement_date": {
+     "value": "2025-12-17",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "AND PLAN OF REORGANIZATION AND MERGER, dated as of December 17, 2025 (this \u201cAgreement\u201d)"
+    },
+    "offer_price_per_share": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cash_per_share": {
+     "value": null,
+     "status": "fail",
+     "section_label": "Section 3.01 Effect on Capital Stock",
+     "quote": "the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock (the \u201cMerger Consideration\u201d)"
+    },
+    "exchange_ratio": {
+     "value": 0.65,
+     "status": "pass",
+     "section_label": "Section 3.01 Effect on Capital Stock",
+     "quote": "shall be converted into the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock"
+    },
+    "consideration_type": {
+     "value": "stock",
+     "status": "pass",
+     "section_label": "Section 3.01 Effect on Capital Stock",
+     "quote": "the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock (the \u201cMerger Consideration\u201d)"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "one_step_merger",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Company will merge with and into Parent (the \u201cMerger\u201d), with Parent continuing as the surviving corporation in the Merger"
+    },
+    "target_shareholder_vote": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+     "quote": "The Company Shareholder Approval and Parent Shareholder Approval shall have been obtained."
+    },
+    "acquirer_shareholder_vote": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 6.07 Company Shareholder Approval and Parent Shareholder Approval",
+     "quote": "approve the Agreement and the Merger, including the Parent Share Issuance, in the case of the Parent Board"
+    },
+    "hsr_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 1.01 Certain Definitions (definition of \u201cRequisite Regulatory Approvals\u201d)",
+     "quote": "the approvals of the Federal Reserve and OCC that are required to consummate the Merger and the Bank Merger."
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "no consents or approvals of, or filings or registrations with, any Governmental Authority, are necessary in connection with the consummation of the Mergers"
+    },
+    "cfius_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 1.01 Certain Definitions (definition of \u201cRequisite Regulatory Approvals\u201d)",
+     "quote": "the approvals of the Federal Reserve and OCC that are required to consummate the Merger and the Bank Merger."
+    },
+    "sector_regulators": {
+     "value": [
+      "Federal Reserve",
+      "OCC"
+     ],
+     "status": "pass",
+     "section_label": "Section 1.01 Certain Definitions (definition of \u201cRequisite Regulatory Approvals\u201d)",
+     "quote": "the approvals of the Federal Reserve and OCC that are required to consummate the Merger and the Bank Merger."
+    },
+    "financing_condition": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "target_termination_fee_usd": {
+     "value": 32450000.0,
+     "status": "pass",
+     "section_label": "Section 8.02 Effect of Termination",
+     "quote": "a fee equal to $32,450,000 (the \u201cTermination Fee\u201d)"
+    },
+    "reverse_termination_fee_usd": {
+     "value": 32450000.0,
+     "status": "pass",
+     "section_label": "Section 8.02 Effect of Termination",
+     "quote": "a fee equal to $32,450,000 (the \u201cTermination Fee\u201d)"
+    },
+    "reverse_fee_trigger": {
+     "value": "Parent Recommendation Change or Parent breach of its recommendation or no-shop covenants, with termination under Section 8.01(e); also an Acquisition Proposal followed by termination, per Section 8.02(c)",
+     "status": "pass",
+     "section_label": "Section 8.02 Effect of Termination",
+     "quote": "In the event that this Agreement is terminated by the Company pursuant to Section 8.01(e), then Parent shall pay the Company"
+    },
+    "outside_date": {
+     "value": "2027-01-15",
+     "status": "pass",
+     "section_label": "Section 8.01 Termination",
+     "quote": "in the event that the Merger is not consummated by January 15, 2027 (the \u201cOutside Date\u201d)"
+    },
+    "outside_date_extension": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.11 Enforcement of the Agreement",
+     "quote": "the Parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement and to enforce specifically the terms and provisions hereof"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-12-23",
+    "forecast_close": "2026-06-13",
+    "forecast_days": 172.4,
+    "remaining_days": 172.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": null,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5973,
+    "output_tokens": 737,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001042,
+    "llm_seconds": 4.78,
+    "cached_calls": 0,
+    "wall_seconds": 6.17
+   }
+  },
+  {
+   "accession": "0001104659-25-124221",
+   "form": "425",
+   "filing_date": "2025-12-23",
+   "acceptance": "2025-12-23T21:14:24.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465925124221/0001104659-25-124221-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "tm2533554d10_ex2-1.htm",
+     "description": "EXHIBIT 2.1"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Heritage Commerce Corp and CVB Financial Corp. signed a merger agreement dated December 17, 2025, under which each Heritage share converts into 0.65 CVBF shares, with Heritage Bank merging into Citizens Business Bank.",
+    "evidence": "pursuant to which the Company will merge with and into CVBF, with CVBF as the surviving corporation (the \u201cMerger\u201d).",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-12-23",
+    "forecast_close": "2026-06-13",
+    "forecast_days": 172.4,
+    "remaining_days": 172.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": null,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5973,
+    "output_tokens": 523,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000935,
+    "llm_seconds": 3.77,
+    "cached_calls": 0,
+    "wall_seconds": 3.79
+   }
+  },
+  {
+   "accession": "0001193125-25-332130",
+   "form": "425",
+   "filing_date": "2025-12-29",
+   "acceptance": "2025-12-29T11:05:29.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312525332130/0001193125-25-332130-index.htm",
+   "filed_by": [
+    "CVB FINANCIAL CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g67139g05f54.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g67139g35z13.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g67139g97a10.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "A Rule 425 filing that furnishes a CEO letter to Heritage Bank of Commerce associates about integration and retention, which restates the expected Q2 2026 closing without new deal terms, timing, approvals, or other deal events.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3591,
+    "output_tokens": 511,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000631,
+    "llm_seconds": 4.07,
+    "cached_calls": 0,
+    "wall_seconds": 4.09
+   }
+  },
+  {
+   "accession": "0001593968-25-001062",
+   "form": "4",
+   "filing_date": "2025-12-29",
+   "acceptance": "2025-12-29T22:27:42.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396825001062/0001593968-25-001062-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-25-001063",
+   "form": "4",
+   "filing_date": "2025-12-29",
+   "acceptance": "2025-12-29T22:27:54.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396825001063/0001593968-25-001063-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-000215",
+   "form": "8-K",
+   "filing_date": "2026-01-02",
+   "acceptance": "2026-01-02T21:30:48.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926000215/0001104659-26-000215-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "htbk-20251231.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "htbk-20251231_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "htbk-20251231_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001104659-26-000215-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tm2534506d1_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Director Jason DiNapoli retired from Heritage Commerce's board effective December 31, 2025, with the company stating the retirement was not due to any disagreement, including over the recently announced merger; the filing reports no change to deal terms, approvals, votes or timing.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 2131,
+    "output_tokens": 250,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000318,
+    "llm_seconds": 2.84,
+    "cached_calls": 0,
+    "wall_seconds": 2.86
+   }
+  },
+  {
+   "accession": "0001628280-26-003106",
+   "form": "8-K",
+   "filing_date": "2026-01-22",
+   "acceptance": "2026-01-22T21:34:17.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000162828026003106/0001628280-26-003106-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "htbkearningsrelease.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "a4q2025investorslides.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "EX-99.3",
+     "filename": "dividendrelease.htm",
+     "description": "EX-99.3"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "htbk-20260122.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "htbk-20260122_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "htbk-20260122_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides001.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides002.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides003.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides004.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides005.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides006.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides007.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides008.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides009.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides010.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides011.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides012.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides013.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides014.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides015.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides016.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides017.jpg",
+     "description": ""
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001628280-26-003106-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "htbk-20260122_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "7.01",
+    "8.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is Heritage's Q4 and full-year 2025 earnings release, investor presentation and dividend declaration. It mentions the pending CVB merger only in passing and reports no new deal terms, approvals, votes, amendments or other deal events.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6533,
+    "output_tokens": 366,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000926,
+    "llm_seconds": 3.89,
+    "cached_calls": 0,
+    "wall_seconds": 3.98
+   }
+  },
+  {
+   "accession": "0001628280-26-003108",
+   "form": "425",
+   "filing_date": "2026-01-22",
+   "acceptance": "2026-01-22T21:35:37.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000162828026003108/0001628280-26-003108-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "htbkearningsrelease.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "a4q2025investorslides.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "EX-99.3",
+     "filename": "dividendrelease.htm",
+     "description": "EX-99.3"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides001.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides002.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides003.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides004.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides005.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides006.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides007.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides008.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides009.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides010.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides011.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides012.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides013.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides014.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides015.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides016.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "a4q2025investorslides017.jpg",
+     "description": ""
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The Form 425 furnishes Heritage Commerce's Q4 and full-year 2025 earnings release, investor presentation and quarterly dividend declaration. It mentions the pending CVB merger only in passing and gives no new deal terms, timing, approvals, or other deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6526,
+    "output_tokens": 309,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000897,
+    "llm_seconds": 3.71,
+    "cached_calls": 0,
+    "wall_seconds": 3.73
+   }
+  },
+  {
+   "accession": "0001193125-26-019695",
+   "form": "425",
+   "filing_date": "2026-01-22",
+   "acceptance": "2026-01-22T22:27:37.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526019695/0001193125-26-019695-index.htm",
+   "filed_by": [
+    "CVB FINANCIAL CORP"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "CVB's Q4 2025 earnings call excerpt reaffirms the pending Heritage merger's expected second-quarter 2026 close, notes that the S-4 and regulatory applications are still in preparation, and mentions a planned sale of about $400 million of Heritage single-family loans. None of this changes the deal terms, price, or approval status.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3779,
+    "output_tokens": 741,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00077,
+    "llm_seconds": 4.74,
+    "cached_calls": 0,
+    "wall_seconds": 4.76
+   }
+  },
+  {
+   "accession": "0001193125-26-048925",
+   "form": "DEFM14A",
+   "filing_date": "2026-02-12",
+   "acceptance": "2026-02-12T21:46:36.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526048925/0001193125-26-048925-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g105934g06g03.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g105934g06g04.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g105934g17a01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g105934g18a01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g63018g00x01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g63018g00x04.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g63018g00x07.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g63018g01g01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g63018g01g02.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g63018g06g03.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g63018g06g04.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g63018g11g05.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g63018g41k09.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_date",
+     "name": "Shareholder meeting",
+     "before": null,
+     "after": "2026-03-26",
+     "quote": "The Heritage special meeting is scheduled to be held virtually via the Internet on March 26, 2026 at 8:00 a.m., Pacific Time.",
+     "section": "DEFM14A (main document) DEFM14A (part 54/321)",
+     "source": {
+      "accession": "0001193125-26-048925",
+      "form": "DEFM14A",
+      "filing_date": "2026-02-12",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Heritage Commerce sets March 26 shareholder vote on CVB merger",
+     "what_changed": "Heritage Commerce filed its definitive proxy (DEFM14A) on 2026-02-12. It sets the special meeting for 2026-03-26, a date not previously stated: \"The Heritage special meeting is scheduled to be held virtually via the Internet on March 26, 2026 at 8:00 a.m., Pacific Time.\"",
+     "so_what": "The shareholder vote now has a date, while the forecast close stays at 2026-06-13 and no price or spread figures are available to update returns."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "HERITAGE COMMERCE CORP",
+      "buyer": "CVB Financial Corp.",
+      "announced": "2025-12-23"
+     },
+     "filing": {
+      "form": "DEFM14A",
+      "filed": "2026-02-12",
+      "filed_by": [
+       "HERITAGE COMMERCE CORP"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder meeting",
+       "before": "not stated",
+       "after": "2026-03-26",
+       "quote": "The Heritage special meeting is scheduled to be held virtually via the Internet on March 26, 2026 at 8:00 a.m., Pacific Time."
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2026-03-26",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A (part 54/321)",
+      "quote": "The Heritage special meeting is scheduled to be held virtually via the Internet on March 26, 2026 at 8:00 a.m., Pacific Time.",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-54": {
+      "label": "DEFM14A (main document) DEFM14A (part 54/321)",
+      "text": "with the Heritage special meeting of Heritage shareholders. The Heritage special meeting is scheduled to be held virtually via the Internet on March 26, 2026 at 8:00 a.m., Pacific Time.\n\nMatters To Be Considered\n\nHeritage shareholders of record\nas of the close of business on the record date will be asked to consider and vote upon the following proposals at the Heritage special meeting, including any postponement or adjournment thereof:\n\n\u2022\n\nthe Heritage merger proposal;\n\n\u2022\n\nthe Heritage compensation proposal (on a non-binding, advisory basis);\nand\n\n\u2022\n\nthe Heritage adjournment proposal.\n\nRecord Date for the Heritage Special Meeting\n\nThe\nHeritage board of directors has fixed the close of business on February 9, 2026 as the record date for determination of Heritage shareholders entitled to notice of and to vote at the Heritage special meeting. On the record date, 61,559,560 shares of\nHeritage common stock were outstanding and there were 711 holders of record.\n\nQuorum\n\nThe presence at the Heritage special meeting or by proxy, of holders of majority of the outstanding shares of Heritage common stock entitled to vote at the\nHeritage special meeting will constitute a quorum for the transaction of business at the Heritage special meeting. Proxies marked as abstaining on any matter to be acted upon by shareholders will be treated as present at the meeting for purposes of\ndetermining a quorum but will not be counted as votes represented and voting on such matters. If there is no quorum at the Heritage special meeting, the affirmative vote of at least a majority of the votes present in person or represented by proxy\nand voting at the special meeting may adjourn the special meeting to another date.\n\nBroker Non-Votes\n\nA broker non-vote occurs when a bank, broker, trustee or other nominee is not permitted to vote on a \u201cnon-routine\u201d matter without instructions from\nthe beneficial owner of the shares and the beneficial owner fails to provide the bank, broker, trustee or other nominee with such instructions. Broker non-votes only count toward a quorum if at least one proposal is presented with respect to which\nthe bank, broker, trustee or other nominee has discretionary authority. It is expected that all proposals to be voted on at the Heritage special meeting will be \u201cnon-routine\u201d matters, and as such, broker non-votes will not be counted as\npresent and entitled to vote for purposes of determining a quorum at the Heritage special meeting. If your bank, broker, trustee or other nominee holds your shares of Heritage common stock in \u201cstreet name,\u201d such entity will vote your\nshares of Heritage common stock on \u201cnon-routine\u201d matters only if you provide instructions on how to vote by complying with the instructions provided to you by your bank, broker, trustee or other nominee with this joint proxy\nstatement/prospectus.\n\n44\n\nTable of Contents\n\nVotes Required; Treatment of Abstentions; Broker Non-Votes and Failure to Vote\n\nIn order to be approved, the Heritage proposals require the following votes, and abstentions, broker non-votes and failure to vote will have the following\neffects:\n\n\u2022\n\nThe Heritage merger proposal requires the affirmative vote of a majority of the shares of Heritage common stock\noutstanding and entitled to vote on the record date. If you mark \u201cABSTAIN\u201d on your proxy, fail to submit a proxy or vote at the Heritage special meeting via the Heritage special meeting website or fail to instruct your bank, broker,"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "Heritage and CVBF filed the definitive joint proxy statement/prospectus for the merger, setting both special shareholder meetings for March 26, 2026, and disclosing a 0.65 exchange ratio with the implied value at $13.40 per Heritage share as of February 11, 2026.",
+    "evidence": "The special meeting of Heritage shareholders will be held virtually on March 26, 2026 at 8:00 a.m., Pacific Time.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-02-12",
+    "forecast_close": "2026-06-13",
+    "forecast_days": 172.4,
+    "remaining_days": 121.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": null,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 55963,
+    "output_tokens": 2609,
+    "cache_read_tokens": 41863,
+    "cost_usd": 0.007401,
+    "llm_seconds": 28.51,
+    "cached_calls": 0,
+    "wall_seconds": 56.28
+   }
+  },
+  {
+   "accession": "0001593968-26-000020",
+   "form": "4",
+   "filing_date": "2026-03-03",
+   "acceptance": "2026-03-03T22:34:45.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000020/0001593968-26-000020-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-26-016050",
+   "form": "10-K",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-09T20:31:30.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000162828026016050/0001628280-26-016050-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-K: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000070",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:15:37.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000070/0001593968-26-000070-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000071",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:16:52.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000071/0001593968-26-000071-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000072",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:18:46.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000072/0001593968-26-000072-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000073",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:21:03.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000073/0001593968-26-000073-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000074",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:22:16.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000074/0001593968-26-000074-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000075",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:23:33.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000075/0001593968-26-000075-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000076",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:25:00.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000076/0001593968-26-000076-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000077",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:26:09.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000077/0001593968-26-000077-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000078",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:27:02.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000078/0001593968-26-000078-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000079",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:28:04.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000079/0001593968-26-000079-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000080",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:28:40.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000080/0001593968-26-000080-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000081",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:30:00.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000081/0001593968-26-000081-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000085",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:58:17.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000085/0001593968-26-000085-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000086",
+   "form": "4",
+   "filing_date": "2026-03-09",
+   "acceptance": "2026-03-10T00:59:20.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000086/0001593968-26-000086-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000090",
+   "form": "4",
+   "filing_date": "2026-03-10",
+   "acceptance": "2026-03-10T22:48:44.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000090/0001593968-26-000090-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-026408",
+   "form": "8-K",
+   "filing_date": "2026-03-11",
+   "acceptance": "2026-03-11T20:30:34.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926026408/0001104659-26-026408-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "tm268236d1_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "htbk-20260311.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "htbk-20260311_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "htbk-20260311_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001104659-26-026408-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tm268236d1_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Heritage Commerce Corp declares a regular quarterly cash dividend of $0.13 per share, payable April 8, 2026, with a record date of March 25, 2026. The filing does not mention the pending CVB Financial merger.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 2673,
+    "output_tokens": 208,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000365,
+    "llm_seconds": 2.59,
+    "cached_calls": 0,
+    "wall_seconds": 2.6
+   }
+  },
+  {
+   "accession": "0001593968-26-000095",
+   "form": "4",
+   "filing_date": "2026-03-11",
+   "acceptance": "2026-03-12T00:19:45.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000095/0001593968-26-000095-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000096",
+   "form": "4",
+   "filing_date": "2026-03-11",
+   "acceptance": "2026-03-12T00:23:46.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000096/0001593968-26-000096-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000097",
+   "form": "4",
+   "filing_date": "2026-03-11",
+   "acceptance": "2026-03-12T00:26:49.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000097/0001593968-26-000097-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001593968-26-000101",
+   "form": "4/A",
+   "filing_date": "2026-03-16",
+   "acceptance": "2026-03-16T23:32:38.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000159396826000101/0001593968-26-000101-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-111641",
+   "form": "425",
+   "filing_date": "2026-03-18",
+   "acceptance": "2026-03-18T01:29:39.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526111641/0001193125-26-111641-index.htm",
+   "filed_by": [
+    "CVB FINANCIAL CORP"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": null,
+     "after": "Three lawsuits challenge the merger, including Thompson v. Heritage Commerce Corp et al., filed in New York Supreme Court, New York County, and two others (Johnson and Siegel); the suits allege disclosure deficiencies in the joint proxy statement/prospectus. The filing states no ruling or later status.",
+     "quote": "The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026.",
+     "section": "Section 425 (main document) 425 (part 2/18)",
+     "source": {
+      "accession": "0001193125-26-111641",
+      "form": "425",
+      "filing_date": "2026-03-18",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Three lawsuits challenge Heritage Commerce merger over proxy disclosures",
+     "what_changed": "CVB Financial's Form 425, filed 2026-03-18, discloses three lawsuits challenging the merger, including Thompson v. Heritage Commerce Corp et al., filed in New York Supreme Court, New York County, and two others (Johnson and Siegel). The suits allege disclosure deficiencies in the joint proxy statement/prospectus. The filing states no ruling or later status.",
+     "so_what": "The forecast close stays at 2026-06-13 and no pricing data is available, so the filing shows no change to timing or returns for now."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "HERITAGE COMMERCE CORP",
+      "buyer": "CVB Financial Corp.",
+      "announced": "2025-12-23"
+     },
+     "filing": {
+      "form": "425",
+      "filed": "2026-03-18",
+      "filed_by": [
+       "CVB FINANCIAL CORP"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "litigation"
+     ],
+     "changes": [
+      {
+       "field": "Litigation",
+       "before": "not stated",
+       "after": "Three lawsuits challenge the merger, including Thompson v. Heritage Commerce Corp et al., filed in New York Supreme Court, New York County, and two others (Johnson and Siegel); the suits allege disclosure deficiencies in the joint proxy statement/prospectus. The filing states no ruling or later status.",
+       "quote": "The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026."
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "litigation"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2026-03-26",
+      "status": "pass",
+      "section_label": "Section 425 (main document) 425 (part 2/18)",
+      "quote": "Each of CVBF and Heritage will hold a special meeting of shareholders on March 26, 2026 to consider certain proposals related to the Reorganization Agreement",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Three lawsuits challenge the merger, including Thompson v. Heritage Commerce Corp et al., filed in New York Supreme Court, New York County, and two others (Johnson and Siegel); the suits allege disclosure deficiencies in the joint proxy statement/prospectus. The filing states no ruling or later status.",
+      "status": "pass",
+      "section_label": "Section 425 (main document) 425 (part 2/18)",
+      "quote": "The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 425 (main document) 425 (part 2/18)",
+      "text": "shareholders on or about February 13, 2026. Each of CVBF and Heritage will hold a special meeting of shareholders on March 26, 2026 to consider certain proposals related to the Reorganization Agreement as further described in the joint\nproxy statement/prospectus.\n\nLitigation Related to the Merger\n\nFollowing the announcement of the Reorganization Agreement, as of the date of this Current Report on Form 8-K, three\nlawsuits challenging the Merger have been filed (each, a \u201cLawsuit\u201d and, collectively, the \u201cLawsuits\u201d). The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in\nNew York Supreme Court, New York County on February 25, 2026. The second Lawsuit, Johnson v. Heritage Commerce Corp et al. (Case No. 651177/2026), was filed in New York Supreme Court, New York County on February 26, 2026. The\nthird Lawsuit, Siegel v. Abate et al. (Case No. 26CV488158), was filed in the Superior Court of California, County of Santa Clara on March 3, 2026. In addition, CVBF and Heritage have received demand letters from counsel representing\npurported shareholders of Heritage (the \u201cDemand Letters\u201d and, together with the Lawsuits, the \u201cMatters\u201d). The Matters each allege that, among other things, the joint proxy statement/prospectus contains certain disclosure\ndeficiencies and/or incomplete information regarding the Merger.\n\nCVBF and Heritage believe that the claims asserted in the Matters are without merit and\nsupplemental disclosures are not required or necessary under applicable laws. However, in order to moot certain of the plaintiffs\u2019 disclosure claims in the Lawsuits and Demand Letters, to avoid the risk that the Matters delay or otherwise\nadversely affect the Merger, to minimize the costs, risks and uncertainties inherent in litigation, and to provide additional information to shareholders of CVBF and Heritage, and without admitting any liability or wrongdoing, CVBF and Heritage are\nsupplementing the joint proxy statement/prospectus as described in this Current Report on Form 8-K. Nothing in this Current Report on Form 8-K shall be deemed an\nadmission of the legal necessity or materiality under applicable laws of any of the disclosures set forth herein. To the contrary, CVBF and Heritage specifically deny all allegations in the Matters that any additional disclosure was or is required.\n\nTo the extent that information in the below supplemental disclosures, differs from, or updates information contained in, the joint proxy\nstatement/prospectus, the information in the below supplemental disclosures will supersede or supplement the information in the joint proxy statement/prospectus. Except as otherwise described in the below supplemental disclosures or the documents\nreferred to, contained in or incorporated by reference herein, the joint proxy statement/prospectus, the annexes to the joint proxy statement/prospectus and the documents referred to, contained in or incorporated by reference in the joint proxy\nstatement/prospectus are not otherwise modified, supplemented or amended.\n\nSUPPLEMENT TO JOINT PROXY STATEMENT/PROSPECTUS\n\nThe following information supplements the joint proxy statement/prospectus, and should be read in conjunction with the joint proxy statement/prospectus, which"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "CVB and Heritage file supplemental disclosures to the joint proxy statement/prospectus to address three lawsuits and demand letters alleging disclosure deficiencies, while the March 26, 2026 special meeting date is restated rather than changed.",
+    "evidence": "as of the date of this Current Report on Form 8-K, three lawsuits challenging the Merger have been filed",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-03-18",
+    "forecast_close": "2026-06-13",
+    "forecast_days": 172.4,
+    "remaining_days": 87.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": null,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 11,
+    "input_tokens": 95424,
+    "output_tokens": 4404,
+    "cache_read_tokens": 75258,
+    "cost_usd": 0.009784,
+    "llm_seconds": 35.61,
+    "cached_calls": 0,
+    "wall_seconds": 38.75
+   }
+  },
+  {
+   "accession": "0001193125-26-111645",
+   "form": "8-K",
+   "filing_date": "2026-03-18",
+   "acceptance": "2026-03-18T01:32:54.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526111645/0001193125-26-111645-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "htbk-20260317.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "htbk-20260317_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "htbk-20260317_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-26-111645-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d72195d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2026-03-26",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/20)",
+      "quote": "Each of CVBF and Heritage will hold a special meeting of shareholders on March 26, 2026 to consider certain proposals related to the Reorganization Agreement",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), filed in New York Supreme Court, New York County on February 25, 2026, is one of several lawsuits challenging the Merger; the others were filed in New York and California courts. The suits allege proxy disclosure deficiencies, which the companies deny; supplemental disclosures were filed to moot those claims. Status otherwise not stated.",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/20)",
+      "quote": "The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/20)",
+      "text": "In connection with the proposed Merger, CVBF filed with the Securities and Exchange Commission (the \u201cSEC\u201d) a registration statement on Form S-4 containing a joint proxy statement/prospectus, as amended, which was declared effective by the SEC on February 12, 2026. CVBF filed a definitive joint proxy statement/prospectus and Heritage filed a definitive proxy statement with the SEC, each dated February 12, 2026 (collectively, the \u201cjoint proxy statement/prospectus\u201d), which CVBF and Heritage first mailed to their respective shareholders on or about February 13, 2026. Each of CVBF and Heritage will hold a special meeting of shareholders on March 26, 2026 to consider certain proposals related to the Reorganization Agreement as further described in the joint proxy statement/prospectus.\n\nLitigation Related to the Merger\n\nFollowing the announcement of the Reorganization Agreement, as of the date of this Current Report on Form 8-K, three lawsuits challenging the Merger have been filed (each, a \u201cLawsuit\u201d and, collectively, the \u201cLawsuits\u201d). The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026. The second Lawsuit, Johnson v. Heritage Commerce Corp et al. (Case No. 651177/2026), was filed in New York Supreme Court, New York County on February 26, 2026. The third Lawsuit, Siegel v. Abate et al. (Case No. 26CV488158), was filed in the Superior Court of California, County of Santa Clara on March 3, 2026. In addition, CVBF and Heritage have received demand letters from counsel representing purported shareholders of Heritage (the \u201cDemand Letters\u201d and, together with the Lawsuits, the \u201cMatters\u201d). The Matters each allege that, among other things, the joint proxy statement/prospectus contains certain disclosure deficiencies and/or incomplete information regarding the Merger.\n\nCVBF and Heritage believe that the claims asserted in the Matters are without merit and supplemental disclosures are not required or necessary under applicable laws. However, in order to moot certain of the plaintiffs\u2019 disclosure claims in the Lawsuits and Demand Letters, to avoid the risk that the Matters delay or otherwise adversely affect the Merger, to minimize the costs, risks and uncertainties inherent in litigation, and to provide additional information to shareholders of CVBF and Heritage, and without admitting any liability or wrongdoing, CVBF and Heritage are supplementing the joint proxy statement/prospectus as described in this Current Report on Form 8-K. Nothing in this Current Report on Form 8-K shall be deemed an admission of the legal necessity or materiality under applicable laws of any of the disclosures set forth herein. To the contrary, CVBF and Heritage specifically deny all allegations in the Matters that any additional disclosure was or is required.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "Heritage and CVB supplement the joint proxy statement/prospectus in response to three lawsuits and demand letters alleging disclosure deficiencies, and the 8-K discloses those Matters and the amended share count, voting-agreement and executive severance disclosures. The shareholder meetings remain set for March 26, 2026.",
+    "evidence": "in order to moot certain of the plaintiffs\u2019 disclosure claims in the Lawsuits and Demand Letters, to avoid the risk that the Matters delay or otherwise adversely affect the Merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-03-18",
+    "forecast_close": "2026-06-13",
+    "forecast_days": 172.4,
+    "remaining_days": 87.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": null,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 10,
+    "input_tokens": 99706,
+    "output_tokens": 4834,
+    "cache_read_tokens": 80602,
+    "cost_usd": 0.005609,
+    "llm_seconds": 37.69,
+    "cached_calls": 0,
+    "wall_seconds": 40.21
+   }
+  },
+  {
+   "accession": "0001193125-26-111649",
+   "form": "425",
+   "filing_date": "2026-03-18",
+   "acceptance": "2026-03-18T01:35:38.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526111649/0001193125-26-111649-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": "Three lawsuits challenge the merger, including Thompson v. Heritage Commerce Corp et al., filed in New York Supreme Court, New York County, and two others (Johnson and Siegel); the suits allege disclosure deficiencies in the joint proxy statement/prospectus. The filing states no ruling or later status.",
+     "after": "Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), filed in New York Supreme Court, New York County on February 25, 2026; the filing reports three lawsuits and demand letters challenging the merger, which allege disclosure deficiencies in the joint proxy; the companies deny the claims and supplemented the proxy to moot them.",
+     "quote": "The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026.",
+     "section": "Section 425 (main document) 425 (part 2/18)",
+     "source": {
+      "accession": "0001193125-26-111649",
+      "form": "425",
+      "filing_date": "2026-03-18",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Heritage Commerce 425 details merger lawsuits; proxy supplemented to moot claims",
+     "what_changed": "The 425 filed 2026-03-18 reports three lawsuits and demand letters challenging the merger, alleging disclosure deficiencies in the joint proxy. The first, Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026. The companies deny the claims and supplemented the proxy to moot them.",
+     "so_what": "The forecast close is unchanged at 2026-06-13, and no price or spread data is available, so the filing does not change the timing view for the position."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "HERITAGE COMMERCE CORP",
+      "buyer": "CVB Financial Corp.",
+      "announced": "2025-12-23"
+     },
+     "filing": {
+      "form": "425",
+      "filed": "2026-03-18",
+      "filed_by": [
+       "HERITAGE COMMERCE CORP"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "litigation"
+     ],
+     "changes": [
+      {
+       "field": "Litigation",
+       "before": "Three lawsuits challenge the merger, including Thompson v. Heritage Commerce Corp et al., filed in New York Supreme Court, New York County, and two others (Johnson and Siegel); the suits allege disclosure deficiencies in the joint proxy statement/prospectus. The filing states no ruling or later status.",
+       "after": "Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), filed in New York Supreme Court, New York County on February 25, 2026; the filing reports three lawsuits and demand letters challenging the merger, which allege disclosure deficiencies in the joint proxy; the companies deny the claims and supplemented the proxy to moot them.",
+       "quote": "The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026."
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "litigation"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2026-03-26",
+      "status": "pass",
+      "section_label": "Section 425 (main document) 425 (part 2/18)",
+      "quote": "Each of CVBF and Heritage will hold a special meeting of shareholders on March 26, 2026 to consider certain proposals related to the Reorganization Agreement",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), filed in New York Supreme Court, New York County on February 25, 2026; the filing reports three lawsuits and demand letters challenging the merger, which allege disclosure deficiencies in the joint proxy; the companies deny the claims and supplemented the proxy to moot them.",
+      "status": "pass",
+      "section_label": "Section 425 (main document) 425 (part 2/18)",
+      "quote": "The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in New York Supreme Court, New York County on February 25, 2026.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 425 (main document) 425 (part 2/18)",
+      "text": "shareholders on or about February 13, 2026. Each of CVBF and Heritage will hold a special meeting of shareholders on March 26, 2026 to consider certain proposals related to the Reorganization Agreement as further described in the joint\nproxy statement/prospectus.\n\nLitigation Related to the Merger\n\nFollowing the announcement of the Reorganization Agreement, as of the date of this Current Report on Form 8-K, three\nlawsuits challenging the Merger have been filed (each, a \u201cLawsuit\u201d and, collectively, the \u201cLawsuits\u201d). The first Lawsuit, captioned Thompson v. Heritage Commerce Corp et al. (Case No. 651158/2026), was filed in\nNew York Supreme Court, New York County on February 25, 2026. The second Lawsuit, Johnson v. Heritage Commerce Corp et al. (Case No. 651177/2026), was filed in New York Supreme Court, New York County on February 26, 2026. The\nthird Lawsuit, Siegel v. Abate et al. (Case No. 26CV488158), was filed in the Superior Court of California, County of Santa Clara on March 3, 2026. In addition, CVBF and Heritage have received demand letters from counsel representing\npurported shareholders of Heritage (the \u201cDemand Letters\u201d and, together with the Lawsuits, the \u201cMatters\u201d). The Matters each allege that, among other things, the joint proxy statement/prospectus contains certain disclosure\ndeficiencies and/or incomplete information regarding the Merger.\n\nCVBF and Heritage believe that the claims asserted in the Matters are without merit and\nsupplemental disclosures are not required or necessary under applicable laws. However, in order to moot certain of the plaintiffs\u2019 disclosure claims in the Lawsuits and Demand Letters, to avoid the risk that the Matters delay or otherwise\nadversely affect the Merger, to minimize the costs, risks and uncertainties inherent in litigation, and to provide additional information to shareholders of CVBF and Heritage, and without admitting any liability or wrongdoing, CVBF and Heritage are\nsupplementing the joint proxy statement/prospectus as described in this Current Report on Form 8-K. Nothing in this Current Report on Form 8-K shall be deemed an\nadmission of the legal necessity or materiality under applicable laws of any of the disclosures set forth herein. To the contrary, CVBF and Heritage specifically deny all allegations in the Matters that any additional disclosure was or is required.\n\nTo the extent that information in the below supplemental disclosures, differs from, or updates information contained in, the joint proxy\nstatement/prospectus, the information in the below supplemental disclosures will supersede or supplement the information in the joint proxy statement/prospectus. Except as otherwise described in the below supplemental disclosures or the documents\nreferred to, contained in or incorporated by reference herein, the joint proxy statement/prospectus, the annexes to the joint proxy statement/prospectus and the documents referred to, contained in or incorporated by reference in the joint proxy\nstatement/prospectus are not otherwise modified, supplemented or amended.\n\nSUPPLEMENT TO JOINT PROXY STATEMENT/PROSPECTUS\n\nThe following information supplements the joint proxy statement/prospectus, and should be read in conjunction with the joint proxy statement/prospectus, which"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "Heritage and CVB supplement the joint proxy statement/prospectus to moot disclosure claims in three lawsuits and demand letters alleging inadequate proxy disclosure, correct the Heritage record-date share count and voting-agreement share figures, and add executive severance disclosure; both special meetings remain set for March 26, 2026.",
+    "evidence": "as of the date of this Current Report on Form 8-K, three lawsuits challenging the Merger have been filed",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-03-18",
+    "forecast_close": "2026-06-13",
+    "forecast_days": 172.4,
+    "remaining_days": 87.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": null,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 166379,
+    "output_tokens": 5144,
+    "cache_read_tokens": 140881,
+    "cost_usd": 0.011876,
+    "llm_seconds": 47.78,
+    "cached_calls": 1,
+    "wall_seconds": 63.58
+   }
+  },
+  {
+   "accession": "0000102909-26-001433",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2026-03-27",
+   "acceptance": "2026-03-27T13:31:06.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000010290926001433/0000102909-26-001433-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-129189",
+   "form": "8-K",
+   "filing_date": "2026-03-27",
+   "acceptance": "2026-03-27T20:33:28.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526129189/0001193125-26-129189-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d84107dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "htbk-20260326.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "htbk-20260326_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "htbk-20260326_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g84107dsp01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g84107dsp01a.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-26-129189-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d84107d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.07",
+    "7.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "vote_result",
+     "name": "Shareholder vote",
+     "before": null,
+     "after": "approved",
+     "quote": "was approved by the votes set forth below",
+     "section": "Section 8-K (main document) 8-K (part 2/2)",
+     "source": {
+      "accession": "0001193125-26-129189",
+      "form": "8-K",
+      "filing_date": "2026-03-27",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Heritage Commerce shareholders approve CVB Financial merger",
+     "what_changed": "In an 8-K filed 2026-03-27, Heritage Commerce Corp reported that its shareholder vote on the CVB Financial Corp. merger was approved. The filing says the proposal \"was approved by the votes set forth below.\" The forecast close is unchanged at 2026-06-13.",
+     "so_what": "The target shareholder vote is now complete, and the forecast close of 2026-06-13 is unchanged; price and spread figures are not available in the facts, so the return effect cannot be assessed."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "HERITAGE COMMERCE CORP",
+      "buyer": "CVB Financial Corp.",
+      "announced": "2025-12-23"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2026-03-27",
+      "filed_by": [
+       "HERITAGE COMMERCE CORP"
+      ]
+     },
+     "events": [
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder vote",
+       "before": "not stated",
+       "after": "approved",
+       "quote": "was approved by the votes set forth below"
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2026-03-26",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/2)",
+      "quote": "On March 26, 2026, Heritage Commerce Corp (\u201cHeritage\u201d) held a special meeting of shareholders (the \u201cSpecial Meeting\u201d) in connection with the proposed merger",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/2)",
+      "quote": "was approved by the votes set forth below",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/2)",
+      "text": "8-K\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 OR 15(d)\n\nof the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported): March 26, 2026\n\nHERITAGE COMMERCE CORP\n\n(Exact name of registrant as specified in its charter)\n\nCalifornia\n\n000-23877\n\n77-0469558\n\n(State or other jurisdiction\nof incorporation)\n\n(Commission\n\nFile Number)\n\n(IRS Employer\nIdentification No.)\n\n224 Airport Parkway, San Jose, California\n\n95110\n\n(Address of principal executive offices)\n\n(Zip Code)\n\nRegistrant\u2019s telephone number, including area code: (408) 947-6900\n\nNot Applicable\n\n(Former name or former address, if changed since last report.)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (See General Instruction A.2. below):\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\nSymbol(s)\n\nName of each exchange\non which registered\n\nCommon Stock, No Par Value\n\nHTBK\n\nThe Nasdaq Stock Market LLC\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nITEM 5.07\n\nSUBMISSION OF MATTERS TO A VOTE OF SECURITY HOLDERS.\n\nOn March 26, 2026, Heritage Commerce Corp (\u201cHeritage\u201d) held a special meeting of shareholders (the \u201cSpecial Meeting\u201d) in connection with the proposed merger of Heritage with and into CVB Financial Corp. (\u201cCVBF,\u201d and such merger, the \u201cMerger\u201d), pursuant to that certain Agreement and Plan of Reorganization and Merger, dated as of December 17, 2025, by and between Heritage and CVBF (the \u201cMerger Agreement\u201d). At the Special Meeting, Heritage\u2019s shareholders considered three matters related to the Merger, each of which is described more fully in the joint proxy statement/prospectus of Heritage and CVBF, dated as of February 12, 2026 (the \u201cJoint Proxy Statement/Prospectus\u201d), as supplemented by filings made by Heritage and CVBF with the U.S. Securities and Exchange Commission on March 18, 2026.\n\nAt the close of business on February 9, 2026, the record date for the Special Meeting, there were 61,552,260 shares of common stock, no par value per share, of Heritage (\u201cHeritage common stock\u201d) outstanding, each of which was entitled to one vote for each proposal at the Special Meeting. At the Special Meeting, a total of 42,805,789 shares of Heritage common stock were represented in person or by proxy, which represented 69.5% of the shares of Heritage common stock outstanding and entitled to vote at the Special Meeting, constituting a quorum to conduct business.\n"
+     },
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/2)",
+      "text": "The vote results on the matters presented at the Special Meeting are set forth below.\n\nProposal 1: Merger Proposal\n\nThe proposal to approve the principal terms of the Merger Agreement and the transactions contemplated thereby, including the merger of Heritage with and into CVBF and the cancellation of each outstanding share of Heritage common stock, other than excluded shares, in exchange for the right to receive 0.65 shares of CVBF common stock, was approved by the votes set forth below:\n\nVotes For\n\nVotes Against\n\nAbstentions\n\nBroker Non-Votes\n\n42,403,674\n\n114,518\n\n287,597\n\n0\n\nProposal 2: Merger-Related Compensation Proposal\n\nThe proposal to approve, on a non-binding, advisory basis, the compensation that may be paid or become payable to Heritage\u2019s named executive officers that is based on or otherwise relates to the transactions contemplated by the Merger Agreement, was approved and received the votes set forth below:\n\nVotes For\n\nVotes Against\n\nAbstentions\n\nBroker Non-Votes\n\n32,622,919\n\n9,219,597\n\n963,273\n\n0\n\nProposal 3: Adjournment Proposal\n\nThe proposal to adjourn the Special Meeting, if necessary or appropriate, to solicit additional proxies if, immediately prior to such adjournment, there are not sufficient votes to approve the merger proposal or to ensure that any supplement or amendment to the Joint Proxy Statement/Prospectus is timely provided to Heritage shareholders, was approved by the votes set forth below:\n\nVotes For\n\nVotes Against\n\nAbstentions\n\nBroker Non-Votes\n\n40,827,731\n\n1,152,394\n\n825,664\n\n0\n\n2\n\nBecause there were sufficient votes to approve the Merger Proposal, no adjournment of the Special Meeting was determined to be necessary or appropriate, and accordingly, the Special Meeting was not adjourned and proceeded to conclusion.\n\nITEM 7.01\n\nREGULATION FD DISCLOSURE\n\nOn March 26, 2026, Heritage and CVBF issued a joint press release announcing the results of the Special Meeting and the results of the special meeting of CVBF\u2019s shareholders also held on March 26, 2026, which is attached as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated herein by reference.\n\nThe information in Exhibit 99.1 attached hereto shall not be deemed \u201cfiled\u201d for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d) or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language in such filing. The information in the materials is presented as of March 26, 2026, and the Company does not assume any obligations to update such information in the future.\n\nITEM 9.01\n\nFINANCIAL STATEMENTS AND EXHIBITS\n\n(d) Exhibits.\n\n99.1\n\nJoint Press Release dated March 26, 2026\n\n104\n\nCover Page Interactive Data File (formatted as Inline XBRL).\n\n3\n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized.\n\nDate: March 27, 2026\n\nHeritage Commerce Corp\n\nBy: /s/ Seth Fonti\n\nName: Seth Fonti\n\nExecutive Vice President and Chief Financial Officer\n\n4"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote"
+    ],
+    "summary": "Heritage shareholders approved the merger with CVB Financial at the March 26, 2026 special meeting (42,403,674 votes for, 114,518 against), and the parties anticipate closing in Q2 2026 subject to regulatory approvals and remaining conditions.",
+    "evidence": "today jointly announced that each company's respective shareholders have voted to approve the proposed merger of Heritage Commerce Corp with and into CVB Financial Corp.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-03-27",
+    "forecast_close": "2026-06-13",
+    "forecast_days": 172.4,
+    "remaining_days": 78.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": null,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 15103,
+    "output_tokens": 1575,
+    "cache_read_tokens": 5905,
+    "cost_usd": 0.005722,
+    "llm_seconds": 14.65,
+    "cached_calls": 0,
+    "wall_seconds": 15.31
+   }
+  },
+  {
+   "accession": "0001193125-26-138261",
+   "form": "8-K",
+   "filing_date": "2026-04-01",
+   "acceptance": "2026-04-01T21:27:44.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526138261/0001193125-26-138261-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "htbk-20260330.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "htbk-20260330_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "htbk-20260330_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-26-138261-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d105163d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01"
+   ],
+   "changes": [
+    {
+     "field": "approvals_received",
+     "name": "Approvals received",
+     "before": null,
+     "after": [
+      "all requisite regulatory approvals"
+     ],
+     "quote": "As of April 1, 2026, Heritage Commerce Corp (\u201cHeritage\u201d) and CVB Financial Corp. (\u201cCVBF\u201d) have received all requisite regulatory approvals for the previously announced merger",
+     "section": "Section 8-K (main document) 8-K (part 1/3)",
+     "source": {
+      "accession": "0001193125-26-138261",
+      "form": "8-K",
+      "filing_date": "2026-04-01",
+      "by": "update"
+     }
+    },
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": null,
+     "after": "April 17, 2026",
+     "quote": "The closing of the Mergers is presently expected to occur on April 17, 2026, subject to the satisfaction or waiver of the remaining closing conditions",
+     "section": "Section 8-K (main document) 8-K",
+     "source": {
+      "accession": "0001193125-26-138261",
+      "form": "8-K",
+      "filing_date": "2026-04-01",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Heritage Commerce receives all regulatory approvals; closing expected April 17, 2026",
+     "what_changed": "In an 8-K filed 2026-04-01, Heritage and CVB Financial said they have received \"all requisite regulatory approvals\" for the merger. The filing states closing is presently expected on April 17, 2026, subject to the remaining closing conditions. Before this filing, neither approvals nor a closing date were stated.",
+     "so_what": "The company-stated closing date of April 17, 2026 is earlier than the model's forecast close of 2026-06-13, which the filing did not change, and no price or return figures are available to show the effect on the position."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "HERITAGE COMMERCE CORP",
+      "buyer": "CVB Financial Corp.",
+      "announced": "2025-12-23"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2026-04-01",
+      "filed_by": [
+       "HERITAGE COMMERCE CORP"
+      ]
+     },
+     "events": [
+      "approval received"
+     ],
+     "changes": [
+      {
+       "field": "Approvals received",
+       "before": "not stated",
+       "after": "all requisite regulatory approvals",
+       "quote": "As of April 1, 2026, Heritage Commerce Corp (\u201cHeritage\u201d) and CVB Financial Corp. (\u201cCVBF\u201d) have received all requisite regulatory approvals for the previously announced merger"
+      },
+      {
+       "field": "Stated expected closing",
+       "before": "not stated",
+       "after": "April 17, 2026",
+       "quote": "The closing of the Mergers is presently expected to occur on April 17, 2026, subject to the satisfaction or waiver of the remaining closing conditions"
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "approval received"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "all requisite regulatory approvals"
+      ],
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/3)",
+      "quote": "As of April 1, 2026, Heritage Commerce Corp (\u201cHeritage\u201d) and CVB Financial Corp. (\u201cCVBF\u201d) have received all requisite regulatory approvals for the previously announced merger",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "April 17, 2026",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K",
+      "quote": "The closing of the Mergers is presently expected to occur on April 17, 2026, subject to the satisfaction or waiver of the remaining closing conditions",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/3)",
+      "text": "8-K\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 OR 15(d)\n\nof the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported): March 30, 2026\n\nHERITAGE COMMERCE CORP\n\n(Exact name of registrant as specified in its charter)\n\nCalifornia\n\n000-23877\n\n77-0469558\n\n(State or other jurisdiction\n\nof incorporation)\n\n(Commission\n\nFile Number)\n\n(IRS Employer\n\nIdentification No.)\n\n224 Airport Parkway, San Jose, California\n\n95110\n\n(Address of principal executive offices)\n\n(Zip Code)\n\nRegistrant\u2019s telephone number, including area code: (408) 947-6900\n\nNot Applicable\n\n(Former name or former address, if changed since last report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (See General Instruction A.2. below):\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\nSymbol(s)\n\nName of each exchange\non which registered\n\nCommon Stock, No Par Value\n\nHTBK\n\nThe Nasdaq Stock Market LLC\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 8.01. Other Events.\n\nAs of April 1, 2026, Heritage Commerce Corp (\u201cHeritage\u201d) and CVB Financial Corp. (\u201cCVBF\u201d) have received all requisite regulatory approvals for the previously announced merger of Heritage with and into CVBF (the \u201cMerger\u201d), and Heritage Bank of Commerce, Heritage\u2019s wholly-owned subsidiary, with and into Citizens Business Bank, CVBF\u2019s wholly-owned subsidiary (together with the Merger, the \u201cMergers\u201d), pursuant to the Agreement and Plan of Reorganization and Merger, dated as of December 17, 2025, by and between Heritage and CVBF (the \u201cMerger Agreement\u201d). The closing of the Mergers is presently expected to occur on April 17, 2026, subject to the satisfaction or waiver of the remaining closing conditions set forth in the Merger Agreement.\n\nForward-Looking Statements\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received"
+    ],
+    "summary": "Heritage and CVBF report that all requisite regulatory approvals have been received for the merger, with closing presently expected on April 17, 2026, subject to remaining closing conditions.",
+    "evidence": "As of April 1, 2026, Heritage Commerce Corp (\u201cHeritage\u201d) and CVB Financial Corp. (\u201cCVBF\u201d) have received all requisite regulatory approvals for the previously announced merger of Heritage",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-04-01",
+    "forecast_close": "2026-06-13",
+    "forecast_days": 172.4,
+    "remaining_days": 73.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": null,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 12845,
+    "output_tokens": 1682,
+    "cache_read_tokens": 5384,
+    "cost_usd": 0.006131,
+    "llm_seconds": 14.45,
+    "cached_calls": 0,
+    "wall_seconds": 14.87
+   }
+  },
+  {
+   "accession": "0001104659-26-042067",
+   "form": "10-K/A",
+   "filing_date": "2026-04-10",
+   "acceptance": "2026-04-10T20:30:28.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926042067/0001104659-26-042067-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-K/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001354457-26-000355",
+   "form": "25-NSE",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-17T21:37:50.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000135445726000355/0001354457-26-000355-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2026-04-01",
+    "forecast_close": "2026-06-13",
+    "forecast_days": 172.4,
+    "remaining_days": 73.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": null,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045002",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T21:57:55.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045002/0001104659-26-045002-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045003",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T21:58:36.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045003/0001104659-26-045003-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045004",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T21:59:26.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045004/0001104659-26-045004-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045005",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:00:28.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045005/0001104659-26-045005-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045006",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:01:00.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045006/0001104659-26-045006-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045007",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:02:53.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045007/0001104659-26-045007-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045008",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:04:38.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045008/0001104659-26-045008-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045010",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:06:26.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045010/0001104659-26-045010-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045011",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:07:25.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045011/0001104659-26-045011-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045013",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:08:55.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045013/0001104659-26-045013-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045016",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:10:17.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045016/0001104659-26-045016-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045018",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:11:46.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045018/0001104659-26-045018-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045019",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:12:31.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045019/0001104659-26-045019-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001104659-26-045022",
+   "form": "4",
+   "filing_date": "2026-04-17",
+   "acceptance": "2026-04-17T22:14:02.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000110465926045022/0001104659-26-045022-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164189",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T20:59:11.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164189/0001193125-26-164189-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164190",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T20:59:22.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164190/0001193125-26-164190-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164191",
+   "form": "POS AM",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T20:59:29.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164191/0001193125-26-164191-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164193",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T20:59:50.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164193/0001193125-26-164193-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164194",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T20:59:50.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164194/0001193125-26-164194-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164204",
+   "form": "POS AM",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:00:29.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164204/0001193125-26-164204-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164205",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:00:31.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164205/0001193125-26-164205-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164206",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:00:56.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164206/0001193125-26-164206-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164207",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:01:14.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164207/0001193125-26-164207-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164209",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:01:16.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164209/0001193125-26-164209-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164212",
+   "form": "POS AM",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:01:56.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164212/0001193125-26-164212-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164215",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:02:11.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164215/0001193125-26-164215-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164216",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:02:35.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164216/0001193125-26-164216-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164218",
+   "form": "POS AM",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:02:53.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164218/0001193125-26-164218-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164219",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:03:21.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164219/0001193125-26-164219-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164220",
+   "form": "POS AM",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:03:44.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164220/0001193125-26-164220-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164221",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:03:57.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164221/0001193125-26-164221-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-164231",
+   "form": "S-8 POS",
+   "filing_date": "2026-04-20",
+   "acceptance": "2026-04-20T21:05:15.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526164231/0001193125-26-164231-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-26-167257",
+   "form": "8-K",
+   "filing_date": "2026-04-21",
+   "acceptance": "2026-04-21T21:23:43.000Z",
+   "role": "target",
+   "cik": "0001053352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053352/000119312526167257/0001193125-26-167257-index.htm",
+   "filed_by": [
+    "HERITAGE COMMERCE CORP"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "htbk-20260416.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "htbk-20260416_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "htbk-20260416_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-26-167257-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d143924d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2026-04-17",
+     "quote": "in connection with the closing on April 17, 2026 (the \u201cClosing Date\u201d) of the previously announced Merger",
+     "section": "Section 8-K (main document) 8-K (part 1/5)",
+     "source": {
+      "accession": "0001193125-26-167257",
+      "form": "8-K",
+      "filing_date": "2026-04-21",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Heritage Commerce merger with CVB Financial closed April 17, 2026",
+     "what_changed": "Heritage Commerce Corp's 8-K filed 2026-04-21 states the merger closed on April 17, 2026, the 'Closing Date.' Before this filing, no closing date was stated, and the forecast close was 2026-06-13.",
+     "so_what": "The deal has closed, so the position no longer carries spread or timing risk."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "HERITAGE COMMERCE CORP",
+      "buyer": "CVB Financial Corp.",
+      "announced": "2025-12-23"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2026-04-21",
+      "filed_by": [
+       "HERITAGE COMMERCE CORP"
+      ]
+     },
+     "events": [
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2026-04-17",
+       "quote": "in connection with the closing on April 17, 2026 (the \u201cClosing Date\u201d) of the previously announced Merger"
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-06-13",
+      "price": null,
+      "offer_value": null,
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2026-04-17"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2026-04-17",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/5)",
+      "quote": "in connection with the closing on April 17, 2026 (the \u201cClosing Date\u201d) of the previously announced Merger",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/5)",
+      "text": "8-K\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 OR 15(d)\n\nof the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported): April 16, 2026\n\nHERITAGE COMMERCE CORP\n\n(Exact name of registrant as specified in its charter)\n\nCalifornia\n\n000-23877\n\n77-0469558\n\n(State or other jurisdiction\nof incorporation)\n\n(Commission\nFile Number)\n\n(IRS Employer\nIdentification No.)\n\n224 Airport Parkway, San Jose,\n\nCalifornia\n\n95110\n\n(Address of principal executive offices)\n\n(Zip Code)\n\nRegistrant\u2019s telephone number, including area code: (408) 947-6900\n\nNot Applicable\n\n(Former name or former address, if changed since last report.)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (See General Instruction A.2. below):\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\nSymbol(s)\n\nName of each exchange\non which registered\n\nCommon Stock, No Par Value\n\nHTBK\n\nThe Nasdaq Stock Market LLC\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nIntroductory Note\n\nThis Current Report on Form 8-K is being filed in connection with the closing on April 17, 2026 (the \u201cClosing Date\u201d) of the previously announced Merger (as defined below) contemplated by the Agreement and Plan of Reorganization and Merger, dated as of December 17, 2025 (the \u201cMerger Agreement\u201d), by and between Heritage Commerce Corp, a California corporation (\u201cHeritage\u201d) and CVB Financial Corp., a California corporation (\u201cCVBF\u201d).\n\nItem 2.01.\n\nCompletion of Acquisition or Disposition of Assets.\n\nPursuant to the Merger Agreement, on the Closing Date, Heritage merged with and into CVBF, with CVBF continuing as the surviving corporation (the \u201cMerger\u201d). Promptly following the Merger, Heritage Bank of Commerce, a California banking corporation and a wholly-owned subsidiary of Heritage (\u201cHeritage Bank\u201d) merged (the \u201cBank Merger\u201d and together with the Merger, the \u201cMergers\u201d) with and into Citizens Business Bank, National Association, a national bank and wholly-owned subsidiary of CVBF (\u201cCitizens\u201d), with Citizens continuing as the surviving bank in the Bank Merger. Upon completion of the Merger, the separate corporate existence of Heritage ceased, and upon the closing of the Bank Merger, the separate existence of Heritage Bank ceased.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "The filing reports that the Heritage-CVBF merger closed on April 17, 2026, with Heritage merging into CVB Financial and each Heritage share converted into 0.65 CVBF shares, and that Heritage stock is being delisted from Nasdaq.",
+    "evidence": "Pursuant to the Merger Agreement, on the Closing Date, Heritage merged with and into CVBF, with CVBF continuing as the surviving corporation (the \u201cMerger\u201d).",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2026-04-21",
+    "closing_date": "2026-04-17"
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 14106,
+    "output_tokens": 1085,
+    "cache_read_tokens": 5775,
+    "cost_usd": 0.004794,
+    "llm_seconds": 15.05,
+    "cached_calls": 0,
+    "wall_seconds": 16.68
+   }
+  }
+ ],
+ "totals": {
+  "filings": 73,
+  "to_model": 15,
+  "relevant": 10,
+  "action": 0,
+  "info": 9,
+  "notes": 6,
+  "llm_calls": 67,
+  "cost_usd": 0.057201,
+  "cached_calls": 1,
+  "by_step": {
+   "triage": {
+    "calls": 15,
+    "cost_usd": 0.011232
+   },
+   "update": {
+    "calls": 46,
+    "cost_usd": 0.020587
+   },
+   "note": {
+    "calls": 6,
+    "cost_usd": 0.025382
+   }
+  },
+  "llm_seconds": 224.1,
+  "base_cost_usd": 0.02641
+ }
+}

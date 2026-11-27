@@ -1,0 +1,3582 @@
+{
+ "deal_id": "E09",
+ "company": "2seventy bio, Inc.",
+ "cik": "0001860782",
+ "announce_date": "2025-03-11",
+ "end": "2025-05-13",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 359.7,
+ "entry": {
+  "deal": "E09",
+  "target_cik": "0001860782",
+  "buyer_ciks": [],
+  "target": "2seventy bio, Inc.",
+  "buyer": "Bristol-Myers Squibb Company",
+  "announce_date": "2025-03-11",
+  "last_accession": {
+   "0001860782": "9999999995-25-001538"
+  },
+  "last_check": "2026-11-26T17:46:24",
+  "stage": "agreement",
+  "base": {
+   "slug": "TSVT_2025-03-11",
+   "accession": "0001193125-25-051427",
+   "sic": "2834",
+   "fiscal_year_end": "1231",
+   "ticker": "TSVT",
+   "deal_value_usd": 257942100.0,
+   "unaffected_price": 2.66,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 13,
+    "fail": 1,
+    "missing": 0,
+    "not_stated": 12,
+    "given": 14,
+    "pass_rate": 0.929
+   },
+   "usage": {
+    "llm_calls": 15,
+    "input_tokens": 483973,
+    "output_tokens": 12726,
+    "cache_read_tokens": 434477,
+    "cost_usd": 0.016894,
+    "llm_seconds": 81.78,
+    "cached_calls": 15,
+    "wall_seconds": 0.16
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "Bristol-Myers Squibb Company",
+    "status": "pass",
+    "section_id": "SIG",
+    "section_label": "Signatures",
+    "quote": "BRISTOL-MYERS SQUIBB COMPANY",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 5.0,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "to acquire all of the issued and outstanding shares of Company Common Stock for $5.00 per share",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 5.0,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "to acquire all of the issued and outstanding shares of Company Common Stock for $5.00 per share",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "cash",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Merger Sub has agreed to commence a cash tender offer",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": 2.66,
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "The deal represents an 88% premium to the closing price of $2.66 on March 7, 2025.",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "tender_offer",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Merger Sub has agreed to commence a cash tender offer",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": false,
+    "status": "pass",
+    "section_id": "3.10",
+    "section_label": "Section 3.10 Merger Without Vote of Stockholders",
+    "quote": "The Merger shall be effected under Section 251(h) of the DGCL.",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "EXI",
+    "section_label": "Annex I",
+    "quote": "terminations or expiration of any applicable mandatory waiting period (and any extensions thereof) applicable to the Offer or the Merger under the HSR Act",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": false,
+    "status": "pass",
+    "section_id": "5.6",
+    "section_label": "Section 5.6 Financing",
+    "quote": "in no event shall the receipt or availability of any funds or financing (including any debt financing) by or to Parent, Merger Sub or any of their respective Affiliates",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 10000000.0,
+    "status": "pass",
+    "section_id": "8.3",
+    "section_label": "Section 8.3 Expenses; Termination Fee",
+    "quote": "a termination fee in the amount of $10,000,000 (the \u201cCompany Termination Fee\u201d)",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2025-09-10",
+    "status": "pass",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination",
+    "quote": "on September 10, 2025 (as such date may be extended pursuant to this Agreement, the \u201cEnd Date\u201d)",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": null,
+    "status": "fail",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination",
+    "quote": "the End Date may be extended to (and including) 5:00 p.m. Eastern Time on December 10, 2025",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "in the second quarter of 2025",
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "Expected to close in the second quarter of 2025, subject to customary closing conditions",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.11",
+    "section_label": "Section 9.11 Specific Performance; Waiver of Jury Trial",
+    "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement and to enforce specifically the terms and provisions of this Agreement",
+    "source": {
+     "accession": "0001193125-25-051427",
+     "form": "8-K",
+     "filing_date": "2025-03-11",
+     "by": "base run"
+    }
+   },
+   "tender_expiration": {
+    "value": "2025-05-12",
+    "status": "pass",
+    "section_id": "D2-22",
+    "section_label": "EX-99.(A)(1)(I) EXHIBIT (A)(1)(I) (part 22/98)",
+    "quote": "at or prior to one minute following 11:59 p.m., New York City Time, on May 12, 2025, unless extended or earlier terminated as permitted by the Merger Agreement",
+    "source": {
+     "accession": "0001140361-25-013626",
+     "form": "SC TO-T",
+     "filing_date": "2025-04-14",
+     "by": "update"
+    }
+   },
+   "litigation": {
+    "value": "Two complaints filed by purported 2seventy bio stockholders challenging disclosures in the Schedule 14D-9, filed April 16, 2025 and April 17, 2025 in the Supreme Court of New York against 2seventy bio and each of its board members; they seek injunctive relief against the Transactions, rescission or rescissory damages, fees, and additional disclosure. Defendants intend to vigorously defend.",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/4)",
+    "quote": "The complaints were filed on April 16, 2025 and April 17, 2025, in the Supreme Court of New York and names as defendants 2seventy bio and each member of the 2seventy bio Board of Directors",
+    "source": {
+     "accession": "0001140361-25-014959",
+     "form": "SC TO-T/A",
+     "filing_date": "2025-04-23",
+     "by": "update"
+    }
+   },
+   "approvals_received": {
+    "value": [
+     "HSR waiting period expired"
+    ],
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+    "quote": "The waiting period under the HSR Act expired on May 2, at 11:59 p.m., Eastern Time. Accordingly, the condition to the Offer requiring that any consent, approval or clearance",
+    "source": {
+     "accession": "0001140361-25-017234",
+     "form": "SC TO-T/A",
+     "filing_date": "2025-05-05",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2025-05-13",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+    "quote": "on May 13, 2025, Purchaser effected the Merger under Section 251(h) of the DGCL, without a vote of 2seventy bio's stockholders",
+    "source": {
+     "accession": "0001140361-25-018510",
+     "form": "SC TO-T/A",
+     "filing_date": "2025-05-13",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2025-05-13",
+   "closing_date": "2025-05-13"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2025-05-13",
+   "prose": {
+    "headline": "BMS completes 2seventy bio acquisition via merger on May 13, 2025",
+    "what_changed": "In an amended tender offer filing on 2025-05-13, Bristol-Myers Squibb said Purchaser effected the Merger under Section 251(h) of the DGCL on May 13, 2025, without a vote of 2seventy bio's stockholders. The closing date was previously not stated; the earlier forecast close was 2025-04-22 and the stated expectation was the second quarter of 2025.",
+    "so_what": "The deal is closed, so the position is no longer exposed to completion risk and the offer value of $5.00 is the relevant terminal value."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2025-03-11",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001193125-25-051427",
+   "form": "8-K",
+   "filing_date": "2025-03-11",
+   "acceptance": "2025-03-11T11:04:16.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000119312525051427/0001193125-25-051427-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "d905827dex21.htm",
+     "description": "EX-2.1"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "d905827dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "tsvt-20250310.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "tsvt-20250310_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "tsvt-20250310_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g812767g0311064555055.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g905827dsp220.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-051427-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d905827d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 13,
+     "fail": 1,
+     "missing": 0,
+     "not_stated": 12,
+     "given": 14,
+     "pass_rate": 0.929
+    },
+    "slug": "TSVT_2025-03-11",
+    "cached_calls": 15,
+    "base_cost_usd": 0.016894,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "2seventy bio entered into a merger agreement with Bristol Myers Squibb (BMS), which will launch a $5.00 per share all-cash tender offer followed by a second-step merger, with closing expected in Q2 2025 subject to a majority tender and HSR clearance.",
+    "evidence": "today announced a definitive merger agreement under which Bristol Myers Squibb (NYSE: BMY) (\u201cBMS\u201d) will acquire all of the outstanding shares of 2seventy bio at a price of $5.00 per share",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "Bristol-Myers Squibb Company",
+     "status": "pass",
+     "section_label": "Signatures",
+     "quote": "BRISTOL-MYERS SQUIBB COMPANY"
+    },
+    "agreement_date": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "offer_price_per_share": {
+     "value": 5.0,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "to acquire all of the issued and outstanding shares of Company Common Stock for $5.00 per share"
+    },
+    "cash_per_share": {
+     "value": 5.0,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "to acquire all of the issued and outstanding shares of Company Common Stock for $5.00 per share"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "cash",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Merger Sub has agreed to commence a cash tender offer"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": 2.66,
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "The deal represents an 88% premium to the closing price of $2.66 on March 7, 2025."
+    },
+    "structure": {
+     "value": "tender_offer",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Merger Sub has agreed to commence a cash tender offer"
+    },
+    "target_shareholder_vote": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 3.10 Merger Without Vote of Stockholders",
+     "quote": "The Merger shall be effected under Section 251(h) of the DGCL."
+    },
+    "acquirer_shareholder_vote": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "hsr_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Annex I",
+     "quote": "terminations or expiration of any applicable mandatory waiting period (and any extensions thereof) applicable to the Offer or the Merger under the HSR Act"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cfius_required": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "sector_regulators": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "financing_condition": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 5.6 Financing",
+     "quote": "in no event shall the receipt or availability of any funds or financing (including any debt financing) by or to Parent, Merger Sub or any of their respective Affiliates"
+    },
+    "target_termination_fee_usd": {
+     "value": 10000000.0,
+     "status": "pass",
+     "section_label": "Section 8.3 Expenses; Termination Fee",
+     "quote": "a termination fee in the amount of $10,000,000 (the \u201cCompany Termination Fee\u201d)"
+    },
+    "reverse_termination_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "reverse_fee_trigger": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "outside_date": {
+     "value": "2025-09-10",
+     "status": "pass",
+     "section_label": "Section 8.1 Termination",
+     "quote": "on September 10, 2025 (as such date may be extended pursuant to this Agreement, the \u201cEnd Date\u201d)"
+    },
+    "outside_date_extension": {
+     "value": null,
+     "status": "fail",
+     "section_label": "Section 8.1 Termination",
+     "quote": "the End Date may be extended to (and including) 5:00 p.m. Eastern Time on December 10, 2025"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "in the second quarter of 2025",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "Expected to close in the second quarter of 2025, subject to customary closing conditions"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.11 Specific Performance; Waiver of Jury Trial",
+     "quote": "the parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement and to enforce specifically the terms and provisions of this Agreement"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-03-11",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 42.2,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6999,
+    "output_tokens": 903,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001253,
+    "llm_seconds": 5.51,
+    "cached_calls": 0,
+    "wall_seconds": 6.29
+   }
+  },
+  {
+   "accession": "0001193125-25-051431",
+   "form": "SC14D9C",
+   "filing_date": "2025-03-11",
+   "acceptance": "2025-03-11T11:08:12.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000119312525051431/0001193125-25-051431-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "On the announcement date, the target filed a pre-commencement Schedule 14D-9C that incorporates by reference its March 11, 2025 Form 8-K announcing the Bristol-Myers Squibb acquisition; the body itself states no deal terms.",
+    "evidence": "The information set forth under [item], 8.01 and 9.01 of the Current Report on Form 8-K filed by 2seventy bio, Inc., a Delaware corporation, on March 11, 2025",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-03-11",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 42.2,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 1326,
+    "output_tokens": 749,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000467,
+    "llm_seconds": 4.36,
+    "cached_calls": 0,
+    "wall_seconds": 4.37
+   }
+  },
+  {
+   "accession": "0001193125-25-052030",
+   "form": "SC14D9C",
+   "filing_date": "2025-03-11",
+   "acceptance": "2025-03-11T21:04:38.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000119312525052030/0001193125-25-052030-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d940977dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "d940977dex992.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g940977g0311231925233.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g940977g0311231937070.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This SC14D9C consists of a CEO email to employees and company social media postings on the day the BMS $5.00 per share all-cash deal was announced, repeating terms already public and adding no new material information about the deal.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6226,
+    "output_tokens": 585,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000998,
+    "llm_seconds": 4.67,
+    "cached_calls": 0,
+    "wall_seconds": 4.69
+   }
+  },
+  {
+   "accession": "0001140361-25-008624",
+   "form": "SC TO-C",
+   "filing_date": "2025-03-13",
+   "acceptance": "2025-03-13T20:09:20.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125008624/0001140361-25-008624-index.htm",
+   "filed_by": [
+    "BRISTOL MYERS SQUIBB CO"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "ny20045431x1_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20045431x1_ex99-1image1.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20045431x1_ex99-1image2.jpg",
+     "description": ""
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This SC TO-C is a preliminary-communications filing that attaches an employee email restating the already-announced Bristol-Myers Squibb acquisition of 2seventy bio, the expected Q2 2025 closing, and the 'business as usual' period. The tender offer has not yet commenced, and no new terms, approvals, or deal events are reported.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5539,
+    "output_tokens": 594,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000916,
+    "llm_seconds": 4.66,
+    "cached_calls": 0,
+    "wall_seconds": 4.68
+   }
+  },
+  {
+   "accession": "0001193125-25-054047",
+   "form": "SC14D9C",
+   "filing_date": "2025-03-13",
+   "acceptance": "2025-03-13T21:18:39.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000119312525054047/0001193125-25-054047-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d908059dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g908059g0313051125608.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "Q2 2025",
+      "status": "pass",
+      "section_label": "EX-99.1",
+      "quote": "until the transaction closes, which is expected in Q2 2025, BMS and 2seventy bio will continue to operate as separate and independent companies",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D2-1": {
+      "label": "EX-99.1 (part 1/3)",
+      "text": "EX-99.1\n\nExhibit 99.1\n\n-BMS CONFIDENTIAL-\n\nFrom: Lynelle Hoch\n\nTo: 2seventy bio employees\n\nDate:\nThursday, 3/13\n\nSubject: Continuing our work together to bring Abecma to patients\n\nDear 2seventy bio colleagues,\n\nMonday was an important day with the announcement that Bristol Myers Squibb (BMS) has entered into an agreement to acquire 2seventy bio. As the president of\nBMS\u2019 Cell Therapy Organization, I have had a front row seat to witness the commitment and important work we have done together to ensure Abecma reaches patients who need it.\n\nYour team has played a significant role in bringing Abecma from bench to bedside, and this asset has set a high bar in the industry for what is\npossible with cell therapy in multiple myeloma (MM) as the first cell therapy to target BCMA and the first to treat MM. Thank you to everyone at 2seventy bio for your incredible dedication and partnership with Celgene/BMS since 2013.\n\nI believe the acquisition of 2seventy bio not only gives us an opportunity to continue on the important journey we have started for Abecma, but as one\ncompany, further strengthens our position to deliver transformational outcomes for patients.\n\nAs you\u2019re aware, until the transaction closes, which is\nexpected in Q2 2025, BMS and 2seventy bio will continue to operate as separate and independent companies; in other words, it\u2019s \u201cbusiness as usual.\u201d During this period, we will be forming our integration plans and are committed to\nexpediting the transition after closing and communicating quickly and transparently throughout this process.\n\nIn the meantime, I look forward to visiting\nyou in Cambridge on Tuesday, March 25 at 10:30 a.m. Thomas Potgieter, senior vice president, BMS Cell Therapy Development and Operations, and Paul Staid, vice president, Cell Therapy Product Strategy,\nwill join me so we can have a dialogue with you and answer your questions.\n\nBMS is well positioned in cell therapy with its two approved CAR T cell\ntherapies against two distinct targets; deep clinical, manufacturing and translational capabilities; best-in-class pipeline, and exceptional, passionate individuals who\nbring our commitment to patients to life every day. Together with 2seventy bio, we have delivered many transformational firsts, and I believe this transaction will allow our list of achievements to keep growing.\n\nWe are excited to continue on this journey because we believe in the incredible potential of this transformational treatment modality. See you soon!\n\nSincerely,\n\n/s/ Lynelle Hoch\n\nLynelle Hoch\n\nPresident, Cell Therapy Organization\n\nBristol Myers Squibb\n\n-BMS CONFIDENTIAL-\n\nCautionary Note Regarding Forward-Looking Statements\n\nThis document contains statements that are not statements of historical fact, or \u201cforward-looking statements\u201d, including with respect to the proposed\nacquisition of 2seventy bio, Inc. (\u201c2seventy bio\u201d) by Bristol Myers Squibb (\u201cBMS\u201d), the expected timetable for completing the transaction, future opportunities for the combined businesses, the expected benefits of BMS\u2019s\nacquisition of 2seventy bio and the development and commercialization of Abecma. These statements may be identified by the fact they use words such as \u201cshould,\u201d \u201ccould,\u201d \u201cexpect,\u201d \u201canticipate,\u201d\n\u201cestimate,\u201d \u201ctarget,\u201d \u201cmay,\u201d \u201cproject,\u201d \u201cguidance,\u201d \u201cintend,\u201d \u201cplan,\u201d \u201cbelieve,\u201d \u201cwill\u201d and other words and terms of similar meaning and expression in"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "The target files pre-commencement communications under Schedule 14D-9 for a planned cash tender offer by BMS's merger subsidiary, under the March 10, 2025 merger agreement, followed by a Section 251(h) merger; the attached BMS employee email repeats the announced deal and says closing is expected in Q2 2025.",
+    "evidence": "This Schedule 14D-9 filing relates solely to preliminary communications made before the commencement of a planned cash tender offer (the \u201cOffer\u201d) by Daybreak Merger Sub Inc.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-03-11",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 42.2,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 26233,
+    "output_tokens": 1869,
+    "cache_read_tokens": 13346,
+    "cost_usd": 0.002678,
+    "llm_seconds": 17.74,
+    "cached_calls": 0,
+    "wall_seconds": 18.4
+   }
+  },
+  {
+   "accession": "0000919574-25-001923",
+   "form": "4",
+   "filing_date": "2025-03-13",
+   "acceptance": "2025-03-13T22:18:22.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000091957425001923/0000919574-25-001923-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-054908",
+   "form": "SC14D9C",
+   "filing_date": "2025-03-14",
+   "acceptance": "2025-03-14T21:27:28.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000119312525054908/0001193125-25-054908-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1B",
+     "filename": "d908059dex991b.htm",
+     "description": "EX-99.1B"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g908059g0314231639046.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is a Schedule 14D-9 pre-commencement communication, a LinkedIn posting by 2seventy bio dated March 14, 2025, that repeats the previously announced planned cash tender offer by BMS's Daybreak Merger Sub and adds no new terms, timing, or events.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4969,
+    "output_tokens": 485,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00079,
+    "llm_seconds": 3.9,
+    "cached_calls": 0,
+    "wall_seconds": 3.92
+   }
+  },
+  {
+   "accession": "0001085146-25-001834",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T14:54:33.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000108514625001834/0001085146-25-001834-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001860782-25-000012",
+   "form": "NT 10-K",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:18:00.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000186078225000012/0001860782-25-000012-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form NT 10-K: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000935836-25-000231",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-18T20:58:40.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000093583625000231/0000935836-25-000231-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001562180-25-002602",
+   "form": "4",
+   "filing_date": "2025-03-19",
+   "acceptance": "2025-03-19T20:48:17.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000156218025002602/0001562180-25-002602-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001562180-25-002603",
+   "form": "4",
+   "filing_date": "2025-03-19",
+   "acceptance": "2025-03-19T20:48:27.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000156218025002603/0001562180-25-002603-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001562180-25-002605",
+   "form": "4",
+   "filing_date": "2025-03-19",
+   "acceptance": "2025-03-19T20:49:01.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000156218025002605/0001562180-25-002605-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001860782-25-000023",
+   "form": "8-K",
+   "filing_date": "2025-03-25",
+   "acceptance": "2025-03-25T20:10:20.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000186078225000023/0001860782-25-000023-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "q42024earningspr_03x25x25x.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "tvst-20250325.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "tvst-20250325_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "tvst-20250325_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001860782-25-000023-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tvst-20250325_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This 8-K furnishes a Q4 and full-year 2024 earnings release that restates the previously announced $5.00 all-cash tender offer by BMS and the expected Q2 2025 close, with no new deal terms, timing, approvals, or filings reported. The excerpt cuts off at a 'Merger Agreement Details and Path to Completion' section, which could not be checked.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3621,
+    "output_tokens": 570,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000664,
+    "llm_seconds": 4.17,
+    "cached_calls": 0,
+    "wall_seconds": 4.18
+   }
+  },
+  {
+   "accession": "0001860782-25-000024",
+   "form": "10-K",
+   "filing_date": "2025-03-25",
+   "acceptance": "2025-03-25T20:16:05.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000186078225000024/0001860782-25-000024-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-K: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-013626",
+   "form": "SC TO-T",
+   "filing_date": "2025-04-14",
+   "acceptance": "2025-04-14T12:01:23.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125013626/0001140361-25-013626-index.htm",
+   "filed_by": [
+    "BRISTOL MYERS SQUIBB CO"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(1)(I)",
+     "filename": "ny20045431x2_ex-a1i.htm",
+     "description": "EXHIBIT (A)(1)(I)"
+    },
+    {
+     "type": "EX-99.(A)(1)(II)",
+     "filename": "ny20045431x2_ex-a1ii.htm",
+     "description": "EXHIBIT (A)(1)(II)"
+    },
+    {
+     "type": "EX-99.(A)(1)(III)",
+     "filename": "ny20045431x2_ex-a1iii.htm",
+     "description": "EXHIBIT (A)(1)(III)"
+    },
+    {
+     "type": "EX-99.(A)(1)(IV)",
+     "filename": "ny20045431x2_ex-a1iv.htm",
+     "description": "EXHIBIT (A)(1)(IV)"
+    },
+    {
+     "type": "EX-99.(A)(1)(V)",
+     "filename": "ny20045431x2_ex-a1v.htm",
+     "description": "EXHIBIT (A)(1)(V)"
+    },
+    {
+     "type": "EX-99.(A)(1)(VI)",
+     "filename": "ny20045431x2_ex-a1vi.htm",
+     "description": "EXHIBIT (A)(1)(VI)"
+    },
+    {
+     "type": "EX-99.(D)(2)",
+     "filename": "ny20045431x2_ex-d2.htm",
+     "description": "EXHIBIT (D)(2)"
+    },
+    {
+     "type": "EX-FILING FEES",
+     "filename": "ny20045431x2_ex107.htm",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_innisfree3.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_innisfree3x1.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20045431x2_exa1iieq.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20045431x2_w901.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20045431x2_w902.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20045431x2_w903.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20045431x2_w904.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20045431x2_w905.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20045431x2_w906.jpg",
+     "description": ""
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R2.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R3.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-013626-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ny20045431x2_ex107_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "tender_expiration",
+     "name": "Tender offer expires",
+     "before": null,
+     "after": "2025-05-12",
+     "quote": "at or prior to one minute following 11:59 p.m., New York City Time, on May 12, 2025, unless extended or earlier terminated as permitted by the Merger Agreement",
+     "section": "EX-99.(A)(1)(I) EXHIBIT (A)(1)(I) (part 22/98)",
+     "source": {
+      "accession": "0001140361-25-013626",
+      "form": "SC TO-T",
+      "filing_date": "2025-04-14",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "BMS files tender offer for 2seventy bio, expiring May 12, 2025",
+     "what_changed": "Bristol-Myers Squibb filed an SC TO-T on 2025-04-14. It sets the tender offer expiration at one minute following 11:59 p.m. New York City time on May 12, 2025, unless extended or earlier terminated as permitted by the Merger Agreement. No expiration date had been stated before. The offer value is still $5.00, and the company still expects closing in the second quarter of 2025.",
+     "so_what": "The forecast close of 2025-04-22 did not change but falls before the new expiration date, so it looks early. No market price is available, so the spread and return figures are blank."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "2seventy bio, Inc.",
+      "buyer": "Bristol-Myers Squibb Company",
+      "announced": "2025-03-11"
+     },
+     "filing": {
+      "form": "SC TO-T",
+      "filed": "2025-04-14",
+      "filed_by": [
+       "BRISTOL MYERS SQUIBB CO"
+      ]
+     },
+     "events": [
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Tender offer expires",
+       "before": "not stated",
+       "after": "2025-05-12",
+       "quote": "at or prior to one minute following 11:59 p.m., New York City Time, on May 12, 2025, unless extended or earlier terminated as permitted by the Merger Agreement"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-04-22",
+      "price": null,
+      "offer_value": "$5.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-04-22",
+      "price": null,
+      "offer_value": "$5.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second quarter of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-05-12",
+      "status": "pass",
+      "section_label": "EX-99.(A)(1)(I) EXHIBIT (A)(1)(I) (part 22/98)",
+      "quote": "at or prior to one minute following 11:59 p.m., New York City Time, on May 12, 2025, unless extended or earlier terminated as permitted by the Merger Agreement",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D2-22": {
+      "label": "EX-99.(A)(1)(I) EXHIBIT (A)(1)(I) (part 22/98)",
+      "text": "Upon the terms and subject to the conditions of the Offer, we will accept for payment and pay for all Shares that are validly tendered and not validly withdrawn in accordance with the procedures set forth in \u201c\u2014Section 3-Procedures for Tendering Shares\u201d at or prior to one minute following 11:59 p.m., New York City Time, on May 12, 2025, unless extended or earlier terminated as permitted by the Merger Agreement (such time or such subsequent time to which the expiration of the Offer is extended in accordance with the Merger Agreement, the \u201cExpiration Time\u201d). No \u201csubsequent offering period\u201d in accordance with Rule 14d-11 of the Exchange Act will be available.\n\nThe Offer is subject to the conditions of the Offer (the \u201cOffer Conditions\u201d) set forth in \u201c\u2014Section 15\u2014Conditions to the Offer,\u201d which include, among other things, satisfaction of the Minimum Condition and the Termination Condition (as defined below). See \u201c\u2014Section 16\u2014Certain Legal Matters; Regulatory Approvals.\u201d Subject to the satisfaction and waiver of the Offer Conditions, we will accept and pay for all Shares validly tendered and not validly withdrawn pursuant to the Offer promptly after the Expiration Time.\n\nThe Merger Agreement contains provisions to govern the circumstances under which Purchaser is required to, and Parent is required to cause Purchaser to, or may in its discretion extend the Offer. Specifically, the Merger Agreement provides that:\n\n\u2022\n\nif at the then-scheduled Expiration Time, the Minimum Condition or any of the other Offer Conditions have not been satisfied or waived by Parent or Purchaser if permitted under the Merger Agreement (other than those conditions that by their terms are to be satisfied at the expiration of the Offer), then Purchaser may or, upon 2seventy bio\u2019s written request, Purchaser will (and Parent will cause Purchaser to) extend the Offer for one or more occasions in consecutive increments of up to ten business days each (or such longer period as may be agreed by 2seventy bio and Parent) in order to permit the satisfaction of such Offer Conditions (subject to the right of Parent or Purchaser to waive any Offer Condition to the extent permitted under the Merger Agreement); and\n\n\u2022\n\nPurchaser will, and Parent will cause Purchaser to, extend the Offer for the minimum period required by applicable law, interpretation or position of the SEC or its staff or Nasdaq or its staff.\n\nHowever, Purchaser is not required to extend the Offer (i) for more than three additional consecutive increments of ten business days if at any then scheduled Expiration Time, all of the Offer Conditions (other than the Minimum Condition and any Offer Conditions that are by their nature to be satisfied at the Offer Acceptance Time) have been satisfied or waived and the Minimum Condition has not been satisfied; or (ii) to a date later than the earlier to occur of the valid termination of the Merger Agreement in compliance with its terms and the End Date (defined in the Merger Agreement as September 10, 2025, or as late as March 10, 2026, in the event the End Date has been extended as provided in the Merger Agreement).\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Daybreak Merger Sub, a wholly owned BMS subsidiary, commenced the $5.00 per share cash tender offer for 2seventy bio on April 14, 2025, with the offer set to expire May 12, 2025 unless extended.",
+    "evidence": "THE OFFER AND WITHDRAWAL RIGHTS EXPIRE ONE MINUTE FOLLOWING 11:59 P.M., NEW YORK CITY TIME, ON MAY 12, 2025, UNLESS THE OFFER IS EXTENDED OR EARLIER TERMINATED.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-04-14",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 10.0,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 124812,
+    "output_tokens": 3908,
+    "cache_read_tokens": 99610,
+    "cost_usd": 0.014043,
+    "llm_seconds": 40.01,
+    "cached_calls": 0,
+    "wall_seconds": 52.95
+   }
+  },
+  {
+   "accession": "0001140361-25-013644",
+   "form": "SC 14D9",
+   "filing_date": "2025-04-14",
+   "acceptance": "2025-04-14T13:13:46.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125013644/0001140361-25-013644-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_goldmansachs.jpg",
+     "description": ""
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-05-12",
+      "status": "pass",
+      "section_label": "SC 14D9 (main document) SC 14D9 (part 5/95)",
+      "quote": "The Offer will initially expire at one minute following 11:59 p.m. (New York City time) on May 12, 2025 (the \u201cExpiration Time\u201d).",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-5": {
+      "label": "SC 14D9 (main document) SC 14D9 (part 5/95)",
+      "text": "The Offer will initially expire at one minute following 11:59 p.m. (New York City time) on May 12, 2025 (the \u201cExpiration Time\u201d). The Expiration Time may be extended as follows: (i) if on the then scheduled Expiration Time, the Minimum Condition has not been satisfied or any of the other Offer Conditions has not been satisfied, or waived by Bristol-Myers Squibb or Purchaser if permitted under the Merger Agreement (other than those Offer Conditions that by their terms are to be satisfied at the expiration of the Offer), then Purchaser may, or upon the Company\u2019s written request, Purchaser shall, and Bristol-Myers Squibb shall cause Purchaser to, extend the Offer for one or more occasions in consecutive increments of up to ten business days each (or such longer period as may be agreed by 2seventy bio and Parent) in order to permit the satisfaction of such Offer Conditions (subject to the right of Parent or Purchaser to waive any Offer Condition to the extent permitted under the Merger Agreement); and (ii) Purchaser shall, and Bristol-Myers Squibb shall cause Purchaser to, extend the Offer for the minimum period required by applicable law, interpretation or position of the SEC or its staff or The Nasdaq Stock Market LLC or its staff. However, in no event will Purchaser be required to extend the Offer and the then scheduled Expiration Time (i) for more than three additional consecutive increments of ten business days if at any then scheduled Expiration Time, all of the Offer Conditions (other than the Minimum Condition and any Offer Conditions that are by their nature to be satisfied at the time at which Purchaser irrevocably accepts for payment any Shares tendered pursuant to the Offer (the \u201cOffer Acceptance Time\u201d)) have been\n\n2\n\nTABLE OF CONTENTS\n\nsatisfied or waived and the Minimum Condition has not been satisfied, or (ii) to a date later than the earlier to occur of (A) the valid termination of the Merger Agreement in accordance with its terms, and (B) the End Date (defined in the Merger Agreement as September 10, 2025, or as late as March 10, 2026, in the event the End Date has been extended as provided in the Merger Agreement and as discussed in more detail in the Offer to Purchase). Except (x) in the event that the Merger Agreement is validly terminated pursuant to its terms or (y) if Purchaser is not obligated to extend the Offer in accordance with the terms of the Merger Agreement, Purchaser may not terminate the Offer, or permit the Offer to expire prior to any scheduled Expiration Time without the prior written consent of 2seventy bio.\n\nAs set forth in the Schedule TO, the address of the principal executive office of each of Bristol-Myers Squibb and Purchaser is Route 206 & Province Line Road, Princeton, New Jersey 08543. The telephone number of each of Bristol-Myers Squibb and Purchaser is +1 (609) 252-4621.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "On the date the tender offer launched, 2seventy bio filed its Schedule 14D-9 recommendation statement for Bristol-Myers Squibb's subsidiary's $5.00 per share cash tender offer, which has a 50%-plus-one minimum tender condition and a Section 251(h) back-end merger.",
+    "evidence": "The Offer is described in a Tender Offer Statement on Schedule TO (as amended or supplemented from time to time, and together with the exhibits thereto, the \u201cSchedule TO\u201d), filed by Bristol-Myers Squibb and Purchaser with the Securities and Exchange Commission",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-04-14",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 10.0,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 134656,
+    "output_tokens": 2921,
+    "cache_read_tokens": 114627,
+    "cost_usd": 0.005111,
+    "llm_seconds": 35.31,
+    "cached_calls": 0,
+    "wall_seconds": 43.62
+   }
+  },
+  {
+   "accession": "0001076809-25-000037",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-04-15",
+   "acceptance": "2025-04-15T21:30:05.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000107680925000037/0001076809-25-000037-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-014416",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-04-17",
+   "acceptance": "2025-04-17T21:04:36.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125014416/0001140361-25-014416-index.htm",
+   "filed_by": [
+    "BRISTOL MYERS SQUIBB CO"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "other"
+    ],
+    "summary": "Amendment No. 1 to the tender offer statement reports that both parties filed HSR notifications on April 17, 2025, that the HSR waiting period expires May 2, 2025 with early termination requested, and it revises the guaranteed-delivery procedures.",
+    "evidence": "The waiting period under the HSR Act expires on May 2, at 11:59 p.m., Eastern Time and Parent and 2seventy bio have requested for early termination of such waiting period.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-04-14",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 10.0,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 23546,
+    "output_tokens": 1648,
+    "cache_read_tokens": 13087,
+    "cost_usd": 0.002262,
+    "llm_seconds": 14.41,
+    "cached_calls": 0,
+    "wall_seconds": 14.78
+   }
+  },
+  {
+   "accession": "0001140361-25-014421",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-04-17",
+   "acceptance": "2025-04-17T21:06:35.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125014421/0001140361-25-014421-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "other"
+    ],
+    "summary": "The amended Schedule 14D-9 reports that the HSR premerger filings were made on April 17, 2025, and that the HSR waiting period for the tender offer will expire May 2, 2025, with early termination requested, and it repeats the standard antitrust-challenge risk language.",
+    "evidence": "the waiting period applicable to the purchase of Shares pursuant to the Offer will expire on May 2, 2025, at 11:59 p.m., Eastern Time",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-04-14",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 10.0,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 17103,
+    "output_tokens": 1640,
+    "cache_read_tokens": 10293,
+    "cost_usd": 0.001773,
+    "llm_seconds": 14.6,
+    "cached_calls": 0,
+    "wall_seconds": 35.0
+   }
+  },
+  {
+   "accession": "0001140361-25-014959",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-04-23",
+   "acceptance": "2025-04-22T22:35:34.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125014959/0001140361-25-014959-index.htm",
+   "filed_by": [
+    "BRISTOL MYERS SQUIBB CO"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": null,
+     "after": "Two complaints filed by purported 2seventy bio stockholders challenging disclosures in the Schedule 14D-9, filed April 16, 2025 and April 17, 2025 in the Supreme Court of New York against 2seventy bio and each of its board members; they seek injunctive relief against the Transactions, rescission or rescissory damages, fees, and additional disclosure. Defendants intend to vigorously defend.",
+     "quote": "The complaints were filed on April 16, 2025 and April 17, 2025, in the Supreme Court of New York and names as defendants 2seventy bio and each member of the 2seventy bio Board of Directors",
+     "section": "SC TO-T/A (main document) SC TO-T/A (part 2/4)",
+     "source": {
+      "accession": "0001140361-25-014959",
+      "form": "SC TO-T/A",
+      "filing_date": "2025-04-23",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "litigation",
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Two stockholder suits filed against 2seventy bio over tender disclosures",
+     "what_changed": "Bristol-Myers Squibb's amended tender filing (SC TO-T/A, filed 2025-04-23) discloses two complaints from purported 2seventy bio stockholders, filed April 16, 2025 and April 17, 2025 in the Supreme Court of New York. They challenge Schedule 14D-9 disclosures and seek injunctive relief against the Transactions, rescission or rescissory damages, fees, and additional disclosure. Defendants intend to vigorously defend.",
+     "so_what": "The offer value stays at $5.00 and the stated expected closing remains the second quarter of 2025, but the suits seek injunctive relief against the deal; no price or spread is in FACTS, so the return impact cannot be assessed here."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "2seventy bio, Inc.",
+      "buyer": "Bristol-Myers Squibb Company",
+      "announced": "2025-03-11"
+     },
+     "filing": {
+      "form": "SC TO-T/A",
+      "filed": "2025-04-23",
+      "filed_by": [
+       "BRISTOL MYERS SQUIBB CO"
+      ]
+     },
+     "events": [
+      "litigation",
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Litigation",
+       "before": "not stated",
+       "after": "Two complaints filed by purported 2seventy bio stockholders challenging disclosures in the Schedule 14D-9, filed April 16, 2025 and April 17, 2025 in the Supreme Court of New York against 2seventy bio and each of its board members; they seek injunctive relief against the Transactions, rescission or rescissory damages, fees, and additional disclosure. Defendants intend to vigorously defend.",
+       "quote": "The complaints were filed on April 16, 2025 and April 17, 2025, in the Supreme Court of New York and names as defendants 2seventy bio and each member of the 2seventy bio Board of Directors"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-04-22",
+      "price": null,
+      "offer_value": "$5.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-04-22",
+      "price": null,
+      "offer_value": "$5.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second quarter of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "litigation",
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "litigation": {
+      "value": "Two complaints filed by purported 2seventy bio stockholders challenging disclosures in the Schedule 14D-9, filed April 16, 2025 and April 17, 2025 in the Supreme Court of New York against 2seventy bio and each of its board members; they seek injunctive relief against the Transactions, rescission or rescissory damages, fees, and additional disclosure. Defendants intend to vigorously defend.",
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/4)",
+      "quote": "The complaints were filed on April 16, 2025 and April 17, 2025, in the Supreme Court of New York and names as defendants 2seventy bio and each member of the 2seventy bio Board of Directors",
+      "reasons": []
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC TO-T/A (main document) SC TO-T/A (part 2/4)",
+      "text": "The disclosure in the Offer to Purchase and Items 1 through 9 and Item 11 of the Schedule TO, to the extent such items incorporate by reference the information contained in the Offer to Purchase,\nis hereby amended and supplemented as follows:\n\nThe information set forth in the Summary Term Sheet of the Offer to Purchase is hereby amended by adding the bold and underlined text to, and deleting the strikethrough text, in the below\nparagraph on page 7:\n\n\u201cHave any stockholders already agreed to tender their Shares in the Offer or to otherwise support the Offer?\n\nYes. Concurrently with entry into the Merger Agreement, Parent entered into Tender and Support Agreements (as they may be amended from time to time, the \u201cTender\nand Support Agreements\u201d), dated as of March 10, 2025, with certain stockholders of 2seventy bio, including all of the directors and certain executive officers of 2seventy bio (collectively, the \u201cSupporting\n\nStockholders\u201d). Collectively, these stockholders have beneficial ownership of approximately 5.3% 6.0% of the Shares (including Shares represented by vested and\nunvested options they hold). Parent and Purchaser expressly disclaim beneficial ownership of all Shares covered by the Tender and Support Agreements.\u201d\n\nThe information set forth in Section 13 -\u201cThe Transaction Documents\u201d of the Offer to Purchase is hereby amended by adding the bold and underlined text to, and deleting the\nstrikethrough text, in the below paragraph under the heading \u201cOther Agreements - Tender and Support Agreements\u201d on page 54:\n\n\u201cConcurrently with entry into the Merger Agreement, Parent entered into Tender and Support Agreements (as they may be amended from time to time, the \u201cTender and\nSupport Agreements\u201d), dated as of March 10, 2025, with certain stockholders of 2seventy bio, including all of the directors and certain executive officers of 2seventy bio (collectively, the \u201cSupporting\n\nStockholders\u201d). Collectively, the Supporting Stockholders have beneficial ownership of approximately 5.3% 6.0% of the outstanding Shares as of March 10, 2025. Parent\nand Purchaser expressly disclaim beneficial ownership of all Shares covered by the Tender and Support Agreements.\u201d\n\nThe information set forth in Section 16 -\u201cCertain Legal Matters; Regulatory Approvals\u201d of the Offer to Purchase is hereby further amended by adding the following paragraphs\nat the end of the section:\n\n\u201cLitigation\n\nAs of April 22, 2025, two complaints had been filed by purported stockholders of 2seventy bio challenging certain disclosures in the Schedule 14D-9. The complaints were filed on April 16, 2025\nand April 17, 2025, in the Supreme Court of New York and names as defendants 2seventy bio and each member of the 2seventy bio Board of Directors (collectively, the \u201c2seventy bio Defendants\u201d). The complaints allege negligent misrepresentation and concealment in violation of New York common law as well as negligence in violation of New York common law. The complaints seek, among other\nrelief, (i) injunctive relief preventing the consummation of the Transactions; (ii) rescission and/or rescissory damages in the event the Transactions are consummated; (iii) an award of plaintiffs\u2019 expenses and attorneys\u2019 fees; and (iv)\ndisclosure of certain information requested by the respective plaintiffs. Each of the 2seventy bio Defendants intends to vigorously defend these actions.\n\n1\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "litigation",
+     "proxy_or_tender_document"
+    ],
+    "summary": "Amendment No. 2 to the tender offer statement adds disclosure of two New York state-court stockholder complaints (filed April 16 and 17, 2025) seeking to enjoin the transaction, plus six stockholder demand letters, and corrects the supporting stockholders' ownership figure from 5.3% to 6.0%.",
+    "evidence": "two complaints had been filed by purported stockholders of 2seventy bio challenging certain disclosures in the Schedule 14D-9.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-04-23",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 10.0,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 64797,
+    "output_tokens": 3877,
+    "cache_read_tokens": 48911,
+    "cost_usd": 0.009482,
+    "llm_seconds": 30.85,
+    "cached_calls": 0,
+    "wall_seconds": 31.46
+   }
+  },
+  {
+   "accession": "0001140361-25-014961",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-04-23",
+   "acceptance": "2025-04-22T22:41:55.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125014961/0001140361-25-014961-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "litigation",
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "litigation": {
+      "value": "Two complaints filed by purported 2seventy bio stockholders on April 16, 2025 and April 17, 2025, in the Supreme Court of New York against 2seventy bio and each member of its Board, alleging negligent misrepresentation, concealment and negligence; they seek injunctive relief against the transactions, rescission or rescissory damages, fees, and disclosure. Defendants intend to vigorously defend.",
+      "status": "pass",
+      "section_label": "SC 14D9/A (main document) SC 14D/A (part 3/3)",
+      "quote": "April 16, 2025 and April 17, 2025, in the Supreme Court of New York and names as defendants 2seventy bio and each member of the 2seventy bio Board of Directors",
+      "reasons": []
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-3": {
+      "label": "SC 14D9/A (main document) SC 14D/A (part 3/3)",
+      "text": "April 16, 2025 and April 17, 2025, in the Supreme Court of New York and names as defendants 2seventy bio and each member of the 2seventy bio Board of Directors (collectively, the \u201c2seventy bio Defendants\u201d).\nThe complaints allege negligent misrepresentation and concealment in violation of New York common law as well as negligence in violation of New York common law. The complaints seek, among other relief, (i) injunctive relief preventing the\nconsummation of the Transactions; (ii) rescission and/or rescissory damages in the event the Transactions are consummated; (iii) an award of plaintiffs\u2019 expenses and attorneys\u2019 fees; and (iv) disclosure of certain information requested by the\nrespective plaintiffs. Each of the 2seventy bio Defendants intends to vigorously defend these actions.\n\nAs of April 22, 2025, 2seventy bio had also received six stockholder demand letters, all of which generally seek that certain allegedly omitted information in this Schedule 14D-9 be\ndisclosed.\n\nAdditional demand letters or lawsuits may be received by or filed against 2seventy bio, the 2seventy bio Board of Directors, Parent and/or Purchaser in connection with the\nTransactions, the Schedule TO and this Schedule 14D-9. If additional similar demand letters are received or complaints are filed, absent new or different allegations that are material, Purchaser, Parent or 2seventy bio will not necessarily announce\nsuch additional filings.\u201d\n\nSIGNATURE\n\nAfter due inquiry and to the best of my knowledge and belief, I certify that the information set forth in this statement is true, complete and correct.\n\n2seventy bio, Inc.\n\nBy:\n\n/s/ Chip Baird\n\nName:\n\nChip Baird\n\nTitle:\n\nChief Executive Officer\n\nDated: April 22, 2025"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "litigation",
+     "proxy_or_tender_document"
+    ],
+    "summary": "Amendment No. 2 to the Schedule 14D-9 discloses two stockholder complaints filed April 16-17, 2025 in New York Supreme Court seeking to enjoin the tender offer, plus six stockholder demand letters, and updates insider share counts and the tender-support percentage.",
+    "evidence": "As of April 22, 2025, two complaints had been filed by purported stockholders of 2seventy bio challenging certain disclosures in this Schedule 14D-9.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-04-23",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 10.0,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 33935,
+    "output_tokens": 3179,
+    "cache_read_tokens": 22084,
+    "cost_usd": 0.003292,
+    "llm_seconds": 23.86,
+    "cached_calls": 0,
+    "wall_seconds": 24.32
+   }
+  },
+  {
+   "accession": "0001860782-25-000030",
+   "form": "10-K/A",
+   "filing_date": "2025-04-28",
+   "acceptance": "2025-04-28T20:40:37.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000186078225000030/0001860782-25-000030-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-K/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000932471-25-000482",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-04-30",
+   "acceptance": "2025-04-30T14:57:50.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000093247125000482/0000932471-25-000482-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-017234",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-05-05",
+   "acceptance": "2025-05-05T12:25:48.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125017234/0001140361-25-017234-index.htm",
+   "filed_by": [
+    "BRISTOL MYERS SQUIBB CO"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "approvals_received",
+     "name": "Approvals received",
+     "before": null,
+     "after": [
+      "HSR waiting period expired"
+     ],
+     "quote": "The waiting period under the HSR Act expired on May 2, at 11:59 p.m., Eastern Time. Accordingly, the condition to the Offer requiring that any consent, approval or clearance",
+     "section": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+     "source": {
+      "accession": "0001140361-25-017234",
+      "form": "SC TO-T/A",
+      "filing_date": "2025-05-05",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received",
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "HSR waiting period expired for BMS's 2seventy bio tender offer",
+     "what_changed": "In an SC TO-T/A filed 2025-05-05, Bristol-Myers Squibb said the HSR Act waiting period expired on May 2 at 11:59 p.m. Eastern Time. It said the offer condition requiring antitrust consent, approval or clearance is therefore met. The offer value stays at $5.00 and the stated expected closing stays in the second quarter of 2025.",
+     "so_what": "The HSR approval is no longer outstanding for the $5.00 offer, but no market price is in the data, so spread and return are not available, and the forecast close of 2025-04-22 is unchanged."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "2seventy bio, Inc.",
+      "buyer": "Bristol-Myers Squibb Company",
+      "announced": "2025-03-11"
+     },
+     "filing": {
+      "form": "SC TO-T/A",
+      "filed": "2025-05-05",
+      "filed_by": [
+       "BRISTOL MYERS SQUIBB CO"
+      ]
+     },
+     "events": [
+      "approval received",
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Approvals received",
+       "before": "not stated",
+       "after": "HSR waiting period expired",
+       "quote": "The waiting period under the HSR Act expired on May 2, at 11:59 p.m., Eastern Time. Accordingly, the condition to the Offer requiring that any consent, approval or clearance"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-04-22",
+      "price": null,
+      "offer_value": "$5.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-04-22",
+      "price": null,
+      "offer_value": "$5.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second quarter of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "approval received",
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+      "quote": "The waiting period under the HSR Act expired on May 2, at 11:59 p.m., Eastern Time. Accordingly, the condition to the Offer requiring that any consent, approval or clearance",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+      "text": "The disclosure in the Offer to Purchase and Items 1 through 9 and Item 11 of the Schedule TO, to the extent such items incorporate by reference the information contained in the Offer to Purchase, is hereby amended and\nsupplemented as follows:\n\nThe information set forth in Section 16-\u201cCertain Legal Matters; Regulatory Approvals\u201d of the Offer to Purchase is hereby amended by deleting the second paragraph under the section entitled \u201c-Antitrust Approvals\u201d on\npage 58 in its entirety and replacing it with the following paragraph:\n\n\u201cEach of Parent and 2seventy bio filed a Premerger Notification and Report Form under the HSR Act with respect to the Offer and the Merger with the Antitrust Division and the FTC on April 17, 2025.\nThe waiting period under the HSR Act expired on May 2, at 11:59 p.m., Eastern Time. Accordingly, the condition to the Offer requiring that any consent, approval or clearance with respect to, or terminations or expiration of any applicable mandatory\nwaiting period (and any extensions thereof) applicable to the Offer or the Merger under the HSR Act shall have been received or shall have been terminated or expired, has been satisfied. The Offer continues to be subject to the remaining conditions\nset forth in the Offer to Purchase. See \u201c-Section 15-Conditions to the Offer\u201d.\u201d\n\nSIGNATURES\n\nAfter due inquiry and to the best knowledge and belief of the undersigned, each of the undersigned certify that the information set forth in this statement is true, complete and correct.\n\nDate: May 5, 2025\n\nDAYBREAK MERGER SUB INC.\n\nBy:\n\n/s/ Sandra Ramos-Alves\n\nName:\n\nSandra Ramos-Alves\n\nTitle:\n\nVice President and Treasurer\n\nBRISTOL-MYERS SQUIBB COMPANY\n\nBy:\n\n/s/ Amy Fallone\n\nName:\n\nAmy Fallone\n\nTitle:\n\nCorporate Secretary"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received",
+     "proxy_or_tender_document"
+    ],
+    "summary": "Amendment No. 3 to the tender offer statement reports that the HSR Act waiting period expired on May 2, 2025, so the HSR clearance condition to the $5.00 per share cash offer is satisfied, with the offer still subject to other conditions.",
+    "evidence": "The waiting period under the HSR Act expired on May 2, at 11:59 p.m., Eastern Time.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-05",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 10.0,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 19720,
+    "output_tokens": 2041,
+    "cache_read_tokens": 11537,
+    "cost_usd": 0.00895,
+    "llm_seconds": 18.22,
+    "cached_calls": 0,
+    "wall_seconds": 18.56
+   }
+  },
+  {
+   "accession": "0001140361-25-017235",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-05-05",
+   "acceptance": "2025-05-05T12:30:24.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125017235/0001140361-25-017235-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Amendment No. 3 to the target's Schedule 14D-9 adds voluntary supplemental disclosures about the deal background, including a March 5, 2025 verbal $4.75 proposal from Bristol-Myers Squibb and the management projections, while the $5.00 per share offer price is unchanged.",
+    "evidence": "This Amendment No. 3 (this \u201cAmendment No. 3\u201d) amends and supplements the Solicitation/Recommendation Statement on Schedule 14D-9",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-05",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 10.0,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 10,
+    "input_tokens": 115864,
+    "output_tokens": 3530,
+    "cache_read_tokens": 90614,
+    "cost_usd": 0.005827,
+    "llm_seconds": 33.14,
+    "cached_calls": 0,
+    "wall_seconds": 33.97
+   }
+  },
+  {
+   "accession": "0001140361-25-017439",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-05-06",
+   "acceptance": "2025-05-06T11:57:30.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125017439/0001140361-25-017439-index.htm",
+   "filed_by": [
+    "BRISTOL MYERS SQUIBB CO"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Amendment No. 4 to the tender offer statement only updates Schedule I of the Offer to Purchase, removing a former BMS director and revising the bio of BMS General Counsel Cari Gallman. It changes no offer price, conditions, timing, or other deal terms.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 2778,
+    "output_tokens": 473,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000511,
+    "llm_seconds": 3.76,
+    "cached_calls": 0,
+    "wall_seconds": 3.78
+   }
+  },
+  {
+   "accession": "0001860782-25-000036",
+   "form": "8-K",
+   "filing_date": "2025-05-07",
+   "acceptance": "2025-05-07T20:12:38.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000186078225000036/0001860782-25-000036-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "q12025earningspr_05x07x25.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "tvst-20250507.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "tvst-20250507_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "tvst-20250507_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001860782-25-000036-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "tvst-20250507_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "EX-99.1 (part 1/11)",
+      "quote": "The waiting period applicable to the tender offer under the Hart-Scott-Rodino Antitrust Improvements Act of 1976 (HSR Act) expired at 11:59 p.m. Eastern Time on May 2, 2025.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "in the second quarter of 2025",
+      "status": "pass",
+      "section_label": "EX-99.1",
+      "quote": "Acquisition by Bristol Myers Squibb on track to close in the second quarter of 2025",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D2-1": {
+      "label": "EX-99.1 (part 1/11)",
+      "text": "Document\n\n2seventy bio Reports First Quarter Financial Results and Provides Update on Proposed Acquisition by Bristol Myers Squibb\n\nAcquisition by Bristol Myers Squibb on track to close in the second quarter of 2025: HSR waiting period expired on May 2, 2025; tender offer expected to expire on May 13, 2025\n\nAbecma generated $59 million U.S. commercial revenue in the first quarter of 2025\n\nEnded quarter with approximately $173 million in cash, cash equivalents, and marketable securities\n\nCAMBRIDGE, Mass.\u2014 (BUSINESS WIRE)\u2014May 7, 2025\u20142seventy bio, Inc. (Nasdaq: TSVT), today reported financial results and recent highlights for the first quarter ended March 31, 2025.\n\n\u201cWe started 2seventy with a singular focus on harnessing the power of cell therapy to deliver more time for people living with cancer,\u201d said Chip Baird, chief executive officer, 2seventy bio. \u201cOver the past four years we have delivered on that mission, treating thousands of multiple myeloma patients with Abecma and developing an R&D pipeline of innovative treatments for liquid and solid tumors that we transitioned to Regeneron and Novo Nordisk. With the anticipated closing of the acquisition of 2seventy by Bristol Myers Squibb (BMS) this quarter, we will continue to deliver Abecma\u00ae (idecabtagene vicleucel; ide-cel) as part of BMS. I would like to express my deep gratitude to our current and former team members and more broadly the dedicated community of patients, scientists, providers, partners, and investors who worked tirelessly to deliver more time for patients.\u201d\n\nOn March 10, 2025, 2seventy bio announced that it had entered into a definitive merger agreement to be acquired by BMS. Under the terms of the agreement, BMS commenced a tender offer on April 14, 2025 to acquire all outstanding shares of common stock of 2seventy bio at a price of $5.00 per share in an all-cash transaction. 2seventy bio\u2019s Board of Directors unanimously recommended that 2seventy bio stockholders tender their shares in the tender offer. The waiting period applicable to the tender offer under the Hart-Scott-Rodino Antitrust Improvements Act of 1976 (HSR Act) expired at 11:59 p.m. Eastern Time on May 2, 2025. The transaction remains subject to the tender of a majority of the outstanding shares of 2seventy bio\u2019s common stock, as well as other customary closing conditions. Unless the tender offer is extended, the offer and withdrawal rights will expire at midnight (New York City time), one minute after 11:59 p.m. New York City time, on May 12, 2025.\n\nABECMA COMMERCIAL HIGHLIGHTS\n\n\u2022First quarter Abecma U.S. sales, as reported by BMS, were $58.6 million.\n\n\u20222seventy bio and BMS continue to focus on competitively differentiating Abecma\u2019s safety and efficacy profile supported by the strength of the KarMMa-3 and real-world data.\n\n\u20222seventy bio and BMS share equally in all profits and losses related to development, manufacturing, and commercialization of Abecma in the United States. 2seventy bio reported collaboration revenue of approximately $19.1 million related to the collaboration with BMS for the three months ended March 31, 2025.\n\nSELECT FIRST QUARTER FINANCIAL RESULTS\n\n\u2022Total revenues were $22.9 million for the three months ended March 31, 2025, compared to $12.4 million for the three months ended March 31, 2024.\n\n\u2022Research and development expenses were $5.4 million for the three months ended March 31, 2025, compared to $43.9 million for the three months ended March 31, 2024.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received"
+    ],
+    "summary": "The Q1 earnings release reports that the HSR waiting period for the BMS tender offer expired on May 2, 2025, and that the deal remains on track to close in Q2 2025, with the tender offer currently set to expire May 12, 2025 unless extended.",
+    "evidence": "The waiting period applicable to the tender offer under the Hart-Scott-Rodino Antitrust Improvements Act of 1976 (HSR Act) expired at 11:59 p.m. Eastern Time on May 2, 2025.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-05-05",
+    "forecast_close": "2025-04-22",
+    "forecast_days": 42.2,
+    "remaining_days": 10.0,
+    "stated_closing": "in the second quarter of 2025",
+    "price_source": null,
+    "offer_value": 5.0,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 4,
+    "input_tokens": 12399,
+    "output_tokens": 1471,
+    "cache_read_tokens": 5806,
+    "cost_usd": 0.001618,
+    "llm_seconds": 12.41,
+    "cached_calls": 0,
+    "wall_seconds": 13.92
+   }
+  },
+  {
+   "accession": "0001860782-25-000037",
+   "form": "10-Q",
+   "filing_date": "2025-05-07",
+   "acceptance": "2025-05-07T20:16:20.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000186078225000037/0001860782-25-000037-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-018510",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-13T13:10:23.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125018510/0001140361-25-018510-index.htm",
+   "filed_by": [
+    "BRISTOL MYERS SQUIBB CO"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2025-05-13",
+     "quote": "on May 13, 2025, Purchaser effected the Merger under Section 251(h) of the DGCL, without a vote of 2seventy bio's stockholders",
+     "section": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+     "source": {
+      "accession": "0001140361-25-018510",
+      "form": "SC TO-T/A",
+      "filing_date": "2025-05-13",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing",
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "BMS completes 2seventy bio acquisition via merger on May 13, 2025",
+     "what_changed": "In an amended tender offer filing on 2025-05-13, Bristol-Myers Squibb said Purchaser effected the Merger under Section 251(h) of the DGCL on May 13, 2025, without a vote of 2seventy bio's stockholders. The closing date was previously not stated; the earlier forecast close was 2025-04-22 and the stated expectation was the second quarter of 2025.",
+     "so_what": "The deal is closed, so the position is no longer exposed to completion risk and the offer value of $5.00 is the relevant terminal value."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "2seventy bio, Inc.",
+      "buyer": "Bristol-Myers Squibb Company",
+      "announced": "2025-03-11"
+     },
+     "filing": {
+      "form": "SC TO-T/A",
+      "filed": "2025-05-13",
+      "filed_by": [
+       "BRISTOL MYERS SQUIBB CO"
+      ]
+     },
+     "events": [
+      "closing",
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2025-05-13",
+       "quote": "on May 13, 2025, Purchaser effected the Merger under Section 251(h) of the DGCL, without a vote of 2seventy bio's stockholders"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-04-22",
+      "price": null,
+      "offer_value": "$5.00",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the second quarter of 2025"
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2025-05-13"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing",
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2025-05-13",
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+      "quote": "on May 13, 2025, Purchaser effected the Merger under Section 251(h) of the DGCL, without a vote of 2seventy bio's stockholders",
+      "reasons": []
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-05-12",
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+      "quote": "The Offer expired at one minute following 11:59 p.m., New York City Time, on May 12, 2025 (the Expiration Time), and the Offer was not extended.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC TO-T/A (main document) SC TO-T/A (part 2/2)",
+      "text": "The disclosure in the Offer to Purchase and Items 1 through 9 and Item 11 of the Schedule TO, to the extent such items incorporate by reference the information contained in the Offer to Purchase, is hereby amended and\nsupplemented as follows:\n\n\u201cThe Offer expired at one minute following 11:59 p.m., New York City Time, on May 12, 2025 (the Expiration Time), and the Offer was not extended. Equiniti Trust Company, LLC, the Depositary, has\nadvised Purchaser that, as of the Expiration Time, a total of 43,542,774 Shares had been validly tendered and not validly withdrawn pursuant to the Offer, representing approximately 81.8% of the issued and outstanding Shares as of the Expiration\nTime. As of the Expiration Time, the number of Shares validly tendered and not validly withdrawn pursuant to the Offer satisfied the Minimum Condition.\n\nOn May 13, 2025, Purchaser has accepted for payment all Shares validly tendered and not validly withdrawn pursuant to the Offer. Purchaser will as promptly as practicable pay for all Shares so\naccepted pursuant to the terms of the Offer and the Merger Agreement.\n\nFollowing acceptance for payment of the Shares, on May 13, 2025, Purchaser effected the Merger under Section 251(h) of the DGCL, without a vote of 2seventy bio\u2019s stockholders, as a result of which\nPurchaser merged with and into 2seventy bio, and 2seventy bio continued as the surviving corporation and as a wholly owned subsidiary of Parent.\n\nThe Shares ceased to trade on Nasdaq prior to the opening of business on May 13, 2025, and will be delisted from Nasdaq. Parent intends to take steps to cause the termination of the registration of\nthe Shares under the Exchange Act and suspend all of 2seventy bio\u2019s reporting obligations under the Exchange Act as promptly as practicable.\u201d\n\nSIGNATURES\n\nAfter due inquiry and to the best knowledge and belief of the undersigned, each of the undersigned certify that the information set forth in this statement is true, complete and correct.\n\nDate: May 13, 2025\n\nDAYBREAK MERGER SUB INC.\n\nBy:\n\n/s/ Sandra Ramos-Alves\n\nName:\n\nSandra Ramos-Alves\n\nTitle:\n\nVice President and Treasurer\n\nBRISTOL-MYERS SQUIBB COMPANY\n\nBy:\n\n/s/ Amy Fallone\n\nName:\n\nAmy Fallone\n\nTitle:\n\nCorporate Secretary"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing",
+     "proxy_or_tender_document"
+    ],
+    "summary": "The tender offer expired at 11:59 p.m. on May 12, 2025 with 81.8% of shares tendered and the Minimum Condition satisfied. Bristol-Myers accepted the shares for payment on May 13, then completed a short-form merger under DGCL Section 251(h), making 2seventy bio a wholly owned subsidiary, and the shares are being delisted from Nasdaq.",
+    "evidence": "Following acceptance for payment of the Shares, on May 13, 2025, Purchaser effected the Merger under Section 251(h) of the DGCL, without a vote of 2seventy bio's stockholders",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2025-05-13",
+    "closing_date": "2025-05-13"
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 13696,
+    "output_tokens": 1900,
+    "cache_read_tokens": 6113,
+    "cost_usd": 0.005918,
+    "llm_seconds": 24.73,
+    "cached_calls": 0,
+    "wall_seconds": 25.04
+   }
+  },
+  {
+   "accession": "0001140361-25-018512",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-13T13:11:58.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125018512/0001140361-25-018512-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing",
+     "proxy_or_tender_document"
+    ],
+    "summary": "The tender offer expired on May 12, 2025 with about 81.8% of shares tendered, satisfying the Minimum Condition; Purchaser accepted the shares on May 13, and the merger closed the same day under DGCL Section 251(h) without a stockholder vote, at $5.00 per share in cash.",
+    "evidence": "Following the acceptance of such Shares, the Merger was completed on May 13, 2025, in accordance with Section 251(h) of the DGCL without a vote of",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 2831,
+    "output_tokens": 647,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000604,
+    "llm_seconds": 4.36,
+    "cached_calls": 0,
+    "wall_seconds": 4.38
+   }
+  },
+  {
+   "accession": "0001354457-25-000408",
+   "form": "25-NSE",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-13T13:16:22.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000135445725000408/0001354457-25-000408-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-018514",
+   "form": "8-K",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-13T13:16:46.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125018514/0001140361-25-018514-index.htm",
+   "filed_by": [
+    "2seventy bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "ny20048433x3_ex3-1.htm",
+     "description": "EXHIBIT 3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "ny20048433x3_ex3-2.htm",
+     "description": "EXHIBIT 3.2"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "tsvt-20250513.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "tsvt-20250513_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "tsvt-20250513_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-018514-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ny20048433x3_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.02",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Bristol-Myers Squibb completed its acquisition of 2seventy bio on May 13, 2025, after the tender offer at $5.00 per share was accepted for payment and the merger closed without a stockholder meeting, and the shares were delisted from Nasdaq.",
+    "evidence": "on May 13, 2025, Bristol-Myers Squibb completed its acquisition of 2seventy bio by consummating the Merger without a meeting of stockholders",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4079,
+    "output_tokens": 600,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000737,
+    "llm_seconds": 3.86,
+    "cached_calls": 0,
+    "wall_seconds": 3.89
+   }
+  },
+  {
+   "accession": "0001140361-25-018518",
+   "form": "S-8 POS",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-13T13:25:55.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125018518/0001140361-25-018518-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-018519",
+   "form": "S-8 POS",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-13T13:26:27.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125018519/0001140361-25-018519-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-018520",
+   "form": "S-8 POS",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-13T13:27:38.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125018520/0001140361-25-018520-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-018521",
+   "form": "S-8 POS",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-13T13:28:01.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125018521/0001140361-25-018521-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-018522",
+   "form": "POS AM",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-13T13:29:22.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/000114036125018522/0001140361-25-018522-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "9999999995-25-001538",
+   "form": "EFFECT",
+   "filing_date": "2025-05-13",
+   "acceptance": "2025-05-14T04:15:04.000Z",
+   "role": "target",
+   "cik": "0001860782",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860782/999999999525001538/9999999995-25-001538-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form EFFECT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 39,
+  "to_model": 20,
+  "relevant": 16,
+  "action": 0,
+  "info": 12,
+  "notes": 4,
+  "llm_calls": 90,
+  "cost_usd": 0.067894,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 20,
+    "cost_usd": 0.016361
+   },
+   "update": {
+    "calls": 66,
+    "cost_usd": 0.02652
+   },
+   "note": {
+    "calls": 4,
+    "cost_usd": 0.025013
+   }
+  },
+  "llm_seconds": 304.5,
+  "base_cost_usd": 0.016894
+ }
+}

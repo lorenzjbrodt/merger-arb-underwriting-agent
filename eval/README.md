@@ -47,8 +47,11 @@ is in.
 - **Timing** on the 18 closed deals: 27.3 days mean absolute error for the timing tool against 34.2 for Project 1's
   median by deal type; the midpoint of the closing window stated in the documents is 37.5 days off (13 deals).
 - **Other frozen versions** ([1.0](../results/eval_scores_1.0.md), [1.2](../results/eval_scores_1.2.md),
-  [1.3](../results/eval_scores_1.3.md)). 1.0, with the verifier before calibration, scored 90.2% for v3 at 96.4%
-  citation validity. 1.2 (live quotes) and 1.3 (memo) leave extraction alone; all 80 of their run files equal 1.1's.
+  [1.3](../results/eval_scores_1.3.md), [1.4](../results/eval_scores_1.4.md)). 1.0, with the verifier before calibration,
+  scored 90.2% for v3 at 96.4% citation validity. 1.2 (live quotes), 1.3 (memo) and 1.4 (monitor) leave extraction
+  alone; all 80 of their run files equal 1.1's (`eval/compare_runs.py`).
+- **Monitor backtest** ([monitor_backtest_1.4](../results/monitor_backtest_1.4.md), `eval/monitor_backtest.py`, run once
+  on the 18 closed deals, ground truth from EDGAR metadata): 87% of events detected, 99% of updated values verified.
 
 ## Labeling a new sample (do this before opening any agent output)
 

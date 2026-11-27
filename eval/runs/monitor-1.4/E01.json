@@ -1,0 +1,2792 @@
+{
+ "deal_id": "E01",
+ "company": "Apartment Income REIT Corp.",
+ "cik": "0001820877",
+ "announce_date": "2024-04-09",
+ "end": "2024-07-01",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 482.1,
+ "entry": {
+  "deal": "E01",
+  "target_cik": "0001820877",
+  "buyer_ciks": [],
+  "target": "Apartment Income REIT Corp.",
+  "buyer": null,
+  "announce_date": "2024-04-09",
+  "last_accession": {
+   "0001820877": "0001140361-24-032015"
+  },
+  "last_check": "2026-11-26T17:34:27",
+  "stage": "watching",
+  "base": null,
+  "base_done": false,
+  "terms": {
+   "expected_closing": {
+    "value": "2024-06-28",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K",
+    "quote": "Subject to the satisfaction or waiver of all of the conditions to the closing of the Merger in the Merger Agreement, the Merger is expected to be completed on June 28, 2024.",
+    "source": {
+     "accession": "0001140361-24-031333",
+     "form": "8-K",
+     "filing_date": "2024-06-25",
+     "by": "update"
+    }
+   },
+   "vote_date": {
+    "value": "2024-06-25",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "DEFM14A (main document) DEFM14A (part 2/294)",
+    "quote": "TO BE HELD ON JUNE 25, 2024 To the Stockholders of Apartment Income REIT Corp.: You are cordially invited to attend a special meeting",
+    "source": {
+     "accession": "0001140361-24-026959",
+     "form": "DEFM14A",
+     "filing_date": "2024-05-21",
+     "by": "update"
+    }
+   },
+   "litigation": {
+    "value": "Stockholder complaints were filed on June 3, 2024 and June 7, 2024 alleging the Definitive Proxy Statement omitted material information and that board members breached fiduciary duties under Maryland law. Garfield v. Bohjalian was filed in Arapahoe County Court, Colorado; Floyd and Jones were filed in N.Y. Sup. Ct. Relief sought includes enjoining the Merger. The Company denies the allegations.",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K (part 2/13)",
+    "quote": "On June 3, 2024 and June 7, 2024, complaints were filed (the \u201cComplaints\u201d) alleging, among other things, that the Definitive Proxy Statement omitted material information",
+    "source": {
+     "accession": "0001140361-24-030221",
+     "form": "8-K",
+     "filing_date": "2024-06-14",
+     "by": "update"
+    }
+   },
+   "vote_result": {
+    "value": "approved",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K (part 2/4)",
+    "quote": "At the Special Meeting, the Company\u2019s common stockholders voted to approve the Merger Proposal.",
+    "source": {
+     "accession": "0001140361-24-031332",
+     "form": "8-K",
+     "filing_date": "2024-06-25",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2024-06-28",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) FORM 8-K (part 1/9)",
+    "quote": "This Current Report on Form 8-K is being filed in connection with the completion on June 28, 2024 (the \u201cClosing Date\u201d) of the previously announced transactions",
+    "source": {
+     "accession": "0001140361-24-032015",
+     "form": "8-K",
+     "filing_date": "2024-07-01",
+     "by": "update"
+    }
+   },
+   "financing_status": {
+    "value": "Completed: Mortgage Borrowers obtained a $2,650,000,000 mortgage loan from a syndicate of lenders, with proceeds used to fund the merger consideration",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) FORM 8-K (part 2/9)",
+    "quote": "caused certain subsidiaries of the Partnership (collectively, the \u201cMortgage Borrowers\u201d) to obtain a $2,650,000,000 mortgage loan (the \u201cMortgage Loan\u201d) from Wells Fargo Bank,",
+    "source": {
+     "accession": "0001140361-24-032015",
+     "form": "8-K",
+     "filing_date": "2024-07-01",
+     "by": "update"
+    }
+   }
+  },
+  "position": null,
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2024-07-01",
+   "prose": {
+    "headline": "Apartment Income REIT merger closed June 28, 2024, financed by $2,650,000,000 loan",
+    "what_changed": "The 8-K filed 2024-07-01 reports that the transactions were completed on June 28, 2024. Subsidiaries of the Partnership obtained a $2,650,000,000 mortgage loan from a syndicate of lenders, and the proceeds were used to fund the merger consideration.",
+    "so_what": "The deal has closed and the financing that funded the consideration is complete, so no timing or financing risk remains for the position."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2024-04-09"
+ },
+ "timeline": [
+  {
+   "accession": "0001193125-24-094629",
+   "form": "8-K",
+   "filing_date": "2024-04-12",
+   "acceptance": "2024-04-12T20:06:02.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000119312524094629/0001193125-24-094629-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "d805223dex31.htm",
+     "description": "EX-3.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "airc-20240411.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.CAL",
+     "filename": "airc-20240411_cal.xml",
+     "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+    },
+    {
+     "type": "EX-101.DEF",
+     "filename": "airc-20240411_def.xml",
+     "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "airc-20240411_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "airc-20240411_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-24-094629-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d805223d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.03",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K reports a April 11, 2024 certificate of correction to the company's charter that clarifies the terms of its Class A Preferred Stock; it says nothing about the pending acquisition, its terms, approvals, vote, or timing.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 2332,
+    "output_tokens": 322,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000379,
+    "llm_seconds": 3.18,
+    "cached_calls": 0,
+    "wall_seconds": 3.2
+   }
+  },
+  {
+   "accession": "0001193125-24-101649",
+   "form": "8-K",
+   "filing_date": "2024-04-19",
+   "acceptance": "2024-04-19T11:30:36.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000119312524101649/0001193125-24-101649-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d828170dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "airc-20240419.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.CAL",
+     "filename": "airc-20240419_cal.xml",
+     "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+    },
+    {
+     "type": "EX-101.DEF",
+     "filename": "airc-20240419_def.xml",
+     "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "airc-20240419_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "airc-20240419_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-24-101649-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d828170d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K furnishes a letter to Apartment Income REIT, L.P. unitholders explaining how the pending merger affects operating partnership units. It restates the previously announced $39.12 cash consideration and the Blackstone-affiliated buyers, and it does not change the deal's price, structure, approvals, vote or timing for the common stock.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5267,
+    "output_tokens": 751,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000961,
+    "llm_seconds": 5.82,
+    "cached_calls": 0,
+    "wall_seconds": 5.83
+   }
+  },
+  {
+   "accession": "0001193125-24-101651",
+   "form": "DEFA14A",
+   "filing_date": "2024-04-19",
+   "acceptance": "2024-04-19T11:32:28.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000119312524101651/0001193125-24-101651-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is a soliciting-material 8-K attaching a letter to operating partnership unitholders, which restates that their units are unaffected by the merger and answers their questions. It reports no new price, vote, approval, financing, litigation or other deal-level development for the common stock.",
+    "evidence": "will be unaffected by the Merger and will remain issued and outstanding and will continue to have the rights and privileges set forth in the Partnership LPA",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3840,
+    "output_tokens": 697,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000755,
+    "llm_seconds": 4.46,
+    "cached_calls": 0,
+    "wall_seconds": 4.48
+   }
+  },
+  {
+   "accession": "0001628280-24-019024",
+   "form": "10-K/A",
+   "filing_date": "2024-04-29",
+   "acceptance": "2024-04-29T20:32:59.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000162828024019024/0001628280-24-019024-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-K/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-023459",
+   "form": "DEFA14A",
+   "filing_date": "2024-04-30",
+   "acceptance": "2024-04-30T21:25:22.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124023459/0001140361-24-023459-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This DEFA14A is an employee FAQ on the Blackstone acquisition of AIR at $39.12 per share in cash. It repeats terms already announced (price, premium, expected Q3 2024 close, future proxy and special meeting) and adds only routine employee-benefit and operational detail.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3721,
+    "output_tokens": 424,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000604,
+    "llm_seconds": 3.82,
+    "cached_calls": 0,
+    "wall_seconds": 3.83
+   }
+  },
+  {
+   "accession": "0001140361-24-024066",
+   "form": "DEFA14A",
+   "filing_date": "2024-05-02",
+   "acceptance": "2024-05-02T21:05:59.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124024066/0001140361-24-024066-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": null,
+     "after": "in the third quarter",
+     "quote": "We expect, subject to the SEC review of the merger proxy statement and the shareholder vote, that the closing date of the merger will be in the third quarter.",
+     "section": "DEFA14A (main document) DEFA14A",
+     "source": {
+      "accession": "0001140361-24-024066",
+      "form": "DEFA14A",
+      "filing_date": "2024-05-02",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": {
+    "prose": {
+     "headline": "AIR states expected merger closing in the third quarter",
+     "what_changed": "Apartment Income REIT Corp.'s DEFA14A filed 2024-05-02 gives an expected closing of \"in the third quarter\"; no closing timing was stated before. The company says this is subject to SEC review of the merger proxy statement and the shareholder vote.",
+     "so_what": "The deal now has a company-stated closing window, but it depends on SEC review and the shareholder vote, and FACTS contain no updated timing forecast or return figures."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Apartment Income REIT Corp.",
+      "buyer": null,
+      "announced": "2024-04-09"
+     },
+     "filing": {
+      "form": "DEFA14A",
+      "filed": "2024-05-02",
+      "filed_by": [
+       "Apartment Income REIT Corp."
+      ]
+     },
+     "events": [
+      "other"
+     ],
+     "changes": [
+      {
+       "field": "Stated expected closing",
+       "before": "not stated",
+       "after": "in the third quarter",
+       "quote": "We expect, subject to the SEC review of the merger proxy statement and the shareholder vote, that the closing date of the merger will be in the third quarter."
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "other"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": "in the third quarter",
+      "status": "pass",
+      "section_label": "DEFA14A (main document) DEFA14A",
+      "quote": "We expect, subject to the SEC review of the merger proxy statement and the shareholder vote, that the closing date of the merger will be in the third quarter.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "DEFA14A (main document) DEFA14A (part 1/4)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nSCHEDULE 14A\n\nProxy Statement Pursuant to Section 14(a) of the\n\nSecurities Exchange Act of 1934\n\n(Amendment No. )\n\nFiled by the Registrant \u2612\n\nFiled by a party other than the Registrant \u2610\n\nCheck the appropriate box:\n\n\u2610\n\nPreliminary Proxy Statement.\n\n\u2610\n\nConfidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2))\n\n\u2610\n\nDefinitive Proxy Statement\n\n\u2610\n\nDefinitive Additional Materials.\n\n\u2612\n\nSoliciting Material under Sec. 240.14a-12.\n\nApartment Income REIT Corp.\n\n(Name of Registrant as Specified in its Charter)\n\n(Name of Person(s) Filing Proxy Statement, if other than the Registrant)\n\nPayment of Filing Fee (Check all boxes that apply):\n\n\u2612\n\nNo fee required\n\n\u2610\n\nFee paid previously with preliminary materials\n\n\u2610\n\nFee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11\n\nImportant Information About the AIR ESPP\n\nThis notice is intended to provide you with important information about your participation in the Apartment Income REIT Corp. Employee Stock Purchase Plan (the \u201cESPP\u201d).\n\n1.\n\nMissed Payroll Deductions for the April 16, 2024, Payroll\n\nDue to a coding issue with the April 16 payroll, payroll deductions authorized by those teammates enrolled in the ESPP were not made.\n\nIn order to make up for this missed payroll deduction, teammates enrolled in the ESPP will be allowed to elect an additional payroll deduction to be taken from the May 14 payroll. If you want to\nincrease your deduction in order to make up for the missed deduction from the May 14 payroll, you must notify the Benefits Hotline no later than 5:00 pm MT on May 6, 2024. If you do not take any action, only your regular deduction will be taken\nfrom that payroll. You will not be given another opportunity to make up for that missed deduction.\n\n2.\n\nTermination of the AIR ESPP\n\nUnder the terms of the merger agreement between AIR and affiliates of Blackstone, the ESPP will be terminated immediately prior to, and subject to, the closing of the merger. We expect, subject\nto the SEC review of the merger proxy statement and the shareholder vote, that the closing date of the merger will be in the third quarter.\n\nYour ESPP payroll deductions will continue through May 28, 2024, and no ESPP contributions will be deducted from payroll after May 28, 2024.\n\nYour accumulated payroll deductions from April 1, 2024 through May 28, 2024 will be used to purchase whole and fractional shares of AIR common stock on May 28, 2024. Your Computershare account\nwill continue to hold any shares of AIR common stock that you have purchased through the ESPP until the close of the merger.\n\nEach of your shares of AIR common stock purchased through the ESPP, as with all other shares of AIR common stock held by AIR shareholders, will be cancelled in exchange for a payment in the\namount of $39.12 for each such share.\n\nNo further offering periods or purchase periods will commence after May 28, 2024. We do not expect that an ESPP will be offered after the closing of the merger.\n\nIf you have any questions about the ESPP, please contact the Benefits Hotline at benefitshotline@aircommunities.com.\n\nCautionary Statement Regarding Forward-Looking Statements\n\nThis communication includes certain disclosures which contain \u201cforward-looking statements\u201d within the meaning of the federal securities laws, including but not limited to those statements related to the transaction, including financial"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "The filing, an employee stock purchase plan notice, identifies the buyer as affiliates of Blackstone, confirms the $39.12 per-share cash consideration, and says closing is expected in the third quarter of 2024 subject to SEC review and the shareholder vote.",
+    "evidence": "Under the terms of the merger agreement between AIR and affiliates of Blackstone, the ESPP will be terminated immediately prior to, and subject to, the closing of the merger.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 12982,
+    "output_tokens": 1481,
+    "cache_read_tokens": 5535,
+    "cost_usd": 0.004881,
+    "llm_seconds": 14.14,
+    "cached_calls": 0,
+    "wall_seconds": 23.1
+   }
+  },
+  {
+   "accession": "0001140361-24-024577",
+   "form": "8-K",
+   "filing_date": "2024-05-06",
+   "acceptance": "2024-05-06T21:29:46.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124024577/0001140361-24-024577-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "airc-20240430.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.DEF",
+     "filename": "airc-20240430_def.xml",
+     "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "airc-20240430_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "airc-20240430_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-024577-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ny20027469x3_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "The company cancelled its June 14, 2024 annual meeting and expects to hold a special stockholder meeting to vote on the Blackstone-affiliated merger on a date yet to be announced, with current directors staying on until closing.",
+    "evidence": "Instead, the Company expects to hold a special meeting of its stockholders to vote upon the approval of the Merger on a date that will be publicly announced.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 26582,
+    "output_tokens": 1679,
+    "cache_read_tokens": 16631,
+    "cost_usd": 0.002249,
+    "llm_seconds": 16.6,
+    "cached_calls": 0,
+    "wall_seconds": 17.1
+   }
+  },
+  {
+   "accession": "0001140361-24-024597",
+   "form": "DEFA14A",
+   "filing_date": "2024-05-07",
+   "acceptance": "2024-05-07T00:10:57.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124024597/0001140361-24-024597-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "The filing identifies the buyer as affiliates of Blackstone Real Estate Partners X, notes that the company cancelled its 2024 annual meeting, and says it expects to hold a special stockholder meeting to vote on the merger on a date not yet announced.",
+    "evidence": "providing for the acquisition of the Company by affiliates of Blackstone Real Estate Partners X, subject to the terms and conditions set forth therein",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 19911,
+    "output_tokens": 1354,
+    "cache_read_tokens": 10478,
+    "cost_usd": 0.001961,
+    "llm_seconds": 13.57,
+    "cached_calls": 0,
+    "wall_seconds": 32.84
+   }
+  },
+  {
+   "accession": "0000019617-24-000339",
+   "form": "SC 13G/A",
+   "filing_date": "2024-05-08",
+   "acceptance": "2024-05-08T13:18:39.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000001961724000339/0000019617-24-000339-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SC 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-24-021680",
+   "form": "10-Q",
+   "filing_date": "2024-05-08",
+   "acceptance": "2024-05-08T20:12:14.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000162828024021680/0001628280-24-021680-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-025507",
+   "form": "PREM14A",
+   "filing_date": "2024-05-10",
+   "acceptance": "2024-05-10T21:30:38.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124025507/0001140361-24-025507-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-FILING FEES",
+     "filename": "ny20027469x1_ex107.htm",
+     "description": "FILING FEES TABLE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_citi.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_mackenzie4.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20027469x1_citigroup.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20027469x1_logo.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20027469x1_pc01.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20027469x1_pc02.jpg",
+     "description": ""
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "other"
+    ],
+    "summary": "The target filed a preliminary proxy statement for the stockholder vote on the merger at $39.12 per share in cash, identifying the buyer as Blackstone-affiliated Parent Entities; the meeting, record and mailing dates are still blank.",
+    "evidence": "a wholly owned subsidiary of the Parent Entities (as defined below) and affiliate of Blackstone Real Estate Partners X L.P.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 144321,
+    "output_tokens": 3264,
+    "cache_read_tokens": 122574,
+    "cost_usd": 0.005573,
+    "llm_seconds": 35.86,
+    "cached_calls": 0,
+    "wall_seconds": 61.98
+   }
+  },
+  {
+   "accession": "0001140361-24-026959",
+   "form": "DEFM14A",
+   "filing_date": "2024-05-21",
+   "acceptance": "2024-05-21T12:57:50.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124026959/0001140361-24-026959-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_citi.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "logo_mackenzie4.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20027469x6_citigroup.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20027469x6_logo.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20027469x6_pc01.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ny20027469x6_pc02.jpg",
+     "description": ""
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_date",
+     "name": "Shareholder meeting",
+     "before": null,
+     "after": "2024-06-25",
+     "quote": "TO BE HELD ON JUNE 25, 2024 To the Stockholders of Apartment Income REIT Corp.: You are cordially invited to attend a special meeting",
+     "section": "DEFM14A (main document) DEFM14A (part 2/294)",
+     "source": {
+      "accession": "0001140361-24-026959",
+      "form": "DEFM14A",
+      "filing_date": "2024-05-21",
+      "by": "update"
+     }
+    },
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": "in the third quarter",
+     "after": "in the third quarter of 2024",
+     "quote": "it is anticipated that the merger will be completed in the third quarter of 2024.",
+     "section": "DEFM14A (main document) DEFM14A",
+     "source": {
+      "accession": "0001140361-24-026959",
+      "form": "DEFM14A",
+      "filing_date": "2024-05-21",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Apartment Income REIT sets June 25, 2024 shareholder vote on merger",
+     "what_changed": "The definitive proxy (DEFM14A), filed 2024-05-21, sets the special stockholder meeting for 2024-06-25; no date was stated before. It also says the merger is expected to close in the third quarter of 2024, a firmer version of the earlier 'in the third quarter'.",
+     "so_what": "The vote date is now fixed ahead of the expected third-quarter 2024 close; the filing gives no timing forecast or return figures, so the position's numbers are unchanged."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Apartment Income REIT Corp.",
+      "buyer": null,
+      "announced": "2024-04-09"
+     },
+     "filing": {
+      "form": "DEFM14A",
+      "filed": "2024-05-21",
+      "filed_by": [
+       "Apartment Income REIT Corp."
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder meeting",
+       "before": "not stated",
+       "after": "2024-06-25",
+       "quote": "TO BE HELD ON JUNE 25, 2024 To the Stockholders of Apartment Income REIT Corp.: You are cordially invited to attend a special meeting"
+      },
+      {
+       "field": "Stated expected closing",
+       "before": "in the third quarter",
+       "after": "in the third quarter of 2024",
+       "quote": "it is anticipated that the merger will be completed in the third quarter of 2024."
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2024-06-25",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A (part 2/294)",
+      "quote": "TO BE HELD ON JUNE 25, 2024 To the Stockholders of Apartment Income REIT Corp.: You are cordially invited to attend a special meeting",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "in the third quarter of 2024",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A",
+      "quote": "it is anticipated that the merger will be completed in the third quarter of 2024.",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "DEFM14A (main document) DEFM14A (part 2/294)",
+      "text": "Our board of directors (which we refer to as the \u201cboard\u201d or our \u201cboard\u201d) has unanimously approved and declared advisable the merger agreement and the merger and the other transactions contemplated thereby, and determined the merger agreement and the transactions contemplated by the merger agreement, including the merger, on the terms and conditions of the merger agreement to be advisable and in the best interests of Apartment Income REIT Corp. and our stockholders. Our board recommends that you vote \u201cFOR\u201d the approval of the merger. The merger must be approved by the affirmative vote of the holders of at least two-thirds of the outstanding shares of our common stock entitled to vote on the matter (which we refer to as the \u201crequired company stockholder approval\u201d). The notice of special meeting and proxy statement accompanying this letter provide you with more specific information concerning the special meeting, the merger, the merger agreement and the other transactions contemplated by the merger agreement. We encourage you to read carefully the enclosed proxy statement, including the annexes. You may also obtain more information about Apartment Income REIT Corp. from us or from documents we have filed with the U.S. Securities and Exchange Commission.\n\nYour vote is very important regardless of the number of shares that you own. Whether or not you plan to attend the special meeting, we request that you authorize a proxy to vote your shares by either completing and returning the enclosed proxy card as promptly as possible or authorizing your proxy or voting instructions by telephone or through the Internet. The enclosed proxy card contains instructions regarding voting. If you attend the special meeting and you are a stockholder of record as of the record date, you may continue to have your shares voted as instructed in your proxy, or you may withdraw your proxy and vote your shares at the special meeting. If you fail to authorize a proxy to vote your shares or to vote at the special meeting, or fail to instruct your broker, bank or other nominee on how to vote, the effect will be that the shares of common stock that you own will not be counted for purposes of determining whether a quorum is present at the special meeting and will have the same effect as a vote \u201cAGAINST\u201d approval of the merger.\n\nOn behalf of the board, thank you for your continued support.\n\nSincerely,\n\nDevin I. Murphy\n\nChairman of the Board\n\nTerry Considine\n\nFounder and CEO\n\nThis proxy statement is dated May 21, 2024 and is first being mailed to our stockholders on or about May 21, 2024.\n\nTABLE OF CONTENTS\n\nAPARTMENT INCOME REIT CORP.\n\nNOTICE OF SPECIAL MEETING OF STOCKHOLDERS\n\nTO BE HELD ON JUNE 25, 2024\n\nTo the Stockholders of Apartment Income REIT Corp.:\n\nYou are cordially invited to attend a special meeting of stockholders of Apartment Income REIT Corp., a Maryland corporation, to be held on June 25, 2024 at 10:00 a.m., Mountain Time, at Apartment Income REIT Corp.\u2019s corporate headquarters, 4582 South Ulster Street, Suite 1700, Denver, CO 80237. The special meeting is being held for the purpose of acting on the following matters:\n\nProposal 1:\n"
+     },
+     "D1-30": {
+      "label": "DEFM14A (main document) DEFM14A (part 30/294)",
+      "text": "If our stockholders vote to approve the merger proposal, and assuming that the other conditions to the merger are satisfied or waived, it is anticipated that the merger will be completed in the third quarter of 2024. Pursuant to the merger agreement, the closing of the merger will take place on the third business day after satisfaction or waiver of the conditions to the merger described under \u201cThe Merger Agreement\u2014Conditions to the Merger\u201d (other than those conditions that by their nature are to be satisfied or waived at the closing of the merger, but subject to the satisfaction or waiver of such conditions at the closing) or at such other date as mutually agreed by the Parent Entities and us. For further information regarding the timing of the closing of the merger, see \u201cThe Merger Agreement\u2014Effective Times; Closing Date.\u201d\n\nQ:\n\nWhat happens if the merger is not completed?\n\nA:\n\nIf the merger proposal is not approved by our stockholders, or if the merger is not completed for any other reason, our stockholders will not receive any payment for their common stock pursuant to the merger agreement. Instead, Apartment Income REIT Corp. will remain a public company, our common stock will continue to be registered under the Exchange Act and to be listed on the NYSE, and our common stock, preferred stock and restricted stock will remain outstanding. Upon a termination of the merger agreement, under certain circumstances, we will be required to pay the Parent Entities the company termination fee. In certain other circumstances, the Parent Entities will be required to pay us the parent termination fee upon termination of the merger agreement.\n\nQ:\n\nIf the merger is completed, how do I obtain the merger consideration for my common stock?\n\nA:\n\nFollowing the completion of the merger, your shares of common stock will automatically be converted into the right to receive your portion of the aggregate common stock merger consideration. Shortly after the merger is completed, you will receive an instruction letter describing how you may exchange your shares of common stock for the common stock merger consideration. If your shares of common stock are held in \u201cstreet name\u201d by your broker, bank or other nominee, you may receive instructions from your broker, bank or other nominee as to what action, if any, you need to take to effect the surrender of your \u201cstreet name\u201d shares in exchange for the common stock merger consideration.\n\nQ:\n\nWhen and where is the special meeting?\n\nA:\n\nThe special meeting will be held on June 25, 2024 at 10:00 a.m., Mountain Time, at the Company\u2019s corporate headquarters, 4582 South Ulster Street, Suite 1700, Denver, CO 80237. Please contact Investor Relations at (303) 691-4566 if you have any other questions in connection with attending the special meeting.\n\nQ:\n\nWho can vote and attend the special meeting?\n\nA:\n\nAll holders of record of our common stock as of the record date, which was the close of business on May 13, 2024, are entitled to receive notice of and attend and vote at the special meeting or any postponement or adjournment of the special meeting. Each holder of common stock is entitled to one vote on each matter presented at the special meeting for each share of common stock that such holder owned as of the record date.\n\n14\n\nTABLE OF CONTENTS\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "The definitive proxy statement sets the stockholder special meeting for June 25, 2024, with a record date of May 13, 2024, to vote on the $39.12 cash merger, and identifies the buyer as affiliates of Blackstone Real Estate Partners X L.P.",
+    "evidence": "You are cordially invited to attend a special meeting of stockholders of Apartment Income REIT Corp., a Maryland corporation, to be held on June 25, 2024 at 10:00 a.m., Mountain Time",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 25471,
+    "output_tokens": 1987,
+    "cache_read_tokens": 13870,
+    "cost_usd": 0.006222,
+    "llm_seconds": 19.29,
+    "cached_calls": 0,
+    "wall_seconds": 45.03
+   }
+  },
+  {
+   "accession": "0001140361-24-029906",
+   "form": "DEFA14A",
+   "filing_date": "2024-06-12",
+   "acceptance": "2024-06-12T21:24:47.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124029906/0001140361-24-029906-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": "in the third quarter of 2024",
+     "after": "on or about June 28, 2024",
+     "quote": "The proposed acquisition is expected to be completed on or about June 28, 2024, subject to approval by the Company\u2019s stockholders",
+     "section": "DEFA14A (main document) DEFA14A",
+     "source": {
+      "accession": "0001140361-24-029906",
+      "form": "DEFA14A",
+      "filing_date": "2024-06-12",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "AIR Communities now expects to close on or about June 28, 2024",
+     "what_changed": "In a DEFA14A filed June 12, 2024, Apartment Income REIT Corp. moved its stated expected closing from the third quarter of 2024 to on or about June 28, 2024. The filing says closing is still subject to approval by the Company's stockholders.",
+     "so_what": "The company's own closing guidance is now earlier, and the stockholder vote is the remaining step the filing points to; FACTS include no updated return or timing forecast."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Apartment Income REIT Corp.",
+      "buyer": null,
+      "announced": "2024-04-09"
+     },
+     "filing": {
+      "form": "DEFA14A",
+      "filed": "2024-06-12",
+      "filed_by": [
+       "Apartment Income REIT Corp."
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Stated expected closing",
+       "before": "in the third quarter of 2024",
+       "after": "on or about June 28, 2024",
+       "quote": "The proposed acquisition is expected to be completed on or about June 28, 2024, subject to approval by the Company\u2019s stockholders"
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2024-06-25",
+      "status": "pass",
+      "section_label": "DEFA14A (main document) DEFA14A (part 1/4)",
+      "quote": "scheduled for June 25, 2024 at 10:00 a.m., Mountain Time.",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "on or about June 28, 2024",
+      "status": "pass",
+      "section_label": "DEFA14A (main document) DEFA14A",
+      "quote": "The proposed acquisition is expected to be completed on or about June 28, 2024, subject to approval by the Company\u2019s stockholders",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "DEFA14A (main document) DEFA14A (part 1/4)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\n_____________________________\n\nSCHEDULE 14A\n\n_____________________________\n\nProxy Statement Pursuant to Section 14(a) of the\n\nSecurities Exchange Act of 1934\n\n_____________________________\n\nFiled by the Registrant \u2612 Filed by a Party other than the Registrant \u2610\n\nCheck the appropriate box:\n\n\u2610\n\nPreliminary Proxy Statement\n\n\u2610\n\nConfidential, For Use of the Commission Only (as Permitted by Rule 14a-6(e)(2))\n\n\u2610\n\nDefinitive Proxy Statement\n\n\u2612\n\nDefinitive Additional Materials\n\n\u2610\n\nSoliciting Material Pursuant to \u00a7 240.14a-12\n\nApartment Income REIT Corp.\n\n(Name of Registrant as Specified in its Charter)\n\n(Name of Person(s) Filing Proxy Statement, if other than the Registrant)\n\nPayment of Filing Fee (Check the appropriate box):\n\n\u2612\n\nNo fee required\n\n\u2610\n\nFee paid previously with preliminary materials:\n\n\u2610\n\nFee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11\n\nAIR Communities Announces Proxy Advisory Firm ISS\n\nRecommends Stockholders Vote \u201cFOR\u201d Proposed\n\nAcquisition by Blackstone\n\nDENVER, CO \u2013 June 12, 2024 \u2013 Apartment Income REIT Corp. (NYSE:AIRC) (\u201cAIR Communities\u201d or the \u201cCompany\u201d) today announced that a leading independent proxy advisory firm, Institutional Shareholder Services\nInc. (\u201cISS\u201d), has recommended that stockholders vote \u201cFOR\u201d the previously announced all-cash acquisition of the Company by Blackstone Real Estate Partners X (\u201cBlackstone\u201d), at the Company\u2019s upcoming Special\nMeeting of Stockholders (the \u201cSpecial Meeting\u201d) scheduled for June 25, 2024 at 10:00 a.m., Mountain Time.\n\nAs previously announced, the Company and affiliates of Blackstone have entered into a definitive merger agreement, pursuant to which such affiliates have agreed to acquire the outstanding shares of common stock of the Company for $39.12 per\nshare. The proposed acquisition is expected to be completed on or about June 28, 2024, subject to approval by the Company\u2019s stockholders and the satisfaction or waiver of other customary closing conditions.\n\nThe Company\u2019s Board of Directors recommends that you vote \u201cFOR\u201d the proposed merger. All stockholders of record as of the close of business on May 13, 2024 are entitled to vote at the Special Meeting.\n\nThe Company\u2019s stockholders are reminded that their vote is extremely important, no matter how many shares they own. To follow the recommendations of ISS and the Company\u2019s Board of Directors, stockholders should vote \u201cFOR\u201d the proposed merger today.\n\nIf you have any questions about the Special Meeting or need assistance voting your shares, please contact our proxy solicitor, MacKenzie Partners, Inc., by email at proxy@mackenziepartners.com or by phone at (800) 322-2885.\n\nAbout Apartment Income REIT Corp. (AIR Communities)\n\nApartment Income REIT Corp (NYSE: AIRC) is a publicly traded, self-administered real estate investment trust. AIR\u2019s portfolio comprises 76 communities totaling 27,010 apartment homes located in 10 states and the District of Columbia. AIR offers\na simple, predictable business model with focus on what we call the AIR Edge, the cumulative result of our focus on resident selection, satisfaction, and retention, as well as relentless innovation in delivering best-in-class property management."
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "ISS has recommended that stockholders vote FOR the Blackstone all-cash acquisition at the Special Meeting scheduled for June 25, 2024, and the company expects closing on or about June 28, 2024, subject to stockholder approval and other conditions.",
+    "evidence": "has recommended that stockholders vote \u201cFOR\u201d the previously announced all-cash acquisition of the Company by Blackstone Real Estate Partners X (\u201cBlackstone\u201d), at the Company\u2019s upcoming Special Meeting",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 16073,
+    "output_tokens": 2263,
+    "cache_read_tokens": 6284,
+    "cost_usd": 0.005666,
+    "llm_seconds": 17.34,
+    "cached_calls": 0,
+    "wall_seconds": 17.79
+   }
+  },
+  {
+   "accession": "0001140361-24-030017",
+   "form": "DEFA14A",
+   "filing_date": "2024-06-13",
+   "acceptance": "2024-06-13T20:22:21.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124030017/0001140361-24-030017-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": "on or about June 28, 2024",
+      "status": "pass",
+      "section_label": "DEFA14A (main document) DEFA14A",
+      "quote": "The proposed acquisition is expected to be completed on or about June 28, 2024, subject to approval by the Company\u2019s stockholders and the satisfaction or waiver of other customary closing conditions.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "DEFA14A (main document) DEFA14A (part 1/4)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\n_____________________________\n\nSCHEDULE 14A\n\n_____________________________\n\nProxy Statement Pursuant to Section 14(a) of the\n\nSecurities Exchange Act of 1934\n\n_____________________________\n\nFiled by the Registrant \u2612 Filed by a Party other than the Registrant \u2610\n\nCheck the appropriate box:\n\n\u2610\n\nPreliminary Proxy Statement\n\n\u2610\n\nConfidential, For Use of the Commission Only (as Permitted by Rule 14a-6(e)(2))\n\n\u2610\n\nDefinitive Proxy Statement\n\n\u2612\n\nDefinitive Additional Materials\n\n\u2610\n\nSoliciting Material Pursuant to \u00a7 240.14a-12\n\nApartment Income REIT Corp.\n\n(Name of Registrant as Specified in its Charter)\n\n(Name of Person(s) Filing Proxy Statement, if other than the Registrant)\n\nPayment of Filing Fee (Check the appropriate box):\n\n\u2612\n\nNo fee required\n\n\u2610\n\nFee paid previously with preliminary materials:\n\n\u2610\n\nFee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11\n\nAIR Communities Announces Proxy Advisory Firm Glass Lewis Joins ISS\n\nin Recommending Stockholders Vote \u201cFOR\u201d Proposed\n\nAcquisition by Blackstone Real Estate\n\nDENVER, CO \u2013 June 13, 2024 \u2013 Apartment Income REIT Corp. (NYSE:AIRC) (\u201cAIR Communities\u201d or the \u201cCompany\u201d) today announced that Glass, Lewis & Co. (\u201cGlass\nLewis\u201d), another leading independent proxy advisory firm, has joined Institutional Shareholder Services Inc. (\u201cISS\u201d), in recommending that stockholders vote \u201cFOR\u201d the proposal to approve the previously\nannounced all-cash acquisition of the Company by Blackstone Real Estate Partners X (\u201cBlackstone\u201d), at the Company\u2019s upcoming Special Meeting of Stockholders (the \u201cSpecial Meeting\u201d) scheduled for June 25, 2024 at 10:00 a.m., Mountain Time.\n\nAs previously announced, the Company and affiliates of Blackstone have entered into a definitive merger agreement, pursuant to which such affiliates have agreed to acquire the outstanding shares of common stock of the\nCompany for $39.12 per share. The proposed acquisition is expected to be completed on or about June 28, 2024, subject to approval by the Company\u2019s stockholders and the satisfaction or waiver of other customary closing conditions.\n\nThe Company\u2019s Board of Directors recommends that you vote \u201cFOR\u201d the proposed merger. All stockholders of record as of the close of business on May 13, 2024\nare entitled to vote at the Special Meeting.\n\nThe Company\u2019s stockholders are reminded that their vote is extremely important, no matter how many shares they own. To follow the recommendations of Glass Lewis, ISS, and the Company\u2019s Board of Directors for the merger\nproposal, stockholders should vote \u201cFOR\u201d the merger proposal today.\n\nIf you have any questions about the Special Meeting or need assistance voting your shares, please contact our proxy solicitor, MacKenzie Partners, Inc., by email at proxy@mackenziepartners.com or by phone at (800)\n322-2885.\n\nAbout Apartment Income REIT Corp. (AIR Communities)\n\nApartment Income REIT Corp (NYSE: AIRC) is a publicly traded, self-administered real estate investment trust. AIR\u2019s portfolio comprises 77 communities totaling 27,385 apartment homes located in 10 states and the District\nof Columbia. AIR offers a simple, predictable business model with focus on what we call the AIR Edge, the cumulative result of our focus on resident selection, satisfaction, and retention, as well as relentless innovation in delivering"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Glass Lewis, a second proxy advisory firm, now recommends that stockholders vote FOR the Blackstone merger, joining ISS, and the June 25, 2024 special meeting is reaffirmed. This is a new signal that the shareholder vote is likely to pass.",
+    "evidence": "Glass, Lewis & Co. (\u201cGlass Lewis\u201d), another leading independent proxy advisory firm, has joined Institutional Shareholder Services Inc. (\u201cISS\u201d), in recommending that stockholders vote \u201cFOR\u201d the proposal",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 4,
+    "input_tokens": 13682,
+    "output_tokens": 1550,
+    "cache_read_tokens": 5508,
+    "cost_usd": 0.001852,
+    "llm_seconds": 13.26,
+    "cached_calls": 0,
+    "wall_seconds": 47.23
+   }
+  },
+  {
+   "accession": "0001628280-24-028074",
+   "form": "11-K",
+   "filing_date": "2024-06-13",
+   "acceptance": "2024-06-13T20:27:13.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000162828024028074/0001628280-24-028074-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 11-K: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-030219",
+   "form": "8-K",
+   "filing_date": "2024-06-14",
+   "acceptance": "2024-06-14T21:26:37.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124030219/0001140361-24-030219-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "ef20031162_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "airc-20240614.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.DEF",
+     "filename": "airc-20240614_def.xml",
+     "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "airc-20240614_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "airc-20240614_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-030219-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20031162_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5328,
+    "output_tokens": 893,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001039,
+    "llm_seconds": 5.85,
+    "cached_calls": 0,
+    "wall_seconds": 5.86
+   }
+  },
+  {
+   "accession": "0001140361-24-030220",
+   "form": "DEFA14A",
+   "filing_date": "2024-06-14",
+   "acceptance": "2024-06-14T21:27:01.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124030220/0001140361-24-030220-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is a second letter to the operating partnership's unitholders, sent in response to questions about how the merger affects their units, and it repeats that the OP units are unaffected by the merger. It adds no new deal terms, timing, approvals, or other material development for the common stock deal.",
+    "evidence": "In response to requests for additional information regarding the effect of the Merger on the Unitholders, the Company and the Partnership prepared a second letter to the Unitholders.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4026,
+    "output_tokens": 710,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000785,
+    "llm_seconds": 4.21,
+    "cached_calls": 0,
+    "wall_seconds": 4.23
+   }
+  },
+  {
+   "accession": "0001140361-24-030221",
+   "form": "8-K",
+   "filing_date": "2024-06-14",
+   "acceptance": "2024-06-14T21:28:02.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124030221/0001140361-24-030221-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "airc-20240614.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.DEF",
+     "filename": "airc-20240614_def.xml",
+     "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "airc-20240614_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "airc-20240614_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-030221-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20031176_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01"
+   ],
+   "changes": [
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": null,
+     "after": "Stockholder complaints were filed on June 3, 2024 and June 7, 2024 alleging the Definitive Proxy Statement omitted material information and that board members breached fiduciary duties under Maryland law. Garfield v. Bohjalian was filed in Arapahoe County Court, Colorado; Floyd and Jones were filed in N.Y. Sup. Ct. Relief sought includes enjoining the Merger. The Company denies the allegations.",
+     "quote": "On June 3, 2024 and June 7, 2024, complaints were filed (the \u201cComplaints\u201d) alleging, among other things, that the Definitive Proxy Statement omitted material information",
+     "section": "Section 8-K (main document) 8-K (part 2/13)",
+     "source": {
+      "accession": "0001140361-24-030221",
+      "form": "8-K",
+      "filing_date": "2024-06-14",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": {
+    "prose": {
+     "headline": "AIR Communities: stockholder suits filed challenging merger proxy disclosures",
+     "what_changed": "An 8-K filed June 14, 2024 discloses stockholder complaints filed on June 3, 2024 and June 7, 2024, alleging the Definitive Proxy Statement omitted material information and that board members breached fiduciary duties under Maryland law. Garfield v. Bohjalian was filed in Arapahoe County Court, Colorado, and Floyd and Jones were filed in N.Y. Sup. Ct.; relief sought includes enjoining the Merger, and the Company denies the allegations.",
+     "so_what": "This is a new litigation item that includes a request to enjoin the merger, but FACTS give no timing or return update, so the position's forecast and returns are unchanged for now."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Apartment Income REIT Corp.",
+      "buyer": null,
+      "announced": "2024-04-09"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-06-14",
+      "filed_by": [
+       "Apartment Income REIT Corp.",
+       "Apartment Income REIT, L.P."
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "litigation"
+     ],
+     "changes": [
+      {
+       "field": "Litigation",
+       "before": "not stated",
+       "after": "Stockholder complaints were filed on June 3, 2024 and June 7, 2024 alleging the Definitive Proxy Statement omitted material information and that board members breached fiduciary duties under Maryland law. Garfield v. Bohjalian was filed in Arapahoe County Court, Colorado; Floyd and Jones were filed in N.Y. Sup. Ct. Relief sought includes enjoining the Merger. The Company denies the allegations.",
+       "quote": "On June 3, 2024 and June 7, 2024, complaints were filed (the \u201cComplaints\u201d) alleging, among other things, that the Definitive Proxy Statement omitted material information"
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "litigation"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2024-06-25",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/13)",
+      "quote": "The special meeting of the Company\u2019s stockholders will be held on June 25, 2024 at 10:00 a.m., Mountain Time, at the Company\u2019s corporate headquarters",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Stockholder complaints were filed on June 3, 2024 and June 7, 2024 alleging the Definitive Proxy Statement omitted material information and that board members breached fiduciary duties under Maryland law. Garfield v. Bohjalian was filed in Arapahoe County Court, Colorado; Floyd and Jones were filed in N.Y. Sup. Ct. Relief sought includes enjoining the Merger. The Company denies the allegations.",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/13)",
+      "quote": "On June 3, 2024 and June 7, 2024, complaints were filed (the \u201cComplaints\u201d) alleging, among other things, that the Definitive Proxy Statement omitted material information",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/13)",
+      "text": "Commission (the \u201cSEC\u201d) a preliminary proxy statement (the \u201cPreliminary Proxy Statement\u201d), and the Company filed with the SEC a definitive proxy statement on Schedule 14A on May 21, 2024 (the \u201cDefinitive Proxy Statement\u201d), in connection\nwith the Merger Agreement. The special meeting of the Company\u2019s stockholders will be held on June 25, 2024 at 10:00 a.m., Mountain Time, at the Company\u2019s corporate headquarters, 4582 South\nUlster Street, Suite 1700, Denver, CO 80237, to act on the proposal to adopt the Merger Agreement, as disclosed in the Definitive Proxy Statement.\n\nIn connection with the proposed Merger, approximately fourteen (14) demand letters have been served on the Company by purported Company stockholders challenging the\nadequacy of certain disclosures made in the Preliminary Proxy Statement and the Definitive Proxy Statement (collectively, the \u201cDemand Letters\u201d). The Demand Letters allege, among other things, that certain disclosures in the Preliminary Proxy\nStatement and/or Definitive Proxy Statement (i) omitted certain purportedly material information in violation in violation of Sections 14(a) and 20(a) of the Securities Exchange Act of 1934 and SEC Rule 14a-9 and/or (ii) constitute a breach of\nfiduciary duty by the Company Board under Maryland law. Two of the Demand Letters from purported stockholders of the Company included a draft complaint alleging that the Preliminary Proxy Statement contained materially incomplete and misleading\ninformation concerning the Merger. The Demand Letters demand corrective disclosure to the Preliminary Proxy Statement and/or the Definitive Proxy Statement.\n\nOn June 3, 2024 and June 7, 2024, complaints were filed (the \u201cComplaints\u201d) alleging, among other things, that the Definitive Proxy Statement omitted material\ninformation that rendered it false and/or misleadingly incomplete, and that the members of the Company Board breached their fiduciary duties under Maryland law. The lawsuits, filed by purported stockholders of the Company in their individual\ncapacity, were filed in state court and are captioned (i) Garfield v. Bohjalian, et al., C.A. No. 2024CV31190 (Arapahoe County Court, Eighteenth District of the State of Colorado), (ii) Floyd v. Apartment Income REIT Corp., et al., C.A. No. [Unassigned] (N.Y. Sup. Ct), and (iii) Jones v. Apartment Income REIT Corp., et al.,\nC.A. No. [Unassigned] (N.Y. Sup. Ct). The relief sought in one or more of the Complaints include, enjoining the consummation of the Merger and requiring the defendants to disseminate a proxy statement that does not contain false and misleading\nstatements, rescission of the Merger, actual and punitive damages, and award of attorneys\u2019 fees and expenses.\n\nThe Company denies that it has violated any laws or breached any duties to the Company\u2019s stockholders, denies all allegations in the Demand Letters and the Complaints,\nand believes that no supplemental disclosure to the Preliminary Proxy Statement and/or the Definitive Proxy Statement was or is required under any applicable law, rule or regulation. However, solely to eliminate the burden and expense of\npotential litigation, to moot certain of the claims made in the Demand Letters and the Complaints, to avoid nuisance and potential delay or disruption to the Merger, and to provide additional information to the Company\u2019s stockholders, the Company"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "The company voluntarily supplements its definitive proxy statement for the Blackstone merger in response to about fourteen demand letters and three state-court complaints alleging disclosure deficiencies, while denying wrongdoing and keeping the June 25, 2024 special meeting on schedule.",
+    "evidence": "On June 3, 2024 and June 7, 2024, complaints were filed (the \u201cComplaints\u201d) alleging, among other things, that the Definitive Proxy Statement omitted material information",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 10,
+    "input_tokens": 78940,
+    "output_tokens": 3666,
+    "cache_read_tokens": 60868,
+    "cost_usd": 0.009197,
+    "llm_seconds": 33.08,
+    "cached_calls": 0,
+    "wall_seconds": 80.58
+   }
+  },
+  {
+   "accession": "0001140361-24-030222",
+   "form": "DEFA14A",
+   "filing_date": "2024-06-14",
+   "acceptance": "2024-06-14T21:28:24.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124030222/0001140361-24-030222-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2024-06-25",
+      "status": "pass",
+      "section_label": "DEFA14A (main document) DEFA14A (part 2/13)",
+      "quote": "The special meeting of the Company\u2019s stockholders will be held on June 25, 2024 at 10:00 a.m., Mountain Time, at the Company\u2019s corporate headquarters",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Purported Company stockholders filed complaints on June 3 and June 7, 2024 alleging the Definitive Proxy Statement omitted material information and that the board breached fiduciary duties under Maryland law. Captioned Garfield v. Bohjalian (Arapahoe County, Colorado state court), Floyd v. Apartment Income REIT Corp. and Jones v. Apartment Income REIT Corp. (N.Y. Sup. Ct.). Relief sought includes enjoining the Merger. The Company denies the allegations and supplemented its proxy disclosures. Status otherwise not stated.",
+      "status": "pass",
+      "section_label": "DEFA14A (main document) DEFA14A (part 2/13)",
+      "quote": "On June 3, 2024 and June 7, 2024, complaints were filed (the \u201cComplaints\u201d) alleging, among other things, that the Definitive Proxy Statement omitted material",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "DEFA14A (main document) DEFA14A (part 2/13)",
+      "text": "\u201cMerger Agreement\u201d) with Apex Purchaser LLC, a Delaware limited liability company (\u201cBuyer 1\u201d), Aries Purchaser LLC, a Delaware limited liability company (\u201cBuyer 2\u201d), Astro Purchaser LLC, a Delaware limited liability company (\u201cBuyer 3\u201d and,\ntogether with Buyer 1 and Buyer 2, collectively, \u201cParent\u201d), and Astro Merger Sub, Inc., a Maryland corporation and a wholly owned subsidiary of Parent (\u201cMerger Sub\u201d and, together with Parent, the \u201cParent Parties\u201d). Upon the terms and subject\nto the conditions of the Merger Agreement, at the closing of the Merger (the \u201cClosing\u201d), Merger Sub will merge with and into the Company (the \u201cMerger\u201d). Upon completion of the Merger,\nthe Company will survive and the separate existence of Merger Sub will cease. The board of directors of the Company (the \u201cCompany Board\u201d) unanimously approved the Merger Agreement, the Merger and the other transactions contemplated thereby. Parent and Merger Sub are affiliates of Blackstone Real Estate Partners X L.P., which is an affiliate of Blackstone Inc. On May 10, 2024, the Company filed with the Securities and Exchange\nCommission (the \u201cSEC\u201d) a preliminary proxy statement (the \u201cPreliminary Proxy Statement\u201d), and the Company filed with the SEC a definitive proxy statement on Schedule 14A on May 21, 2024 (the \u201cDefinitive Proxy Statement\u201d), in\nconnection with the Merger Agreement. The special meeting of the Company\u2019s stockholders will be held on June 25, 2024 at 10:00 a.m., Mountain Time, at the Company\u2019s corporate headquarters,\n4582 South Ulster Street, Suite 1700, Denver, CO 80237, to act on the proposal to adopt the Merger Agreement, as disclosed in the Definitive Proxy Statement.\n\nIn connection with the proposed Merger, approximately fourteen (14) demand letters have been served on the Company by purported Company stockholders challenging\nthe adequacy of certain disclosures made in the Preliminary Proxy Statement and the Definitive Proxy Statement (collectively, the \u201cDemand Letters\u201d). The Demand Letters allege, among other things, that certain disclosures in the Preliminary\nProxy Statement and/or Definitive Proxy Statement (i) omitted certain purportedly material information in violation in violation of Sections 14(a) and 20(a) of the Securities Exchange Act of 1934 and SEC Rule 14a-9 and/or (ii) constitute a\nbreach of fiduciary duty by the Company Board under Maryland law. Two of the Demand Letters from purported stockholders of the Company included a draft complaint alleging that the Preliminary Proxy Statement contained materially incomplete and\nmisleading information concerning the Merger. The Demand Letters demand corrective disclosure to the Preliminary Proxy Statement and/or the Definitive Proxy Statement.\n\nOn June 3, 2024 and June 7, 2024, complaints were filed (the \u201cComplaints\u201d) alleging, among other things, that the Definitive Proxy Statement omitted material\ninformation that rendered it false and/or misleadingly incomplete, and that the members of the Company Board breached their fiduciary duties under Maryland law. The lawsuits, filed by purported stockholders of the Company in their individual\ncapacity, were filed in state court and are captioned (i) Garfield v. Bohjalian, et al., C.A. No. 2024CV31190 (Arapahoe County Court, Eighteenth District of the State of Colorado), (ii)\nFloyd v. Apartment Income REIT Corp., et al., C.A. No. [Unassigned] (N.Y. Sup. Ct), and (iii) Jones v. Apartment Income REIT Corp., et"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "The target filed supplemental disclosures to its definitive proxy statement after about fourteen demand letters and three state-court complaints (filed June 3 and June 7, 2024) challenging the disclosures and seeking to enjoin the Blackstone-affiliated merger, while the special meeting remains set for June 25, 2024.",
+    "evidence": "On June 3, 2024 and June 7, 2024, complaints were filed (the \u201cComplaints\u201d) alleging, among other things, that the Definitive Proxy Statement omitted material information",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 8,
+    "input_tokens": 62365,
+    "output_tokens": 4054,
+    "cache_read_tokens": 45732,
+    "cost_usd": 0.004563,
+    "llm_seconds": 29.23,
+    "cached_calls": 0,
+    "wall_seconds": 30.53
+   }
+  },
+  {
+   "accession": "0001140361-24-031332",
+   "form": "8-K",
+   "filing_date": "2024-06-25",
+   "acceptance": "2024-06-25T21:17:45.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124031332/0001140361-24-031332-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "ef20031709_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "airc-20240625.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.DEF",
+     "filename": "airc-20240625_def.xml",
+     "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "airc-20240625_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "airc-20240625_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-031332-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20031709_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "vote_result",
+     "name": "Shareholder vote",
+     "before": null,
+     "after": "approved",
+     "quote": "At the Special Meeting, the Company\u2019s common stockholders voted to approve the Merger Proposal.",
+     "section": "Section 8-K (main document) 8-K (part 2/4)",
+     "source": {
+      "accession": "0001140361-24-031332",
+      "form": "8-K",
+      "filing_date": "2024-06-25",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Apartment Income REIT shareholders approve the merger",
+     "what_changed": "In an 8-K filed 2024-06-25, Apartment Income REIT Corp. reported that its common stockholders voted to approve the Merger Proposal at the Special Meeting. The vote status was previously not stated.",
+     "so_what": "The shareholder vote is now done for this deal, but FACTS include no updated timing forecast or return figures, so the position's numbers are unchanged."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Apartment Income REIT Corp.",
+      "buyer": null,
+      "announced": "2024-04-09"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-06-25",
+      "filed_by": [
+       "Apartment Income REIT Corp.",
+       "Apartment Income REIT, L.P."
+      ]
+     },
+     "events": [
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder vote",
+       "before": "not stated",
+       "after": "approved",
+       "quote": "At the Special Meeting, the Company\u2019s common stockholders voted to approve the Merger Proposal."
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2024-06-25",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/4)",
+      "quote": "held a special meeting of stockholders (the \u201cSpecial Meeting\u201d) on June 25, 2024.",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/4)",
+      "quote": "At the Special Meeting, the Company\u2019s common stockholders voted to approve the Merger Proposal.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/4)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported): June 25, 2024 (June 25, 2024)\n\nAPARTMENT INCOME REIT CORP.\n\nAPARTMENT INCOME REIT, L.P.\n\n(Exact name of Registrant as Specified in Its Charter)\n\nMaryland (Apartment Income\nREIT Corp.)\n\n001-39686\n\n84-1299717\n\nDelaware (Apartment Income\nREIT, L.P.)\n\n000-24497\n\n84-1275621\n\n(State or Other Jurisdiction of Incorporation)\n\n(Commission File Number)\n\n(IRS Employer Identification No.)\n\n4582 South Ulster Street\n\nSuite 1700\n\nDenver, Colorado\n\n80237\n\n(Address of Principal Executive Offices)\n\n(Zip Code)\n\nRegistrant\u2019s Telephone Number, Including Area Code: (303) 757-8101\n\n(Former Name or Former Address, if Changed Since Last Report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\n\nSymbol(s)\n\nName of each exchange\n\non which registered\n\nApartment Income REIT Corp. Class A Common Stock\n\nAIRC\n\nNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7\u202f230.405 of this\nchapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7\u202f240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or\nrevised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 5.07\n\nSubmission of Matters to a Vote of Security Holders\n\nApartment Income REIT Corp. (the \u201cCompany\u201d) held a special meeting of stockholders (the \u201cSpecial Meeting\u201d) on June 25, 2024. At the Special Meeting,\nthe Company\u2019s common stockholders were asked to vote on three proposals related to the Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), dated as of April 7, 2024, as it may be amended from time to time, among the Company, Apex Purchaser LLC,\nAries Purchaser LLC, Astro Purchaser LLC, and Astro Merger Sub, Inc. (\u201cMerger Sub\u201d), each of which is described in further detail in the Company\u2019s definitive proxy statement on Schedule 14A filed with the Securities and Exchange Commission and first\nmailed to stockholders on May 21, 2024 (the \u201cDefinitive Proxy Statement\u201d). The Merger Agreement provides for, among other things, the merger of Merger Sub with and into the Company (the \u201cMerger\u201d).\n\nAs of the close of business on May 13, 2024, the record date for the Special Meeting, there were 145,104,221 shares of common stock of the Company, par\nvalue $0.01 per share (the \u201ccommon stock\u201d), outstanding and entitled to vote. Each share of common stock was entitled to one vote with respect to each proposal at the Special Meeting. A total of 109,585,282 shares of common stock were present"
+     },
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/4)",
+      "text": "in-person or by proxy, representing 75.52% of the votes entitled to be cast at the Special Meeting, which constituted a quorum to conduct business at the Special Meeting. At the Special Meeting, the Company\u2019s common stockholders were asked to\nconsider and vote on the following matters:\n\n\u2022\n\na proposal to approve the Merger pursuant to the terms of the Merger Agreement (the \u201cMerger Proposal\u201d);\n\n\u2022\n\na proposal to approve, on a non-binding, advisory basis, the compensation that may be paid or become payable to the Company\u2019s named executive officers that is based on or otherwise relates to the\nMerger (the \u201cAdvisory Compensation Proposal\u201d); and\n\n\u2022\n\na proposal to approve any adjournment of the Special Meeting for the purpose of soliciting additional proxies if there are not sufficient votes at the Special Meeting to approve the Merger Proposal\n(the \u201cAdjournment Proposal\u201d).\n\nThe final voting results for each proposal are set forth below.\n\nMerger Proposal\n\nAt the Special Meeting, the Company\u2019s common stockholders voted to approve the Merger Proposal. The table below sets forth the voting results for the\nMerger Proposal:\n\nVotes For\n\nVotes Against\n\nAbstentions\n\n108,470,261\n\n1,096,015\n\n19,006\n\nAdvisory Compensation Proposal\n\nAt the Special Meeting, the Company\u2019s common stockholders voted to approve the Advisory Compensation Proposal. The table below sets forth the voting\nresults for the Advisory Compensation Proposal:\n\nVotes For\n\nVotes Against\n\nAbstentions\n\n90,285,801\n\n18,679,384\n\n620,097\n\nAdjournment Proposal\n\nAt the Special Meeting, the Company\u2019s common stockholders voted to approve the Adjournment Proposal. The table below sets forth the voting results for\nthe Adjournment Proposal:\n\nVotes For\n\nVotes Against\n\nAbstentions\n\n101,842,511\n\n7,561,516\n\n181,255\n\nBecause none of the proposals before the Special Meeting were \u201croutine\u201d matters, there were no broker non-votes occurring in connection with these\nproposals at the Special Meeting.\n\nSubject to the satisfaction or waiver of all of the conditions to the closing of the Merger in the Merger Agreement, the Merger is expected to be\ncompleted on June 28, 2024.\n\nItem 8.01\n\nOther Events\n\nOn June 25, 2024, the Company issued a press release announcing the results of the voting at the Special Meeting, a copy of which is attached hereto as\nExhibit 99.1 and is incorporated herein by reference.\n\nItem 9.01\n\nFinancial Statements and Exhibits\n\n(d) Exhibits\n\n99.1\n\nPress Release Issued June 25, 2024\n\n104\n\nCover page interactive data file (embedded within the Inline XBRL document)\n\nCautionary Statement Regarding Forward-Looking Statements\n\nThis communication includes certain disclosures which contain \u201cforward-looking statements\u201d within the meaning of the federal securities laws, including but not limited to\nthose statements related to the Merger, including financial estimates and statements as to the expected timing, completion and effects of the Merger. You can identify forward-looking statements because they contain words such as \u201cexpect,\u201d \u201cbelieve,\u201d\n\u201ctarget,\u201d \u201cproject,\u201d \u201cgoals,\u201d \u201cestimate,\u201d \u201cpotential,\u201d \u201cpredict,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201cmight,\u201d \u201ccould,\u201d \u201cforecast,\u201d \u201coutlook\u201d and variations of these terms or the negative of these terms and similar expressions. Forward-looking statements, including"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote"
+    ],
+    "summary": "Apartment Income REIT's stockholders approved the Merger Proposal at the June 25, 2024 special meeting (108,470,261 votes for, 1,096,015 against), and the merger is expected to close on June 28, 2024.",
+    "evidence": "At the Special Meeting, the Company\u2019s common stockholders voted to approve the Merger Proposal.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 23285,
+    "output_tokens": 1165,
+    "cache_read_tokens": 11985,
+    "cost_usd": 0.005081,
+    "llm_seconds": 14.26,
+    "cached_calls": 0,
+    "wall_seconds": 33.22
+   }
+  },
+  {
+   "accession": "0001140361-24-031333",
+   "form": "8-K",
+   "filing_date": "2024-06-25",
+   "acceptance": "2024-06-25T21:19:05.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124031333/0001140361-24-031333-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "ef20031631_ex3-1.htm",
+     "description": "EXHIBIT 3.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "airc-20240625.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.DEF",
+     "filename": "airc-20240625_def.xml",
+     "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "airc-20240625_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "airc-20240625_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-031333-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20031631_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.03",
+    "7.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": "on or about June 28, 2024",
+     "after": "2024-06-28",
+     "quote": "Subject to the satisfaction or waiver of all of the conditions to the closing of the Merger in the Merger Agreement, the Merger is expected to be completed on June 28, 2024.",
+     "section": "Section 8-K (main document) 8-K",
+     "source": {
+      "accession": "0001140361-24-031333",
+      "form": "8-K",
+      "filing_date": "2024-06-25",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "financing",
+    "other"
+   ],
+   "note": {
+    "prose": {
+     "headline": "AIR Communities 8-K confirms June 28, 2024 expected merger closing",
+     "what_changed": "Apartment Income REIT Corp. filed an 8-K on 2024-06-25 stating the merger is expected to be completed on June 28, 2024, subject to satisfaction or waiver of all closing conditions. The earlier wording was 'on or about June 28, 2024', so the date is unchanged but now stated firmly.",
+     "so_what": "The filing firms up the expected closing date; no timing forecast or return figures were provided, so the position's expected return is unchanged."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Apartment Income REIT Corp.",
+      "buyer": null,
+      "announced": "2024-04-09"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-06-25",
+      "filed_by": [
+       "Apartment Income REIT Corp.",
+       "Apartment Income REIT, L.P."
+      ]
+     },
+     "events": [
+      "financing",
+      "other"
+     ],
+     "changes": [
+      {
+       "field": "Stated expected closing",
+       "before": "on or about June 28, 2024",
+       "after": "2024-06-28",
+       "quote": "Subject to the satisfaction or waiver of all of the conditions to the closing of the Merger in the Merger Agreement, the Merger is expected to be completed on June 28, 2024."
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "financing",
+      "other"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "financing_status": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "2024-06-28",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K",
+      "quote": "Subject to the satisfaction or waiver of all of the conditions to the closing of the Merger in the Merger Agreement, the Merger is expected to be completed on June 28, 2024.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/15)",
+      "text": "and will be de-listed from the New York Stock Exchange. Capitalized terms used but not defined herein have the meaning ascribed to them in the Seventh Amended and Restated Agreement of Limited Partnership, effective as of July 7, 2021 (as amended by the Amendment (as defined below), the \u201cPartnership LPA\u201d) of the Company\u2019s operating partnership, Apartment Income REIT, L.P., a Delaware\nlimited partnership (the \u201cPartnership\u201d or \u201cwe\u201d or \u201cour\u201d).\n\nThe issued and outstanding equity interests of the Partnership, including the Partnership Common Units, each class of Partnership\nPreferred Units, Partnership LTIP Units (as defined in the Merger Agreement) and Class I High Performance Partnership Units (as defined in the Merger Agreement), will be unaffected by the Merger and will remain issued and outstanding following the\nClosing.\n\nOn June 25, 2024, the board of directors of AIR-GP, Inc., which is the\ngeneral partner (the \u201cGeneral Partner\u201d) of the Partnership, adopted Amendment No. 1 to the Seventh Amended and Restated Agreement of Limited Partnership of the Partnership (the \u201cAmendment\u201d) to provide that, following the Closing:\n\n(i)\n\nthe Partnership will pay only cash to those holders of units in the Partnership who elect to redeem their units in accordance with the terms of the Partnership LPA (and will\nnot exercise its right to pay for such redeemed units in the Partnership in shares of the Class A common stock, $0.01 par value per share, of the Company);\n\n(ii)\n\nany of the Partnership Common Units redeemed on the date of Closing or within ten (10) days thereafter (the \u201cInitial Post-Closing Period\u201d) will be valued at an amount equal to the\nCommon Stock Merger Consideration (as defined in the Merger Agreement) minus the aggregate amount\nof all distributions per Partnership Common Unit declared or paid to the holders of Partnership Common Units during the period commencing on the date of Closing and ending on the date a notice of redemption is received; and\n\n(iii)\n\nany Partnership Common Units redeemed after the Initial Post-Closing Period will be valued by the General Partner (which will be an affiliate of, and controlled by, Blackstone at\nsuch time) in good faith on the basis of such information as it considers, in its reasonable judgment, as appropriate.\n\nThe foregoing description of the Amendment is only a summary, does not purport to be complete and is qualified in its entirety\nby reference to the full text of the Amendment, which is filed as Exhibit 3.1 hereto, and is incorporated herein by reference.\n\nItem 7.01\n\nRegulation FD Disclosure.\n\nIntroduction; Relationship of NAV to Value of a REIT Share\n\nSubject to the satisfaction or waiver of all of the conditions to the closing of the Merger in the Merger Agreement, the Merger is expected to be\ncompleted on June 28, 2024. The Parent Parties have informed us that, following the Closing they intend to cause our General Partner to adopt a valuation policy (the \u201cValuation Policy\u201d) to be used by it in connection with the determination of the\nValue of a REIT Share. The Value of a REIT Share is utilized in calculating the Cash Amount, which is the amount in cash to be paid per Partnership Common Unit upon a Redemption of Partnership Common Units in accordance with the terms and\nconditions of the Partnership LPA.\n\nIn accordance with the Partnership LPA, following the consummation of the Merger (x) the Value with respect to a REIT Share on any Valuation Date"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "financing",
+     "other"
+    ],
+    "summary": "The 8-K discloses that Blackstone's affiliates are pursuing up to about $1.6 billion of additional debt financing, which may be incurred in Q3 2024. It also describes a planned distribution of about $6 to $10 per Partnership Common Unit from the closing financing, which reduces unit value, and an expected closing on June 28, 2024.",
+    "evidence": "the Parent Parties also have informed us that they currently are pursuing up to an additional approximately $1.6 billion of debt financing",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 8,
+    "input_tokens": 38206,
+    "output_tokens": 2416,
+    "cache_read_tokens": 26070,
+    "cost_usd": 0.006391,
+    "llm_seconds": 24.69,
+    "cached_calls": 0,
+    "wall_seconds": 26.16
+   }
+  },
+  {
+   "accession": "0000876661-24-000536",
+   "form": "25-NSE",
+   "filing_date": "2024-06-28",
+   "acceptance": "2024-06-28T14:20:45.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000087666124000536/0000876661-24-000536-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-031740",
+   "form": "POSASR",
+   "filing_date": "2024-06-28",
+   "acceptance": "2024-06-28T20:02:25.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124031740/0001140361-24-031740-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POSASR: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-031746",
+   "form": "S-8 POS",
+   "filing_date": "2024-06-28",
+   "acceptance": "2024-06-28T20:04:11.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124031746/0001140361-24-031746-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-031752",
+   "form": "S-8 POS",
+   "filing_date": "2024-06-28",
+   "acceptance": "2024-06-28T20:05:48.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124031752/0001140361-24-031752-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-031756",
+   "form": "S-8 POS",
+   "filing_date": "2024-06-28",
+   "acceptance": "2024-06-28T20:07:38.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124031756/0001140361-24-031756-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-031758",
+   "form": "S-8 POS",
+   "filing_date": "2024-06-28",
+   "acceptance": "2024-06-28T20:09:03.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124031758/0001140361-24-031758-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-031761",
+   "form": "POS AM",
+   "filing_date": "2024-06-28",
+   "acceptance": "2024-06-28T20:10:51.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124031761/0001140361-24-031761-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-032015",
+   "form": "8-K",
+   "filing_date": "2024-07-01",
+   "acceptance": "2024-07-01T21:26:05.000Z",
+   "role": "target",
+   "cik": "0001820877",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820877/000114036124032015/0001140361-24-032015-index.htm",
+   "filed_by": [
+    "Apartment Income REIT Corp.",
+    "Apartment Income REIT, L.P."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "ny20031796x7_ex3-1.htm",
+     "description": "EXHIBIT 3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "ny20031796x7_ex3-2.htm",
+     "description": "EXHIBIT 3.2"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "ny20031796x7_ex10-1.htm",
+     "description": "EXHIBIT 10.1"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "ny20031797x7_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "ny20031796x7_ex99-2.htm",
+     "description": "EXHIBIT 99.2"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "airc-20240628.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.DEF",
+     "filename": "airc-20240628_def.xml",
+     "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "airc-20240628_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "airc-20240628_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-032015-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ny20031796x7_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "1.02",
+    "2.01",
+    "2.03",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2024-06-28",
+     "quote": "This Current Report on Form 8-K is being filed in connection with the completion on June 28, 2024 (the \u201cClosing Date\u201d) of the previously announced transactions",
+     "section": "Section 8-K (main document) FORM 8-K (part 1/9)",
+     "source": {
+      "accession": "0001140361-24-032015",
+      "form": "8-K",
+      "filing_date": "2024-07-01",
+      "by": "update"
+     }
+    },
+    {
+     "field": "financing_status",
+     "name": "Financing",
+     "before": null,
+     "after": "Completed: Mortgage Borrowers obtained a $2,650,000,000 mortgage loan from a syndicate of lenders, with proceeds used to fund the merger consideration",
+     "quote": "caused certain subsidiaries of the Partnership (collectively, the \u201cMortgage Borrowers\u201d) to obtain a $2,650,000,000 mortgage loan (the \u201cMortgage Loan\u201d) from Wells Fargo Bank,",
+     "section": "Section 8-K (main document) FORM 8-K (part 2/9)",
+     "source": {
+      "accession": "0001140361-24-032015",
+      "form": "8-K",
+      "filing_date": "2024-07-01",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing",
+    "financing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Apartment Income REIT merger closed June 28, 2024, financed by $2,650,000,000 loan",
+     "what_changed": "The 8-K filed 2024-07-01 reports that the transactions were completed on June 28, 2024. Subsidiaries of the Partnership obtained a $2,650,000,000 mortgage loan from a syndicate of lenders, and the proceeds were used to fund the merger consideration.",
+     "so_what": "The deal has closed and the financing that funded the consideration is complete, so no timing or financing risk remains for the position."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Apartment Income REIT Corp.",
+      "buyer": null,
+      "announced": "2024-04-09"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-07-01",
+      "filed_by": [
+       "Apartment Income REIT Corp.",
+       "Apartment Income REIT, L.P."
+      ]
+     },
+     "events": [
+      "closing",
+      "financing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2024-06-28",
+       "quote": "This Current Report on Form 8-K is being filed in connection with the completion on June 28, 2024 (the \u201cClosing Date\u201d) of the previously announced transactions"
+      },
+      {
+       "field": "Financing",
+       "before": "not stated",
+       "after": "Completed: Mortgage Borrowers obtained a $2,650,000,000 mortgage loan from a syndicate of lenders, with proceeds used to fund the merger consideration",
+       "quote": "caused certain subsidiaries of the Partnership (collectively, the \u201cMortgage Borrowers\u201d) to obtain a $2,650,000,000 mortgage loan (the \u201cMortgage Loan\u201d) from Wells Fargo Bank,"
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing",
+      "financing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2024-06-28",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) FORM 8-K (part 1/9)",
+      "quote": "This Current Report on Form 8-K is being filed in connection with the completion on June 28, 2024 (the \u201cClosing Date\u201d) of the previously announced transactions",
+      "reasons": []
+     },
+     "financing_status": {
+      "value": "Completed: Mortgage Borrowers obtained a $2,650,000,000 mortgage loan from a syndicate of lenders, with proceeds used to fund the merger consideration",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) FORM 8-K (part 2/9)",
+      "quote": "caused certain subsidiaries of the Partnership (collectively, the \u201cMortgage Borrowers\u201d) to obtain a $2,650,000,000 mortgage loan (the \u201cMortgage Loan\u201d) from Wells Fargo Bank,",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) FORM 8-K (part 1/9)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\n\nDate of Report (Date of Earliest Event Reported): June 28, 2024\n\nAPARTMENT INCOME REIT CORP.\n\n(Apartment Income REIT LLC, as successor by conversion to Apartment Income REIT Corp.)\n\nAPARTMENT INCOME REIT, L.P.\n\n(Exact name of registrant as specified in its charter)\n\nMaryland (Apartment\nIncome REIT Corp.)\n\n001-39686\n\n84-1299717\n\nDelaware (Apartment\nIncome REIT, L.P.)\n\n000-24497\n\n84-1275621\n\n(State or other jurisdiction\n\nof incorporation)\n\n(Commission\n\nFile No.)\n\n(I.R.S. Employer\n\nIdentification No.)\n\n345 Park Avenue,\n\nNew York, New York\n\n10154\n\n(Address of principal executive offices)\n\n(Zip Code)\n\n(212) 583-5000\n\nRegistrant\u2019s telephone number, including area code\n\n4582 South Ulster Street, Suite 1700, Denver, Colorado 80237\n\n(Former name or former address, if changed since last report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under\nany of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class:\n\nTrading Symbol\n\nName of each exchange on which registered:\n\nApartment Income REIT Corp. Class A Common Stock\n\nAIRC\n\nNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405\nof this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or\nrevised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nIntroductory Note\n\nThis Current Report on Form 8-K is being filed in connection with the completion on June 28, 2024 (the \u201cClosing Date\u201d) of the previously announced transactions contemplated by that certain Agreement and Plan of Merger, dated as of April 7, 2024 (the \u201cMerger Agreement\u201d), by and among Apartment Income REIT Corp., a Maryland corporation (the \u201cCompany\u201d), Apex Purchaser LLC, a Delaware limited liability company (\u201cBuyer 1\u201d), Aries Purchaser LLC, a Delaware limited liability\ncompany (\u201cBuyer 2\u201d), Astro Purchaser LLC, a Delaware limited liability company (\u201cBuyer\n\n3\u201d and, together with Buyer 1 and Buyer 2, collectively, the \u201cParent Entities\u201d), and Astro Merger Sub, Inc., a Maryland corporation and a wholly\nowned subsidiary of the Parent Entities (\u201cMerger Sub\u201d and, together with the Parent Entities, the \u201cParent Parties\u201d). The Parent Parties are affiliates of Blackstone Real Estate Partners X L.P., which is an affiliate of Blackstone Inc. (\u201cBlackstone\u201d).\n\nPursuant to the terms and subject to the conditions set forth in the Merger Agreement, Merger Sub merged with and into the Company (the \u201cMerger\u201d) at the closing"
+     },
+     "D1-2": {
+      "label": "Section 8-K (main document) FORM 8-K (part 2/9)",
+      "text": "(the \u201cClosing\u201d) of the Merger, with the Company surviving, and the separate existence of Merger Sub ceasing. As a result of the Merger and the other transactions\ndescribed herein, the Company became a subsidiary of the Parent Entities.\n\nItem 1.01\n\nEntry Into a Material Definitive Agreement.\n\nIn connection with the completion of the Merger, the Company\u2019s operating partnership, Apartment Income REIT, L.P., a\nDelaware limited partnership (the \u201cPartnership\u201d) caused certain subsidiaries of the Partnership (collectively, the \u201cMortgage Borrowers\u201d) to obtain a $2,650,000,000 mortgage loan (the \u201cMortgage Loan\u201d) from Wells Fargo Bank,\nNational Association, Bank of Montreal, Morgan Stanley Mortgage Capital Holdings LLC, Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Financial Corporation, JPMorgan Chase Bank, National Association, Barclays Bank plc, Goldman Sachs Bank USA, Bank of America, N.A., and Deutsche Bank\nAG, New York Branch (together with their successors and assigns, the \u201cLenders\u201d). The Mortgage Loan is secured by first-priority, cross-collateralized mortgage\nliens on certain of the Company\u2019s properties located in California, Colorado, Georgia, Maryland, Massachusetts, Minnesota, North Carolina, Pennsylvania and the District of Columbia, related personal property, reserves, a pledge of all income received\nby the Mortgage Borrowers with respect to such properties, a pledge of one hundred percent (100%) of the limited liability company interests in certain Mortgage Borrowers, and a security interest in deposit accounts held by certain Mortgage Borrowers.\n\nThe proceeds from the Mortgage Loan were or will be used, among other things, to (i) fund the consideration for the\nMerger, (ii) pay for certain costs and expenses relating to (a) the transactions in connection with the Merger and incurred in connection with the closing of the Mortgage Loan, and (b) the operation of the properties (including, without limitation,\ncarrying costs with respect to the properties and funding working capital requirements of the properties), and (iii) establish reserves, including certain reserves required to be established under the terms of the Mortgage Loan.\n\nThe initial interest rate on the Mortgage Loan is equal to one month term SOFR, plus a margin rate of 2.00% (the \u201cSpread\u201d).\n\nThe Mortgage Loan is scheduled to mature on June 26, 2026, with an option for the Mortgage Borrowers to extend the\ninitial term for two one-year extension terms, subject to certain conditions.\n\nThe Mortgage Loan contains various representations and warranties, as well as certain financial, operating and other\ncovenants that will, among other things, limit the Mortgage Borrowers\u2019 ability to:\n\n\u2022\n\nincur additional secured or unsecured indebtedness;\n\n\u2022\n\nmake cash distributions at any time that the debt yield, representing the quotient (expressed as a percentage) calculated by\ndividing the annualized net operating income of the properties subject to the Mortgage Loan by the outstanding principal amount of the indebtedness under such Mortgage Loan, is less than 6.25% for the Mortgage Loan for two consecutive\ncalendar quarters; provided, however, regardless of the debt yield;\n\n\u2022\n\nmake investments or acquisitions;\n\n\u2022\n\nuse assets as security in other transactions; and\n\n\u2022\n\nguarantee other indebtedness.\n\nDefaults under the Mortgage Loan include, among other things, the failure to pay interest or principal when due,"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing",
+     "financing"
+    ],
+    "summary": "The merger closed on June 28, 2024, with Merger Sub merging into Apartment Income REIT Corp. and the company becoming a subsidiary of Blackstone-affiliated Parent Entities, and the filing also discloses a $2.65 billion mortgage loan used to fund the merger consideration.",
+    "evidence": "the completion on June 28, 2024 (the \u201cClosing Date\u201d) of the previously announced transactions contemplated by that certain Agreement and Plan of Merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 32393,
+    "output_tokens": 2495,
+    "cache_read_tokens": 18576,
+    "cost_usd": 0.006927,
+    "llm_seconds": 21.66,
+    "cached_calls": 0,
+    "wall_seconds": 24.37
+   }
+  }
+ ],
+ "totals": {
+  "filings": 29,
+  "to_model": 18,
+  "relevant": 13,
+  "action": 0,
+  "info": 13,
+  "notes": 7,
+  "llm_calls": 89,
+  "cost_usd": 0.065086,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 18,
+    "cost_usd": 0.014922
+   },
+   "update": {
+    "calls": 64,
+    "cost_usd": 0.024182
+   },
+   "note": {
+    "calls": 7,
+    "cost_usd": 0.025982
+   }
+  },
+  "llm_seconds": 280.3,
+  "base_cost_usd": 0
+ }
+}

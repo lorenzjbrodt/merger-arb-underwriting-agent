@@ -1,0 +1,3165 @@
+{
+ "deal_id": "E18",
+ "company": "89bio, Inc.",
+ "cik": "0001785173",
+ "announce_date": "2025-09-18",
+ "end": "2025-10-30",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 295.2,
+ "entry": {
+  "deal": "E18",
+  "target_cik": "0001785173",
+  "buyer_ciks": [],
+  "target": "89bio, Inc.",
+  "buyer": "Roche Holdings, Inc.",
+  "announce_date": "2025-09-18",
+  "last_accession": {
+   "0001785173": "0001193125-25-259069"
+  },
+  "last_check": "2026-11-26T18:02:42",
+  "stage": "agreement",
+  "base": {
+   "slug": "ETNB_2025-09-18",
+   "accession": "0001193125-25-206747",
+   "sic": "2834",
+   "fiscal_year_end": "1231",
+   "ticker": "ETNB",
+   "deal_value_usd": 2150469625.0,
+   "unaffected_price": null,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 18,
+    "fail": 0,
+    "missing": 0,
+    "not_stated": 8,
+    "given": 18,
+    "pass_rate": 1.0
+   },
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 194898,
+    "output_tokens": 10714,
+    "cache_read_tokens": 161854,
+    "cost_usd": 0.011105,
+    "llm_seconds": 56.28,
+    "cached_calls": 9,
+    "wall_seconds": 0.09
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "Roche Holdings, Inc.",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Holdings, Inc., a Delaware corporation (\u201cParent\u201d), (ii) Bluefin Merger Subsidiary, Inc.",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2025-09-17",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "dated as of September 17, 2025, is by and among (i) Roche",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 14.5,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "a price per Share of $14.50 net to the seller in cash",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 14.5,
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "a price per Share of $14.50 net to the seller in cash",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "mixed",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "a price per Share of $14.50 net to the seller in cash",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": "Up to $6.00 per share in aggregate in cash, payable on milestones",
+    "status": "pass",
+    "section_id": "PR-2",
+    "section_label": "Press release",
+    "quote": "non-tradeable CVR to receive up to an aggregate of $6.00 per share in cash, payable upon achievement of the specified milestones",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "tender_offer",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "it is proposed that Merger Sub shall commence a tender offer (the \u201cOffer\u201d)",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": false,
+    "status": "pass",
+    "section_id": "2.5",
+    "section_label": "Section 2.5 Merger Without Meeting of Stockholders",
+    "quote": "without a vote by the holders of the Shares, in accordance with Section 251(h) of the DGCL",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": false,
+    "status": "pass",
+    "section_id": "5.8",
+    "section_label": "Section 5.8 Vote/Approval Required",
+    "quote": "No vote or consent of the holders of any class or series of capital stock of Parent is necessary to approve this Agreement",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "EXA",
+    "section_label": "Exhibit A",
+    "quote": "(b) the applicable waiting period under the HSR Act (and any extensions thereof) applicable to the acquisition by Merger Sub of Shares pursuant to the Offer",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "Merger Sub shall not be required to accept for payment",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "EXA",
+    "section_label": "Exhibit A",
+    "quote": "Merger Sub shall not be required to accept for payment",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "Merger Sub shall not be required to accept for payment",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 79900000.0,
+    "status": "pass",
+    "section_id": "8.3",
+    "section_label": "Section 8.3 Fees and Expenses",
+    "quote": "the Company shall pay to Parent a fee of $79,900,000 (the \u201cCompany Termination Fee\u201d)",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": 79900000.0,
+    "status": "pass",
+    "section_id": "8.3-p2",
+    "section_label": "Section 8.3 Fees and Expenses",
+    "quote": "Parent shall pay or cause to be paid to the Company a fee of $79,900,000 (the \u201cParent Termination Fee\u201d)",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": "Termination by Company or Parent under Section 8.1(b)(i) (Outside Date) or 8.1(b)(iii) (final non-appealable Restraint) when all Offer Conditions other than HSR/antitrust conditions are satisfied and the Company is not in material breach",
+    "status": "pass",
+    "section_id": "8.3-p2",
+    "section_label": "Section 8.3 Fees and Expenses",
+    "quote": "In the event that the Company or Parent terminates this Agreement pursuant to Section 8.1(b)(i) or Section 8.1(b)(iii) and all of the Offer Conditions",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2026-03-17",
+    "status": "pass",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination",
+    "quote": "the Acceptance Time shall not have occurred on or before March 17, 2026 (the \u201cOutside Date\u201d)",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "Extendable by either Parent or the Company for up to two additional 120-day periods, if on the Outside Date all Offer Conditions other than HSR/antitrust-related conditions are satisfied or waived",
+    "status": "pass",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination",
+    "quote": "the Outside Date may be extended by either Parent or the Company for up to two additional 120-day periods",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "in the fourth quarter of 2025",
+    "status": "pass",
+    "section_id": "PR-3",
+    "section_label": "Press release",
+    "quote": "currently expected to take place in the fourth quarter of 2025",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.12",
+    "section_label": "Section 9.12 Specific Performance",
+    "quote": "shall be entitled to specific performance of the terms hereof, including an injunction or injunctions",
+    "source": {
+     "accession": "0001193125-25-206747",
+     "form": "8-K",
+     "filing_date": "2025-09-18",
+     "by": "base run"
+    }
+   },
+   "tender_expiration": {
+    "value": "2025-10-29",
+    "status": "pass",
+    "section_id": "D2-1",
+    "section_label": "EX-99.(A)(1)(A) (part 1/110)",
+    "quote": "THE OFFER AND WITHDRAWAL RIGHTS EXPIRE AT ONE MINUTE AFTER 11:59 P.M., NEW YORK CITY TIME, ON OCTOBER 29, 2025, UNLESS THE OFFER IS EXTENDED OR EARLIER TERMINATED.",
+    "source": {
+     "accession": "0001193125-25-226730",
+     "form": "SC TO-T",
+     "filing_date": "2025-10-01",
+     "by": "update"
+    }
+   },
+   "approvals_received": {
+    "value": [
+     "HSR waiting period expired"
+    ],
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/4)",
+    "quote": "the waiting period under the HSR Act applicable to the Offer expired. Accordingly, the Regulatory Condition has been satisfied.",
+    "source": {
+     "accession": "0001193125-25-257567",
+     "form": "SC TO-T/A",
+     "filing_date": "2025-10-30",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2025-10-30",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+    "quote": "Accordingly, the Merger closed on October 30, 2025, with Merger Sub merging with and into 89bio",
+    "source": {
+     "accession": "0001193125-25-257605",
+     "form": "SC 14D9/A",
+     "filing_date": "2025-10-30",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2025-10-30",
+   "closing_date": "2025-10-30"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2025-10-30",
+   "prose": {
+    "headline": "Roche's 89bio acquisition closed on October 30, 2025",
+    "what_changed": "89bio's SC 14D9/A, filed 2025-10-30, states that the Merger closed on October 30, 2025, with Merger Sub merging with and into 89bio. Earlier the closing date was not stated; the company had guided to closing in the fourth quarter of 2025, and our forecast was 2025-11-04.",
+    "so_what": "The deal is complete and closed ahead of our forecast date, so there is no remaining timing or spread exposure on the $14.50 offer value."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2025-09-18",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001193125-25-206747",
+   "form": "8-K",
+   "filing_date": "2025-09-18",
+   "acceptance": "2025-09-18T10:08:11.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525206747/0001193125-25-206747-index.htm",
+   "filed_by": [
+    "89bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "d143212dex21.htm",
+     "description": "EX-2.1"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "d143212dex101.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "d143212dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "etnb-20250917.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "etnb-20250917_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "etnb-20250917_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g143212dsp149.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-206747-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d143212d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 18,
+     "fail": 0,
+     "missing": 0,
+     "not_stated": 8,
+     "given": 18,
+     "pass_rate": 1.0
+    },
+    "slug": "ETNB_2025-09-18",
+    "cached_calls": 9,
+    "base_cost_usd": 0.011105,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "89bio entered into a merger agreement with Roche (via Roche Holdings and Bluefin Merger Subsidiary) at $14.50 cash plus a CVR worth up to $6.00 per share, to be completed by a tender offer followed by a merger.",
+    "evidence": "On September 17, 2025, 89bio, Inc., a Delaware corporation (the \u201cCompany\u201d or \u201c89bio\u201d), entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), by and among the Company, Roche Holdings, Inc., a Delaware corporation (\u201cParent\u201d)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "Roche Holdings, Inc.",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Holdings, Inc., a Delaware corporation (\u201cParent\u201d), (ii) Bluefin Merger Subsidiary, Inc."
+    },
+    "agreement_date": {
+     "value": "2025-09-17",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "dated as of September 17, 2025, is by and among (i) Roche"
+    },
+    "offer_price_per_share": {
+     "value": 14.5,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "a price per Share of $14.50 net to the seller in cash"
+    },
+    "cash_per_share": {
+     "value": 14.5,
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "a price per Share of $14.50 net to the seller in cash"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "mixed",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "a price per Share of $14.50 net to the seller in cash"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": "Up to $6.00 per share in aggregate in cash, payable on milestones",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "non-tradeable CVR to receive up to an aggregate of $6.00 per share in cash, payable upon achievement of the specified milestones"
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "tender_offer",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "it is proposed that Merger Sub shall commence a tender offer (the \u201cOffer\u201d)"
+    },
+    "target_shareholder_vote": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 2.5 Merger Without Meeting of Stockholders",
+     "quote": "without a vote by the holders of the Shares, in accordance with Section 251(h) of the DGCL"
+    },
+    "acquirer_shareholder_vote": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 5.8 Vote/Approval Required",
+     "quote": "No vote or consent of the holders of any class or series of capital stock of Parent is necessary to approve this Agreement"
+    },
+    "hsr_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Exhibit A",
+     "quote": "(b) the applicable waiting period under the HSR Act (and any extensions thereof) applicable to the acquisition by Merger Sub of Shares pursuant to the Offer"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "Merger Sub shall not be required to accept for payment"
+    },
+    "cfius_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Exhibit A",
+     "quote": "Merger Sub shall not be required to accept for payment"
+    },
+    "sector_regulators": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "Merger Sub shall not be required to accept for payment"
+    },
+    "financing_condition": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "target_termination_fee_usd": {
+     "value": 79900000.0,
+     "status": "pass",
+     "section_label": "Section 8.3 Fees and Expenses",
+     "quote": "the Company shall pay to Parent a fee of $79,900,000 (the \u201cCompany Termination Fee\u201d)"
+    },
+    "reverse_termination_fee_usd": {
+     "value": 79900000.0,
+     "status": "pass",
+     "section_label": "Section 8.3 Fees and Expenses",
+     "quote": "Parent shall pay or cause to be paid to the Company a fee of $79,900,000 (the \u201cParent Termination Fee\u201d)"
+    },
+    "reverse_fee_trigger": {
+     "value": "Termination by Company or Parent under Section 8.1(b)(i) (Outside Date) or 8.1(b)(iii) (final non-appealable Restraint) when all Offer Conditions other than HSR/antitrust conditions are satisfied and the Company is not in material breach",
+     "status": "pass",
+     "section_label": "Section 8.3 Fees and Expenses",
+     "quote": "In the event that the Company or Parent terminates this Agreement pursuant to Section 8.1(b)(i) or Section 8.1(b)(iii) and all of the Offer Conditions"
+    },
+    "outside_date": {
+     "value": "2026-03-17",
+     "status": "pass",
+     "section_label": "Section 8.1 Termination",
+     "quote": "the Acceptance Time shall not have occurred on or before March 17, 2026 (the \u201cOutside Date\u201d)"
+    },
+    "outside_date_extension": {
+     "value": "Extendable by either Parent or the Company for up to two additional 120-day periods, if on the Outside Date all Offer Conditions other than HSR/antitrust-related conditions are satisfied or waived",
+     "status": "pass",
+     "section_label": "Section 8.1 Termination",
+     "quote": "the Outside Date may be extended by either Parent or the Company for up to two additional 120-day periods"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "in the fourth quarter of 2025",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "currently expected to take place in the fourth quarter of 2025"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.12 Specific Performance",
+     "quote": "shall be entitled to specific performance of the terms hereof, including an injunction or injunctions"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-18",
+    "forecast_close": "2025-11-04",
+    "forecast_days": 46.6,
+    "remaining_days": 46.6,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 14.5,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6924,
+    "output_tokens": 633,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001109,
+    "llm_seconds": 4.54,
+    "cached_calls": 0,
+    "wall_seconds": 5.63
+   }
+  },
+  {
+   "accession": "0001193125-25-206755",
+   "form": "SC14D9C",
+   "filing_date": "2025-09-18",
+   "acceptance": "2025-09-18T10:12:33.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525206755/0001193125-25-206755-index.htm",
+   "filed_by": [
+    "89bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d33700dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g33700dsp4.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This Schedule 14D-9C is an internal CEO email to 89bio employees on the announcement day that repeats the already-announced Roche deal terms ($14.50 cash plus a CVR of up to $6.00, tender offer by October 1, 2025), so it adds no new deal event.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5087,
+    "output_tokens": 642,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000884,
+    "llm_seconds": 5.13,
+    "cached_calls": 0,
+    "wall_seconds": 5.14
+   }
+  },
+  {
+   "accession": "0001193125-25-206780",
+   "form": "SC TO-C",
+   "filing_date": "2025-09-18",
+   "acceptance": "2025-09-18T10:39:49.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525206780/0001193125-25-206780-index.htm",
+   "filed_by": [
+    "ROCHE HOLDINGS INC"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d933625dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "d933625dex992.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g933625dsp2a.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Roche's pre-commencement SC TO-C filing furnishes the September 18, 2025 press release and Q&A announcing the definitive agreement to acquire 89bio for $14.50 per share in cash plus a CVR of up to $6.00 per share, with a tender offer to follow.",
+    "evidence": "Roche to acquire 89bio for US$14.50 per share in cash at closing, representing a total equity value of approximately US$2.4 billion.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-18",
+    "forecast_close": "2025-11-04",
+    "forecast_days": 46.6,
+    "remaining_days": 46.6,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 14.5,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6730,
+    "output_tokens": 600,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001068,
+    "llm_seconds": 4.42,
+    "cached_calls": 0,
+    "wall_seconds": 4.45
+   }
+  },
+  {
+   "accession": "0001193125-25-207470",
+   "form": "SC TO-C",
+   "filing_date": "2025-09-18",
+   "acceptance": "2025-09-18T20:30:11.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525207470/0001193125-25-207470-index.htm",
+   "filed_by": [
+    "ROCHE HOLDINGS INC"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d10197dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "d10197dex992.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g10197g0918225258549.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g10197g0918230039192.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g10197g0918230039348.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g10197g0918230039442.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g10197g0918230039520.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g10197g0918230039614.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g10197g0918230039692.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Roche's same-day X and LinkedIn posts, filed as SC TO-C preliminary communications, announce the definitive merger agreement with 89bio, with the tender offer not yet commenced and no new deal terms disclosed.",
+    "evidence": "Excited to announce that we entered into a definitive merger agreement with 89bio, a key step in tackling Metabolic Dysfunction-Associated Steatohepatitis (MASH)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-18",
+    "forecast_close": "2025-11-04",
+    "forecast_days": 46.6,
+    "remaining_days": 46.6,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 14.5,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6767,
+    "output_tokens": 925,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001235,
+    "llm_seconds": 5.79,
+    "cached_calls": 0,
+    "wall_seconds": 5.82
+   }
+  },
+  {
+   "accession": "0001193125-25-207747",
+   "form": "SC14D9C",
+   "filing_date": "2025-09-19",
+   "acceptance": "2025-09-19T00:52:33.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525207747/0001193125-25-207747-index.htm",
+   "filed_by": [
+    "89bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d16164dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "d16164dex992.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g16164g08a01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g16164g0919033448624.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g16164g0919033504281.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g16164g11a01.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This SC14D9C files two LinkedIn posts from 89bio and its CEO dated September 18, 2025, the announcement day. They repeat the merger agreement, the Roche acquisition and the $14.50 cash plus CVR terms already public, and add no new deal terms, timing or conditions.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4668,
+    "output_tokens": 386,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000703,
+    "llm_seconds": 3.61,
+    "cached_calls": 0,
+    "wall_seconds": 3.63
+   }
+  },
+  {
+   "accession": "0001193125-25-215786",
+   "form": "SC14D9C",
+   "filing_date": "2025-09-24",
+   "acceptance": "2025-09-24T21:15:51.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525215786/0001193125-25-215786-index.htm",
+   "filed_by": [
+    "89bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d949184dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g949184g0923073914094.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This SC14D9C filing attaches an employee FAQ that restates the already-announced terms ($14.50 cash plus a CVR up to $6.00, a tender offer, and expected Q4 2025 closing) and reports no new development in the deal.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5077,
+    "output_tokens": 305,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000714,
+    "llm_seconds": 3.39,
+    "cached_calls": 0,
+    "wall_seconds": 3.41
+   }
+  },
+  {
+   "accession": "0001193125-25-226730",
+   "form": "SC TO-T",
+   "filing_date": "2025-10-01",
+   "acceptance": "2025-10-01T20:01:57.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525226730/0001193125-25-226730-index.htm",
+   "filed_by": [
+    "ROCHE HOLDINGS INC"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(1)(A)",
+     "filename": "d14333dex99a1a.htm",
+     "description": "EX-99.(A)(1)(A)"
+    },
+    {
+     "type": "EX-99.(A)(1)(B)",
+     "filename": "d14333dex99a1b.htm",
+     "description": "EX-99.(A)(1)(B)"
+    },
+    {
+     "type": "EX-99.(A)(1)(C)",
+     "filename": "d14333dex99a1c.htm",
+     "description": "EX-99.(A)(1)(C)"
+    },
+    {
+     "type": "EX-99.(A)(1)(D)",
+     "filename": "d14333dex99a1d.htm",
+     "description": "EX-99.(A)(1)(D)"
+    },
+    {
+     "type": "EX-99.(A)(1)(E)",
+     "filename": "d14333dex99a1e.htm",
+     "description": "EX-99.(A)(1)(E)"
+    },
+    {
+     "type": "EX-99.(A)(1)(F)",
+     "filename": "d14333dex99a1f.htm",
+     "description": "EX-99.(A)(1)(F)"
+    },
+    {
+     "type": "EX-99.(D)(3)",
+     "filename": "d14333dex99d3.htm",
+     "description": "EX-99.(D)(3)"
+    },
+    {
+     "type": "EX-99.(D)(4)",
+     "filename": "d14333dex99d4.htm",
+     "description": "EX-99.(D)(4)"
+    },
+    {
+     "type": "EX-FILING FEES",
+     "filename": "d14333dexfilingfees.htm",
+     "description": "EX-FILING FEES"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g14333g01a06.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g14333g01b72.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g14333g06k06.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g14333g77k77.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R2.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R3.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-226730-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d14333dexfilingfees_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "tender_expiration",
+     "name": "Tender offer expires",
+     "before": null,
+     "after": "2025-10-29",
+     "quote": "THE OFFER AND WITHDRAWAL RIGHTS EXPIRE AT ONE MINUTE AFTER 11:59 P.M., NEW YORK CITY TIME, ON OCTOBER 29, 2025, UNLESS THE OFFER IS EXTENDED OR EARLIER TERMINATED.",
+     "section": "EX-99.(A)(1)(A) (part 1/110)",
+     "source": {
+      "accession": "0001193125-25-226730",
+      "form": "SC TO-T",
+      "filing_date": "2025-10-01",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Roche launches 89bio tender offer, expiring October 29, 2025",
+     "what_changed": "Roche Holdings filed its SC TO-T on 2025-10-01, setting the tender offer to expire at one minute after 11:59 p.m. New York City time on 2025-10-29, unless extended or terminated earlier. The expiration date was previously not stated, and the offer value remains $14.50.",
+     "so_what": "The forecast close stays at 2025-11-04 and the stated expected closing remains the fourth quarter of 2025, so timing is unchanged and the filing is informational; no price or spread is available in the facts."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "89bio, Inc.",
+      "buyer": "Roche Holdings, Inc.",
+      "announced": "2025-09-18"
+     },
+     "filing": {
+      "form": "SC TO-T",
+      "filed": "2025-10-01",
+      "filed_by": [
+       "ROCHE HOLDINGS INC"
+      ]
+     },
+     "events": [
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Tender offer expires",
+       "before": "not stated",
+       "after": "2025-10-29",
+       "quote": "THE OFFER AND WITHDRAWAL RIGHTS EXPIRE AT ONE MINUTE AFTER 11:59 P.M., NEW YORK CITY TIME, ON OCTOBER 29, 2025, UNLESS THE OFFER IS EXTENDED OR EARLIER TERMINATED."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-11-04",
+      "price": null,
+      "offer_value": "$14.50",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-11-04",
+      "price": null,
+      "offer_value": "$14.50",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": "2025-10-29",
+      "status": "pass",
+      "section_label": "EX-99.(A)(1)(A) (part 1/110)",
+      "quote": "THE OFFER AND WITHDRAWAL RIGHTS EXPIRE AT ONE MINUTE AFTER 11:59 P.M., NEW YORK CITY TIME, ON OCTOBER 29, 2025, UNLESS THE OFFER IS EXTENDED OR EARLIER TERMINATED.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D2-1": {
+      "label": "EX-99.(A)(1)(A) (part 1/110)",
+      "text": "EX-99.(a)(1)(A)\n\nExhibit (a)(1)(A)\n\nOffer to Purchase for Cash\n\nAll Outstanding Shares of Common Stock\n\nof\n\n89bio, Inc.\n\nat\n\n$14.50 per share in\ncash, plus one non-tradeable contingent value right per share representing the right to receive certain contingent payments of up to an aggregate amount of $6.00 per share in cash, upon the achievement of\nspecified milestones on or prior to the applicable milestone outside dates\n\nby\n\nBluefin Merger Subsidiary, Inc.,\n\na wholly owned subsidiary of\n\nRoche Holdings, Inc.\n\nTHE OFFER AND WITHDRAWAL RIGHTS EXPIRE AT ONE MINUTE AFTER 11:59 P.M., NEW YORK CITY TIME, ON OCTOBER 29, 2025,\nUNLESS THE OFFER IS EXTENDED OR EARLIER TERMINATED.\n\nTHIS OFFER IS BEING MADE PURSUANT TO THE AGREEMENT AND PLAN OF MERGER (AS\nMAY BE AMENDED OR SUPPLEMENTED FROM TIME TO TIME, THE \u201cMERGER AGREEMENT\u201d), DATED AS OF SEPTEMBER 17, 2025, AMONG ROCHE HOLDINGS, INC., A DELAWARE CORPORATION (\u201cPARENT\u201d), BLUEFIN MERGER SUBSIDIARY, INC., A\nDELAWARE CORPORATION AND A WHOLLY OWNED SUBSIDIARY OF PARENT (\u201cOFFEROR\u201d), AND 89BIO, INC., A DELAWARE CORPORATION (\u201c89BIO\u201d). OFFEROR IS OFFERING TO PURCHASE ALL OF THE OUTSTANDING SHARES OF COMMON STOCK, PAR\nVALUE $0.001 PER SHARE (THE \u201cSHARES\u201d), OF 89BIO FOR (I) $14.50 PER SHARE, IN CASH, WITHOUT INTEREST (THE \u201cCLOSING AMOUNT\u201d) LESS ANY REQUIRED WITHHOLDING TAXES, PLUS (II) ONE\nNON-TRADEABLE CONTINGENT VALUE RIGHT PER SHARE (EACH, A \u201cCVR\u201d), REPRESENTING THE RIGHT TO RECEIVE CERTAIN CONTINGENT PAYMENTS OF UP TO AN AGGREGATE AMOUNT OF $6.00 PER SHARE IN CASH, WITHOUT\nINTEREST LESS ANY REQUIRED WITHHOLDING TAXES, UPON THE ACHIEVEMENT OF SPECIFIED MILESTONES ON OR PRIOR TO THE APPLICABLE MILESTONE OUTSIDE DATES IN ACCORDANCE WITH THE TERMS AND CONDITIONS SET FORTH IN THE CONTINGENT VALUE RIGHTS AGREEMENT (THE\n\u201cCVR AGREEMENT\u201d) TO BE ENTERED INTO WITH A DULY QUALIFIED RIGHTS AGENT (THE \u201cRIGHTS AGENT\u201d) MUTUALLY AGREEABLE TO PARENT AND 89BIO (THE CLOSING AMOUNT PLUS ONE CVR, COLLECTIVELY, OR ANY GREATER AMOUNT PER\nSHARE AS MAY BE PAID PURSUANT TO THE OFFER, BEING HEREINAFTER REFERRED TO AS THE \u201cOFFER PRICE\u201d), UPON THE TERMS AND SUBJECT TO THE CONDITIONS SET FORTH IN THIS OFFER TO PURCHASE AND THE RELATED LETTER OF TRANSMITTAL (WHICH,\nTOGETHER WITH THIS OFFER TO PURCHASE, AS EACH MAY BE AMENDED OR SUPPLEMENTED FROM TIME TO TIME, COLLECTIVELY CONSTITUTE THE \u201cOFFER\u201d). UNDER NO CIRCUMSTANCES WILL WE PAY INTEREST ON THE CONSIDERATION PAID FOR SHARES PURSUANT TO THE\nOFFER, REGARDLESS OF ANY EXTENSION OF THE OFFER OR ANY DELAY IN MAKING SUCH PAYMENT. THE MERGER AGREEMENT PROVIDES THAT, SUBJECT TO THE SATISFACTION OF THE CONDITIONS IN THE MERGER AGREEMENT, AS SOON AS PRACTICABLE FOLLOWING THE CONSUMMATION OF THE\nOFFER, OFFEROR WILL BE MERGED WITH AND INTO 89BIO, WITH 89BIO CONTINUING AS THE\n\ni\n\nSURVIVING CORPORATION AND BECOMING A WHOLLY OWNED SUBSIDIARY OF PARENT (THE \u201cMERGER\u201d), WITHOUT A VOTE OF THE STOCKHOLDERS OF 89BIO IN ACCORDANCE WITH SECTION 251(H) OF THE\nDELAWARE GENERAL CORPORATION LAW (THE \u201cDGCL\u201d).\n\nTHE BOARD OF DIRECTORS OF 89BIO HAS DULY AND UNANIMOUSLY\n(I) DETERMINED THAT THE TRANSACTIONS CONTEMPLATED BY THE MERGER AGREEMENT INCLUDING THE OFFER, THE MERGER AND THE CVR AGREEMENT, ARE ADVISABLE AND FAIR TO, AND IN THE BEST INTERESTS OF, 89BIO AND ITS STOCKHOLDERS, (II) APPROVED AND"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Roche's subsidiary Bluefin Merger Subsidiary commenced the cash tender offer for 89bio at $14.50 per share plus one non-tradeable CVR worth up to $6.00, with the offer set to expire October 29, 2025. The terms match the announced deal, and the CVR agreement and rights agent are still to be finalized.",
+    "evidence": "AT ONE MINUTE AFTER 11:59 P.M., NEW YORK CITY TIME, ON OCTOBER 29, 2025, UNLESS THE OFFER IS EXTENDED OR EARLIER TERMINATED.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-10-01",
+    "forecast_close": "2025-11-04",
+    "forecast_days": 46.6,
+    "remaining_days": 33.6,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 14.5,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 183689,
+    "output_tokens": 4091,
+    "cache_read_tokens": 146144,
+    "cost_usd": 0.012318,
+    "llm_seconds": 41.77,
+    "cached_calls": 0,
+    "wall_seconds": 55.65
+   }
+  },
+  {
+   "accession": "0001193125-25-226874",
+   "form": "SC 14D9",
+   "filing_date": "2025-10-01",
+   "acceptance": "2025-10-01T20:45:15.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525226874/0001193125-25-226874-index.htm",
+   "filed_by": [
+    "89bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(E)(2)",
+     "filename": "d947997dex99e2.htm",
+     "description": "EX-99.(E)(2)"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g947997g01a01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g947997g02a02.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "89bio's Schedule 14D-9 recommendation statement responds to Roche's tender offer, filed the same day as the Schedule TO, for all outstanding shares at $14.50 in cash plus one non-tradeable CVR worth up to $6.00, under a merger agreement dated September 17, 2025.",
+    "evidence": "The Schedule TO relates to the tender offer to purchase all of the outstanding Shares at a per Share offer price of (i) $14.50 in cash, without interest",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-10-01",
+    "forecast_close": "2025-11-04",
+    "forecast_days": 46.6,
+    "remaining_days": 33.6,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 14.5,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 166798,
+    "output_tokens": 3696,
+    "cache_read_tokens": 138145,
+    "cost_usd": 0.006809,
+    "llm_seconds": 38.72,
+    "cached_calls": 0,
+    "wall_seconds": 69.53
+   }
+  },
+  {
+   "accession": "0000902664-25-004297",
+   "form": "SCHEDULE 13D",
+   "filing_date": "2025-10-03",
+   "acceptance": "2025-10-03T20:01:19.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000090266425004297/0000902664-25-004297-index.htm",
+   "filed_by": [
+    "Adage Capital Management, L.P."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99",
+     "filename": "p25-2100schedulea.htm",
+     "description": "SCHEDULE A"
+    },
+    {
+     "type": "EX-99",
+     "filename": "p25-2100scheduleb.htm",
+     "description": "SCHEDULE B"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "p25-2100exhibit99_1.htm",
+     "description": "JOINT FILING AGREEMENT"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Adage Capital Management's Schedule 13D reports its open-market purchases and sales of 89bio common stock from September 2025, with no change to the Roche deal terms and no deal event reported.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3117,
+    "output_tokens": 326,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000479,
+    "llm_seconds": 3.15,
+    "cached_calls": 0,
+    "wall_seconds": 3.17
+   }
+  },
+  {
+   "accession": "0001274173-25-000257",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-10-07",
+   "acceptance": "2025-10-07T15:57:04.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000127417325000257/0001274173-25-000257-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-248727",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T20:01:43.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525248727/0001193125-25-248727-index.htm",
+   "filed_by": [
+    "ROCHE HOLDINGS INC"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(D)(5)",
+     "filename": "d54584dex99d5.htm",
+     "description": "EX-99.(D)(5)"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Amendment No. 1 to Roche's Schedule TO updates the Roche Holding Ltd director and officer disclosure in Schedule I and files the form of CVR agreement, which restates the $14.50 cash plus up-to-$6.00 CVR terms without visible changes to the offer price or conditions.",
+    "evidence": "amends and supplements the statement originally filed on October 1, 2025 by Roche Holdings, Inc., a Delaware corporation",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-10-01",
+    "forecast_close": "2025-11-04",
+    "forecast_days": 46.6,
+    "remaining_days": 33.6,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 14.5,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 90496,
+    "output_tokens": 3115,
+    "cache_read_tokens": 66656,
+    "cost_usd": 0.005204,
+    "llm_seconds": 34.68,
+    "cached_calls": 0,
+    "wall_seconds": 37.72
+   }
+  },
+  {
+   "accession": "0001193125-25-248856",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T20:40:09.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525248856/0001193125-25-248856-index.htm",
+   "filed_by": [
+    "89bio, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "other"
+    ],
+    "summary": "Amendment No. 1 to the target's Schedule 14D-9 adds an amended form of the CVR Agreement as an exhibit and restates the unchanged $14.50 cash plus up to $6.00 CVR offer terms, but does not describe what the CVR amendment changes.",
+    "evidence": "Amended Form of CVR Agreement between Roche Holdings, Inc. and Equiniti Trust Company, LLC",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-10-01",
+    "forecast_close": "2025-11-04",
+    "forecast_days": 46.6,
+    "remaining_days": 33.6,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 14.5,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 29917,
+    "output_tokens": 1691,
+    "cache_read_tokens": 15672,
+    "cost_usd": 0.002783,
+    "llm_seconds": 15.1,
+    "cached_calls": 0,
+    "wall_seconds": 16.56
+   }
+  },
+  {
+   "accession": "0001193125-25-248899",
+   "form": "4",
+   "filing_date": "2025-10-23",
+   "acceptance": "2025-10-23T21:10:23.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525248899/0001193125-25-248899-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-257567",
+   "form": "SC TO-T/A",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T12:47:45.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525257567/0001193125-25-257567-index.htm",
+   "filed_by": [
+    "ROCHE HOLDINGS INC"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.(A)(5)(E)",
+     "filename": "d936785dex99a5e.htm",
+     "description": "EX-99.(A)(5)(E)"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "approvals_received",
+     "name": "Approvals received",
+     "before": null,
+     "after": [
+      "HSR waiting period expired"
+     ],
+     "quote": "the waiting period under the HSR Act applicable to the Offer expired. Accordingly, the Regulatory Condition has been satisfied.",
+     "section": "SC TO-T/A (main document) SC TO-T/A (part 2/4)",
+     "source": {
+      "accession": "0001193125-25-257567",
+      "form": "SC TO-T/A",
+      "filing_date": "2025-10-30",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received",
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Roche's 89bio tender offer clears HSR; Regulatory Condition satisfied",
+     "what_changed": "Roche Holdings' SC TO-T/A filed 2025-10-30 says the HSR Act waiting period for the offer has expired, so the Regulatory Condition has been satisfied. Approvals were previously not stated. The offer value remains $14.50 and the stated expected closing remains in the fourth quarter of 2025.",
+     "so_what": "The forecast close is unchanged at 2025-11-04, and no market price is in FACTS, so spread and return cannot be updated."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "89bio, Inc.",
+      "buyer": "Roche Holdings, Inc.",
+      "announced": "2025-09-18"
+     },
+     "filing": {
+      "form": "SC TO-T/A",
+      "filed": "2025-10-30",
+      "filed_by": [
+       "ROCHE HOLDINGS INC"
+      ]
+     },
+     "events": [
+      "approval received",
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Approvals received",
+       "before": "not stated",
+       "after": "HSR waiting period expired",
+       "quote": "the waiting period under the HSR Act applicable to the Offer expired. Accordingly, the Regulatory Condition has been satisfied."
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-11-04",
+      "price": null,
+      "offer_value": "$14.50",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "after": {
+      "forecast_close": "2025-11-04",
+      "price": null,
+      "offer_value": "$14.50",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "approval received",
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "SC TO-T/A (main document) SC TO-T/A (part 2/4)",
+      "quote": "the waiting period under the HSR Act applicable to the Offer expired. Accordingly, the Regulatory Condition has been satisfied.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "closing_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC TO-T/A (main document) SC TO-T/A (part 2/4)",
+      "text": "Schedule TO as Exhibits (a)(1)(A) and (a)(1)(B), respectively (the Offer to Purchase and the Letter of Transmittal, collectively, the \u201cOffer\u201d).\n\nCapitalized terms used, but not otherwise defined, in this Amendment No. 2 shall have the meanings ascribed to them in the Offer to Purchase. Except as\nset forth below, the information set forth in the Schedule TO remains unchanged and is incorporated herein by reference as relevant to the items in this Amendment No. 2.\n\nItems 1 through 9, and Item 11.\n\nThe Offer to Purchase and Items 1 through 9 and 11 of the Schedule TO, to the extent such Items incorporate by reference the information\ncontained in the Offer to Purchase, are hereby amended and supplemented as follows:\n\n(a)\n\nThe fifth full paragraph on page 75 of the Offer to Purchase in \u201cThe\nOffer\u2014Section 16\u2014Certain Legal Matters; Regulatory Approvals; No Stockholder Approval; Appraisal Rights\u201d is deleted in its entirety and replaced with the following paragraph:\n\n\u201cEach of Parent and 89bio filed a Premerger Notification and Report Form under the HSR Act with respect to the Offer and the Merger with\nthe Antitrust Division and the FTC on September 29, 2025. As of 11:59 p.m., New York City time, on October 29, 2025, the waiting period under the HSR Act applicable to the Offer expired. Accordingly, the Regulatory Condition has been\nsatisfied.\u201d\n\n(b)\n\nThe following is hereby added as a new section at the end of the Offer to Purchase:\n\n\u201c19. Expiration of the Offer\n\nThe Offer and withdrawal rights expired at one minute following 11:59 p.m., New York City time, on October 29, 2025 (such\ndate and time, the \u201cExpiration Time\u201d). Citibank, N.A. (the \u201cDepositary\u201d) has advised that, as of the Expiration Time 94,113,710 Shares had been validly tendered (excluding any Shares tendered pursuant to\nguaranteed delivery procedures that have not yet been \u201creceived\u201d) and not validly withdrawn pursuant to the Offer, representing approximately 60.49% of the Shares outstanding at the time of the expiration of the Offer. In addition,\nNotices of Guaranteed Delivery had been delivered for 42,485,023 Shares, representing approximately 27.31% of the Shares outstanding at the time of the expiration of the Offer. The number of Shares validly tendered (excluding any Shares tendered\npursuant to guaranteed delivery procedures that have not yet been \u201creceived\u201d) and not validly withdrawn pursuant to the Offer satisfies the Minimum Condition.\n\nAll conditions to the Offer having been satisfied or waived, on October 30, 2025, Offeror accepted for payment all Shares validly tendered\nand not validly withdrawn prior to the Expiration Time, and payment of the Offer Price for such Shares will be made promptly in accordance with the terms of the Offer and the Merger Agreement.\n\nFollowing expiration of the Offer and acceptance for payment of the Shares,\nParent completed its acquisition of 89bio by consummating the Merger pursuant to the terms of the Merger Agreement and without a meeting of stockholders of 89bio in accordance with Section 251(h) of the DGCL. At the Merger Effective Time,\nOfferor was merged with and into 89bio, with 89bio continuing as the Surviving Corporation and a wholly owned subsidiary of Parent, and each Share that was issued and outstanding immediately prior to the Merger Effective Time (other than Shares held"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received",
+     "closing"
+    ],
+    "summary": "The final tender offer amendment reports that the HSR waiting period expired on October 29, 2025, that the offer expired with about 60.49% of shares tendered, and that the merger closed on October 30, 2025 without a stockholder meeting.",
+    "evidence": "Parent completed its acquisition of 89bio by consummating the Merger pursuant to the terms of the Merger Agreement and without a meeting of stockholders of 89bio",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-10-30",
+    "forecast_close": "2025-11-04",
+    "forecast_days": 46.6,
+    "remaining_days": 10.0,
+    "stated_closing": "in the fourth quarter of 2025",
+    "price_source": null,
+    "offer_value": 14.5,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 59825,
+    "output_tokens": 3142,
+    "cache_read_tokens": 43390,
+    "cost_usd": 0.007948,
+    "llm_seconds": 27.39,
+    "cached_calls": 0,
+    "wall_seconds": 60.99
+   }
+  },
+  {
+   "accession": "0001193125-25-257605",
+   "form": "SC 14D9/A",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T12:58:02.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525257605/0001193125-25-257605-index.htm",
+   "filed_by": [
+    "89bio, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2025-10-30",
+     "quote": "Accordingly, the Merger closed on October 30, 2025, with Merger Sub merging with and into 89bio",
+     "section": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+     "source": {
+      "accession": "0001193125-25-257605",
+      "form": "SC 14D9/A",
+      "filing_date": "2025-10-30",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received",
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Roche's 89bio acquisition closed on October 30, 2025",
+     "what_changed": "89bio's SC 14D9/A, filed 2025-10-30, states that the Merger closed on October 30, 2025, with Merger Sub merging with and into 89bio. Earlier the closing date was not stated; the company had guided to closing in the fourth quarter of 2025, and our forecast was 2025-11-04.",
+     "so_what": "The deal is complete and closed ahead of our forecast date, so there is no remaining timing or spread exposure on the $14.50 offer value."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "89bio, Inc.",
+      "buyer": "Roche Holdings, Inc.",
+      "announced": "2025-09-18"
+     },
+     "filing": {
+      "form": "SC 14D9/A",
+      "filed": "2025-10-30",
+      "filed_by": [
+       "89bio, Inc."
+      ]
+     },
+     "events": [
+      "approval received",
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2025-10-30",
+       "quote": "Accordingly, the Merger closed on October 30, 2025, with Merger Sub merging with and into 89bio"
+      }
+     ],
+     "before": {
+      "forecast_close": "2025-11-04",
+      "price": null,
+      "offer_value": "$14.50",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2025"
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2025-10-30"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "approval received",
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "quote": "waiting period under the HSR Act expired on October 29, 2025, at 11:59 p.m., New York City time.",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "closing_date": {
+      "value": "2025-10-30",
+      "status": "pass",
+      "section_label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "quote": "Accordingly, the Merger closed on October 30, 2025, with Merger Sub merging with and into 89bio",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "SC 14D9/A (main document) SC 14D9/A (part 2/2)",
+      "text": "waiting period under the HSR Act expired on October 29, 2025, at 11:59 p.m., New York City time. Accordingly, the condition to the Offer requiring that the waiting period (or any extension thereof) under the HSR Act applicable to the purchase of\nShares pursuant to the Offer shall have expired or been terminated has been satisfied. The Offer continues to be subject to the remaining conditions set forth in the Offer to Purchase.\u201d\n\nItem 8 of the Schedule 14D-9 is hereby amended and supplemented by adding a new section\ntitled \u201cExpiration of the Offer Period; Completion of the Merger\u201d immediately before the section titled \u201cAnnual and Quarterly Reports\u201d on page 53 of the Schedule 14D-9 as follows:\n\n\u201cExpiration of the Offering Period; Completion of the Merger\n\nThe Offer and related withdrawal rights expired as scheduled at one minute following 11:59 p.m., New York City time, on October 29, 2025 (such\ntime, the \u201cExpiration Time\u201d), and the Offer was not extended. Parent and Merger Sub were advised by Citibank, N.A., the depositary for the Offer, that, as of the Expiration Time, a total of 94,113,710 Shares had been validly\ntendered (excluding any Shares tendered pursuant to guaranteed delivery procedures that have not yet been received, as defined by Section 251(h)(6) of the DGCL) and not validly withdrawn pursuant to the Offer, representing approximately 60.49% of\nthe issued and outstanding Shares as of the Expiration Time. As of the Expiration Time, the number of Shares validly tendered (excluding any Shares tendered pursuant to guaranteed delivery procedures that have not yet been received, as defined by\nSection 251(h)(6) of the DGCL) and not validly withdrawn pursuant to the Offer satisfied the Minimum Condition (as defined in the Merger Agreement).\n\nMerger Sub accepted all Shares validly tendered and not validly withdrawn pursuant to the Offer, and payment of the Merger Consideration for\nsuch Shares will be made promptly in accordance with the terms of the Offer and the Merger Agreement. Following acceptance for payment of the Shares, Merger Sub owned sufficient Shares to effect the Merger under Section 251(h) of the DGCL, without a\nvote of 89bio\u2019s stockholders. Accordingly, the Merger closed on October 30, 2025, with Merger Sub merging with and into 89bio, with 89bio continuing as the surviving corporation in the Merger and a wholly owned subsidiary of Parent.\n\nThe Shares will be delisted and will cease to trade on the Nasdaq Global Market. Parent and\nMerger Sub intend to take steps to cause the termination of the registration of the Shares under the Exchange Act and suspend all of 89bio\u2019s reporting obligations under the Exchange Act as promptly as practicable.\u201d\n\nSIGNATURE\n\nAfter due inquiry and to the best of my knowledge and belief, I certify that the information set forth in this statement is true, complete and\ncorrect.\n\n89BIO, INC.\n\nBy:\n\n/s/ Rohan Palekar\n\nName:\n\nRohan Palekar\n\nTitle:\n\nChief Executive Officer\n\nDated: October 30, 2025"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received",
+     "closing"
+    ],
+    "summary": "The HSR waiting period expired on October 29, 2025, the tender offer expired unextended with the Minimum Condition satisfied, and the merger closed on October 30, 2025 under DGCL Section 251(h) without a stockholder vote, making 89bio a wholly owned subsidiary of Roche.",
+    "evidence": "Accordingly, the Merger closed on October 30, 2025, with Merger Sub merging with and into 89bio",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2025-10-30",
+    "closing_date": "2025-10-30"
+   },
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 18587,
+    "output_tokens": 1534,
+    "cache_read_tokens": 10838,
+    "cost_usd": 0.005449,
+    "llm_seconds": 15.5,
+    "cached_calls": 0,
+    "wall_seconds": 15.86
+   }
+  },
+  {
+   "accession": "0001193125-25-257616",
+   "form": "8-K",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T13:03:20.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525257616/0001193125-25-257616-index.htm",
+   "filed_by": [
+    "89bio, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "d48446dex31.htm",
+     "description": "EX-3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "d48446dex32.htm",
+     "description": "EX-3.2"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "d48446dex101.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "etnb-20251030.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "etnb-20251030_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "etnb-20251030_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g48446dsp001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g48446dsp002.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-257616-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d48446d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.02",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "The tender offer expired on October 29, 2025 with the minimum condition satisfied, Parent accepted the tendered shares for payment on October 30, 2025, and the merger closed the same day, making 89bio a wholly owned subsidiary of Roche Holdings.",
+    "evidence": "Also on October 30, 2025, following consummation of the Offer, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company being the surviving corporation in the Merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4046,
+    "output_tokens": 524,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000695,
+    "llm_seconds": 3.56,
+    "cached_calls": 0,
+    "wall_seconds": 3.59
+   }
+  },
+  {
+   "accession": "0001354457-25-001073",
+   "form": "25-NSE",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T16:04:29.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000135445725001073/0001354457-25-001073-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258676",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:32:02.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258676/0001193125-25-258676-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258689",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:33:52.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258689/0001193125-25-258689-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258698",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:35:24.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258698/0001193125-25-258698-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258702",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:36:56.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258702/0001193125-25-258702-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258707",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:38:21.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258707/0001193125-25-258707-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258713",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:40:04.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258713/0001193125-25-258713-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258715",
+   "form": "S-8 POS",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:41:28.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258715/0001193125-25-258715-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258723",
+   "form": "POS AM",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:43:00.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258723/0001193125-25-258723-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258731",
+   "form": "POSASR",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:45:07.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258731/0001193125-25-258731-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POSASR: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-258734",
+   "form": "POSASR",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T20:47:00.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525258734/0001193125-25-258734-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POSASR: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259034",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:10:12.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259034/0001193125-25-259034-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259037",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:10:56.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259037/0001193125-25-259037-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259038",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:11:51.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259038/0001193125-25-259038-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259040",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:14:01.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259040/0001193125-25-259040-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259045",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:18:21.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259045/0001193125-25-259045-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259046",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:18:47.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259046/0001193125-25-259046-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259047",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:19:31.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259047/0001193125-25-259047-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259053",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:22:20.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259053/0001193125-25-259053-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259054",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:22:58.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259054/0001193125-25-259054-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259056",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:25:11.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259056/0001193125-25-259056-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259059",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:28:17.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259059/0001193125-25-259059-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259064",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:31:14.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259064/0001193125-25-259064-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-259069",
+   "form": "4",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-31T00:33:57.000Z",
+   "role": "target",
+   "cik": "0001785173",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525259069/0001193125-25-259069-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 40,
+  "to_model": 14,
+  "relevant": 11,
+  "action": 0,
+  "info": 7,
+  "notes": 3,
+  "llm_calls": 64,
+  "cost_usd": 0.047398,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 14,
+    "cost_usd": 0.013199
+   },
+   "update": {
+    "calls": 47,
+    "cost_usd": 0.021976
+   },
+   "note": {
+    "calls": 3,
+    "cost_usd": 0.012223
+   }
+  },
+  "llm_seconds": 206.8,
+  "base_cost_usd": 0.011105
+ }
+}

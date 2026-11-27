@@ -1,0 +1,1043 @@
+{
+ "deals": [
+  "E01",
+  "E02",
+  "E03",
+  "E04",
+  "E05",
+  "E07",
+  "E08",
+  "E09",
+  "E10",
+  "E11",
+  "E12",
+  "E13",
+  "E14",
+  "E16",
+  "E17",
+  "E18",
+  "E19",
+  "E20"
+ ],
+ "gt": {
+  "vote": {
+   "n": 14,
+   "hit": 9,
+   "misses": [
+    {
+     "deal": "E04",
+     "form": "8-K",
+     "filed": "2024-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118608/0000950170-24-118608-index.htm",
+     "triage": "relevant: closing",
+     "summary": "Terran Orbital reports that its merger with Lockheed Martin was completed on October 30, 2024, with each common share converted into $0.25 in cash, and that it requested NYSE delisting and deregistration."
+    },
+    {
+     "deal": "E10",
+     "form": "8-K",
+     "filed": "2025-05-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1028918/000110465925050656/0001104659-25-050656-index.htm",
+     "triage": "irrelevant",
+     "summary": "The 8-K reports the target's May 19, 2025 annual meeting results (director elections, say-on-pay, an LTIP share increase, and auditor ratification) and says nothing about the Columbia Banking System merger."
+    },
+    {
+     "deal": "E19",
+     "form": "8-K",
+     "filed": "2026-04-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437107/000119312526173660/0001193125-26-173660-index.htm",
+     "triage": "irrelevant",
+     "summary": "The 8-K reports the April 23, 2026 WBD stockholder vote on a merger agreement with Paramount Skydance (PSKY) and Prince Sub Inc., dated February 27, 2026, not the Netflix deal announced 2025-12-05 that this screen is tracking, so it does not bear on the Netflix transaction."
+    },
+    {
+     "deal": "E19",
+     "form": "8-K",
+     "filed": "2026-06-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437107/000119312526268519/0001193125-26-268519-index.htm",
+     "triage": "irrelevant",
+     "summary": "This 8-K reports the results of Warner Bros. Discovery's June 9, 2026 annual meeting (director elections, auditor ratification, say-on-pay and a shareholder proposal) and says nothing about the pending Netflix merger."
+    }
+   ]
+  },
+  "closing": {
+   "n": 18,
+   "hit": 18,
+   "misses": []
+  },
+  "termination": {
+   "n": 1,
+   "hit": 0,
+   "misses": [
+    {
+     "deal": "E19",
+     "form": "8-K",
+     "filed": "2026-02-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000018/0001437107-26-000018-index.htm",
+     "triage": "relevant: competing_bid",
+     "summary": "WBD signed a merger agreement with Paramount Skydance (PSKY) for a $31.00 per share cash deal plus a ticking fee after September 30, 2026, a rival transaction to the pending Netflix acquisition; the excerpt does not address Netflix or the status of the Netflix agreement."
+    }
+   ]
+  },
+  "amendment": {
+   "n": 3,
+   "hit": 2,
+   "misses": [
+    {
+     "deal": "E19",
+     "form": "8-K",
+     "filed": "2026-02-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000018/0001437107-26-000018-index.htm",
+     "triage": "relevant: competing_bid",
+     "summary": "WBD signed a merger agreement with Paramount Skydance (PSKY) for a $31.00 per share cash deal plus a ticking fee after September 30, 2026, a rival transaction to the pending Netflix acquisition; the excerpt does not address Netflix or the status of the Netflix agreement."
+    }
+   ]
+  },
+  "tender_amendment": {
+   "n": 51,
+   "hit": 47,
+   "misses": [
+    {
+     "deal": "E16",
+     "form": "SC TO-T/A",
+     "filed": "2025-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1195734/000110465925101702/0001104659-25-101702-index.htm",
+     "triage": "irrelevant",
+     "summary": ""
+    },
+    {
+     "deal": "E19",
+     "form": "SC TO-T/A",
+     "filed": "2026-01-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437107/000110465926002520/0001104659-26-002520-index.htm",
+     "triage": "irrelevant",
+     "summary": "Paramount's Amendment No. 12 to its $30.00 per share tender offer for WBD only adds an exhibit, a Fortune article posted to a Paramount website, and changes no offer terms, conditions, expiration or deal status."
+    },
+    {
+     "deal": "E19",
+     "form": "SC TO-T/A",
+     "filed": "2026-01-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437107/000110465926004709/0001104659-26-004709-index.htm",
+     "triage": "irrelevant",
+     "summary": "Amendment No. 15 to Paramount's $30.00 per share tender offer for WBD only adds an exhibit, a January 18, 2026 LinkedIn post by Paramount's Chief Legal Officer. The visible text is a forward-looking-statements disclaimer and does not change the offer price, timing, conditions, or any other deal term."
+    }
+   ]
+  }
+ },
+ "tender_types": {
+  "proxy_or_tender_document": 42,
+  "approval_received": 7,
+  "litigation": 6,
+  "agreement_amendment": 3,
+  "price_change": 5,
+  "other": 6,
+  "(irrelevant)": 4,
+  "closing": 3,
+  "financing": 3,
+  "competing_bid": 17,
+  "shareholder_vote": 2
+ },
+ "fa": {
+  "n": 12,
+  "alarms": 2,
+  "examples": [
+   {
+    "deal": "E17",
+    "filed": "2025-11-05",
+    "events": [
+     "shareholder_vote",
+     "proxy_or_tender_document"
+    ],
+    "summary": "Berry's Q3 2025 earnings release discloses that the registration statement for the CRC merger went effective on November 3, 2025, and that the special shareholder meeting to approve the merger will be held on December 15, 2025.",
+    "urgency": "info",
+    "url": "https://www.sec.gov/Archives/edgar/data/1705873/000170587325000073/0001705873-25-000073-index.htm"
+   }
+  ]
+ },
+ "rule_irrelevant": {
+  "n": 658,
+  "alarms": 0
+ },
+ "cite": {
+  "update": {
+   "pass": 399,
+   "fail": 5
+  },
+  "card": {
+   "pass": 9
+  },
+  "evidence": {
+   "valid": 355,
+   "invalid": 7
+  }
+ },
+ "events": {
+  "other": 61,
+  "proxy_or_tender_document": 162,
+  "shareholder_vote": 43,
+  "litigation": 28,
+  "financing": 14,
+  "closing": 49,
+  "announcement": 44,
+  "agreement_amendment": 17,
+  "approval_received": 21,
+  "competing_bid": 100,
+  "price_change": 13,
+  "regulatory_delay": 2,
+  "termination": 2
+ },
+ "urgency": {
+  "none": 855,
+  "info": 199,
+  "action": 104
+ },
+ "by_form": {
+  "8-K": {
+   "filings": 112,
+   "model": 112,
+   "relevant": 76
+  },
+  "DEFA14A": {
+   "filings": 51,
+   "model": 51,
+   "relevant": 26
+  },
+  "10-K/A": {
+   "filings": 5,
+   "model": 0,
+   "relevant": 0
+  },
+  "SC 13G/A": {
+   "filings": 4,
+   "model": 0,
+   "relevant": 0
+  },
+  "10-Q": {
+   "filings": 16,
+   "model": 0,
+   "relevant": 0
+  },
+  "PREM14A": {
+   "filings": 6,
+   "model": 6,
+   "relevant": 6
+  },
+  "DEFM14A": {
+   "filings": 12,
+   "model": 12,
+   "relevant": 11
+  },
+  "11-K": {
+   "filings": 1,
+   "model": 0,
+   "relevant": 0
+  },
+  "25-NSE": {
+   "filings": 20,
+   "model": 0,
+   "relevant": 20
+  },
+  "POSASR": {
+   "filings": 4,
+   "model": 0,
+   "relevant": 0
+  },
+  "S-8 POS": {
+   "filings": 111,
+   "model": 0,
+   "relevant": 0
+  },
+  "POS AM": {
+   "filings": 49,
+   "model": 0,
+   "relevant": 0
+  },
+  "13F-NT": {
+   "filings": 2,
+   "model": 0,
+   "relevant": 0
+  },
+  "PREM14C": {
+   "filings": 1,
+   "model": 1,
+   "relevant": 1
+  },
+  "DEFM14C": {
+   "filings": 1,
+   "model": 1,
+   "relevant": 1
+  },
+  "4": {
+   "filings": 323,
+   "model": 0,
+   "relevant": 0
+  },
+  "UPLOAD": {
+   "filings": 10,
+   "model": 0,
+   "relevant": 0
+  },
+  "CORRESP": {
+   "filings": 8,
+   "model": 0,
+   "relevant": 0
+  },
+  "4/A": {
+   "filings": 4,
+   "model": 0,
+   "relevant": 0
+  },
+  "8-K/A": {
+   "filings": 1,
+   "model": 1,
+   "relevant": 1
+  },
+  "SC 13D/A": {
+   "filings": 8,
+   "model": 8,
+   "relevant": 4
+  },
+  "SC 13G": {
+   "filings": 2,
+   "model": 0,
+   "relevant": 0
+  },
+  "EFFECT": {
+   "filings": 8,
+   "model": 0,
+   "relevant": 0
+  },
+  "425": {
+   "filings": 93,
+   "model": 93,
+   "relevant": 47
+  },
+  "3": {
+   "filings": 2,
+   "model": 0,
+   "relevant": 0
+  },
+  "144": {
+   "filings": 63,
+   "model": 0,
+   "relevant": 0
+  },
+  "10-Q/A": {
+   "filings": 1,
+   "model": 0,
+   "relevant": 0
+  },
+  "SCHEDULE 13G": {
+   "filings": 12,
+   "model": 0,
+   "relevant": 0
+  },
+  "RW": {
+   "filings": 2,
+   "model": 0,
+   "relevant": 0
+  },
+  "SCHEDULE 13G/A": {
+   "filings": 19,
+   "model": 0,
+   "relevant": 0
+  },
+  "S-8": {
+   "filings": 1,
+   "model": 0,
+   "relevant": 0
+  },
+  "SCHEDULE 13D/A": {
+   "filings": 7,
+   "model": 7,
+   "relevant": 0
+  },
+  "10-K": {
+   "filings": 5,
+   "model": 0,
+   "relevant": 0
+  },
+  "SC14D9C": {
+   "filings": 16,
+   "model": 16,
+   "relevant": 6
+  },
+  "SC TO-C": {
+   "filings": 6,
+   "model": 6,
+   "relevant": 4
+  },
+  "SC TO-T": {
+   "filings": 7,
+   "model": 7,
+   "relevant": 6
+  },
+  "SC 14D9": {
+   "filings": 7,
+   "model": 7,
+   "relevant": 6
+  },
+  "SC TO-T/A": {
+   "filings": 51,
+   "model": 51,
+   "relevant": 47
+  },
+  "SC 14D9/A": {
+   "filings": 40,
+   "model": 40,
+   "relevant": 40
+  },
+  "NT 10-K": {
+   "filings": 1,
+   "model": 0,
+   "relevant": 0
+  },
+  "SCHEDULE 13D": {
+   "filings": 2,
+   "model": 2,
+   "relevant": 0
+  },
+  "3/A": {
+   "filings": 2,
+   "model": 0,
+   "relevant": 0
+  },
+  "SD": {
+   "filings": 1,
+   "model": 0,
+   "relevant": 0
+  },
+  "DFAN14A": {
+   "filings": 52,
+   "model": 52,
+   "relevant": 47
+  },
+  "PREC14A": {
+   "filings": 1,
+   "model": 1,
+   "relevant": 1
+  },
+  "PRER14A": {
+   "filings": 2,
+   "model": 2,
+   "relevant": 2
+  },
+  "PRRN14A": {
+   "filings": 1,
+   "model": 1,
+   "relevant": 1
+  },
+  "PX14A6G": {
+   "filings": 1,
+   "model": 1,
+   "relevant": 1
+  },
+  "DEFC14A": {
+   "filings": 1,
+   "model": 1,
+   "relevant": 1
+  },
+  "DEF 14A": {
+   "filings": 1,
+   "model": 0,
+   "relevant": 0
+  },
+  "ARS": {
+   "filings": 1,
+   "model": 0,
+   "relevant": 0
+  },
+  "25": {
+   "filings": 1,
+   "model": 0,
+   "relevant": 1
+  }
+ },
+ "cost": {
+  "E01": {
+   "filings": 29,
+   "to_model": 18,
+   "relevant": 13,
+   "cost_usd": 0.065086,
+   "by_step": {
+    "triage": {
+     "calls": 18,
+     "cost_usd": 0.014922
+    },
+    "update": {
+     "calls": 64,
+     "cost_usd": 0.024182
+    },
+    "note": {
+     "calls": 7,
+     "cost_usd": 0.025982
+    }
+   },
+   "base_cost_usd": 0,
+   "llm_seconds": 280.3,
+   "wall_seconds": 482.1,
+   "complete": true
+  },
+  "E02": {
+   "filings": 38,
+   "to_model": 8,
+   "relevant": 5,
+   "cost_usd": 0.023811,
+   "by_step": {
+    "triage": {
+     "calls": 8,
+     "cost_usd": 0.005802
+    },
+    "update": {
+     "calls": 23,
+     "cost_usd": 0.010371
+    },
+    "note": {
+     "calls": 2,
+     "cost_usd": 0.007638
+    }
+   },
+   "base_cost_usd": 0.01828,
+   "llm_seconds": 105.2,
+   "wall_seconds": 206.5,
+   "complete": true
+  },
+  "E03": {
+   "filings": 52,
+   "to_model": 19,
+   "relevant": 13,
+   "cost_usd": 0.060081,
+   "by_step": {
+    "triage": {
+     "calls": 19,
+     "cost_usd": 0.015567
+    },
+    "update": {
+     "calls": 58,
+     "cost_usd": 0.023271
+    },
+    "note": {
+     "calls": 5,
+     "cost_usd": 0.021243
+    }
+   },
+   "base_cost_usd": 0.024556,
+   "llm_seconds": 259.1,
+   "wall_seconds": 458.6,
+   "complete": true
+  },
+  "E04": {
+   "filings": 54,
+   "to_model": 21,
+   "relevant": 15,
+   "cost_usd": 0.064968,
+   "by_step": {
+    "triage": {
+     "calls": 21,
+     "cost_usd": 0.017476
+    },
+    "update": {
+     "calls": 63,
+     "cost_usd": 0.02363
+    },
+    "note": {
+     "calls": 4,
+     "cost_usd": 0.023862
+    }
+   },
+   "base_cost_usd": 0.018521,
+   "llm_seconds": 279.8,
+   "wall_seconds": 403.9,
+   "complete": true
+  },
+  "E05": {
+   "filings": 108,
+   "to_model": 34,
+   "relevant": 12,
+   "cost_usd": 0.057338,
+   "by_step": {
+    "triage": {
+     "calls": 34,
+     "cost_usd": 0.025181
+    },
+    "card": {
+     "calls": 1,
+     "cost_usd": 0.001235
+    },
+    "update": {
+     "calls": 53,
+     "cost_usd": 0.020703
+    },
+    "note": {
+     "calls": 3,
+     "cost_usd": 0.010219
+    }
+   },
+   "base_cost_usd": 0,
+   "llm_seconds": 321.8,
+   "wall_seconds": 380.5,
+   "complete": true
+  },
+  "E07": {
+   "filings": 84,
+   "to_model": 26,
+   "relevant": 21,
+   "cost_usd": 0.09872,
+   "by_step": {
+    "triage": {
+     "calls": 26,
+     "cost_usd": 0.020388
+    },
+    "update": {
+     "calls": 72,
+     "cost_usd": 0.03044
+    },
+    "note": {
+     "calls": 9,
+     "cost_usd": 0.047892
+    }
+   },
+   "base_cost_usd": 0.030941,
+   "llm_seconds": 350.6,
+   "wall_seconds": 458.1,
+   "complete": true
+  },
+  "E08": {
+   "filings": 59,
+   "to_model": 35,
+   "relevant": 35,
+   "cost_usd": 0.253538,
+   "by_step": {
+    "triage": {
+     "calls": 35,
+     "cost_usd": 0.035357
+    },
+    "update": {
+     "calls": 190,
+     "cost_usd": 0.099874
+    },
+    "note": {
+     "calls": 22,
+     "cost_usd": 0.118307
+    }
+   },
+   "base_cost_usd": 0.020853,
+   "llm_seconds": 864.6,
+   "wall_seconds": 1083.0,
+   "complete": true
+  },
+  "E09": {
+   "filings": 39,
+   "to_model": 20,
+   "relevant": 16,
+   "cost_usd": 0.067894,
+   "by_step": {
+    "triage": {
+     "calls": 20,
+     "cost_usd": 0.016361
+    },
+    "update": {
+     "calls": 66,
+     "cost_usd": 0.02652
+    },
+    "note": {
+     "calls": 4,
+     "cost_usd": 0.025013
+    }
+   },
+   "base_cost_usd": 0.016894,
+   "llm_seconds": 304.5,
+   "wall_seconds": 359.7,
+   "complete": true
+  },
+  "E10": {
+   "filings": 41,
+   "to_model": 19,
+   "relevant": 14,
+   "cost_usd": 0.07292,
+   "by_step": {
+    "triage": {
+     "calls": 19,
+     "cost_usd": 0.013403
+    },
+    "card": {
+     "calls": 1,
+     "cost_usd": 0.004505
+    },
+    "update": {
+     "calls": 61,
+     "cost_usd": 0.027448
+    },
+    "note": {
+     "calls": 6,
+     "cost_usd": 0.027564
+    }
+   },
+   "base_cost_usd": 0.013361,
+   "llm_seconds": 285.3,
+   "wall_seconds": 330.0,
+   "complete": true
+  },
+  "E11": {
+   "filings": 58,
+   "to_model": 16,
+   "relevant": 12,
+   "cost_usd": 0.060697,
+   "by_step": {
+    "triage": {
+     "calls": 16,
+     "cost_usd": 0.014478
+    },
+    "update": {
+     "calls": 47,
+     "cost_usd": 0.021186
+    },
+    "note": {
+     "calls": 5,
+     "cost_usd": 0.025033
+    }
+   },
+   "base_cost_usd": 0.017307,
+   "llm_seconds": 222.3,
+   "wall_seconds": 288.9,
+   "complete": true
+  },
+  "E12": {
+   "filings": 34,
+   "to_model": 11,
+   "relevant": 10,
+   "cost_usd": 0.036255,
+   "by_step": {
+    "triage": {
+     "calls": 11,
+     "cost_usd": 0.008602
+    },
+    "update": {
+     "calls": 34,
+     "cost_usd": 0.014475
+    },
+    "note": {
+     "calls": 3,
+     "cost_usd": 0.013178
+    }
+   },
+   "base_cost_usd": 0.028926,
+   "llm_seconds": 167.6,
+   "wall_seconds": 217.7,
+   "complete": true
+  },
+  "E13": {
+   "filings": 18,
+   "to_model": 10,
+   "relevant": 10,
+   "cost_usd": 0.040989,
+   "by_step": {
+    "triage": {
+     "calls": 10,
+     "cost_usd": 0.008687
+    },
+    "update": {
+     "calls": 34,
+     "cost_usd": 0.01499
+    },
+    "note": {
+     "calls": 4,
+     "cost_usd": 0.017312
+    }
+   },
+   "base_cost_usd": 0.016226,
+   "llm_seconds": 153.4,
+   "wall_seconds": 221.2,
+   "complete": true
+  },
+  "E14": {
+   "filings": 59,
+   "to_model": 21,
+   "relevant": 11,
+   "cost_usd": 0.070362,
+   "by_step": {
+    "triage": {
+     "calls": 21,
+     "cost_usd": 0.01441
+    },
+    "update": {
+     "calls": 60,
+     "cost_usd": 0.026079
+    },
+    "note": {
+     "calls": 6,
+     "cost_usd": 0.029873
+    }
+   },
+   "base_cost_usd": 0.017741,
+   "llm_seconds": 281.5,
+   "wall_seconds": 393.4,
+   "complete": true
+  },
+  "E16": {
+   "filings": 25,
+   "to_model": 12,
+   "relevant": 9,
+   "cost_usd": 0.041212,
+   "by_step": {
+    "triage": {
+     "calls": 12,
+     "cost_usd": 0.010071
+    },
+    "update": {
+     "calls": 39,
+     "cost_usd": 0.017438
+    },
+    "note": {
+     "calls": 3,
+     "cost_usd": 0.013703
+    }
+   },
+   "base_cost_usd": 0.019666,
+   "llm_seconds": 181.3,
+   "wall_seconds": 234.4,
+   "complete": true
+  },
+  "E17": {
+   "filings": 35,
+   "to_model": 15,
+   "relevant": 10,
+   "cost_usd": 0.04458,
+   "by_step": {
+    "triage": {
+     "calls": 15,
+     "cost_usd": 0.010024
+    },
+    "update": {
+     "calls": 38,
+     "cost_usd": 0.014586
+    },
+    "note": {
+     "calls": 5,
+     "cost_usd": 0.01997
+    }
+   },
+   "base_cost_usd": 0.015573,
+   "llm_seconds": 181.3,
+   "wall_seconds": 233.2,
+   "complete": true
+  },
+  "E18": {
+   "filings": 40,
+   "to_model": 14,
+   "relevant": 11,
+   "cost_usd": 0.047398,
+   "by_step": {
+    "triage": {
+     "calls": 14,
+     "cost_usd": 0.013199
+    },
+    "update": {
+     "calls": 47,
+     "cost_usd": 0.021976
+    },
+    "note": {
+     "calls": 3,
+     "cost_usd": 0.012223
+    }
+   },
+   "base_cost_usd": 0.011105,
+   "llm_seconds": 206.8,
+   "wall_seconds": 295.2,
+   "complete": true
+  },
+  "E19": {
+   "filings": 312,
+   "to_model": 165,
+   "relevant": 129,
+   "cost_usd": 1.133708,
+   "by_step": {
+    "triage": {
+     "calls": 165,
+     "cost_usd": 0.142978
+    },
+    "card": {
+     "calls": 1,
+     "cost_usd": 0.122518
+    },
+    "update": {
+     "calls": 742,
+     "cost_usd": 0.373662
+    },
+    "note": {
+     "calls": 95,
+     "cost_usd": 0.49455
+    }
+   },
+   "base_cost_usd": 0.029312,
+   "llm_seconds": 3619.5,
+   "wall_seconds": 4232.1,
+   "complete": true
+  },
+  "E20": {
+   "filings": 73,
+   "to_model": 15,
+   "relevant": 10,
+   "cost_usd": 0.057201,
+   "by_step": {
+    "triage": {
+     "calls": 15,
+     "cost_usd": 0.011232
+    },
+    "update": {
+     "calls": 46,
+     "cost_usd": 0.020587
+    },
+    "note": {
+     "calls": 6,
+     "cost_usd": 0.025382
+    }
+   },
+   "base_cost_usd": 0.02641,
+   "llm_seconds": 224.1,
+   "wall_seconds": 289.3,
+   "complete": true
+  }
+ },
+ "fails": [
+  {
+   "deal": "E04",
+   "form": "DEFA14A",
+   "filed": "2024-10-21",
+   "field": "litigation",
+   "value": "Federal stockholder suits filed by John Knisely (S.D.N.Y., No. 1:24-cv-07143) and Michael Lewitter (S.D. Fla., No. 9:24-cv-81191) against Terran and directors; Knisely alleges the preliminary proxy violates Section 14(a). Two further suits in New York state court (Lewis and Collins) allege negligence and negligent misrepresentation and seek to enjoin the Merger and/or damages. Terran denies the claims.",
+   "reasons": [
+    "value has 14.0 but the quote does not"
+   ],
+   "quote": "Two lawsuits, John Knisely v. Terran Orbital Corporation, et al., No. 1:24-cv-07143 (S.D.N.Y.) and Michael Lewitter v. Terran Orbital Corporation, et al., No. 9:24-cv-81191 (S.D. Fla.), have been filed in federal court."
+  },
+  {
+   "deal": "E16",
+   "form": "SC 14D9/A",
+   "filed": "2025-10-10",
+   "field": "litigation",
+   "value": "Two individual stockholder complaints were filed in the Supreme Court of the State of New York, County of New York: the Miller complaint (Eric Miller v. Potbelly Corporation, et al., Index No. 655857/2025, filed October 1, 2025) and a Lewis complaint (Thomas Lewis v. Potbelly Corporation, et al., filed October 2, 2025). They allege the Company and the Board omitted or misrepresented material facts in the Schedule 14D-9 and seek, among other relief, injunctive relief preventing consummation of the Merger. The Company believes the allegations lack merit.",
+   "reasons": [
+    "value has 2025-10-02 but the quote does not"
+   ],
+   "quote": "captioned Eric Miller v. Potbelly Corporation, et. al., Index No. 655857/2025 (filed October 1, 2025) (the \u201cMiller Complaint\u201d)"
+  },
+  {
+   "deal": "E19",
+   "form": "SC 14D9",
+   "filed": "2025-12-17",
+   "field": "competing_bid",
+   "value": "PSKY proposed acquiring all of WBD for $26.50 in cash per outstanding share in its December 1 bid",
+   "reasons": [
+    "value has 1.0 but the quote does not"
+   ],
+   "quote": "PSKY proposed acquiring all of WBD for $26.50 in cash per outstanding share of WBD Common Stock (the"
+  },
+  {
+   "deal": "E19",
+   "form": "DFAN14A",
+   "filed": "2026-02-19",
+   "field": "vote_date",
+   "value": "2026-03-20",
+   "reasons": [
+    "value has 2026-03-20 but the quote does not"
+   ],
+   "quote": "it said a March 20th date for its shareholder vote."
+  }
+ ],
+ "stage0": [
+  {
+   "deal": "E05",
+   "form": "425",
+   "filed": "2024-08-22",
+   "card": {
+    "acquirer": [
+     "pass",
+     "Bitfarms Ltd."
+    ],
+    "offer_price_per_share": [
+     "not stated",
+     null
+    ],
+    "consideration_type": [
+     "not stated",
+     null
+    ],
+    "expected_closing": [
+     "not stated",
+     null
+    ],
+    "approvals_named": [
+     "not stated",
+     null
+    ]
+   }
+  },
+  {
+   "deal": "E10",
+   "form": "425",
+   "filed": "2025-04-25",
+   "card": {
+    "acquirer": [
+     "pass",
+     "Columbia Banking System, Inc."
+    ],
+    "offer_price_per_share": [
+     "not stated",
+     null
+    ],
+    "consideration_type": [
+     "pass",
+     "stock"
+    ],
+    "expected_closing": [
+     "pass",
+     "2025"
+    ],
+    "approvals_named": [
+     "not stated",
+     null
+    ]
+   }
+  },
+  {
+   "deal": "E19",
+   "form": "425",
+   "filed": "2025-12-05",
+   "card": {
+    "acquirer": [
+     "pass",
+     "Netflix, Inc."
+    ],
+    "offer_price_per_share": [
+     "pass",
+     27.75
+    ],
+    "consideration_type": [
+     "pass",
+     "mixed"
+    ],
+    "expected_closing": [
+     "pass",
+     "in 12-18 months"
+    ],
+    "approvals_named": [
+     "pass",
+     [
+      "HSR"
+     ]
+    ]
+   }
+  }
+ ],
+ "notes": {
+  "ship": 190,
+  "ship after rewrite": 1
+ },
+ "hidden_deals": [
+  "E02",
+  "E03",
+  "E07",
+  "E08",
+  "E09"
+ ],
+ "hidden_items": 4
+}

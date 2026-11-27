@@ -7,7 +7,8 @@ MIT 15.071 The AI Edge, Project 2 (Lorenz J. Brodt), built on Project 1
 position. Project 1 showed what to trust: a model for timing, the market price for break risk, a 31% loss for sizing.
 This agent does the reading. From a ticker or CIK it pulls the agreement and press release from SEC EDGAR, extracts 26
 terms with a section and a verbatim quote each, checks every quote in code, forecasts the closing date, prices the
-deal with Project 1's break model and writes a one-page memo whose numbers all come from code.
+deal with Project 1's break model and writes a one-page memo whose numbers all come from code. Then it monitors each
+new filing to the closing and flags what changed ([docs/monitoring.md](docs/monitoring.md), [backtest](results/monitor_backtest_1.4.md)).
 
 ```mermaid
 flowchart LR
@@ -31,7 +32,8 @@ git config core.hooksPath scripts/hooks   # blocks secrets and licensed data
 ```bash
 python -m mua.run --ticker PTC --version v3   # live: filings -> memo in data/runs/
 python -m mua.run --replay PTC                # recorded run, no key or network
-streamlit run app/app.py                      # PM view and "behind the scenes"; opens on PTC
+python -m mua.monitor --deal PTC --replay     # filing timeline since the announcement (drop --replay for live)
+streamlit run app/app.py                      # PM view, "behind the scenes" and Monitor tab; opens on PTC
 python -m pytest -q
 ```
 

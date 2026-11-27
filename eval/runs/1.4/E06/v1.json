@@ -1,0 +1,313 @@
+{
+ "pipeline": "1.4",
+ "code_version": "1.4",
+ "fresh_cache": false,
+ "deal_id": "E06",
+ "company": "Shutterstock, Inc.",
+ "cik": "0001549346",
+ "announce_date": "2025-01-07",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 15,
+  "fail": 2,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 0.882
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Getty Images Holdings, Inc.",
+   "section": "S10",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Getty Images Holdings, Inc., a Delaware corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-01-06",
+   "section": "S10",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of January 6, 2025, is by and among Shutterstock, Inc., a Delaware corporation"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 9.5,
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "Shutterstock shareholder elections at close are subject to proration to ensure that the aggregate consideration payable by Getty Images consist of $9.50 in cash per Shutterstock share"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 9.17,
+   "section": "S23",
+   "section_id": "2.1-p3",
+   "section_label": "Section 2.1 Effect on Capital Stock (definition of \u201cMixed Election Exchange Ratio\u201d)",
+   "quote": "\u201cMixed Election Exchange Ratio\u201d means 9.17."
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "mixed",
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "a mixed consideration of 9.17 shares of Getty Images common stock plus $9.50 in cash for each share of Shutterstock common stock they own"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S179",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "The Company Stockholder Approval and the Parent Stockholder Approval shall have been obtained"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S179",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "The Company Stockholder Approval and the Parent Stockholder Approval shall have been obtained"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S179",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "The Company Stockholder Approval and the Parent Stockholder Approval shall have been obtained"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S179",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "Any waiting period applicable to the Transactions under the HSR Act shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S179",
+   "section_id": null,
+   "section_label": null,
+   "quote": "those clearances and approvals set forth on Section 5.7(a) of the Company Disclosure Schedule"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S179",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "any other consents or approvals by any Governmental Entity that are required by any Regulatory Law to consummate the Transactions"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S179",
+   "section_id": null,
+   "section_label": null,
+   "quote": "any other consents or approvals by any Governmental Entity that are required by any Regulatory Law to consummate the Transactions"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S115",
+   "section_id": "4.26",
+   "section_label": "Section 4.26 Sufficient Funds",
+   "quote": "their obligations under this Agreement, including their obligations to consummate the Transactions, are not subject to, or conditioned on, the receipt or availability of any funds or financing."
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32700000.0,
+   "section": "S187",
+   "section_id": "7.3",
+   "section_label": "Section 7.3 Company Termination Fee",
+   "quote": "\u201cCompany Termination Fee\u201d means thirty two million seven hundred thousand dollars ($32,700,000),"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32700000.0,
+   "section": "S190",
+   "section_id": "7.4-p2",
+   "section_label": "Section 7.4 Parent Termination Fee",
+   "quote": "\u201cParent Termination Fee\u201d means thirty two million seven hundred thousand dollars ($32,700,000), in cash."
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "fail",
+   "reasons": [
+    "value has 32700000 but the quote does not"
+   ],
+   "value": "Standard $32,700,000 Parent Termination Fee is payable on a Parent Adverse Recommendation Change, a termination for a Parent Superior Proposal, or a Parent stockholder approval failure after a Parent Takeover Proposal; a $40,000,000 Parent Additional Termination Fee is payable if the Company terminates under Section 7.1(i) for failure of the Existing Debt Modifications or insufficient funds.",
+   "section": "S190",
+   "section_id": "7.4-p2",
+   "section_label": "Section 7.4 Parent Termination Fee",
+   "quote": "\u201cParent Additional Termination Fee\u201d means forty million dollars ($40,000,000), in cash."
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-01-06",
+   "section": "S183",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination or Abandonment",
+   "quote": "on January 6, 2026 (the \u201cInitial End Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "value has 2026-07-06, 2026-10-06 but the quote does not"
+   ],
+   "value": "Automatic extension to April 6, 2026, then to July 6, 2026, and to an Outside End Date of October 6, 2026 if a Proceeding under a Regulatory Law is pending and the regulatory conditions remain unsatisfied.",
+   "section": "S183",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination or Abandonment",
+   "quote": "the Initial End Date will automatically be extended to 11:59 p.m., Eastern Time, on April 6, 2026"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S196",
+   "section_id": "8.5",
+   "section_label": "Section 8.5 Jurisdiction; Specific Enforcement",
+   "quote": "be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the terms and provisions of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 187336,
+  "output_tokens": 5111,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.128927,
+  "llm_seconds": 45.28,
+  "cached_calls": 1,
+  "wall_seconds": 0.0
+ },
+ "timing": {
+  "days": 100.9,
+  "date": "2025-04-18",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 83.9,
+  "hi_days": 205.8,
+  "lo_date": "2025-04-01",
+  "hi_date": "2025-08-01",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

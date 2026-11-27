@@ -1,0 +1,3129 @@
+{
+ "deal_id": "E17",
+ "company": "Berry Corp (bry)",
+ "cik": "0001705873",
+ "announce_date": "2025-09-16",
+ "end": "2025-12-18",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 233.2,
+ "entry": {
+  "deal": "E17",
+  "target_cik": "0001705873",
+  "buyer_ciks": [],
+  "target": "Berry Corp (bry)",
+  "buyer": "California Resources Corporation",
+  "announce_date": "2025-09-16",
+  "last_accession": {
+   "0001705873": "0001193125-25-325115"
+  },
+  "last_check": "2026-11-26T17:58:47",
+  "stage": "agreement",
+  "base": {
+   "slug": "BRY_2025-09-16",
+   "accession": "0001193125-25-204224",
+   "sic": "1311",
+   "fiscal_year_end": "1231",
+   "ticker": "BRY",
+   "deal_value_usd": 312409736.08185357,
+   "unaffected_price": null,
+   "acquirer_price": 56.06999969482422,
+   "verify": {
+    "pass": 14,
+    "fail": 1,
+    "missing": 0,
+    "not_stated": 11,
+    "given": 15,
+    "pass_rate": 0.933
+   },
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 351509,
+    "output_tokens": 13522,
+    "cache_read_tokens": 305419,
+    "cost_usd": 0.015573,
+    "llm_seconds": 76.69,
+    "cached_calls": 13,
+    "wall_seconds": 0.14
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "California Resources Corporation",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "California Resources Corporation, a Delaware corporation (\u201cParent\u201d), and Dornoch Merger Sub, LLC",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2025-09-14",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "dated as of September 14, 2025, is entered into by and among Berry Corporation",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": null,
+    "status": "fail",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "in an all-stock transaction valuing Berry at approximately $717 million",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": 0.0718,
+    "status": "pass",
+    "section_id": "2.1",
+    "section_label": "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+    "quote": "become exchangeable for 0.0718 (the \u201cExchange Ratio\u201d) shares of Parent Common Stock",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "stock",
+    "status": "pass",
+    "section_id": "2.1",
+    "section_label": "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+    "quote": "shall be converted into, and become exchangeable for 0.0718 (the \u201cExchange Ratio\u201d) shares of Parent Common Stock",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "one_step_merger",
+    "status": "pass",
+    "section_id": "7.1",
+    "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+    "quote": "This Agreement shall have been duly adopted by holders of shares of Company Common Stock constituting the Requisite Company Vote",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": true,
+    "status": "pass",
+    "section_id": "7.1",
+    "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+    "quote": "This Agreement shall have been duly adopted by holders of shares of Company Common Stock constituting the Requisite Company Vote",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "7.1",
+    "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+    "quote": "Any waiting period applicable to the Merger and under the HSR Act shall have been terminated or shall have expired",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": "(c) Regulatory Approvals. (i) Any waiting period applicable to the Merger and under the HSR Act shall have been terminated or shall have expired and (ii) the FERC Approval",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "7.1",
+    "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+    "quote": "(c) Regulatory Approvals. (i) Any waiting period applicable to the Merger and under the HSR Act shall have been terminated or shall have expired and (ii) the FERC Approval",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": [
+     "FERC"
+    ],
+    "status": "pass",
+    "section_id": "7.1",
+    "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+    "quote": "the FERC Approval shall have been received and shall be in full force and effect",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 12044370.0,
+    "status": "pass",
+    "section_id": "8.5",
+    "section_label": "Section 8.5 Effect of Termination and Abandonment",
+    "quote": "shall pay a termination fee of $12,044,370.00 (the \u201cCompany Termination Fee\u201d) to Parent",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2026-03-14",
+    "status": "pass",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination by Mutual Written Consent",
+    "quote": "the Merger shall not have been consummated by 5:00 p.m., (Pacific Time) on March 14, 2026",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "Either Party may extend the Outside Date by three months by written notice given not less than five Business Days before the Initial Outside Date, if only the Section 7.1(c) regulatory condition is unsatisfied; a second three-month extension is available on the same basis if all other conditions remain satisfied.",
+    "status": "pass",
+    "section_id": "8.1",
+    "section_label": "Section 8.1 Termination by Mutual Written Consent",
+    "quote": "either Party may extend the Outside Date by three months by delivery of written notice of such extension to the other Party not less than five Business Days prior to the Initial Outside Date",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "January 2026",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 425 (main document) 425",
+    "quote": "we currently expect legal close to be in January 2026, although it could occur as early as the latter half of December 2025",
+    "source": {
+     "accession": "0001193125-25-264916",
+     "form": "425",
+     "filing_date": "2025-11-04",
+     "by": "update"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.5",
+    "section_label": "Section 9.5 Specific Performance",
+    "quote": "each Party shall be entitled to enforce specifically the terms and provisions of this Agreement",
+    "source": {
+     "accession": "0001193125-25-204224",
+     "form": "8-K",
+     "filing_date": "2025-09-16",
+     "by": "base run"
+    }
+   },
+   "vote_date": {
+    "value": "2025-12-15",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "DEFM14A (main document) DEFM14A (part 1/365)",
+    "quote": "a special meeting of Berry Stockholders (the \u201cSpecial Meeting\u201d) on December 15, 2025, at 10:00 a.m., Central Time, via the Internet at www.virtualshareholdermeeting.com/BRY2025SM",
+    "source": {
+     "accession": "0001193125-25-264741",
+     "form": "DEFM14A",
+     "filing_date": "2025-11-04",
+     "by": "update"
+    }
+   },
+   "approvals_received": {
+    "value": [
+     "HSR waiting period expired"
+    ],
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) 8-K (part 1/6)",
+    "quote": "The required waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired at 11:59 p.m. Eastern Time on November 10, 2025",
+    "source": {
+     "accession": "0001193125-25-275610",
+     "form": "8-K",
+     "filing_date": "2025-11-12",
+     "by": "update"
+    }
+   },
+   "vote_result": {
+    "value": "approved",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K (part 2/2)",
+    "quote": "the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the outstanding shares of Berry Common Stock on the record date and entitled to vote thereon.",
+    "source": {
+     "accession": "0001193125-25-319454",
+     "form": "8-K",
+     "filing_date": "2025-12-15",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2025-12-18",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) 8-K (part 1/6)",
+    "quote": "on December 18, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a direct, wholly-owned subsidiary of Parent.",
+    "source": {
+     "accession": "0001193125-25-325047",
+     "form": "8-K",
+     "filing_date": "2025-12-18",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2025-12-18",
+   "closing_date": "2025-12-18"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2025-12-18",
+   "prose": {
+    "headline": "Berry Corp merger with California Resources closed December 18, 2025",
+    "what_changed": "Berry Corp's 8-K says that on December 18, 2025, Merger Sub merged with and into the company, which survives as a direct, wholly-owned subsidiary of California Resources Corporation. The closing date had not been stated before; the prior timing forecast was 2026-01-13.",
+    "so_what": "The deal is complete and closed earlier than the forecast, so there is no remaining spread to capture on this position."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2025-09-16",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001193125-25-204224",
+   "form": "8-K",
+   "filing_date": "2025-09-16",
+   "acceptance": "2025-09-16T10:05:29.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525204224/0001193125-25-204224-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "d948198dex21.htm",
+     "description": "EX-2.1"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "d948198dex101.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "bry-20250914.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "bry-20250914_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "bry-20250914_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-204224-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d948198d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "5.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 14,
+     "fail": 1,
+     "missing": 0,
+     "not_stated": 11,
+     "given": 15,
+     "pass_rate": 0.933
+    },
+    "slug": "BRY_2025-09-16",
+    "cached_calls": 13,
+    "base_cost_usd": 0.015573,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Berry Corporation entered into a merger agreement with California Resources Corporation (Parent) under which Berry shareholders would receive 0.0718 Parent shares per Berry share, so the buyer is now identified and the deal terms are disclosed.",
+    "evidence": "will be converted into, and become exchangeable for, 0.0718 (the \u201cExchange Ratio\u201d) shares of common stock, par value $0.01 per share, of Parent (\u201cParent Common Stock\u201d)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "California Resources Corporation",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "California Resources Corporation, a Delaware corporation (\u201cParent\u201d), and Dornoch Merger Sub, LLC"
+    },
+    "agreement_date": {
+     "value": "2025-09-14",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "dated as of September 14, 2025, is entered into by and among Berry Corporation"
+    },
+    "offer_price_per_share": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cash_per_share": {
+     "value": null,
+     "status": "fail",
+     "section_label": "Press release",
+     "quote": "in an all-stock transaction valuing Berry at approximately $717 million"
+    },
+    "exchange_ratio": {
+     "value": 0.0718,
+     "status": "pass",
+     "section_label": "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+     "quote": "become exchangeable for 0.0718 (the \u201cExchange Ratio\u201d) shares of Parent Common Stock"
+    },
+    "consideration_type": {
+     "value": "stock",
+     "status": "pass",
+     "section_label": "Section 2.1 Merger Consideration; Conversion of Shares of Company Common Stock",
+     "quote": "shall be converted into, and become exchangeable for 0.0718 (the \u201cExchange Ratio\u201d) shares of Parent Common Stock"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "one_step_merger",
+     "status": "pass",
+     "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+     "quote": "This Agreement shall have been duly adopted by holders of shares of Company Common Stock constituting the Requisite Company Vote"
+    },
+    "target_shareholder_vote": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+     "quote": "This Agreement shall have been duly adopted by holders of shares of Company Common Stock constituting the Requisite Company Vote"
+    },
+    "acquirer_shareholder_vote": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "hsr_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+     "quote": "Any waiting period applicable to the Merger and under the HSR Act shall have been terminated or shall have expired"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "(c) Regulatory Approvals. (i) Any waiting period applicable to the Merger and under the HSR Act shall have been terminated or shall have expired and (ii) the FERC Approval"
+    },
+    "cfius_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+     "quote": "(c) Regulatory Approvals. (i) Any waiting period applicable to the Merger and under the HSR Act shall have been terminated or shall have expired and (ii) the FERC Approval"
+    },
+    "sector_regulators": {
+     "value": [
+      "FERC"
+     ],
+     "status": "pass",
+     "section_label": "Section 7.1 Conditions to Obligation of Each Party",
+     "quote": "the FERC Approval shall have been received and shall be in full force and effect"
+    },
+    "financing_condition": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "target_termination_fee_usd": {
+     "value": 12044370.0,
+     "status": "pass",
+     "section_label": "Section 8.5 Effect of Termination and Abandonment",
+     "quote": "shall pay a termination fee of $12,044,370.00 (the \u201cCompany Termination Fee\u201d) to Parent"
+    },
+    "reverse_termination_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "reverse_fee_trigger": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "outside_date": {
+     "value": "2026-03-14",
+     "status": "pass",
+     "section_label": "Section 8.1 Termination by Mutual Written Consent",
+     "quote": "the Merger shall not have been consummated by 5:00 p.m., (Pacific Time) on March 14, 2026"
+    },
+    "outside_date_extension": {
+     "value": "Either Party may extend the Outside Date by three months by written notice given not less than five Business Days before the Initial Outside Date, if only the Section 7.1(c) regulatory condition is unsatisfied; a second three-month extension is available on the same basis if all other conditions remain satisfied.",
+     "status": "pass",
+     "section_label": "Section 8.1 Termination by Mutual Written Consent",
+     "quote": "either Party may extend the Outside Date by three months by delivery of written notice of such extension to the other Party not less than five Business Days prior to the Initial Outside Date"
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "in the first quarter of 2026",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "The transaction, which is expected to close in the first quarter of 2026"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.5 Specific Performance",
+     "quote": "each Party shall be entitled to enforce specifically the terms and provisions of this Agreement"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-16",
+    "forecast_close": "2026-01-11",
+    "forecast_days": 116.6,
+    "remaining_days": 116.6,
+    "stated_closing": "in the first quarter of 2026",
+    "price_source": null,
+    "offer_value": 4.025825978088379,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5796,
+    "output_tokens": 590,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000946,
+    "llm_seconds": 5.33,
+    "cached_calls": 0,
+    "wall_seconds": 6.52
+   }
+  },
+  {
+   "accession": "0001193125-25-204225",
+   "form": "425",
+   "filing_date": "2025-09-16",
+   "acceptance": "2025-09-16T10:06:32.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525204225/0001193125-25-204225-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Berry Corporation's Form 425 filing sets out the terms of its September 14, 2025 merger agreement with California Resources Corporation, under which each Berry share converts into 0.0718 CRC shares, with the board recommending approval.",
+    "evidence": "entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) by and among the Company, California Resources Corporation, a Delaware corporation (\u201cParent\u201d)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-09-16",
+    "forecast_close": "2026-01-11",
+    "forecast_days": 116.6,
+    "remaining_days": 116.6,
+    "stated_closing": "in the first quarter of 2026",
+    "price_source": null,
+    "offer_value": 4.025825978088379,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3952,
+    "output_tokens": 581,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000711,
+    "llm_seconds": 3.86,
+    "cached_calls": 0,
+    "wall_seconds": 3.88
+   }
+  },
+  {
+   "accession": "0001609253-25-000077",
+   "form": "425",
+   "filing_date": "2025-09-17",
+   "acceptance": "2025-09-17T20:51:34.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000160925325000077/0001609253-25-000077-index.htm",
+   "filed_by": [
+    "California Resources Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "screenshot2025-09x17090557a.jpg",
+     "description": ""
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "A CEO letter to Berry employees, filed under Rule 425, repeats the already-announced CRC\u2013Berry merger and contains no new terms, approvals, votes, filings, or other deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3559,
+    "output_tokens": 205,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000474,
+    "llm_seconds": 3.05,
+    "cached_calls": 0,
+    "wall_seconds": 3.07
+   }
+  },
+  {
+   "accession": "0001193125-25-206318",
+   "form": "425",
+   "filing_date": "2025-09-17",
+   "acceptance": "2025-09-17T21:00:02.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525206318/0001193125-25-206318-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g53285g57t11.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "A Form 425 filing containing CRC's CEO's employee letter, which repeats that the definitive agreement was signed and that integration planning will follow, with no new deal terms, timing, approvals, or votes reported.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3621,
+    "output_tokens": 270,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000514,
+    "llm_seconds": 3.02,
+    "cached_calls": 0,
+    "wall_seconds": 3.04
+   }
+  },
+  {
+   "accession": "0001705873-25-000069",
+   "form": "SD",
+   "filing_date": "2025-09-23",
+   "acceptance": "2025-09-22T22:15:28.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000170587325000069/0001705873-25-000069-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-213607",
+   "form": "425",
+   "filing_date": "2025-09-23",
+   "acceptance": "2025-09-23T21:18:47.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525213607/0001193125-25-213607-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This Rule 425 filing is an employee FAQ on the CRC transaction that repeats previously announced deal information and says the S-4 and proxy statement/prospectus will be filed later, reporting no new deal event.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3622,
+    "output_tokens": 223,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000491,
+    "llm_seconds": 2.95,
+    "cached_calls": 0,
+    "wall_seconds": 2.97
+   }
+  },
+  {
+   "accession": "0001193125-25-220632",
+   "form": "425",
+   "filing_date": "2025-09-26",
+   "acceptance": "2025-09-26T20:15:13.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525220632/0001193125-25-220632-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "An employee memo from Berry's CEO, filed under Rule 425, discusses California's SB 237 permitting law and its effect on the business, and says the combination with CRC is still pending. It reports no new deal term, approval, vote, timing change, or other deal-specific development.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3552,
+    "output_tokens": 453,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000597,
+    "llm_seconds": 11.7,
+    "cached_calls": 0,
+    "wall_seconds": 11.72
+   }
+  },
+  {
+   "accession": "0000354204-25-001266",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-10-09",
+   "acceptance": "2025-10-09T17:48:11.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000035420425001266/0000354204-25-001266-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000902664-25-004401",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-10-14",
+   "acceptance": "2025-10-14T21:47:33.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000090266425004401/0000902664-25-004401-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001603364-25-000008",
+   "form": "4",
+   "filing_date": "2025-10-27",
+   "acceptance": "2025-10-27T20:46:51.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000160336425000008/0001603364-25-000008-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000102909-25-000031",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-10-30",
+   "acceptance": "2025-10-30T18:04:31.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000010290925000031/0000102909-25-000031-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-264741",
+   "form": "DEFM14A",
+   "filing_date": "2025-11-04",
+   "acceptance": "2025-11-04T21:18:02.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525264741/0001193125-25-264741-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g29454g00y00.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g29454g03a01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g29454g19n69.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g29454g37f66.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g35946dsp1a.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g35946dsp1c.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g35946dsp1d.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g35946g03a01.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_date",
+     "name": "Shareholder meeting",
+     "before": null,
+     "after": "2025-12-15",
+     "quote": "a special meeting of Berry Stockholders (the \u201cSpecial Meeting\u201d) on December 15, 2025, at 10:00 a.m., Central Time, via the Internet at www.virtualshareholdermeeting.com/BRY2025SM",
+     "section": "DEFM14A (main document) DEFM14A (part 1/365)",
+     "source": {
+      "accession": "0001193125-25-264741",
+      "form": "DEFM14A",
+      "filing_date": "2025-11-04",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Berry sets December 15 stockholder vote on California Resources deal",
+     "what_changed": "Berry's definitive proxy (DEFM14A), filed 2025-11-04, sets the special stockholder meeting for 2025-12-15 at 10:00 a.m. Central Time, held virtually. No meeting date was previously stated. The offer value remains $4.03 and the stated expected closing remains in the first quarter of 2026.",
+     "so_what": "The vote is now a dated milestone ahead of the forecast close of 2026-01-11, which is unchanged; no price or spread is available to update returns."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Berry Corp (bry)",
+      "buyer": "California Resources Corporation",
+      "announced": "2025-09-16"
+     },
+     "filing": {
+      "form": "DEFM14A",
+      "filed": "2025-11-04",
+      "filed_by": [
+       "Berry Corp (bry)"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder meeting",
+       "before": "not stated",
+       "after": "2025-12-15",
+       "quote": "a special meeting of Berry Stockholders (the \u201cSpecial Meeting\u201d) on December 15, 2025, at 10:00 a.m., Central Time, via the Internet at www.virtualshareholdermeeting.com/BRY2025SM"
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-01-11",
+      "price": null,
+      "offer_value": "$4.03",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the first quarter of 2026"
+     },
+     "after": {
+      "forecast_close": "2026-01-11",
+      "price": null,
+      "offer_value": "$4.03",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the first quarter of 2026"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-12-15",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A (part 1/365)",
+      "quote": "a special meeting of Berry Stockholders (the \u201cSpecial Meeting\u201d) on December 15, 2025, at 10:00 a.m., Central Time, via the Internet at www.virtualshareholdermeeting.com/BRY2025SM",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "in the first quarter of 2026",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A",
+      "quote": "CRC and Berry currently expect to complete the Merger in the first quarter of 2026.",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "DEFM14A (main document) DEFM14A (part 1/365)",
+      "text": "DEFM14A\n\nTable of Contents\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nSCHEDULE 14A\n\nProxy\nStatement Pursuant to Section 14(a) of the\n\nSecurities Exchange Act of 1934\n\n(Amendment No. )\n\nFiled by the Registrant \u2612\n\nFiled by a Party other\nthan the Registrant \u2610\n\nCheck the appropriate box:\n\n\u2610\n\nPreliminary Proxy Statement\n\n\u2610\n\nConfidential, for Use of the Commission Only (as permitted by Rule\n14a-6(e)(2))\n\n\u2612\n\nDefinitive Proxy Statement\n\n\u2610\n\nDefinitive Additional Materials\n\n\u2610\n\nSoliciting Material under \u00a7240.14a-12\n\nBERRY CORPORATION (bry)\n\n(Name of Registrant as Specified In Its Charter)\n\nNot Applicable\n\n(Name of\nPerson(s) Filing Proxy Statement, if other than the Registrant)\n\nPayment of Filing Fee (Check all boxes that apply):\n\n\u2612\n\nNo fee required\n\n\u2610\n\nFee paid previously with preliminary materials\n\n\u2610\n\nFee computed on table in exhibit required by Item 25(b) per Exchange Act Rules\n14a-6(i)(1) and 0-11\n\nTable of Contents\n\nMERGER PROPOSED - YOUR VOTE IS IMPORTANT\n\nTo the Valued Stockholders of Berry Corporation (bry):\n\nBerry Corporation (bry) (\u201cBerry\u201d) has entered into an agreement and plan of merger (as it may be amended from time to time,\nthe \u201cMerger Agreement\u201d), dated September 14, 2025, with California Resources Corporation (\u201cCRC\u201d) and Dornoch Merger Sub, LLC, a direct, wholly-owned subsidiary of CRC (\u201cMerger Sub\u201d),\npursuant to which Merger Sub will merge with and into Berry, with Berry surviving as a direct, wholly-owned subsidiary of CRC (the \u201cMerger\u201d).\n\nBerry stockholders (\u201cBerry Stockholders\u201d) as of the close of business on October 30, 2025, the record date, are invited to\nattend a special meeting of Berry Stockholders (the \u201cSpecial Meeting\u201d) on December 15, 2025, at 10:00 a.m., Central Time, via the Internet at www.virtualshareholdermeeting.com/BRY2025SM, with registration and log-in beginning at 9:45 a.m., Central Time, on that date. You will not be able to attend the Special Meeting in person. Berry Stockholders attending the meeting virtually will have the ability to fully participate\nin the Special Meeting, including the ability to ask questions and vote during the meeting. Berry Stockholders are being asked to consider and vote upon (i) a proposal to adopt the Merger Agreement (the \u201cMerger Agreement\nProposal\u201d), (ii) a proposal to approve, on a non-binding, advisory basis, the compensation that may be paid or become payable to Berry\u2019s named executive officers that is based on or otherwise\nrelates to the Merger (the \u201cAdvisory Compensation Proposal\u201d) and (iii) a proposal to approve one or more adjournments of the Special Meeting, if necessary or appropriate, to permit solicitation of additional votes or proxies\nif there are not sufficient votes to approve the Merger Agreement Proposal (the \u201cAdjournment Proposal\u201d).\n\nIf the Merger\nis completed, Berry Stockholders will be entitled to receive 0.0718 shares of common stock, par value $0.01 per share, of CRC (\u201cCRC Common Stock\u201d) for each issued and outstanding share of common stock, par value $0.001 per share,\nof Berry (\u201cBerry Common Stock\u201d) they hold immediately prior to the effective time of the Merger (the \u201cMerger Consideration\u201d) as further described in the proxy statement/prospectus accompanying this notice. The\nmarket value of the Merger Consideration will fluctuate with the price of CRC Common Stock. Based on the closing price of CRC Common Stock on September 12, 2025, the last trading day before the public announcement of the signing of the Merger"
+     },
+     "D1-13": {
+      "label": "DEFM14A (main document) DEFM14A (part 13/365)",
+      "text": "on page 138 of this proxy statement/prospectus) of shares of Berry Common Stock generally will not recognize any gain or loss for U.S. federal income tax purposes upon the exchange of shares of Berry Common Stock for shares of CRC Common Stock\npursuant to the Merger, except with respect to any cash received in lieu of fractional shares of CRC Common Stock.\n\nPlease\nsee the section entitled \u201cMaterial United States Federal Income Tax Consequences of the Merger\u201d beginning on page 138 of this proxy statement/prospectus for a more detailed discussion of the U.S. federal income tax consequences of the\nMerger to U.S. holders of Berry Common Stock. Each Berry Stockholder is strongly encouraged to consult with its tax advisor to determine the particular U.S. federal, state or local or non-U.S. income or other\ntax consequences of the Merger to it.\n\nQ:\n\nWhen do CRC and Berry expect to complete the Merger?\n\nA:\n\nCRC and Berry currently expect to complete the Merger in the first quarter of 2026. Neither CRC nor Berry,\nhowever, can predict the actual date on which the Merger will be completed, and they cannot assure that the Merger will be completed, because completion of the Merger is subject to conditions beyond the control of each of CRC and Berry. For more\ninformation, see the sections entitled \u201cThe Merger\u2014Regulatory Approvals,\u201d \u201cThe Merger Agreement\u2014Conditions to the Closing of the Merger\u201d and \u201cRisk Factors\u2014Risks Related to the Merger\u2014The Merger\nis subject to conditions, including certain conditions that are beyond CRC\u2019s and Berry\u2019s control and may not be satisfied on a timely basis or at all. Failure to complete the Merger could have adverse effects on CRC and Berry\u201d\nbeginning on pages 101, 132 and 33, respectively, of this proxy statement/prospectus.\n\nQ:\n\nWhat are the conditions to the Closing?\n\nA:\n\nUnder the terms of the Merger Agreement, the completion of the Merger is subject to the satisfaction or waiver\nof certain closing conditions, including, among others, the expiration of any waiting period applicable to the Merger under the Hart-Scott-Rodino Antitrust Improvements Act of 1976 (the \u201cHSR Act\u201d) and receipt of authorization to\nconsummate the Merger under Section 203 of the U.S. Federal Power Act (the \u201cFPA\u201d) from the U.S. Federal Energy Regulatory Commission (\u201cFERC\u201d) and FERC\u2019s implementing rules thereunder, the receipt of a\ntax opinion from Vinson & Elkins, counsel to Berry (or, if Vinson & Elkins is unable or unwilling to issue such an opinion, from another nationally recognized law or accounting firm selected by CRC, which may be Sullivan &\nCromwell), to the effect that the Merger should qualify as a \u201creorganization\u201d within the meaning of Section 368(a) of the Code, and the receipt of approval of a shareholder resolution adopting the Merger Agreement and the\ntransactions contemplated by the Merger Agreement, including the Merger, by the holders of a majority of the outstanding shares of Berry Common Stock entitled to vote on such matter at a stockholders\u2019 meeting duly called and held for such\npurpose, in accordance with applicable law, the Second Amended and Restated Certificate of Incorporation of Berry (the \u201cBerry Charter\u201d) and the Berry Bylaws (the \u201cBerry Stockholder Approval\u201d).\n\nThe completion of the Merger is not subject to the approval of CRC Stockholders or the receipt of financing by CRC.\n\nFor more information, see the sections entitled \u201cThe Merger Agreement\u2014Conditions to the Closing of the Merger\u201d and"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "Berry filed its definitive proxy statement/prospectus for the CRC merger, setting the special meeting for December 15, 2025 (record date October 30, 2025) and reiterating the 0.0718 CRC share exchange ratio, now worth about $3.39 versus $3.81 at signing.",
+    "evidence": "the Special Meeting on December 15, 2025, at 10:00 a.m., Central Time, via the Internet at www.virtualshareholdermeeting.com/BRY2025SM",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": false
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-11-04",
+    "forecast_close": "2026-01-11",
+    "forecast_days": 116.6,
+    "remaining_days": 67.6,
+    "stated_closing": "in the first quarter of 2026",
+    "price_source": null,
+    "offer_value": 4.025825978088379,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 12,
+    "input_tokens": 124572,
+    "output_tokens": 3509,
+    "cache_read_tokens": 100427,
+    "cost_usd": 0.009793,
+    "llm_seconds": 34.33,
+    "cached_calls": 0,
+    "wall_seconds": 65.8
+   }
+  },
+  {
+   "accession": "0001193125-25-264916",
+   "form": "425",
+   "filing_date": "2025-11-04",
+   "acceptance": "2025-11-04T21:53:14.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525264916/0001193125-25-264916-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": "in the first quarter of 2026",
+     "after": "January 2026",
+     "quote": "we currently expect legal close to be in January 2026, although it could occur as early as the latter half of December 2025",
+     "section": "Section 425 (main document) 425",
+     "source": {
+      "accession": "0001193125-25-264916",
+      "form": "425",
+      "filing_date": "2025-11-04",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote",
+    "other"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Berry now expects January 2026 close, possibly late December",
+     "what_changed": "In a Form 425 filed 2025-11-04, Berry Corp (bry) narrowed its expected closing from \"in the first quarter of 2026\" to \"January 2026\". The filing says it \"could occur as early as the latter half of December 2025\". Our forecast close moved from 2026-01-11 to 2026-01-13, and the offer value is unchanged at $4.03.",
+     "so_what": "Management's stated timing is now tighter than before, but price and spread are not available in the facts, so no return change can be assessed."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Berry Corp (bry)",
+      "buyer": "California Resources Corporation",
+      "announced": "2025-09-16"
+     },
+     "filing": {
+      "form": "425",
+      "filed": "2025-11-04",
+      "filed_by": [
+       "Berry Corp (bry)"
+      ]
+     },
+     "events": [
+      "shareholder vote",
+      "other"
+     ],
+     "changes": [
+      {
+       "field": "Stated expected closing",
+       "before": "in the first quarter of 2026",
+       "after": "January 2026",
+       "quote": "we currently expect legal close to be in January 2026, although it could occur as early as the latter half of December 2025"
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-01-11",
+      "price": null,
+      "offer_value": "$4.03",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the first quarter of 2026"
+     },
+     "after": {
+      "forecast_close": "2026-01-13",
+      "price": null,
+      "offer_value": "$4.03",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "shareholder vote",
+      "other"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-12-15",
+      "status": "pass",
+      "section_label": "Section 425 (main document) 425 (part 1/5)",
+      "quote": "Approval of the merger transaction by Berry shareholders at a special meeting to be held on December 15, 2025",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "January 2026",
+      "status": "pass",
+      "section_label": "Section 425 (main document) 425",
+      "quote": "we currently expect legal close to be in January 2026, although it could occur as early as the latter half of December 2025",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 425 (main document) 425 (part 1/5)",
+      "text": "425\n\nFiled by Berry Corporation (bry)\n\nPursuant to Rule 425 of the Securities Act of 1933\n\nand deemed filed pursuant to Rule 14a-12\n\nof the Securities Exchange Act of 1934\n\nSubject Company: Berry Corporation (bry)\n\nCommission File No.: 001-38606\n\n[The following email was sent to employees of Berry Corporation (bry) and C&J Well Services on November 4, 2025.]\n\nTo: All Berry and C&J Employees\n\nSubject:\nTransaction Update \u2013 Overview of the Merger\u2019s Legal Close Process\n\nAs we move toward completing the merger between CRC and Berry, we want to\nprovide an overview of the key legal and regulatory steps that must be completed before the transaction officially closes, which we refer to as the \u201clegal close\u201d or \u201cclosing.\u201d We currently expect that once all of the required\napprovals are complete, we will promptly move to legally close the transaction. At that moment, ownership of the Berry companies (including the Macpherson and C&J companies) will officially transfer to CRC, and all of those companies will\ncontinue to exist and operate as part of one combined organization within CRC. At that time, all Berry employees will be formally part of the CRC organization, though your employer (whether a Berry / Macpherson / C&J company) may not change, and\nthe systems and processes may remain separate for a period after closing. This communication is intended to provide transparency around the approvals required before we can legally close, but keep in mind until we have received all of the approvals,\nwe will not have visibility to the closing date.\n\nKey Approvals Required Prior to Closing\n\nBefore we can close the transaction, several conditions must be satisfied, including the following approvals:\n\n\u2022\n\nFERC Approval \u2013 Federal Energy Regulatory Commission (FERC) review and approval\n\n\u2022\n\nHSR Clearance \u2013 Federal Trade Commission anti-trust review under the Hart-Scott-Rodino (HSR) Act\n\n\u2022\n\nBerry Shareholder Approval \u2013 Approval of the merger transaction by Berry shareholders at a special\nmeeting to be held on December 15, 2025\n\nExpected Timing of Closing\n\nBased on what we know today, we expect to receive HSR clearance in November and that Berry shareholders will approve the merger transaction at the special\nmeeting scheduled to be held on December 15, 2025. While there is some possibility of an expedited approval process by FERC, we expect FERC approval will take the longest to receive.\n\nGiven the above, we currently expect legal close to be in January 2026, although it could occur as early as\nthe latter half of December 2025, or alternatively push into later in the first quarter of 2026. For purposes of our joint integration planning, the Integration Management Office (IMO) is using mid-December as\nthe target to reach Day 1 readiness, as that is the earliest possible timeline by which the transaction could close. Preparing for Day 1 readiness by mid-December positions us to be ready for an efficient and\nsmooth close, on an accelerated timeline, once all of the approvals are in hand and we can set a closing date. As we satisfy significant closing conditions, and when a clearer timeline is known, we will communicate it to the organization.\n\nNext Steps\n\nWe will continue to update you as the\nmilestones and timeline to close become clearer. In the meantime, we are planning to circulate another set of \u201cFrequently Asked Questions\u201d within the next week to broadly share answers to questions that have been raised over the last few"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote",
+     "other"
+    ],
+    "summary": "An internal employee email filed under Form 425 gives the Berry special shareholder meeting date as December 15, 2025, and says HSR clearance is expected in November, FERC approval is the longest-lead item, and legal close is currently expected in January 2026 (possibly late December or later in Q1).",
+    "evidence": "Berry shareholders will approve the merger transaction at the special meeting scheduled to be held on December 15, 2025",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-11-04",
+    "forecast_close": "2026-01-13",
+    "forecast_days": 118.6,
+    "remaining_days": 69.6,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.025825978088379,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 14737,
+    "output_tokens": 1909,
+    "cache_read_tokens": 5862,
+    "cost_usd": 0.005964,
+    "llm_seconds": 17.35,
+    "cached_calls": 0,
+    "wall_seconds": 17.9
+   }
+  },
+  {
+   "accession": "0001705873-25-000073",
+   "form": "8-K",
+   "filing_date": "2025-11-05",
+   "acceptance": "2025-11-05T15:20:15.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000170587325000073/0001705873-25-000073-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "exhibit991q32025.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "bry-20251105.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "bry-20251105_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "bry-20251105_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001705873-25-000073-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "bry-20251105_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote",
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-12-15",
+      "status": "pass",
+      "section_label": "EX-99.1 (part 1/15)",
+      "quote": "Berry\u2019s special shareholder meeting to approve the Merger will be held on December 15, 2025",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D2-1": {
+      "label": "EX-99.1 (part 1/15)",
+      "text": "Document\n\nPRESS RELEASE\n\nFor Immediate Release\n\nBerry Corporation Announces Third Quarter 2025 Financial and Operational Results, Continued Debt Reduction and Quarterly Dividend\n\nDALLAS, TX - November 5, 2025 (GLOBE NEWSWIRE) \u2013 Berry Corporation (bry) (NASDAQ: BRY) (\u201cBerry\u201d or the \u201cCompany\u201d) today announced its financial and operational results for the third quarter of 2025, as well as a quarterly cash dividend of $0.03 per share. Due to the pending merger (the \u201cMerger\u201d) with California Resources Corporation (\u201cCRC\u201d), Berry will not post supplemental slides or host a conference call to discuss its quarterly results.\n\nHighlights\n\n\u2022Produced 23.9 thousand barrels of oil equivalent per day (\u201cMBoe/d\u201d) (91% oil)\n\n\u2022Brought online operated 4-well horizontal Uinta pad in August; achieved a peak pad IP30 rate of 4,000 Boe/d (93% oil)\n\n\u2022Reported net loss of $26 million, or $0.34 per diluted share, and Adjusted Net Loss(1) of $6 million, or $0.08 per share\n\n\u2022Generated operating cash flow of $55 million, Adjusted EBITDA(1) of $49 million and Free Cash Flow(1) of $38 million\n\n\u2022Paid down approximately $11 million of total debt; year-to-date total debt reduction of approximately $34 million\n\n\u2022Returned cash to shareholders via quarterly dividend, representing a 4% dividend yield(2) on an annual basis\n\n\u2022Reported zero recordable incidents and zero lost-time incidents in our E&P operations\n\n\u2022Announced signing of an agreement to merge with CRC; registration statement relating to the Merger went effective on November 3, 2025; Berry\u2019s special shareholder meeting to approve the Merger will be held on December 15, 2025\n\n__________\n\n(1) Please see \u201cNon-GAAP Financial Measures and Reconciliations\u201d in this release for reconciliations to GAAP and more information on these Non-GAAP measures.\n\n(2) Based on BRY share price of $3.37 as of October 31, 2025.\n\nTHIRD QUARTER 2025 FINANCIAL AND OPERATING SUMMARY\n\nSelected Comparative Results\n\nThree Months Ended\n\nSeptember 30, 2025 June 30, 2025 September 30, 2024\n\n(unaudited)\n($ in millions, except per share amounts)\n\nProduction (MBoe/d)\n23.9 23.9 24.8\n\nOil, natural gas & NGL revenues(1)\n$ 128 $ 126 $ 154\n\nNet income (loss)\n$ (26) $ 34 $ 70\n\nAdjusted Net Income (Loss)(2)\n$ (6) $ 0 $ 11\n\nAdjusted EBITDA(2)\n$ 49 $ 53 $ 67\n\nEarnings per diluted share\n$ (0.34) $ 0.43 $ 0.91\n\nAdjusted earnings per diluted share(2)\n$ (0.08) $ 0.00 $ 0.14\n\nCash Flow from Operations\n$ 55 $ 29 $ 71\n\nCapital expenditures $ 17 $ 54 $ 26\n\nFree cash flow(2)\n$ 38 $ (26) $ 45\n\n_________\n\n(1) Revenues do not include hedge settlements.\n\n(2) Please see \u201cNon-GAAP Financial Measures and Reconciliations\u201d in this press release for more information on these Non-GAAP measures and reconciliations to the nearest GAAP measures.\n\nCAPITAL STRUCTURE\n\nAs of September 30, 2025, Berry had $416 million outstanding on its term loan facility and no borrowings outstanding under its revolving credit facility. As of September 30, 2025, the Company had $94 million of liquidity consisting of $13 million of cash, $49 million of available borrowing capacity and $32 million of available commitments under the delayed draw portion of the term loan facility.\n\nDEBT REDUCTION AND SHAREHOLDER RETURNS\n\nDuring the quarter, Berry paid down approximately $11 million of debt bringing total debt reduction to approximately $34 million year-to-date.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote",
+     "proxy_or_tender_document"
+    ],
+    "summary": "Berry's Q3 2025 earnings release discloses that the registration statement for the CRC merger went effective on November 3, 2025, and that the special shareholder meeting to approve the merger will be held on December 15, 2025.",
+    "evidence": "registration statement relating to the Merger went effective on November 3, 2025; Berry\u2019s special shareholder meeting to approve the Merger will be held on December 15, 2025",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-11-04",
+    "forecast_close": "2026-01-13",
+    "forecast_days": 118.6,
+    "remaining_days": 69.6,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.025825978088379,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 11,
+    "input_tokens": 108537,
+    "output_tokens": 2499,
+    "cache_read_tokens": 89566,
+    "cost_usd": 0.004516,
+    "llm_seconds": 31.46,
+    "cached_calls": 0,
+    "wall_seconds": 33.12
+   }
+  },
+  {
+   "accession": "0001705873-25-000076",
+   "form": "10-Q",
+   "filing_date": "2025-11-05",
+   "acceptance": "2025-11-05T19:21:01.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000170587325000076/0001705873-25-000076-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-275610",
+   "form": "8-K",
+   "filing_date": "2025-11-12",
+   "acceptance": "2025-11-12T11:05:24.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525275610/0001193125-25-275610-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "bry-20251110.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "bry-20251110_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "bry-20251110_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-275610-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d88737d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01"
+   ],
+   "changes": [
+    {
+     "field": "approvals_received",
+     "name": "Approvals received",
+     "before": null,
+     "after": [
+      "HSR waiting period expired"
+     ],
+     "quote": "The required waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired at 11:59 p.m. Eastern Time on November 10, 2025",
+     "section": "Section 8-K (main document) 8-K (part 1/6)",
+     "source": {
+      "accession": "0001193125-25-275610",
+      "form": "8-K",
+      "filing_date": "2025-11-12",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Berry Corp HSR waiting period expired; antitrust clearance received",
+     "what_changed": "Berry Corp's 8-K filed 2025-11-12 states the Hart-Scott-Rodino waiting period expired at 11:59 p.m. Eastern Time on November 10, 2025. Approvals received moved from \"not stated\" to \"HSR waiting period expired\". The forecast close is unchanged at 2026-01-13, and the offer value is $4.03.",
+     "so_what": "The US antitrust waiting period is no longer an open item, but the forecast close has not moved and no spread or return figures are available to compare."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Berry Corp (bry)",
+      "buyer": "California Resources Corporation",
+      "announced": "2025-09-16"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-11-12",
+      "filed_by": [
+       "Berry Corp (bry)"
+      ]
+     },
+     "events": [
+      "approval received"
+     ],
+     "changes": [
+      {
+       "field": "Approvals received",
+       "before": "not stated",
+       "after": "HSR waiting period expired",
+       "quote": "The required waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired at 11:59 p.m. Eastern Time on November 10, 2025"
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-01-13",
+      "price": null,
+      "offer_value": "$4.03",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2026-01-13",
+      "price": null,
+      "offer_value": "$4.03",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "approval received"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/6)",
+      "quote": "The required waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired at 11:59 p.m. Eastern Time on November 10, 2025",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/6)",
+      "text": "8-K\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPURSUANT TO SECTION 13 OR 15(D)\n\nOF THE SECURITIES EXCHANGE ACT OF 1934\n\nDate of report (Date of earliest event reported): November 10, 2025\n\nBerry Corporation (bry)\n\n(Exact Name of Registrant as Specified in Charter)\n\nDelaware\n\n001-38606\n\n81-5410470\n\n(State or Other Jurisdiction\nof Incorporation)\n\n(Commission\nFile Number)\n\n(I.R.S. Employer\nIdentification Number)\n\n16000 N. Dallas Parkway, Suite 500\n\nDallas, Texas\n\n75248\n\n(Address of Principal Executive Offices)\n\n(661) 616-3900\n\n(Registrant\u2019s Telephone Number, Including Area Code)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2612\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\nSymbol(s)\n\nName of each exchange\non which registered\n\nCommon Stock, par value $0.001 per share\n\nBRY\n\nNasdaq Global Select Market\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7 240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 8.01\n\nOther Events.\n\nThe required waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired at 11:59 p.m. Eastern Time on November 10, 2025, with respect to the pending combination upon the completion of which Berry Corporation (bry) (\u201cBerry\u201d) will be a direct, wholly-owned subsidiary of California Resources Corporation (the \u201cMerger\u201d).\n\nConsummation of the Merger remains subject to other customary conditions, including Berry shareholder approval of the Merger and prior authorization by the U.S. Federal Energy Regulatory Commission under Section 203 of the U.S. Federal Power Act, as described in the definitive proxy statement/prospectus relating to the Merger.\n\nFORWARD-LOOKING STATEMENTS\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received"
+    ],
+    "summary": "The HSR Act waiting period for the CRC acquisition of Berry expired at 11:59 p.m. ET on November 10, 2025, leaving Berry shareholder approval and FERC Section 203 authorization as the main remaining conditions.",
+    "evidence": "The required waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired at 11:59 p.m. Eastern Time on November 10, 2025",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-11-12",
+    "forecast_close": "2026-01-13",
+    "forecast_days": 118.6,
+    "remaining_days": 61.6,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.025825978088379,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 29385,
+    "output_tokens": 1741,
+    "cache_read_tokens": 18553,
+    "cost_usd": 0.006347,
+    "llm_seconds": 20.62,
+    "cached_calls": 0,
+    "wall_seconds": 21.35
+   }
+  },
+  {
+   "accession": "0001193125-25-275669",
+   "form": "425",
+   "filing_date": "2025-11-12",
+   "acceptance": "2025-11-12T11:08:51.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525275669/0001193125-25-275669-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "approval received"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "approvals_received": {
+      "value": [
+       "HSR waiting period expired"
+      ],
+      "status": "pass",
+      "section_label": "Section 425 (main document) 425 (part 1/4)",
+      "quote": "The required waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired at 11:59 p.m. Eastern Time on November 10, 2025",
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 425 (main document) 425 (part 1/4)",
+      "text": "425\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPURSUANT\nTO SECTION 13 OR 15(D)\n\nOF THE SECURITIES EXCHANGE ACT OF 1934\n\nDate of report (Date of earliest event reported): November 10, 2025\n\nBerry Corporation (bry)\n\n(Exact Name of Registrant as Specified in Charter)\n\nDelaware\n\n001-38606\n\n81-5410470\n\n(State or Other Jurisdiction\nof Incorporation)\n\n(Commission\nFile Number)\n\n(I.R.S. Employer\nIdentification Number)\n\n16000 N. Dallas Parkway, Suite 500\n\nDallas, Texas\n\n75248\n\n(Address of Principal Executive Offices)\n\n(661) 616-3900\n\n(Registrant\u2019s Telephone Number, Including Area Code)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of\nthe registrant under any of the following provisions:\n\n\u2612\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17\nCFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\nSymbol(s)\n\nName of each exchange\non which registered\n\nCommon Stock, par value $0.001 per share\n\nBRY\n\nNasdaq Global Select Market\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of\n1933 (\u00a7 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7 240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth\ncompany, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 8.01\n\nOther Events.\n\nThe required waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired at 11:59 p.m. Eastern Time on November 10,\n2025, with respect to the pending combination upon the completion of which Berry Corporation (bry) (\u201cBerry\u201d) will be a direct, wholly-owned subsidiary of California Resources Corporation (the \u201cMerger\u201d).\n\nConsummation of the Merger remains subject to other customary conditions, including Berry shareholder approval of the Merger and prior authorization by the\nU.S. Federal Energy Regulatory Commission under Section 203 of the U.S. Federal Power Act, as described in the definitive proxy statement/prospectus relating to the Merger.\n\nFORWARD-LOOKING STATEMENTS\n\nInformation set forth in this\ncommunication, including statements relating to the Merger, constitute forward-looking statements within the meaning of the safe harbor provisions of the Private Securities Litigation Reform Act of 1995 and other securities laws. All statements\nother than historical facts are forward-looking statements, and include statements regarding the benefits of the Merger, future financial position and operating results of Berry and California Resources Corporation (\u201cCRC\u201d),\nbusiness strategy, projected revenues, earnings, costs, capital expenditures and plans, objectives and intentions of management for the future. Words such as \u201cexpect,\u201d \u201ccould,\u201d \u201cmay,\u201d \u201canticipate,\u201d\n\u201cintend,\u201d \u201cplan,\u201d \u201cability,\u201d \u201cbelieve,\u201d \u201cseek,\u201d \u201csee,\u201d \u201cwill,\u201d \u201cwould,\u201d \u201cestimate,\u201d \u201cforecast,\u201d \u201ctarget,\u201d"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "approval_received"
+    ],
+    "summary": "The HSR Act waiting period for the CRC merger expired on November 10, 2025, while shareholder approval and FERC Section 203 authorization remain outstanding.",
+    "evidence": "The required waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired at 11:59 p.m. Eastern Time on November 10, 2025",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-11-12",
+    "forecast_close": "2026-01-13",
+    "forecast_days": 118.6,
+    "remaining_days": 61.6,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.025825978088379,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 4,
+    "input_tokens": 15674,
+    "output_tokens": 1256,
+    "cache_read_tokens": 5766,
+    "cost_usd": 0.001924,
+    "llm_seconds": 10.53,
+    "cached_calls": 0,
+    "wall_seconds": 11.12
+   }
+  },
+  {
+   "accession": "0001193125-25-277538",
+   "form": "425",
+   "filing_date": "2025-11-12",
+   "acceptance": "2025-11-12T21:05:22.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525277538/0001193125-25-277538-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "An employee FAQ filed under Rule 425 covers retention awards, LTI treatment, PTO, and relocation, and restates the already-announced 0.0718 exchange ratio, with no new deal terms, approvals, votes, or timing changes.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3606,
+    "output_tokens": 552,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000654,
+    "llm_seconds": 4.39,
+    "cached_calls": 0,
+    "wall_seconds": 4.42
+   }
+  },
+  {
+   "accession": "0001193125-25-311314",
+   "form": "425",
+   "filing_date": "2025-12-08",
+   "acceptance": "2025-12-08T21:33:50.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525311314/0001193125-25-311314-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "An internal employee email on post-closing organizational design and talent selection. It reiterates the December 15 shareholder meeting, says no exact closing date is set, and adds no new deal terms, timing, approvals, or financing changes.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3541,
+    "output_tokens": 465,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000602,
+    "llm_seconds": 3.77,
+    "cached_calls": 0,
+    "wall_seconds": 3.79
+   }
+  },
+  {
+   "accession": "0001193125-25-319454",
+   "form": "8-K",
+   "filing_date": "2025-12-15",
+   "acceptance": "2025-12-15T22:27:01.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525319454/0001193125-25-319454-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "d83727dex991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "bry-20251215.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "bry-20251215_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "bry-20251215_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-319454-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d83727d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.07",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "vote_result",
+     "name": "Shareholder vote",
+     "before": null,
+     "after": "approved",
+     "quote": "the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the outstanding shares of Berry Common Stock on the record date and entitled to vote thereon.",
+     "section": "Section 8-K (main document) 8-K (part 2/2)",
+     "source": {
+      "accession": "0001193125-25-319454",
+      "form": "8-K",
+      "filing_date": "2025-12-15",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Berry shareholders approve merger with California Resources",
+     "what_changed": "Berry Corp filed an 8-K on 2025-12-15 reporting that the Merger Agreement Proposal was approved by holders of a majority of outstanding Berry common shares entitled to vote. The vote was previously not stated. The offer value stays at $4.03 and the forecast close stays at 2026-01-13.",
+     "so_what": "The Berry shareholder vote is now cleared and the forecast close is unchanged, but no price or spread is in FACTS, so returns cannot be assessed from this filing."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Berry Corp (bry)",
+      "buyer": "California Resources Corporation",
+      "announced": "2025-09-16"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-12-15",
+      "filed_by": [
+       "Berry Corp (bry)"
+      ]
+     },
+     "events": [
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder vote",
+       "before": "not stated",
+       "after": "approved",
+       "quote": "the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the outstanding shares of Berry Common Stock on the record date and entitled to vote thereon."
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-01-13",
+      "price": null,
+      "offer_value": "$4.03",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2026-01-13",
+      "price": null,
+      "offer_value": "$4.03",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-12-15",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/2)",
+      "quote": "On December 15, 2025, Berry Corporation (bry) (the \u201cCompany\u201d) held a special meeting of the Company\u2019s stockholders (the \u201cSpecial Meeting\u201d) virtually.",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/2)",
+      "quote": "the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the outstanding shares of Berry Common Stock on the record date and entitled to vote thereon.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/2)",
+      "text": "8-K\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPURSUANT TO SECTION 13 OR 15(D)\n\nOF THE SECURITIES EXCHANGE ACT OF 1934\n\nDate of report (Date of earliest event reported): December 15, 2025\n\nBerry Corporation (bry)\n\n(Exact Name of Registrant as Specified in Charter)\n\nDelaware\n\n001-38606\n\n81-5410470\n\n(State or Other Jurisdiction\n\nof Incorporation)\n\n(Commission\n\nFile Number)\n\n(I.R.S. Employer\n\nIdentification Number)\n\n16000 N. Dallas Parkway, Suite 500\n\nDallas, Texas\n\n75248\n\n(Address of Principal Executive Offices)\n\n(661) 616-3900\n\n(Registrant\u2019s Telephone Number, Including Area Code)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\n\nSymbol(s)\n\nName of each exchange\n\non which registered\n\nCommon Stock, par value $0.001 per share\n\nBRY\n\nNasdaq Global Select Market\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7 240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 5.07 \u2013 Submission of Matters to a Vote of Security Holders\n\nOn December 15, 2025, Berry Corporation (bry) (the \u201cCompany\u201d) held a special meeting of the Company\u2019s stockholders (the \u201cSpecial Meeting\u201d) virtually. At the Special Meeting, the Company\u2019s stockholders voted on and approved (i) a proposal (the \u201cMerger Agreement Proposal\u201d) to adopt the Agreement and Plan of Merger, dated September 14, 2025, among the Company, California Resources Corporation (\u201cCRC\u201d) and Dornoch Merger Sub, LLC, a direct, wholly-owned-subsidiary of CRC, and (ii) a proposal (the \u201cAdvisory Compensation Proposal\u201d) to approve, on a non-binding, advisory basis, the compensation that may be paid or become payable to the Company\u2019s named executive officers that is based on or otherwise relates to the merger.\n\nPrior to the Special Meeting, the Company delivered a definitive proxy statement/prospectus (the \u201cProxy Statement\u201d) to its stockholders describing the Special Meeting, the Merger Agreement Proposal, the Advisory Compensation Proposal and related information. The Proxy Statement was filed with the U.S. Securities and Exchange Commission on November 4, 2025.\n"
+     },
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/2)",
+      "text": "As disclosed in the Proxy Statement, as of the close of business on October 30, 2025, the record date for the Special Meeting, there were 77,607,094 shares of the Company\u2019s common stock, par value $.001 per share (the \u201cBerry Common Stock\u201d), outstanding and entitled to vote. 57,558,425 shares of Berry Common Stock were represented virtually or by proxy at the Special Meeting, which constituted a quorum to conduct business at the Special Meeting.\n\nAt the Special Meeting, the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the outstanding shares of Berry Common Stock on the record date and entitled to vote thereon. The following are the final voting results on the Merger Agreement Proposal, which is more fully described in the Proxy Statement.\n\nFor\n\nAgainst\n\nAbstain\n\n56,199,678\n\n1,153,772\n\n204,975\n\nAt the Special Meeting, the Advisory Compensation Proposal was approved, on a non-binding, advisory basis, by the affirmative vote of a majority of the votes cast thereon. The following are the final voting results on the Advisory Compensation Proposal, which is more fully described in the Proxy Statement.\n\nFor\n\nAgainst\n\nAbstain\n\n40,348,488\n\n16,775,990\n\n433,947\n\nBecause the Company\u2019s stockholders approved the Merger Agreement Proposal, a vote on the proposal to adjourn the Special Meeting, as described in the Proxy Statement, was not called.\n\nItem 7.01 \u2013 Regulation FD Disclosure\n\nOn December 15, 2025, the Company issued a press release (the \u201cPress Release\u201d) announcing the results of the Special Meeting. The Press Release is attached hereto as Exhibit 99.1 and incorporated by reference herein.\n\nThe information in this Item 7.01, including Exhibit 99.1, is furnished and shall not be deemed \u201cfiled\u201d for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), or otherwise subject to liabilities under that section, and shall not be deemed to be incorporated by reference into the filings of the Company under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language in such filings. This Current Report on Form 8-K will not be deemed an admission as to the materiality of any information of the information contained in this Item 7.01, including Exhibit 99.1.\n\nItem 8.01 \u2013 Other Events\n\nWith the approval of the Merger Agreement Proposal, the Company expects the closing of the merger to occur on December 18, 2025.\n\n2\n\nItem 9.01 \u2013 Financial Statements and Exhibits\n\n(d)\n\nExhibits.\n\nThe following exhibits are furnished in accordance with the provisions of Item 601 of Regulation S-K:\n\nExhibit\nNumber\n\nDescription\n\n99.1*\n\nPress Release, dated December 15, 2025.\n\n104\n\nThe cover page has been formatted in Inline XBRL.\n\n*\n\nIncluded herewith.\n\n3\n\nSIGNATURE\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nDate: December 15, 2025\n\nBerry Corporation (bry)\n\nBy:\n\n/s/ Jenarae N. Garland\n\nName:\n\nJenarae N. Garland\n\nTitle:\n\nVice President, General Counsel, Corporate Secretary and Chief Compliance Officer\n\n4"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote"
+    ],
+    "summary": "Berry stockholders approved the merger agreement with CRC at the December 15, 2025 special meeting, and the company expects the merger to close on December 18, 2025.",
+    "evidence": "At the Special Meeting, the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the outstanding shares of Berry Common Stock on the record date and entitled to vote thereon.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-12-15",
+    "forecast_close": "2026-01-13",
+    "forecast_days": 118.6,
+    "remaining_days": 28.6,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.025825978088379,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 19748,
+    "output_tokens": 1735,
+    "cache_read_tokens": 10350,
+    "cost_usd": 0.005931,
+    "llm_seconds": 15.77,
+    "cached_calls": 0,
+    "wall_seconds": 16.21
+   }
+  },
+  {
+   "accession": "0001354457-25-001285",
+   "form": "25-NSE",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T14:00:00.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000135445725001285/0001354457-25-001285-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2025-12-15",
+    "forecast_close": "2026-01-13",
+    "forecast_days": 118.6,
+    "remaining_days": 28.6,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 4.025825978088379,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325047",
+   "form": "8-K",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:07:46.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325047/0001193125-25-325047-index.htm",
+   "filed_by": [
+    "Berry Corp (bry)"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "d83500dex31.htm",
+     "description": "EX-3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "d83500dex32.htm",
+     "description": "EX-3.2"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "bry-20251218.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "bry-20251218_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "bry-20251218_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-25-325047-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d83500d8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.02",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2025-12-18",
+     "quote": "on December 18, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a direct, wholly-owned subsidiary of Parent.",
+     "section": "Section 8-K (main document) 8-K (part 1/6)",
+     "source": {
+      "accession": "0001193125-25-325047",
+      "form": "8-K",
+      "filing_date": "2025-12-18",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Berry Corp merger with California Resources closed December 18, 2025",
+     "what_changed": "Berry Corp's 8-K says that on December 18, 2025, Merger Sub merged with and into the company, which survives as a direct, wholly-owned subsidiary of California Resources Corporation. The closing date had not been stated before; the prior timing forecast was 2026-01-13.",
+     "so_what": "The deal is complete and closed earlier than the forecast, so there is no remaining spread to capture on this position."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Berry Corp (bry)",
+      "buyer": "California Resources Corporation",
+      "announced": "2025-09-16"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-12-18",
+      "filed_by": [
+       "Berry Corp (bry)"
+      ]
+     },
+     "events": [
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2025-12-18",
+       "quote": "on December 18, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a direct, wholly-owned subsidiary of Parent."
+      }
+     ],
+     "before": {
+      "forecast_close": "2026-01-13",
+      "price": null,
+      "offer_value": "$4.03",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2025-12-18"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2025-12-18",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/6)",
+      "quote": "on December 18, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a direct, wholly-owned subsidiary of Parent.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/6)",
+      "text": "8-K\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPURSUANT TO SECTION 13 OR 15(D)\n\nOF THE SECURITIES EXCHANGE ACT OF 1934\n\nDate of report (Date of earliest event reported): December 18, 2025\n\nBerry Corporation (bry)\n\n(Exact Name of Registrant as Specified in Charter)\n\nDelaware\n\n001-38606\n\n81-5410470\n\n(State or Other Jurisdiction\n\nof Incorporation)\n\n(Commission\n\nFile Number)\n\n(I.R.S. Employer\n\nIdentification Number)\n\n16000 N. Dallas Parkway, Suite 500\n\nDallas, Texas\n\n75248\n\n(Address of Principal Executive Offices)\n\n(661) 616-3900\n\n(Registrant\u2019s Telephone Number, Including Area Code)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Exchange Act:\n\nTitle of each class\n\nTrading\n\nSymbol(s)\n\nName of each exchange\n\non which registered\n\nCommon Stock, par value $0.001 per share\n\nBRY\n\nNasdaq Global Select Market\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7 240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nIntroductory Note\n\nAs previously announced, on September 14, 2025, Berry Corporation (bry), a Delaware corporation (the \u201cCompany\u201d), entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) by and among the Company, California Resources Corporation, a Delaware corporation (\u201cParent\u201d), and Dornoch Merger Sub, LLC, a Delaware limited liability company and a direct, wholly-owned subsidiary of Parent (\u201cMerger Sub\u201d). Upon the terms and subject to the conditions set forth in the Merger Agreement, on December 18, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a direct, wholly-owned subsidiary of Parent. Capitalized terms used and not otherwise defined herein have the meaning set forth in the Merger Agreement, which is attached hereto as Exhibit 2.1.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "The filing reports that the merger closed on December 18, 2025, with Merger Sub merging into Berry Corporation, which became a wholly-owned subsidiary of California Resources, and each target share converted into 0.0718 Parent shares.",
+    "evidence": "on December 18, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a direct, wholly-owned subsidiary of Parent.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2025-12-18",
+    "closing_date": "2025-12-18"
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 13819,
+    "output_tokens": 1325,
+    "cache_read_tokens": 5747,
+    "cost_usd": 0.005116,
+    "llm_seconds": 13.17,
+    "cached_calls": 0,
+    "wall_seconds": 22.92
+   }
+  },
+  {
+   "accession": "0001193125-25-325052",
+   "form": "POS AM",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:10:18.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325052/0001193125-25-325052-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325060",
+   "form": "S-8 POS",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:11:13.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325060/0001193125-25-325060-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325066",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:11:59.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325066/0001193125-25-325066-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325067",
+   "form": "S-8 POS",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:12:07.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325067/0001193125-25-325067-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325076",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:14:30.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325076/0001193125-25-325076-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325084",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:16:11.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325084/0001193125-25-325084-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325085",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:16:39.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325085/0001193125-25-325085-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325088",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:16:59.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325088/0001193125-25-325088-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325090",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:17:18.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325090/0001193125-25-325090-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325097",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:18:22.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325097/0001193125-25-325097-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325101",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:19:37.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325101/0001193125-25-325101-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325108",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:20:58.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325108/0001193125-25-325108-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-25-325115",
+   "form": "4",
+   "filing_date": "2025-12-18",
+   "acceptance": "2025-12-18T22:22:15.000Z",
+   "role": "target",
+   "cik": "0001705873",
+   "url": "https://www.sec.gov/Archives/edgar/data/1705873/000119312525325115/0001193125-25-325115-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 35,
+  "to_model": 15,
+  "relevant": 10,
+  "action": 0,
+  "info": 9,
+  "notes": 5,
+  "llm_calls": 58,
+  "cost_usd": 0.04458,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 15,
+    "cost_usd": 0.010024
+   },
+   "update": {
+    "calls": 38,
+    "cost_usd": 0.014586
+   },
+   "note": {
+    "calls": 5,
+    "cost_usd": 0.01997
+   }
+  },
+  "llm_seconds": 181.3,
+  "base_cost_usd": 0.015573
+ }
+}

@@ -1,0 +1,4307 @@
+{
+ "deal_id": "E03",
+ "company": "ENVESTNET, INC.",
+ "cik": "0001337619",
+ "announce_date": "2024-07-11",
+ "end": "2024-11-25",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 458.6,
+ "entry": {
+  "deal": "E03",
+  "target_cik": "0001337619",
+  "buyer_ciks": [],
+  "target": "ENVESTNET, INC.",
+  "buyer": "BCPE Pequod Buyer, Inc.",
+  "announce_date": "2024-07-11",
+  "last_accession": {
+   "0001337619": "0000921895-24-002811"
+  },
+  "last_check": "2026-11-26T17:34:03",
+  "stage": "agreement",
+  "base": {
+   "slug": "ENV_2024-07-11",
+   "accession": "0001213900-24-060651",
+   "sic": "7389",
+   "fiscal_year_end": "1231",
+   "ticker": "ENV",
+   "deal_value_usd": 3480139475.5499997,
+   "unaffected_price": null,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 17,
+    "fail": 0,
+    "missing": 0,
+    "not_stated": 9,
+    "given": 17,
+    "pass_rate": 1.0
+   },
+   "usage": {
+    "llm_calls": 18,
+    "input_tokens": 789154,
+    "output_tokens": 17180,
+    "cache_read_tokens": 718939,
+    "cost_usd": 0.024556,
+    "llm_seconds": 100.86,
+    "cached_calls": 18,
+    "wall_seconds": 0.21
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "BCPE Pequod Buyer, Inc.",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "dated as of July 11, 2024 is by and among BCPE Pequod Buyer, Inc., a Delaware corporation",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2024-07-11",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "dated as of July 11, 2024 is by and among BCPE Pequod Buyer, Inc., a Delaware corporation",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 63.15,
+    "status": "pass",
+    "section_id": "2.5",
+    "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+    "quote": "be converted into the right to receive $63.15 per Common Share, in cash",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 63.15,
+    "status": "pass",
+    "section_id": "2.5",
+    "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+    "quote": "be converted into the right to receive $63.15 per Common Share, in cash",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "cash",
+    "status": "pass",
+    "section_id": "2.5",
+    "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+    "quote": "be converted into the right to receive $63.15 per Common Share, in cash",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "one_step_merger",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "directed that the adoption of this Agreement be submitted to a vote of the Company\u2019s shareholders at the Company Shareholders Meeting",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.1",
+    "section_label": "Section 9.1 Conditions to the Obligations of Each Party",
+    "quote": "the Company Shareholder Approval has been obtained;",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.1",
+    "section_label": "Section 9.1 Conditions to the Obligations of Each Party",
+    "quote": "any applicable waiting period under any Antitrust Law set forth on Part I of Section 9.1 of the Company Disclosure Schedules",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": false,
+    "status": "pass",
+    "section_id": "5.13",
+    "section_label": "Section 5.13 CFIUS Foreign Person",
+    "quote": "Neither Parent nor Merger Sub is a foreign person, as defined in 31 C.F.R. \u00a7 800.224.",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": [
+     "FINRA"
+    ],
+    "status": "pass",
+    "section_id": "9.2",
+    "section_label": "Section 9.2 Additional Conditions to the Obligations of Parent and Merger Sub",
+    "quote": "each Broker-Dealer Entity shall have received from FINRA its written approval of the respective CMA",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": false,
+    "status": "pass",
+    "section_id": "8.9-p7",
+    "section_label": "Section 8.9 Financing",
+    "quote": "are not in any way conditioned or contingent upon or otherwise subject to Parent\u2019s and Merger Sub\u2019s consummation of any financing arrangement",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 90650000.0,
+    "status": "pass",
+    "section_id": "EXA-p7",
+    "section_label": "Exhibit A (definition of \u201cCompany Termination Fee\u201d)",
+    "quote": "\u201cCompany Termination Fee\u201d means $90,650,000.",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": 220000000.0,
+    "status": "pass",
+    "section_id": "EXA-p12",
+    "section_label": "Exhibit A (definition of \u201cParent Termination Fee\u201d)",
+    "quote": "\u201cParent Termination Fee\u201d means $220,000,000.",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": "Termination by the Company for an uncured Parent or Merger Sub breach under 10.1(d)(ii), or by the Company under 10.1(d)(iii) after a failure to close when required",
+    "status": "pass",
+    "section_id": "10.3",
+    "section_label": "Section 10.3 Expenses and Other Payments",
+    "quote": "If this Agreement is terminated (i) by the Company pursuant to Section 10.1(d)(ii)",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2025-01-11",
+    "status": "pass",
+    "section_id": "10.1",
+    "section_label": "Section 10.1 Termination",
+    "quote": "if the Closing has not yet occurred by 5:00 p.m. on January 11, 2025 (the \u201cOutside Date\u201d)",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "by the end of the fourth calendar quarter of 2024",
+    "status": "pass",
+    "section_id": "D1-36",
+    "section_label": "DEFM14A (main document) DEFM14A",
+    "quote": "we anticipate that the Merger will be completed by the end of the fourth calendar quarter of 2024.",
+    "source": {
+     "accession": "0001193125-24-206267",
+     "form": "DEFM14A",
+     "filing_date": "2024-08-23",
+     "by": "update"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "11.10",
+    "section_label": "Section 11.10 Specific Performance",
+    "quote": "and to specific performance by the other Parties, as applicable, of the terms and provisions of this Agreement",
+    "source": {
+     "accession": "0001213900-24-060651",
+     "form": "8-K",
+     "filing_date": "2024-07-11",
+     "by": "base run"
+    }
+   },
+   "financing_status": {
+    "value": "Equity financing committed: certain investment vehicles managed or advised by Bain Capital Private Equity, LP and certain co-investors committed under equity commitment letters dated July 11, 2024 to capitalize Parent at or immediately prior to closing, with an aggregate equity contribution of $2,300,264,000.00. No debt financing terms or completion of financing are described.",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K/A (main document) AMENDMENT NO. 1 TO FORM 8-K (part 1/4)",
+    "quote": "pursuant to the equity commitment letters dated July 11, 2024 (the \u201cEquity Commitment Letters\u201d), to capitalize Parent, at or immediately prior to the closing of the Merger, with an aggregate equity contribution in an amount of $2,300,264,000.00",
+    "source": {
+     "accession": "0001013762-24-000230",
+     "form": "8-K/A",
+     "filing_date": "2024-07-11",
+     "by": "update"
+    }
+   },
+   "vote_date": {
+    "value": "2024-09-24",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "DEFM14A (main document) DEFM14A (part 1/312)",
+    "quote": "to be held on Tuesday, September 24, 2024, at 10:00 a.m., Eastern Time online at www.virtualshareholdermeeting.com/ENV2024SM.",
+    "source": {
+     "accession": "0001193125-24-206267",
+     "form": "DEFM14A",
+     "filing_date": "2024-08-23",
+     "by": "update"
+    }
+   },
+   "litigation": {
+    "value": "Two near-identical stockholder complaints (Miller v. Envestnet and Turner v. Envestnet) were filed in the Supreme Court of the State of New York, County of New York, against the Company and its directors, alleging the Proxy Statement omitted material information; they seek an injunction against the Merger or damages. The Company denies the allegations. No further status is stated.",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) CURRENT REPORT (part 2/8)",
+    "quote": "on September 5, 2024 and September 6, 2024, respectively, two separate complaints with nearly identical claims were filed by purported stockholders in the Supreme Court of the State of New York, County of New York against the Company",
+    "source": {
+     "accession": "0001213900-24-078996",
+     "form": "8-K",
+     "filing_date": "2024-09-16",
+     "by": "update"
+    }
+   },
+   "vote_result": {
+    "value": "approved",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) CURRENT REPORT (part 2/2)",
+    "quote": "As a result, the Merger Proposal was approved by the requisite vote of the Company\u2019s stockholders.",
+    "source": {
+     "accession": "0001213900-24-081455",
+     "form": "8-K",
+     "filing_date": "2024-09-24",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2024-11-25",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) CURRENT REPORT (part 1/8)",
+    "quote": "On November 25, 2024 (the \u201cClosing Date\u201d), Envestnet, Inc., a Delaware corporation (the \u201cCompany\u201d), completed its previously announced merger",
+    "source": {
+     "accession": "0001213900-24-101828",
+     "form": "8-K",
+     "filing_date": "2024-11-25",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2024-11-25",
+   "closing_date": "2024-11-25"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2024-11-25",
+   "prose": {
+    "headline": "Envestnet merger with BCPE Pequod closed on November 25, 2024",
+    "what_changed": "Envestnet filed an 8-K on 2024-11-25 stating it completed its previously announced merger on November 25, 2024, with the closing date previously not stated. The filing also carries a financing event. The prior forecast close was 2024-10-07, and the offer value was $63.15.",
+    "so_what": "The deal is closed, so the position no longer carries timing or spread risk."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2024-07-11",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0001213900-24-060651",
+   "form": "8-K",
+   "filing_date": "2024-07-11",
+   "acceptance": "2024-07-11T13:20:15.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024060651/0001213900-24-060651-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "ea020926101ex2-1_envestnet.htm",
+     "description": "AGREEMENT AND PLAN OF MERGER, DATED AS OF JULY 11, 2024, BY AND AMONG PARENT, MERGER SUB AND THE COMPANY"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "ea020926101ex10-1_envestnet.htm",
+     "description": "SECOND AMENDMENT TO INTERIM EXECUTIVE AGREEMENT"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "ea020926101ex99-1_envestnet.htm",
+     "description": "PRESS RELEASE OF THE COMPANY, DATED JULY 11, 2024"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ex99-1_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "env-20240711.xsd",
+     "description": "XBRL SCHEMA FILE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "env-20240711_lab.xml",
+     "description": "XBRL LABEL FILE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "env-20240711_pre.xml",
+     "description": "XBRL PRESENTATION FILE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001213900-24-060651-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ea0209261-8k_envestnet_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 17,
+     "fail": 0,
+     "missing": 0,
+     "not_stated": 9,
+     "given": 17,
+     "pass_rate": 1.0
+    },
+    "slug": "ENV_2024-07-11",
+    "cached_calls": 18,
+    "base_cost_usd": 0.024556,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Envestnet entered a merger agreement with Bain Capital-affiliated BCPE Pequod Buyer, Inc. and Merger Sub at $63.15 per share in cash, valuing the company at about $4.5 billion, and the board recommends shareholder approval.",
+    "evidence": "today announced that it has entered into a definitive agreement to be acquired by Bain Capital in a transaction valuing the Company at $4.5 billion ($63.15 per share)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "BCPE Pequod Buyer, Inc.",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "dated as of July 11, 2024 is by and among BCPE Pequod Buyer, Inc., a Delaware corporation"
+    },
+    "agreement_date": {
+     "value": "2024-07-11",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "dated as of July 11, 2024 is by and among BCPE Pequod Buyer, Inc., a Delaware corporation"
+    },
+    "offer_price_per_share": {
+     "value": 63.15,
+     "status": "pass",
+     "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+     "quote": "be converted into the right to receive $63.15 per Common Share, in cash"
+    },
+    "cash_per_share": {
+     "value": 63.15,
+     "status": "pass",
+     "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+     "quote": "be converted into the right to receive $63.15 per Common Share, in cash"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "cash",
+     "status": "pass",
+     "section_label": "Section 2.5 Effect of the Merger on Share Capital",
+     "quote": "be converted into the right to receive $63.15 per Common Share, in cash"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "one_step_merger",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "directed that the adoption of this Agreement be submitted to a vote of the Company\u2019s shareholders at the Company Shareholders Meeting"
+    },
+    "target_shareholder_vote": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.1 Conditions to the Obligations of Each Party",
+     "quote": "the Company Shareholder Approval has been obtained;"
+    },
+    "acquirer_shareholder_vote": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "hsr_required": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.1 Conditions to the Obligations of Each Party",
+     "quote": "any applicable waiting period under any Antitrust Law set forth on Part I of Section 9.1 of the Company Disclosure Schedules"
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cfius_required": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 5.13 CFIUS Foreign Person",
+     "quote": "Neither Parent nor Merger Sub is a foreign person, as defined in 31 C.F.R. \u00a7 800.224."
+    },
+    "sector_regulators": {
+     "value": [
+      "FINRA"
+     ],
+     "status": "pass",
+     "section_label": "Section 9.2 Additional Conditions to the Obligations of Parent and Merger Sub",
+     "quote": "each Broker-Dealer Entity shall have received from FINRA its written approval of the respective CMA"
+    },
+    "financing_condition": {
+     "value": false,
+     "status": "pass",
+     "section_label": "Section 8.9 Financing",
+     "quote": "are not in any way conditioned or contingent upon or otherwise subject to Parent\u2019s and Merger Sub\u2019s consummation of any financing arrangement"
+    },
+    "target_termination_fee_usd": {
+     "value": 90650000.0,
+     "status": "pass",
+     "section_label": "Exhibit A (definition of \u201cCompany Termination Fee\u201d)",
+     "quote": "\u201cCompany Termination Fee\u201d means $90,650,000."
+    },
+    "reverse_termination_fee_usd": {
+     "value": 220000000.0,
+     "status": "pass",
+     "section_label": "Exhibit A (definition of \u201cParent Termination Fee\u201d)",
+     "quote": "\u201cParent Termination Fee\u201d means $220,000,000."
+    },
+    "reverse_fee_trigger": {
+     "value": "Termination by the Company for an uncured Parent or Merger Sub breach under 10.1(d)(ii), or by the Company under 10.1(d)(iii) after a failure to close when required",
+     "status": "pass",
+     "section_label": "Section 10.3 Expenses and Other Payments",
+     "quote": "If this Agreement is terminated (i) by the Company pursuant to Section 10.1(d)(ii)"
+    },
+    "outside_date": {
+     "value": "2025-01-11",
+     "status": "pass",
+     "section_label": "Section 10.1 Termination",
+     "quote": "if the Closing has not yet occurred by 5:00 p.m. on January 11, 2025 (the \u201cOutside Date\u201d)"
+    },
+    "outside_date_extension": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_days": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "expected_closing": {
+     "value": "in the fourth quarter of 2024",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "The transaction is expected to close in the fourth quarter of 2024"
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 11.10 Specific Performance",
+     "quote": "and to specific performance by the other Parties, as applicable, of the terms and provisions of this Agreement"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-07-11",
+    "forecast_close": "2024-10-11",
+    "forecast_days": 92.5,
+    "remaining_days": 92.5,
+    "stated_closing": "in the fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 7222,
+    "output_tokens": 458,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001059,
+    "llm_seconds": 4.83,
+    "cached_calls": 0,
+    "wall_seconds": 5.88
+   }
+  },
+  {
+   "accession": "0001213900-24-060652",
+   "form": "DEFA14A",
+   "filing_date": "2024-07-11",
+   "acceptance": "2024-07-11T13:21:47.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024060652/0001213900-24-060652-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "ea020926101ex2-1_envestnet.htm",
+     "description": "AGREEMENT AND PLAN OF MERGER, DATED AS OF JULY 11, 2024, BY AND AMONG PARENT, MERGER SUB AND THE COMPANY"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "ea020926101ex10-1_envestnet.htm",
+     "description": "SECOND AMENDMENT TO INTERIM EXECUTIVE AGREEMENT"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "ea020926101ex99-1_envestnet.htm",
+     "description": "PRESS RELEASE OF THE COMPANY, DATED JULY 11, 2024"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "ex99-1_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Envestnet entered into a merger agreement with Bain Capital-affiliated BCPE Pequod Buyer, Inc. and Merger Sub on July 11, 2024, under which each share would be cancelled and converted into the right to receive $63.15 in cash, valuing the company at about $4.5 billion.",
+    "evidence": "today announced that it has entered into a definitive agreement to be acquired by Bain Capital in a transaction valuing the Company at $4.5 billion ($63.15 per share).",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-07-11",
+    "forecast_close": "2024-10-11",
+    "forecast_days": 92.5,
+    "remaining_days": 92.5,
+    "stated_closing": "in the fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 7215,
+    "output_tokens": 771,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001214,
+    "llm_seconds": 4.96,
+    "cached_calls": 0,
+    "wall_seconds": 4.97
+   }
+  },
+  {
+   "accession": "0001013762-24-000230",
+   "form": "8-K/A",
+   "filing_date": "2024-07-11",
+   "acceptance": "2024-07-11T21:20:06.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000101376224000230/0001013762-24-000230-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "env-20240711.xsd",
+     "description": "XBRL SCHEMA FILE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "env-20240711_lab.xml",
+     "description": "XBRL LABEL FILE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "env-20240711_pre.xml",
+     "description": "XBRL PRESENTATION FILE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001013762-24-000230-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ea0209313-8ka1_envestnet_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "financing_status",
+     "name": "Financing",
+     "before": null,
+     "after": "Equity financing committed: certain investment vehicles managed or advised by Bain Capital Private Equity, LP and certain co-investors committed under equity commitment letters dated July 11, 2024 to capitalize Parent at or immediately prior to closing, with an aggregate equity contribution of $2,300,264,000.00. No debt financing terms or completion of financing are described.",
+     "quote": "pursuant to the equity commitment letters dated July 11, 2024 (the \u201cEquity Commitment Letters\u201d), to capitalize Parent, at or immediately prior to the closing of the Merger, with an aggregate equity contribution in an amount of $2,300,264,000.00",
+     "section": "Section 8-K/A (main document) AMENDMENT NO. 1 TO FORM 8-K (part 1/4)",
+     "source": {
+      "accession": "0001013762-24-000230",
+      "form": "8-K/A",
+      "filing_date": "2024-07-11",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "financing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Envestnet 8-K/A discloses $2.3 billion Bain equity commitment for the merger",
+     "what_changed": "Bain Capital Private Equity vehicles and co-investors committed, under equity commitment letters dated July 11, 2024, to capitalize Parent at or immediately prior to closing with an aggregate equity contribution of $2,300,264,000.00. The filing describes no debt financing terms and does not say financing is complete.",
+     "so_what": "The equity portion is now committed, but debt financing is not described, and the forecast close (2024-10-11), the stated closing in the fourth quarter of 2024 and the $63.15 offer value are unchanged."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "ENVESTNET, INC.",
+      "buyer": "BCPE Pequod Buyer, Inc.",
+      "announced": "2024-07-11"
+     },
+     "filing": {
+      "form": "8-K/A",
+      "filed": "2024-07-11",
+      "filed_by": [
+       "ENVESTNET, INC."
+      ]
+     },
+     "events": [
+      "financing"
+     ],
+     "changes": [
+      {
+       "field": "Financing",
+       "before": "not stated",
+       "after": "Equity financing committed: certain investment vehicles managed or advised by Bain Capital Private Equity, LP and certain co-investors committed under equity commitment letters dated July 11, 2024 to capitalize Parent at or immediately prior to closing, with an aggregate equity contribution of $2,300,264,000.00. No debt financing terms or completion of financing are described.",
+       "quote": "pursuant to the equity commitment letters dated July 11, 2024 (the \u201cEquity Commitment Letters\u201d), to capitalize Parent, at or immediately prior to the closing of the Merger, with an aggregate equity contribution in an amount of $2,300,264,000.00"
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-11",
+      "price": null,
+      "offer_value": "$63.15",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2024"
+     },
+     "after": {
+      "forecast_close": "2024-10-11",
+      "price": null,
+      "offer_value": "$63.15",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2024"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "financing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "financing_status": {
+      "value": "Equity financing committed: certain investment vehicles managed or advised by Bain Capital Private Equity, LP and certain co-investors committed under equity commitment letters dated July 11, 2024 to capitalize Parent at or immediately prior to closing, with an aggregate equity contribution of $2,300,264,000.00. No debt financing terms or completion of financing are described.",
+      "status": "pass",
+      "section_label": "Section 8-K/A (main document) AMENDMENT NO. 1 TO FORM 8-K (part 1/4)",
+      "quote": "pursuant to the equity commitment letters dated July 11, 2024 (the \u201cEquity Commitment Letters\u201d), to capitalize Parent, at or immediately prior to the closing of the Merger, with an aggregate equity contribution in an amount of $2,300,264,000.00",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K/A (main document) AMENDMENT NO. 1 TO FORM 8-K (part 1/4)",
+      "text": "UNITED\nSTATES\n\nSECURITIES AND\nEXCHANGE COMMISSION\n\nWashington, DC 20549\n\nFORM 8-K/A\n\n(Amendment No. 1)\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of\n\nThe Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported):\nJuly 11, 2024\n\nENVESTNET, INC.\n\n(Exact name of registrant as specified in its charter)\n\nDelaware\n\n001-34835\n\n20-1409613\n\n(State or Other Jurisdiction\n\nof Incorporation)\n\n(Commission File Number)\n\n(I.R.S. Employer\n\nIdentification Number)\n\n1000 Chesterbrook Boulevard, Suite 250\n\nBerwyn, Pennsylvania\n\n19312\n\n(Address of principal executive offices)\n\n(Zip Code)\n\n(312) 827-2800\n\n(Registrant's telephone number, including area\ncode)\n\nNot Applicable\n\n(Former name or former address, if changed since\nlast report.)\n\nCheck the appropriate box below if the Form 8-K filing is intended\nto simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610 Written communications pursuant to Rule 425 under the Securities\nAct (17 CFR 230.425)\n\n\u2612 Soliciting material pursuant to Rule 14a-12 under the Exchange\nAct (17 CFR 240.14a-12)\n\n\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under\nthe Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under\nthe Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading symbol\n\nName of each exchange on which registered\n\nCommon Stock, par value $0.005 per share\n\nENV\n\nNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth\ncompany as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange\nAct of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant\nhas elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant\nto Section 13(a) of the Exchange Act. \u2610\n\nItem 1.01 Entry into a Material Definitive Agreement\n\nThis Current Report on Form\n8-K/A of Envestnet, Inc. (the \u201cCompany\u201d) is being filed solely to amend and restate the first sentence of the second\nparagraph under the sub-section \u201cFinancing Commitments\" (such paragraph, the \u201cEquity Financing Disclosure\u201d)\nin the Current Report on Form 8-K filed by the Company on July 11, 2024 (the \u201cOriginal Filing\u201d).\n\nThe first sentence of the Equity\nFinancing Disclosure is amended and restated in its entirety to say the following:\n\nCertain investment\nvehicles managed or advised by Bain Capital Private Equity, LP and certain co-investors have committed, pursuant to the equity commitment\nletters dated July 11, 2024 (the \u201cEquity Commitment Letters\u201d), to capitalize Parent, at or immediately prior to the\nclosing of the Merger, with an aggregate equity contribution in an amount of $2,300,264,000.00, on the terms and subject to the conditions\nset forth in the Equity Commitment Letters.\n\nExcept as described herein, no other changes have\nbeen made to the Original Filing.\n\nForward-Looking\nStatements\n\nThis Current Report on Form\n8-K/A contains and the Company\u2019s other filings and press releases may contain forward-looking statements. All statements other than\nstatements of historical fact are forward-looking statements. Forward-looking statements give the Company\u2019s current expectations"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "financing"
+    ],
+    "summary": "The amendment restates the original announcement's equity financing disclosure to specify that Bain Capital-managed vehicles and co-investors committed under equity commitment letters dated July 11, 2024 to provide an aggregate equity contribution of $2,300,264,000.00 to Parent at closing.",
+    "evidence": "with an aggregate equity contribution in an amount of $2,300,264,000.00, on the terms and subject to the conditions set forth in the Equity Commitment Letters.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-07-11",
+    "forecast_close": "2024-10-11",
+    "forecast_days": 92.5,
+    "remaining_days": 92.5,
+    "stated_closing": "in the fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 28315,
+    "output_tokens": 3494,
+    "cache_read_tokens": 16704,
+    "cost_usd": 0.007846,
+    "llm_seconds": 24.7,
+    "cached_calls": 0,
+    "wall_seconds": 42.16
+   }
+  },
+  {
+   "accession": "0001013762-24-000233",
+   "form": "DEFA14A",
+   "filing_date": "2024-07-11",
+   "acceptance": "2024-07-11T21:21:08.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000101376224000233/0001013762-24-000233-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Envestnet management sent a client email on 2024-07-11 repeating the already-announced Bain Capital $4.5 billion go-private deal, expected Q4 2024 closing, and stockholder and regulatory approval conditions, with no new terms or events.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3548,
+    "output_tokens": 302,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000521,
+    "llm_seconds": 3.06,
+    "cached_calls": 0,
+    "wall_seconds": 3.08
+   }
+  },
+  {
+   "accession": "0001013762-24-000236",
+   "form": "DEFA14A",
+   "filing_date": "2024-07-11",
+   "acceptance": "2024-07-11T21:21:40.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000101376224000236/0001013762-24-000236-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "An employee email, filed as soliciting material on the announcement date, repeats the already-announced Bain Capital go-private deal at $4.5 billion and does not add new deal terms, approvals, or events.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3610,
+    "output_tokens": 487,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000622,
+    "llm_seconds": 3.96,
+    "cached_calls": 0,
+    "wall_seconds": 3.98
+   }
+  },
+  {
+   "accession": "0001013762-24-000238",
+   "form": "DEFA14A",
+   "filing_date": "2024-07-11",
+   "acceptance": "2024-07-11T21:22:07.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000101376224000238/0001013762-24-000238-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "financing"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "financing_status": {
+      "value": "Commitment letters were received in connection with the transaction. The filing lists the ability to obtain the necessary financing arrangements set forth in those commitment letters as a risk factor. It does not state that financing has been completed.",
+      "status": "pass",
+      "section_label": "DEFA14A (main document) SOLICITING MATERIAL PURSUANT TO 240.14A-12 (part 5/7)",
+      "quote": "the ability to obtain the necessary financing arrangements set forth in the commitment letters received in connection with the transaction",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-5": {
+      "label": "DEFA14A (main document) SOLICITING MATERIAL PURSUANT TO 240.14A-12 (part 5/7)",
+      "text": "and operating results and are not statements of fact, actual results may differ materially from those projected and are subject to a number\nof known and unknown risks and uncertainties, including: (i) the risk that the transaction may not be completed on the anticipated terms\nin a timely manner or at all, which may adversely affect the Company\u2019s business and the price of Envestnet\u2019s common stock;\n(ii) the failure to satisfy any of the conditions to the consummation of the transaction, including the receipt of certain regulatory\napprovals and the approval of the Company\u2019s stockholders; (iii) the occurrence of any event, change or other circumstance or condition\nthat could give rise to the termination of the agreement, including in circumstances requiring the Company to pay a termination fee; (iv)\nthe effect of the announcement or pendency of the transaction on the Company\u2019s business relationships, operating results and business\ngenerally; (v) risks that the transaction disrupts the Company\u2019s current plans and operations (including the ability of certain\ncustomers to terminate or amend contracts upon a change of control); (vi) the Company\u2019s ability to retain, hire and integrate skilled\npersonnel including the Company\u2019s senior management team and maintain relationships with key business partners and customers, and\nothers with whom it does business, in light of the transaction; (vii) risks related to diverting management\u2019s attention from the\nCompany\u2019s ongoing business operations; (viii) unexpected costs, charges or expenses resulting from the transaction; (ix) the ability\nto obtain the necessary financing arrangements set forth in the commitment letters received in connection with the transaction; (x) potential\nlitigation relating to the transaction that could be instituted against the parties to the agreement or their respective directors, managers\nor officers, the effects of any outcomes related thereto; (xi) the impact of adverse general and industry-specific economic and market\nconditions; (xii) certain restrictions during the pendency of the transaction that may impact the Company\u2019s ability to pursue certain\nbusiness opportunities or strategic transactions; (xiii) uncertainty as to timing of completion of the transaction; (xv) risks that the\nbenefits of the transaction are not realized when and as expected; (xvi) legislative, regulatory and economic developments; (xvii) those\nrisk and uncertainties set forth under the headings \u201cForward Looking Statements\u201d and \u201cRisk Factors\u201d in the Company\u2019s\nAnnual Report on Form 10-K for the year ended December 31, 2023 filed with the Securities\nand Exchange Commission (the \u201cSEC\u201d), as such risk factors may be amended, supplemented or superseded from time to time\nby other reports filed by the Company with the SEC from time to time, which are available via the SEC\u2019s website at www.sec.gov;\nand (xviii) those risks that will be described in the proxy statement that will be filed with the SEC and available from the sources indicated\nbelow.\n\nThe Company cautions you that the important factors referenced above may\nnot contain all the factors that are important to you. These risks, as well as other risks associated\nwith the transaction, will be more fully discussed in the proxy statement that will be filed with the SEC in connection with the transaction.\nThere can be no assurance that the transaction will be completed, or if it is completed, that it will close within the anticipated"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "financing"
+    ],
+    "summary": "On announcement day, the target's employee Q&A discloses that BlackRock, Fidelity Investments, Franklin Templeton and State Street Global Advisors have committed to invest in the Bain Capital buyout as minority holders, and that Reverence Capital Partners also participated; this equity-financing detail is new relative to the headline terms, though the rest repeats the announced $63.15 cash price a",
+    "evidence": "BlackRock, Fidelity Investments, Franklin Templeton, and State Street Global Advisors have committed to invest in the proposed transaction and will hold minority positions in the private company upon completion of the proposed transaction.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-07-11",
+    "forecast_close": "2024-10-11",
+    "forecast_days": 92.5,
+    "remaining_days": 92.5,
+    "stated_closing": "in the fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 33770,
+    "output_tokens": 2412,
+    "cache_read_tokens": 22997,
+    "cost_usd": 0.002782,
+    "llm_seconds": 21.28,
+    "cached_calls": 0,
+    "wall_seconds": 40.0
+   }
+  },
+  {
+   "accession": "0001013762-24-000240",
+   "form": "DEFA14A",
+   "filing_date": "2024-07-11",
+   "acceptance": "2024-07-11T21:23:01.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000101376224000240/0001013762-24-000240-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "financing"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "financing_status": {
+      "value": "Equity financing committed: Bain Capital Private Equity, LP-managed or advised investment vehicles and certain co-investors committed, under equity commitment letters dated July 11, 2024, to capitalize Parent with an aggregate equity contribution of $2,300,264,000.00 at or immediately prior to closing. No debt financing terms are stated.",
+      "status": "fail",
+      "section_label": "DEFA14A (main document) AMENDMENT NO. 1 TO FORM 8-K (part 1/4)",
+      "quote": "Certain investment vehicles managed or advised by Bain Capital Private Equity, LP and certain co-investors have committed, pursuant to the equity commitment letters dated July 11, 2024",
+      "reasons": [
+       "value has 2300264000.0 but the quote does not"
+      ]
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 1,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "DEFA14A (main document) AMENDMENT NO. 1 TO FORM 8-K (part 1/4)",
+      "text": "UNITED\nSTATES\n\nSECURITIES AND\nEXCHANGE COMMISSION\n\nWashington, DC 20549\n\nFORM 8-K/A\n\n(Amendment No. 1)\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of\n\nThe Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported):\nJuly 11, 2024\n\nENVESTNET, INC.\n\n(Exact name of registrant as specified in its charter)\n\nDelaware\n\n001-34835\n\n20-1409613\n\n(State or Other Jurisdiction\n\nof Incorporation)\n\n(Commission File Number)\n\n(I.R.S. Employer\n\nIdentification Number)\n\n1000 Chesterbrook Boulevard, Suite 250\n\nBerwyn, Pennsylvania\n\n19312\n\n(Address of principal executive offices)\n\n(Zip Code)\n\n(312) 827-2800\n\n(Registrant's telephone number, including area\ncode)\n\nNot Applicable\n\n(Former name or former address, if changed since\nlast report.)\n\nCheck the appropriate box below if the Form 8-K filing is intended\nto simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610 Written communications pursuant to Rule 425 under the Securities\nAct (17 CFR 230.425)\n\n\u2612 Soliciting material pursuant to Rule 14a-12 under the Exchange\nAct (17 CFR 240.14a-12)\n\n\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under\nthe Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under\nthe Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading symbol\n\nName of each exchange on which registered\n\nCommon Stock, par value $0.005 per share\n\nENV\n\nNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth\ncompany as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange\nAct of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant\nhas elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant\nto Section 13(a) of the Exchange Act. \u2610\n\nItem 1.01 Entry into a Material Definitive Agreement\n\nThis Current Report on Form\n8-K/A of Envestnet, Inc. (the \u201cCompany\u201d) is being filed solely to amend and restate the first sentence of the second\nparagraph under the sub-section \u201cFinancing Commitments\" (such paragraph, the \u201cEquity Financing Disclosure\u201d)\nin the Current Report on Form 8-K filed by the Company on July 11, 2024 (the \u201cOriginal Filing\u201d).\n\nThe first sentence of the Equity\nFinancing Disclosure is amended and restated in its entirety to say the following:\n\nCertain investment\nvehicles managed or advised by Bain Capital Private Equity, LP and certain co-investors have committed, pursuant to the equity commitment\nletters dated July 11, 2024 (the \u201cEquity Commitment Letters\u201d), to capitalize Parent, at or immediately prior to the\nclosing of the Merger, with an aggregate equity contribution in an amount of $2,300,264,000.00, on the terms and subject to the conditions\nset forth in the Equity Commitment Letters.\n\nExcept as described herein, no other changes have\nbeen made to the Original Filing.\n\nForward-Looking\nStatements\n\nThis Current Report on Form\n8-K/A contains and the Company\u2019s other filings and press releases may contain forward-looking statements. All statements other than\nstatements of historical fact are forward-looking statements. Forward-looking statements give the Company\u2019s current expectations"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "financing"
+    ],
+    "summary": "The 8-K/A restates the equity financing sentence of the July 11, 2024 8-K, stating that Bain Capital-managed vehicles and co-investors committed about $2.30 billion of equity under July 11 equity commitment letters to capitalize the buyer at closing.",
+    "evidence": "with an aggregate equity contribution in an amount of $2,300,264,000.00, on the terms and subject to the conditions set forth in the Equity Commitment Letters.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-07-11",
+    "forecast_close": "2024-10-11",
+    "forecast_days": 92.5,
+    "remaining_days": 92.5,
+    "stated_closing": "in the fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 27241,
+    "output_tokens": 2266,
+    "cache_read_tokens": 16652,
+    "cost_usd": 0.002623,
+    "llm_seconds": 21.23,
+    "cached_calls": 1,
+    "wall_seconds": 38.67
+   }
+  },
+  {
+   "accession": "0001341004-24-000129",
+   "form": "SC 13D/A",
+   "filing_date": "2024-07-12",
+   "acceptance": "2024-07-12T21:00:16.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000134100424000129/0001341004-24-000129-index.htm",
+   "filed_by": [
+    "BlackRock Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.3",
+     "filename": "ex3.htm",
+     "description": "EXHIBIT 3 - ROLLOVER AND SUPPORT AGREEMENT"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "BlackRock's amended 13D discloses that a BlackRock subsidiary signed a Rollover and Support Agreement on July 11, 2024, committing to vote its own Envestnet shares for the Bain Capital merger and to roll those shares into non-voting equity of the buyer's parent, capped at 4.9% of the target.",
+    "evidence": "Under the Rollover Agreement, such subsidiary has agreed to vote or execute consents with respect to certain shares of Common Stock beneficially owned by such subsidiary and held for its own account",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-07-11",
+    "forecast_close": "2024-10-11",
+    "forecast_days": 92.5,
+    "remaining_days": 92.5,
+    "stated_closing": "in the fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 11,
+    "input_tokens": 98393,
+    "output_tokens": 2687,
+    "cache_read_tokens": 77498,
+    "cost_usd": 0.004732,
+    "llm_seconds": 29.07,
+    "cached_calls": 0,
+    "wall_seconds": 54.38
+   }
+  },
+  {
+   "accession": "0001213900-24-062584",
+   "form": "DEFA14A",
+   "filing_date": "2024-07-18",
+   "acceptance": "2024-07-18T20:37:51.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024062584/0001213900-24-062584-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is an employee FAQ furnished as soliciting material. It repeats the announced deal terms, gives an expected Q4 2024 closing, and notes a blackout that is expected to lift after the proxy filing, but it reports no new deal-level event.",
+    "evidence": "The proposed transaction is expected to close in the fourth quarter of 2024, subject to the satisfaction of customary closing conditions, including receipt of approval by Envestnet\u2019s shareholders and required regulatory approvals.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3640,
+    "output_tokens": 701,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000732,
+    "llm_seconds": 4.81,
+    "cached_calls": 0,
+    "wall_seconds": 4.88
+   }
+  },
+  {
+   "accession": "0001213900-24-062596",
+   "form": "8-K",
+   "filing_date": "2024-07-18",
+   "acceptance": "2024-07-18T20:52:17.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024062596/0001213900-24-062596-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-10.1",
+     "filename": "ea020960001ex10-1_envestnet.htm",
+     "description": "FORM RETENTION AGREEMENT"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "env-20240718.xsd",
+     "description": "XBRL SCHEMA FILE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "env-20240718_lab.xml",
+     "description": "XBRL LABEL FILE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "env-20240718_pre.xml",
+     "description": "XBRL PRESENTATION FILE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001213900-24-062596-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ea0209600-8k_envestnet_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K discloses retention bonuses of $1,000,000 for the CFO and $900,000 for the Chief Legal Officer, paid 50% at the merger's effective time and 50% twelve months later. It does not change the deal price, terms, conditions, or timing.",
+    "evidence": "Pursuant to the Retention Agreements, Mr. Warren and Ms. O\u2019Brien are eligible to receive a cash payment from the Company in the amounts of $1,000,000 and $900,000, respectively",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3807,
+    "output_tokens": 797,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000801,
+    "llm_seconds": 4.71,
+    "cached_calls": 0,
+    "wall_seconds": 4.73
+   }
+  },
+  {
+   "accession": "0001213900-24-062601",
+   "form": "DEFA14A",
+   "filing_date": "2024-07-18",
+   "acceptance": "2024-07-18T20:54:54.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024062601/0001213900-24-062601-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-10.1",
+     "filename": "ea020960001ex10-1_envestnet.htm",
+     "description": "FORM RETENTION AGREEMENT"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing discloses retention bonuses of $1,000,000 for the CFO and $900,000 for the Chief Legal Officer, payable half at the merger's effective time and half twelve months later. These are small compensation terms that do not change the deal's price, structure, timing or completion risk.",
+    "evidence": "Pursuant to the Retention Agreements, Mr. Warren and Ms. O\u2019Brien are eligible to receive a cash payment from the Company in the amounts of $1,000,000 and $900,000, respectively",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3790,
+    "output_tokens": 1030,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000916,
+    "llm_seconds": 6.33,
+    "cached_calls": 0,
+    "wall_seconds": 6.35
+   }
+  },
+  {
+   "accession": "0001628280-24-035164",
+   "form": "4",
+   "filing_date": "2024-08-06",
+   "acceptance": "2024-08-06T20:02:11.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000162828024035164/0001628280-24-035164-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001337619-24-000018",
+   "form": "8-K",
+   "filing_date": "2024-08-09",
+   "acceptance": "2024-08-09T12:11:20.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000133761924000018/0001337619-24-000018-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "q22024exhibit991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-99.2",
+     "filename": "q224earningssupplement.htm",
+     "description": "EX-99.2"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "env-20240809.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "env-20240809_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "env-20240809_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "env-20240809_g1.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement001.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement002.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement003.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement004.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement005.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement006.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement007.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement008.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement009.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement010.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement011.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement012.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement013.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement014.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement015.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement016.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement017.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement018.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement019.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement020.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement021.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement022.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement023.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement024.jpg",
+     "description": ""
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "q224earningssupplement025.jpg",
+     "description": ""
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001337619-24-000018-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "env-20240809_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This 8-K furnishes Envestnet's Q2 2024 earnings release and supplemental presentation, which only mention the pending Bain Capital merger without new deal terms, timing, approvals, or other deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4942,
+    "output_tokens": 272,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000681,
+    "llm_seconds": 3.06,
+    "cached_calls": 0,
+    "wall_seconds": 3.08
+   }
+  },
+  {
+   "accession": "0001337619-24-000020",
+   "form": "10-Q",
+   "filing_date": "2024-08-09",
+   "acceptance": "2024-08-09T16:06:49.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000133761924000020/0001337619-24-000020-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-24-199017",
+   "form": "PREM14A",
+   "filing_date": "2024-08-12",
+   "acceptance": "2024-08-14T18:27:09.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000119312524199017/0001193125-24-199017-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-FILING FEES",
+     "filename": "d863018dexfilingfees.htm",
+     "description": "EX-FILING FEES"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g863018g01g01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g863018g02g02.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R2.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R3.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001193125-24-199017-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "d863018dexfilingfees_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Envestnet filed its preliminary proxy statement for the special stockholder meeting on the Merger Agreement, which confirms $63.15 per share in cash. The meeting date and time are still blank, so no vote date is set.",
+    "evidence": "You are cordially invited to attend a special meeting of stockholders (the \u201cSpecial Meeting\u201d) of Envestnet, Inc. (\u201cEnvestnet\u201d or the \u201cCompany\u201d) to be held on [ ], [ ], 2024",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-07-11",
+    "forecast_close": "2024-10-11",
+    "forecast_days": 92.5,
+    "remaining_days": 92.5,
+    "stated_closing": "in the fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 11,
+    "input_tokens": 98114,
+    "output_tokens": 2349,
+    "cache_read_tokens": 80272,
+    "cost_usd": 0.004208,
+    "llm_seconds": 29.18,
+    "cached_calls": 0,
+    "wall_seconds": 68.92
+   }
+  },
+  {
+   "accession": "0001193125-24-206267",
+   "form": "DEFM14A",
+   "filing_date": "2024-08-23",
+   "acceptance": "2024-08-23T21:14:59.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000119312524206267/0001193125-24-206267-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g863018g01g01.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g863018g02g02.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_date",
+     "name": "Shareholder meeting",
+     "before": null,
+     "after": "2024-09-24",
+     "quote": "to be held on Tuesday, September 24, 2024, at 10:00 a.m., Eastern Time online at www.virtualshareholdermeeting.com/ENV2024SM.",
+     "section": "DEFM14A (main document) DEFM14A (part 1/312)",
+     "source": {
+      "accession": "0001193125-24-206267",
+      "form": "DEFM14A",
+      "filing_date": "2024-08-23",
+      "by": "update"
+     }
+    },
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": "in the fourth quarter of 2024",
+     "after": "by the end of the fourth calendar quarter of 2024",
+     "quote": "we anticipate that the Merger will be completed by the end of the fourth calendar quarter of 2024.",
+     "section": "DEFM14A (main document) DEFM14A",
+     "source": {
+      "accession": "0001193125-24-206267",
+      "form": "DEFM14A",
+      "filing_date": "2024-08-23",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Envestnet sets September 24 shareholder vote; forecast close moves to October 7",
+     "what_changed": "Envestnet's definitive proxy (DEFM14A, filed 2024-08-23) sets the shareholder meeting for 2024-09-24, online at 10:00 a.m. Eastern Time. The company says it expects the merger to be completed by the end of the fourth calendar quarter of 2024, and our forecast close moves from 2024-10-11 to 2024-10-07.",
+     "so_what": "The vote date is now fixed and the timing forecast is slightly earlier, but no market price is in the data, so spread and return effects can't be assessed; the offer value stays at $63.15."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "ENVESTNET, INC.",
+      "buyer": "BCPE Pequod Buyer, Inc.",
+      "announced": "2024-07-11"
+     },
+     "filing": {
+      "form": "DEFM14A",
+      "filed": "2024-08-23",
+      "filed_by": [
+       "ENVESTNET, INC."
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder meeting",
+       "before": "not stated",
+       "after": "2024-09-24",
+       "quote": "to be held on Tuesday, September 24, 2024, at 10:00 a.m., Eastern Time online at www.virtualshareholdermeeting.com/ENV2024SM."
+      },
+      {
+       "field": "Stated expected closing",
+       "before": "in the fourth quarter of 2024",
+       "after": "by the end of the fourth calendar quarter of 2024",
+       "quote": "we anticipate that the Merger will be completed by the end of the fourth calendar quarter of 2024."
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-11",
+      "price": null,
+      "offer_value": "$63.15",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "in the fourth quarter of 2024"
+     },
+     "after": {
+      "forecast_close": "2024-10-07",
+      "price": null,
+      "offer_value": "$63.15",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2024-09-24",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A (part 1/312)",
+      "quote": "to be held on Tuesday, September 24, 2024, at 10:00 a.m., Eastern Time online at www.virtualshareholdermeeting.com/ENV2024SM.",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "by the end of the fourth calendar quarter of 2024",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A",
+      "quote": "we anticipate that the Merger will be completed by the end of the fourth calendar quarter of 2024.",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "DEFM14A (main document) DEFM14A (part 1/312)",
+      "text": "DEFM14A\n\nTable of Contents\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nSCHEDULE 14A\n\nProxy Statement Pursuant to Section 14(a) of the\n\nSecurities Exchange Act of 1934\n\nFiled by the\nRegistrant \u2612\n\nFiled by a Party other than the Registrant \u2610\n\nCheck the appropriate box:\n\n\u2610\n\nPreliminary Proxy Statement\n\n\u2610\n\nConfidential, for Use of the Commission Only (as permitted by Rule\n14a-6(e)(2))\n\n\u2611\n\nDefinitive Proxy Statement\n\n\u2610\n\nDefinitive Additional Materials\n\n\u2610\n\nSoliciting Material under \u00a7240.14a-12\n\nEnvestnet, Inc.\n\n(Name\nof Registrant as Specified In Its Charter)\n\nN/A\n\n(Name of Person(s) Filing Proxy Statement, if other than the Registrant)\n\nPayment of Filing Fee (Check the appropriate box):\n\n\u2610\n\nNo fee required.\n\n\u2612\n\nFee paid previously with preliminary materials.\n\n\u2610\n\nFee computed on table in exhibit required by Item 25(b) per Exchange Act Rules\n14a-6(i)(1) and 0-11.\n\nTable of Contents\n\nEnvestnet, Inc.\n\n1000 Chesterbrook Boulevard, Suite 250\n\nBerwyn, PA 19312\n\nAugust 23, 2024\n\nDear Stockholder:\n\nYou are cordially\ninvited to attend a special meeting of stockholders (the \u201cSpecial Meeting\u201d) of Envestnet, Inc. (\u201cEnvestnet\u201d or the \u201cCompany\u201d) to be held on Tuesday, September 24, 2024, at 10:00 a.m., Eastern Time online at\nwww.virtualshareholdermeeting.com/ENV2024SM.\n\nAt the Special Meeting, you will be asked to consider and vote on a proposal to adopt the\nAgreement and Plan of Merger, dated as of July 11, 2024 (as it may be amended from time to time, the \u201cMerger Agreement\u201d), by and among BCPE Pequod Buyer, Inc. (\u201cParent\u201d), BCPE Pequod Merger Sub, Inc., a direct, wholly owned\nsubsidiary of Parent (\u201cMerger Sub\u201d), and Envestnet, pursuant to which Merger Sub will merge with and into Envestnet (the \u201cMerger\u201d), with Envestnet surviving the Merger and becoming a wholly owned subsidiary of Parent, and to\napprove the Merger (the \u201cMerger Proposal\u201d). Parent and Merger Sub are affiliates of vehicles managed or advised by Bain Capital Private Equity, LP (\u201cBain\u201d), a private equity firm. You will also be asked to consider and vote on\n(i) a non-binding, advisory proposal to approve compensation that will or may become payable by Envestnet to its named executive officers in connection with the Merger (the \u201cMerger-Related\nCompensation Proposal\u201d) and (ii) a proposal to approve an adjournment of the Special Meeting, from time to time, if necessary or appropriate, including to solicit additional proxies if there are insufficient votes at the time of the\nSpecial Meeting to approve the Merger Proposal or in the absence of a quorum (the \u201cAdjournment Proposal\u201d and, together with the Merger Proposal and the Merger-Related Compensation Proposal, the \u201cSpecial Meeting Proposals\u201d).\n\nIf the Merger contemplated by the Merger Agreement is completed, you will be entitled to receive $63.15 in cash, without interest, and\nsubject to any applicable tax withholding or deduction, for each share of common stock of Envestnet, par value $0.005 per share (\u201cEnvestnet Common Stock\u201d) that you own as of immediately prior to the effective time of the Merger, unless you\nhave properly and validly exercised and not withdrawn your appraisal rights with respect to such shares.\n\nOn July 11, 2024, the\nboard of directors of Envestnet (the \u201cBoard\u201d) reviewed and considered the terms and conditions of the Merger Agreement, the Merger, the other transactions contemplated by the Merger Agreement, any agreement, certificate, instrument and"
+     },
+     "D1-36": {
+      "label": "DEFM14A (main document) DEFM14A (part 36/312)",
+      "text": "receipt of required regulatory clearances and satisfaction or waiver (in accordance with the terms of the Merger Agreement) of other closing conditions, including the Requisite Stockholder Approval of the Merger Proposal, we anticipate that the\nMerger will be completed by the end of the fourth calendar quarter of 2024.\n\n23\n\nTable of Contents\n\nQ:\n\nAre there any other risks to me from the Merger that I should consider?\n\nA:\n\nYes. There are risks associated with all business combinations, including the Merger. Please see the section\nentitled \u201cCautionary Statement Regarding Forward-Looking Statements\u201d beginning on page 26 of this Proxy Statement.\n\nQ:\n\nAm I entitled to appraisal rights under the DGCL?\n\nA:\n\nIf the Merger is consummated and certain conditions set forth in Section 262 of the DGCL are satisfied,\nstockholders and beneficial owners of Envestnet Common Stock who (i) continuously hold their applicable shares of Envestnet Common Stock through the effective date of the Merger, (ii) do not vote in favor of the adoption of the Merger\nAgreement (whether by voting against the Merger Proposal, abstaining or otherwise not voting with respect to the Merger Proposal), (iii) properly demand appraisal of their applicable shares, (iv) meet certain statutory requirements as described\nin this Proxy Statement and (v) do not withdraw their demands or otherwise lose their rights to seek appraisal will be entitled to seek appraisal of their shares in connection with the Merger under Section 262 of the DGCL. This means that\nsuch Company stockholders and beneficial owners are entitled to have their shares appraised by the Court of Chancery of the State of Delaware (the \u201cCourt of Chancery\u201d) and to receive payment in cash of the \u201cfair value\u201d of the\nshares of Envestnet Common Stock, exclusive of any elements of value arising from the accomplishment or expectation of the Merger, together with interest, if any, to be paid upon the amount determined by the Court of Chancery to be fair value. Due\nto the complexity of the appraisal process, persons who wish to seek appraisal of their shares are encouraged to seek the advice of legal counsel with respect to the exercise of appraisal rights. The DGCL requirements for exercising appraisal rights\nare described in the section entitled \u201cAppraisal Rights\u201d beginning on page 117 of this Proxy Statement, which is qualified in its entirety by Section 262 of the DGCL, the relevant section of the DGCL regarding appraisal rights.\nA copy of Section 262 of the DGCL is accessible, without subscription or cost, at the following publicly available website: https://delcode.delaware.gov/title8/c001/sc09 /index.html#262.\n\nQ:\n\nWhat is a \u201cbroker non-vote\u201d?\n\nA:\n\nA \u201cbroker non-vote\u201d results when banks, brokers and other\nnominees return a valid proxy voting upon a matter or matters for which the applicable rules provide discretionary authority but do not vote on a particular proposal because they do not have discretionary authority to vote on the matter and have not\nreceived specific voting instructions from the beneficial owner of such shares. Although the determination of whether a broker, bank or other nominee will have discretionary voting power for a particular item is typically determined only after proxy\nmaterials are filed with the SEC, because each of the Special Meeting Proposals presented to stockholders will be considered non-routine, we do not anticipate any broker"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "Envestnet filed its definitive proxy statement, setting the special meeting to approve the Bain Capital merger for September 24, 2024 at $63.15 per share in cash, and the board unanimously recommends a FOR vote.",
+    "evidence": "a special meeting of stockholders (the \u201cSpecial Meeting\u201d) of Envestnet, Inc. (\u201cEnvestnet\u201d or the \u201cCompany\u201d) to be held on Tuesday, September 24, 2024, at 10:00 a.m., Eastern Time",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-08-23",
+    "forecast_close": "2024-10-07",
+    "forecast_days": 88.4,
+    "remaining_days": 45.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 63878,
+    "output_tokens": 2588,
+    "cache_read_tokens": 45153,
+    "cost_usd": 0.008581,
+    "llm_seconds": 25.25,
+    "cached_calls": 0,
+    "wall_seconds": 72.38
+   }
+  },
+  {
+   "accession": "0001628280-24-038975",
+   "form": "4",
+   "filing_date": "2024-08-30",
+   "acceptance": "2024-08-30T20:38:53.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000162828024038975/0001628280-24-038975-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-24-038976",
+   "form": "4",
+   "filing_date": "2024-08-30",
+   "acceptance": "2024-08-30T20:39:03.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000162828024038976/0001628280-24-038976-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-24-038977",
+   "form": "4",
+   "filing_date": "2024-08-30",
+   "acceptance": "2024-08-30T20:39:13.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000162828024038977/0001628280-24-038977-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-078996",
+   "form": "8-K",
+   "filing_date": "2024-09-16",
+   "acceptance": "2024-09-16T20:40:19.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024078996/0001213900-24-078996-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "env-20240916.xsd",
+     "description": "XBRL SCHEMA FILE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "env-20240916_lab.xml",
+     "description": "XBRL LABEL FILE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "env-20240916_pre.xml",
+     "description": "XBRL PRESENTATION FILE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001213900-24-078996-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ea0214644-8k_envestnet_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01"
+   ],
+   "changes": [
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": null,
+     "after": "Two near-identical stockholder complaints (Miller v. Envestnet and Turner v. Envestnet) were filed in the Supreme Court of the State of New York, County of New York, against the Company and its directors, alleging the Proxy Statement omitted material information; they seek an injunction against the Merger or damages. The Company denies the allegations. No further status is stated.",
+     "quote": "on September 5, 2024 and September 6, 2024, respectively, two separate complaints with nearly identical claims were filed by purported stockholders in the Supreme Court of the State of New York, County of New York against the Company",
+     "section": "Section 8-K (main document) CURRENT REPORT (part 2/8)",
+     "source": {
+      "accession": "0001213900-24-078996",
+      "form": "8-K",
+      "filing_date": "2024-09-16",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Envestnet 8-K discloses two stockholder suits challenging merger proxy",
+     "what_changed": "Two near-identical complaints, Miller v. Envestnet and Turner v. Envestnet, were filed in New York County Supreme Court on September 5 and 6, 2024, against the company and its directors. They allege the Proxy Statement omitted material information and seek an injunction against the Merger or damages; the company denies the allegations and no further status is stated.",
+     "so_what": "The forecast close stays at 2024-10-07 and the offer value at $63.15, but no price or spread is available, so the effect on returns cannot be assessed; the suits are a possible timing risk if an injunction is sought."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "ENVESTNET, INC.",
+      "buyer": "BCPE Pequod Buyer, Inc.",
+      "announced": "2024-07-11"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-09-16",
+      "filed_by": [
+       "ENVESTNET, INC."
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "litigation"
+     ],
+     "changes": [
+      {
+       "field": "Litigation",
+       "before": "not stated",
+       "after": "Two near-identical stockholder complaints (Miller v. Envestnet and Turner v. Envestnet) were filed in the Supreme Court of the State of New York, County of New York, against the Company and its directors, alleging the Proxy Statement omitted material information; they seek an injunction against the Merger or damages. The Company denies the allegations. No further status is stated.",
+       "quote": "on September 5, 2024 and September 6, 2024, respectively, two separate complaints with nearly identical claims were filed by purported stockholders in the Supreme Court of the State of New York, County of New York against the Company"
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-07",
+      "price": null,
+      "offer_value": "$63.15",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2024-10-07",
+      "price": null,
+      "offer_value": "$63.15",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "litigation"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2024-09-24",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) CURRENT REPORT (part 1/8)",
+      "quote": "The special meeting of the Company's stockholders to act on the proposal to adopt the Merger Agreement and certain other proposals, in each case as disclosed in the Proxy Statement, will be held virtually on Tuesday, September 24, 2024, at 10:00 a.m., Eastern Time.",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Two near-identical stockholder complaints (Miller v. Envestnet and Turner v. Envestnet) were filed in the Supreme Court of the State of New York, County of New York, against the Company and its directors, alleging the Proxy Statement omitted material information; they seek an injunction against the Merger or damages. The Company denies the allegations. No further status is stated.",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) CURRENT REPORT (part 2/8)",
+      "quote": "on September 5, 2024 and September 6, 2024, respectively, two separate complaints with nearly identical claims were filed by purported stockholders in the Supreme Court of the State of New York, County of New York against the Company",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) CURRENT REPORT (part 1/8)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d)\n\nof the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported):\nSeptember 16, 2024\n\nEnvestnet, Inc.\n\n(Exact name of registrant as specified in its charter)\n\nDelaware\n\n001-34835\n\n20-1409613\n\n(State or Other Jurisdiction\n\nof Incorporation)\n\n(Commission File Number)\n\n(IRS Employer\n\nIdentification No.)\n\n1000 Chesterbrook Boulevard, Suite 250\n\nBerwyn,\nPennsylvania 19312\n\n(Address of principal executive offices, including\nzip code)\n\n(312) 827-2800\n\n(Registrant\u2019s telephone number, including\narea code)\n\nNot applicable\n\n(Former name or former address, if changed since\nlast report)\n\nCheck the appropriate box below if the Form 8-K filing is intended\nto simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610 Written communications pursuant to Rule 425 under the Securities\nAct (17 CFR 230.425)\n\n\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange\nAct (17 CFR 240.14a-12)\n\n\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under\nthe Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under\nthe Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading Symbol(s)\n\nName of each exchange on which registered\n\nCommon Stock, Par Value $0.005 Per Share\n\nENV\n\nNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth\ncompany as defined in Rule 405 of the Securities Act of 1933 (\u00a7 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange\nAct of 1934 (\u00a7 240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant\nhas elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant\nto Section 13(a) of the Exchange Act. \u2610\n\nItem\n8.01. Other Events.\n\nOn August 23, 2024, Envestnet,\nInc., a Delaware corporation (\u201cEnvestnet\u201d or the \u201cCompany\u201d), filed a definitive proxy statement on Schedule 14A\n(the \u201cProxy Statement\u201d) with the Securities and Exchange Commission (\u201cSEC\u201d) in connection with the Agreement and\nPlan of Merger, dated as of July 11, 2024 (as it may be amended from time to time, the \u201cMerger Agreement\u201d), by and among\nBCPE Pequod Buyer, Inc. (\u201cParent\u201d), BCPE Pequod Merger Sub, Inc., a direct, wholly owned subsidiary of Parent (\u201cMerger\nSub\u201d), and Envestnet, pursuant to which Merger Sub will merge with and into Envestnet (the \u201cMerger\u201d), with Envestnet\nsurviving the Merger and becoming a wholly owned subsidiary of Parent. The special meeting of the Company\u2019s stockholders to act\non the proposal to adopt the Merger Agreement and certain other proposals, in each case as disclosed in the Proxy Statement, will be held\nvirtually on Tuesday, September 24, 2024, at 10:00 a.m., Eastern Time.\n\nSince the announcement of\nthe Merger, several purported stockholders of the Company have sent demand letters generally alleging that the preliminary proxy statement\nthe Company filed on August 12, 2024 and/or the Proxy Statement omitted information that rendered it false and misleading or otherwise\nhad disclosure deficiencies in violation of federal securities laws. Additional purported stockholders of the Company have sent demands"
+     },
+     "D1-2": {
+      "label": "Section 8-K (main document) CURRENT REPORT (part 2/8)",
+      "text": "pursuant to Section 220 of the Delaware General Corporation Law seeking inspection of certain Company books and records. In addition,\non September 5, 2024 and September 6, 2024, respectively, two separate complaints with nearly identical claims were filed by purported\nstockholders in the Supreme Court of the State of New York, County of New York against the Company\nand its directors (i) under the caption Eric Miller v. Envestnet, Inc., et al., Case\nNo. 654622/2024 (the \u201cMiller Complaint\u201d) and (ii) under the caption Kevin Turner v. Envestnet, Inc., et al.,\nCase No. 654641/2024 (the \u201cTurner Complaint,\u201d together with the Miller Complaint, the \u201cComplaints\u201d). The\nComplaints allege that the Proxy Statement omitted certain purportedly material information regarding, among other things, the\nbackground of the Merger, the Company\u2019s financial projections, and Morgan Stanley & Co., LLC\u2019s (\u201cMorgan Stanley\u201d)\nfinancial analyses in violation of New York common law. The Complaints seek, among other things,\nan injunction enjoining consummation of the Merger or, in the event that the Merger is consummated, damages resulting from the alleged\nviolations.\n\nThe\nCompany denies the allegations in the Complaints and the demand letters, denies that any violation of law has occurred and believes that\nthe claims asserted in the Complaints are wholly without merit. The Company believes that the Proxy Statement disclosed all material information\nrequired to be disclosed and denies that any of the supplemental disclosures are in any way material or are otherwise required to be disclosed.\nHowever, solely to minimize any expense and distraction, and to avoid the uncertainty, of any litigation, and without admitting any\nliability or wrongdoing whatsoever, the Company has determined to voluntarily supplement certain disclosures in the Proxy Statement by\nproviding the additional information presented below in this Current Report on Form 8-K. Nothing in this Current Report on Form 8-K shall\nbe deemed an admission of the merit, necessity or materiality of any supplemental disclosures under any applicable laws. To the contrary,\nthe Company specifically denies that any further disclosure of any kind was or is material or required.\n\nSupplemental Disclosures\nto the Proxy Statement\n\nThe\nadditional disclosures (the \u201csupplemental disclosures\u201d) in this Current Report on Form 8-K supplement the disclosures contained\nin the Proxy Statement and should be reviewed in conjunction with the disclosures contained in the Proxy Statement, which in turn should\nbe carefully read in its entirety. To the extent information set forth in the supplemental disclosures differs from or updates information\ncontained in the Proxy Statement, the information in this Current Report on Form 8-K shall supersede the applicable information contained\nin the Proxy Statement. All page references are to the Proxy Statement, and capitalized terms used but not otherwise defined herein have\nthe meanings ascribed to such terms in the Proxy Statement. For clarity, new text within restated paragraphs from the Proxy Statement\nis highlighted with bold, underlined text and deleted text within restated paragraphs from\nthe Proxy Statement is highlighted with strikethrough text.\n\n1\n\nThe section of the\nProxy Statement entitled \u201cThe Merger\u2014Background of the Merger\u201d is amended and supplemented as follows:\n\n1. The following supplemental disclosure is added as a new paragraph after the second full paragraph"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "Envestnet files supplemental proxy disclosures under Form 8-K in response to stockholder demand letters and two New York state complaints seeking to enjoin the Bain Capital merger, while denying the allegations and stating the September 24, 2024 special meeting is unchanged.",
+    "evidence": "on September 5, 2024 and September 6, 2024, respectively, two separate complaints with nearly identical claims were filed by purported stockholders in the Supreme Court of the State of New York, County of New York against the Company",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-09-16",
+    "forecast_close": "2024-10-07",
+    "forecast_days": 88.4,
+    "remaining_days": 21.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 10,
+    "input_tokens": 89592,
+    "output_tokens": 4112,
+    "cache_read_tokens": 70317,
+    "cost_usd": 0.009646,
+    "llm_seconds": 33.08,
+    "cached_calls": 0,
+    "wall_seconds": 34.93
+   }
+  },
+  {
+   "accession": "0000000000-24-010691",
+   "form": "UPLOAD",
+   "filing_date": "2024-09-20",
+   "acceptance": "2024-09-20T15:36:12.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000000000024010691/0000000000-24-010691-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-081455",
+   "form": "8-K",
+   "filing_date": "2024-09-24",
+   "acceptance": "2024-09-24T20:47:03.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024081455/0001213900-24-081455-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "ea021552001ex99-1_envestnet.htm",
+     "description": "PRESS RELEASE OF THE COMPANY, DATED SEPTEMBER 24, 2024."
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "env-20240924.xsd",
+     "description": "XBRL SCHEMA FILE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "env-20240924_lab.xml",
+     "description": "XBRL LABEL FILE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "env-20240924_pre.xml",
+     "description": "XBRL PRESENTATION FILE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001213900-24-081455-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ea021552001-8k_envestnet_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "vote_result",
+     "name": "Shareholder vote",
+     "before": null,
+     "after": "approved",
+     "quote": "As a result, the Merger Proposal was approved by the requisite vote of the Company\u2019s stockholders.",
+     "section": "Section 8-K (main document) CURRENT REPORT (part 2/2)",
+     "source": {
+      "accession": "0001213900-24-081455",
+      "form": "8-K",
+      "filing_date": "2024-09-24",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Envestnet stockholders approve BCPE Pequod merger",
+     "what_changed": "In an 8-K filed 2024-09-24, Envestnet reported that the Merger Proposal was approved by the requisite vote of its stockholders. Before this filing, the vote result was not stated.",
+     "so_what": "The shareholder vote is cleared, and the forecast close stays at 2024-10-07 with an offer value of $63.15; no price or spread was available to update returns."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "ENVESTNET, INC.",
+      "buyer": "BCPE Pequod Buyer, Inc.",
+      "announced": "2024-07-11"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-09-24",
+      "filed_by": [
+       "ENVESTNET, INC."
+      ]
+     },
+     "events": [
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder vote",
+       "before": "not stated",
+       "after": "approved",
+       "quote": "As a result, the Merger Proposal was approved by the requisite vote of the Company\u2019s stockholders."
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-07",
+      "price": null,
+      "offer_value": "$63.15",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2024-10-07",
+      "price": null,
+      "offer_value": "$63.15",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2024-09-24",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) CURRENT REPORT (part 1/2)",
+      "quote": "On September 24, 2024, Envestnet, Inc., a Delaware corporation (\u201cEnvestnet\u201d or the \u201cCompany\u201d), held a special meeting of its stockholders",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) CURRENT REPORT (part 2/2)",
+      "quote": "As a result, the Merger Proposal was approved by the requisite vote of the Company\u2019s stockholders.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) CURRENT REPORT (part 1/2)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\n___________________\n\nFORM 8-K\n\n___________________\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d)\n\nof the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported):\nSeptember 24, 2024\n\n___________________\n\nEnvestnet, Inc.\n\n(Exact name of registrant as specified in its charter)\n\nDelaware\n\n001-34835\n\n20-1409613\n\n(State or Other Jurisdiction\n\nof Incorporation)\n\n(Commission File Number)\n\n(IRS Employer\n\nIdentification No.)\n\n1000 Chesterbrook Boulevard, Suite 250\n\nBerwyn, Pennsylvania 19312\n\n(Address of principal executive offices, including\nzip code)\n\n(312) 827-2800\n\n(Registrant\u2019s telephone number, including area\ncode)\n\nNot applicable\n\n(Former name or former address, if changed since last\nreport)\n\n___________________\n\nCheck the appropriate box below if the Form 8-K filing is intended\nto simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610 Written\ncommunications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610 Soliciting\nmaterial pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610 Pre-commencement\ncommunications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610 Pre-commencement\ncommunications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\nTrading Symbol(s)\nName of each exchange on which registered\n\nCommon Stock, Par Value $0.005 Per Share\nENV\nNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth\ncompany as defined in Rule 405 of the Securities Act of 1933 (\u00a7 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange\nAct of 1934 (\u00a7 240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark\nif the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards\nprovided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 5.07. Submission of Matters to a Vote of Security Holders.\n\nOn September 24, 2024,\nEnvestnet, Inc., a Delaware corporation (\u201cEnvestnet\u201d or the \u201cCompany\u201d), held a special meeting of its stockholders\n(the \u201cSpecial Meeting\u201d) to consider certain proposals related to the Agreement and Plan of Merger, dated as of July\n11, 2024 (as it may be amended from time to time, the \u201cMerger Agreement\u201d), by and among BCPE Pequod Buyer, Inc. (\u201cParent\u201d),\nBCPE Pequod Merger Sub, Inc., a direct, wholly owned subsidiary of Parent (\u201cMerger Sub\u201d), and Envestnet, pursuant to which\nMerger Sub will merge with and into Envestnet (the \u201cMerger\u201d), with Envestnet surviving the Merger and becoming a wholly owned\nsubsidiary of Parent. Each proposal voted on at the Special Meeting is described in detail in the Company\u2019s definitive proxy statement\non Schedule 14A (the \u201cProxy Statement\u201d) filed with the Securities and Exchange Commission (\u201cSEC\u201d) and mailed to\nCompany stockholders commencing on August 23, 2024.\n\nAs of the close of business\non August 20, 2024, the record date for the Special Meeting, there were 55,244,657 shares of common stock of Envestnet, par value $0.005\nper share (\u201cEnvestnet Common Stock\u201d), outstanding and entitled to be voted at the Special Meeting. A total of 43,118,361"
+     },
+     "D1-2": {
+      "label": "Section 8-K (main document) CURRENT REPORT (part 2/2)",
+      "text": "shares of Envestnet Common Stock, representing approximately 78.05% of the outstanding shares of Envestnet Common Stock entitled to vote,\nwere present virtually or by proxy, constituting a quorum.\n\nThe voting results for\nthe proposals voted on at the Special Meeting are set forth below:\n\n1. The Merger Proposal \u2013 To adopt\nthe Merger Agreement, pursuant to which Merger Sub will merge with and into Envestnet, with Envestnet surviving the Merger and becoming\na wholly owned subsidiary of Parent, and to approve the Merger.\n\nFor\nAgainst\nAbstain\nBroker Non-Votes\n\n42,827,672\n193,657\n97,032\n-\n\nAs a result, the Merger Proposal was approved by the requisite vote\nof the Company\u2019s stockholders.\n\n2. The Merger-Related Compensation Proposal \u2013 To approve,\non a non-binding advisory basis, the compensation that will or may become payable by Envestnet to its named executive officers in connection\nwith the Merger.\n\nFor\nAgainst\nAbstain\nBroker Non-Votes\n\n41,431,052\n1,580,029\n107,280\n-\n\nAs a result, the Merger-Related Compensation Proposal was approved\nby the requisite vote of the Company\u2019s stockholders.\n\n3. The Adjournment Proposal \u2013 To approve an adjournment\nof the Special Meeting, from time to time, if necessary or appropriate, including to solicit additional proxies if there are insufficient\nvotes at the time of the Special Meeting to approve the Merger Proposal or in the absence of a quorum.\n\nBecause there were sufficient votes represented at the time of the\nSpecial Meeting to approve the Merger Proposal, the Adjournment Proposal was moot and was not presented for approval by the Company\u2019s\nstockholders at the Special Meeting.\n\nItem 8.01. Other Events.\n\nOn September 24, 2024, the Company issued a press\nrelease announcing the voting results of the Special Meeting. A copy of the press release is attached hereto as Exhibit 99.1 and incorporated\nby reference herein.\n\nItem 9.01 Financial Statements and Exhibits.\n\n(d) Exhibits\n\nExhibit Number\nExhibit Description\n\n99.1\nPress Release of the Company, dated September 24, 2024.\n\n104\nThe cover page of this Current Report on Form 8-K formatted as Inline XBRL.\n\nSIGNATURES\n\nPursuant to the requirements of the Securities\nExchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized.\n\nEnvestnet,\nInc.\n\nDate: September 24, 2024\nBy:\n/s/ James L. Fox\n\nName:\n\nTitle:\n\nJames L. Fox\nInterim Chief Executive Officer"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote"
+    ],
+    "summary": "Envestnet stockholders approved the Merger Agreement with Bain Capital-affiliated BCPE Pequod Buyer at a September 24, 2024 special meeting (about 99.33% of votes cast in favor), and the company expects closing in Q4 2024 subject to remaining conditions.",
+    "evidence": "the Company's stockholders approved the pending acquisition of the Company by affiliates of vehicles managed or advised by Bain Capital",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-09-24",
+    "forecast_close": "2024-10-07",
+    "forecast_days": 88.4,
+    "remaining_days": 13.4,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 63.15,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 15460,
+    "output_tokens": 1191,
+    "cache_read_tokens": 6296,
+    "cost_usd": 0.005182,
+    "llm_seconds": 12.87,
+    "cached_calls": 0,
+    "wall_seconds": 30.29
+   }
+  },
+  {
+   "accession": "0001337619-24-000024",
+   "form": "CORRESP",
+   "filing_date": "2024-09-27",
+   "acceptance": "2024-09-27T16:02:20.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000133761924000024/0001337619-24-000024-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form CORRESP: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000000000-24-012168",
+   "form": "UPLOAD",
+   "filing_date": "2024-10-31",
+   "acceptance": "2024-10-31T22:36:08.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000000000024012168/0000000000-24-012168-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-24-045275",
+   "form": "4",
+   "filing_date": "2024-11-05",
+   "acceptance": "2024-11-05T21:05:58.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000162828024045275/0001628280-24-045275-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001337619-24-000028",
+   "form": "8-K",
+   "filing_date": "2024-11-07",
+   "acceptance": "2024-11-07T21:15:34.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000133761924000028/0001337619-24-000028-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "q32024exhibit991.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "env-20241107.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "env-20241107_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "env-20241107_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "env-20241107_g1.jpg",
+     "description": ""
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001337619-24-000028-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "env-20241107_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K furnishes Envestnet's third-quarter 2024 earnings press release (Exhibit 99.1), which reports financial results and does not report any new development in the pending acquisition by BCPE Pequod Buyer.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3758,
+    "output_tokens": 237,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000515,
+    "llm_seconds": 3.02,
+    "cached_calls": 0,
+    "wall_seconds": 3.03
+   }
+  },
+  {
+   "accession": "0001337619-24-000030",
+   "form": "10-Q",
+   "filing_date": "2024-11-08",
+   "acceptance": "2024-11-08T21:01:04.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000133761924000030/0001337619-24-000030-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101828",
+   "form": "8-K",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T13:43:52.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101828/0001213900-24-101828-index.htm",
+   "filed_by": [
+    "ENVESTNET, INC."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "ea022217801ex3-1_envestnet.htm",
+     "description": "SIXTH AMENDED AND RESTATED CERTIFICATE OF INCORPORATION OF ENVESTNET, INC., DATED AS OF NOVEMBER 25, 2024"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "ea022217801ex3-2_envestnet.htm",
+     "description": "SECOND AMENDED AND RESTATED BYLAWS OF ENVESTNET, INC., DATED AS OF NOVEMBER 25, 2024"
+    },
+    {
+     "type": "EX-4.1",
+     "filename": "ea022217801ex4-1_envestnet.htm",
+     "description": "FIRST SUPPLEMENTAL INDENTURE, DATED AS OF NOVEMBER 25, 2024, TO THE INDENTURE, DATED AS OF AUGUST 20, 2020, BY AND BETWEEN THE COMPANY AND U.S. BANK TRUST COMPANY, NATIONAL ASSOCIATION"
+    },
+    {
+     "type": "EX-4.2",
+     "filename": "ea022217801ex4-2_envestnet.htm",
+     "description": "FIRST SUPPLEMENTAL INDENTURE, DATED AS OF NOVEMBER 25, 2024, TO THE INDENTURE, DATED AS OF NOVEMBER 17, 2022, BY AND BETWEEN THE COMPANY AND U.S. BANK TRUST COMPANY, NATIONAL ASSOCIATION"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "ea022217801ex99-1_envestnet.htm",
+     "description": "PRESS RELEASE DATED AS OF NOVEMBER 25, 2024"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "env-20241125.xsd",
+     "description": "XBRL SCHEMA FILE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "env-20241125_pre.xml",
+     "description": "XBRL PRESENTATION FILE"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "env-20241125_lab.xml",
+     "description": "XBRL LABEL FILE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001213900-24-101828-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ea0222178-8k_envestnet_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "1.02",
+    "2.01",
+    "2.03",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2024-11-25",
+     "quote": "On November 25, 2024 (the \u201cClosing Date\u201d), Envestnet, Inc., a Delaware corporation (the \u201cCompany\u201d), completed its previously announced merger",
+     "section": "Section 8-K (main document) CURRENT REPORT (part 1/8)",
+     "source": {
+      "accession": "0001213900-24-101828",
+      "form": "8-K",
+      "filing_date": "2024-11-25",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing",
+    "financing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Envestnet merger with BCPE Pequod closed on November 25, 2024",
+     "what_changed": "Envestnet filed an 8-K on 2024-11-25 stating it completed its previously announced merger on November 25, 2024, with the closing date previously not stated. The filing also carries a financing event. The prior forecast close was 2024-10-07, and the offer value was $63.15.",
+     "so_what": "The deal is closed, so the position no longer carries timing or spread risk."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "ENVESTNET, INC.",
+      "buyer": "BCPE Pequod Buyer, Inc.",
+      "announced": "2024-07-11"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-11-25",
+      "filed_by": [
+       "ENVESTNET, INC."
+      ]
+     },
+     "events": [
+      "closing",
+      "financing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2024-11-25",
+       "quote": "On November 25, 2024 (the \u201cClosing Date\u201d), Envestnet, Inc., a Delaware corporation (the \u201cCompany\u201d), completed its previously announced merger"
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-07",
+      "price": null,
+      "offer_value": "$63.15",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2024-11-25"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing",
+      "financing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2024-11-25",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) CURRENT REPORT (part 1/8)",
+      "quote": "On November 25, 2024 (the \u201cClosing Date\u201d), Envestnet, Inc., a Delaware corporation (the \u201cCompany\u201d), completed its previously announced merger",
+      "reasons": []
+     },
+     "financing_status": {
+      "value": "Financing was put in place at closing: concurrently with the Closing, Parent (as borrower) entered into a Credit Agreement with Royal Bank of Canada as administrative agent, providing a senior secured term loan facility and a senior secured revolving credit facility. The Company's existing Third Amended and Restated Credit Agreement was paid off and terminated concurrently with the Closing.",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) CURRENT REPORT (part 3/8)",
+      "quote": "Concurrently with the Closing, Parent, as the borrower, and the Company and certain of the Company\u2019s subsidiaries, as guarantors, entered into that certain Credit Agreement with Royal Bank of Canada",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) CURRENT REPORT (part 1/8)",
+      "text": "UNITED\nSTATES\n\nSECURITIES\nAND EXCHANGE COMMISSION\n\nWASHINGTON,\nD.C. 20549\n\nFORM\n8-K\n\nCURRENT\nREPORT\n\nPursuant\nto Section 13 or 15(d)\n\nof\nthe Securities Exchange Act of 1934\n\nDate\nof Report (Date of earliest event reported): November 25, 2024\n\nEnvestnet, Inc.\n\n(Exact\nname of registrant as specified in its charter)\n\nDelaware\n\n001-34835\n\n20-1409613\n\n(State or Other Jurisdiction\n\nof Incorporation)\n\n(Commission File Number)\n\n(IRS Employer\n\nIdentification No.)\n\n1000 Chesterbrook Boulevard, Suite 250\n\nBerwyn,\nPennsylvania 19312\n\n(Address\nof principal executive offices, including zip code)\n\n(312)\n827-2800\n\n(Registrant\u2019s\ntelephone number, including area code)\n\nNot\napplicable\n\n(Former\nname or former address, if changed since last report)\n\nCheck\nthe appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under\nany of the following provisions:\n\n\u2610 Written\ncommunications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610 Soliciting\nmaterial pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610 Pre-commencement\ncommunications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610 Pre-commencement\ncommunications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities\nregistered pursuant to Section 12(b) of the Act:\n\nTitle\nof each class\n\nTrading Symbol(s)\n\nName of each exchange on which registered\n\nCommon Stock, Par Value $0.005 Per Share\n\nENV\n\nNew York Stock Exchange*\n\nIndicate\nby check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7 230.405\nof this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7 240.12b-2 of this chapter).\n\nEmerging\ngrowth company \u2610\n\nIf\nan emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying\nwith any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\n* As\nmore fully disclosed herein, the registrant\u2019s common stock was suspended from trading on the New York Stock Exchange effective\nNovember 25, 2024. A Form 25 is expected to be filed to delist the registrant\u2019s common stock from the New York Stock Exchange and\nto remove it from registration under Section 12(b) of the Exchange Act.\n\nIntroduction\n\nOn\nNovember 25, 2024 (the \u201cClosing Date\u201d), Envestnet, Inc., a Delaware corporation (the \u201cCompany\u201d),\ncompleted its previously announced merger with BCPE Pequod Merger Sub, Inc., a Delaware corporation (\u201cMerger Sub\u201d)\nand a wholly owned subsidiary of BCPE Pequod Buyer, Inc., a Delaware corporation (\u201cParent\u201d). Pursuant to the terms\nand subject to the conditions set forth in the Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), dated as of\nJuly 11, 2024, by and among the Company, Parent and Merger Sub, Merger Sub merged with and into the Company (the \u201cMerger\u201d),\nwith the Company surviving such merger as a wholly owned subsidiary of Parent (the \u201cSurviving Corporation\u201d). Parent\nand Merger Sub are affiliates of vehicles managed or advised by Bain Capital Private Equity, LP (\u201cBain\u201d).\n\nThe\ndescription of the Merger Agreement and the transactions contemplated by the Merger Agreement (including, without limitation, the Merger)\nin this Current Report on Form 8-K (this \u201cCurrent Report\u201d) does not purport to be complete and is subject to and qualified"
+     },
+     "D1-3": {
+      "label": "Section 8-K (main document) CURRENT REPORT (part 3/8)",
+      "text": "price equal to the Fundamental Change Repurchase Price (as defined in the applicable Convertible Notes Indenture). Holders of each series\nof Convertible Notes will be able to convert their Convertible Notes until the Fundamental Change Expiration Time (as defined in the\napplicable Convertible Notes Indenture).\n\nThe\ndescriptions of the 2025 Convertible Notes Original Indenture, the 2027 Convertible Notes Original Indenture, the 2025 Convertible Notes\nFirst Supplemental Indenture and the 2027 Convertible Notes First Supplemental Indenture and the transactions contemplated thereby in\nthis Current Report do not purport to be complete and are subject to and qualified in their entirety by reference to the full text of\nthe 2025 Convertible Notes Original Indenture, the 2027 Convertible Notes Original Indenture, the 2025 Convertible Notes First Supplemental\nIndenture and the 2027 Convertible Notes First Supplemental Indenture. A copy of the 2025 Convertible Notes Original Indenture is filed\nas Exhibit 4.1 to the Company\u2019s Current Report on Form 8-K filed with the SEC on August 20, 2020, and incorporated herein\nby reference. A copy of the 2027 Convertible Notes Original Indenture is filed as Exhibit 4.1 to the Company\u2019s Current Report on\nForm 8-K filed with the SEC on November 17, 2022, and incorporated herein by reference. Copies of the 2025 Convertible Notes\nFirst Supplemental Indenture and the 2027 Convertible Notes First Supplemental Indenture are filed as Exhibits 4.1 and 4.2 to this Current\nReport, respectively, each of which is incorporated herein by reference.\n\nThis\nCurrent Report does not constitute an offer to tender for, or purchase, or a solicitation of an offer to tender for, or purchase, any\nof the Convertible Notes or any other security.\n\nRBC\nCredit Agreement\n\nConcurrently\nwith the Closing, Parent, as the borrower, and the Company and certain of the Company\u2019s subsidiaries, as guarantors, entered into\nthat certain Credit Agreement with Royal Bank of Canada as administrative agent and collateral agent and the lenders from time to time\nparty thereto (the \u201cCredit Agreement\u201d), which provides for (i) a senior secured term loan facility in an aggregate\nprincipal amount of $1,985,000,000, maturing on the seventh anniversary of the date hereof and (ii) a senior secured revolving\ncredit facility in an aggregate principal amount of $375,000,000, terminating on the fifth anniversary of the date hereof. The\nobligations under the Credit Agreement are secured on a first priority basis by substantially all assets of the borrower and the guarantors\n(subject to certain exclusions and exceptions). The Credit Agreement includes representations and warranties, covenants, events of default\nand other provisions that are customary for facilities of their respective types.\n\nItem 1.02.\nTermination of a Material Definitive Agreement.\n\nThe\ninformation set forth in the Introduction is incorporated by reference into this Item 1.02.\n\nTermination\nof Third Amended and Restated Credit Agreement\n\nConcurrently\nwith the Closing, that certain Third Amended and Restated Credit Agreement, dated as of February 4, 2022, as amended, amended and restated,\nsupplemented or otherwise modified from time to time, among the Company, the guarantors from time to time party thereto, the lenders\nfrom time to time party thereto and Bank of Montreal, as administrative agent (the \u201cExisting Credit Agreement\u201d), was"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing",
+     "financing"
+    ],
+    "summary": "Envestnet completed its merger with Bain Capital affiliate BCPE Pequod Buyer on November 25, 2024 at $63.15 per share, and the buyer's RBC credit agreement was entered into concurrently with the closing.",
+    "evidence": "On November 25, 2024 (the \u201cClosing Date\u201d), Envestnet, Inc., a Delaware corporation (the \u201cCompany\u201d), completed its previously announced merger with BCPE Pequod Merger Sub, Inc.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2024-11-25",
+    "closing_date": "2024-11-25"
+   },
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 27235,
+    "output_tokens": 2405,
+    "cache_read_tokens": 12171,
+    "cost_usd": 0.006556,
+    "llm_seconds": 19.46,
+    "cached_calls": 0,
+    "wall_seconds": 20.43
+   }
+  },
+  {
+   "accession": "0001213900-24-101838",
+   "form": "S-8 POS",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:00:42.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101838/0001213900-24-101838-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101841",
+   "form": "S-8 POS",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:02:18.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101841/0001213900-24-101841-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101842",
+   "form": "S-8 POS",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:03:40.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101842/0001213900-24-101842-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101843",
+   "form": "S-8 POS",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:04:52.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101843/0001213900-24-101843-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101844",
+   "form": "S-8 POS",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:06:04.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101844/0001213900-24-101844-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101845",
+   "form": "S-8 POS",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:07:18.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101845/0001213900-24-101845-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101847",
+   "form": "POS AM",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:12:30.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101847/0001213900-24-101847-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101848",
+   "form": "POS AM",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:13:15.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101848/0001213900-24-101848-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101849",
+   "form": "POS AM",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:13:56.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101849/0001213900-24-101849-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101850",
+   "form": "POS AM",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:14:27.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101850/0001213900-24-101850-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-101852",
+   "form": "POS AM",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:15:08.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024101852/0001213900-24-101852-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000876661-24-001106",
+   "form": "25-NSE",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T14:45:50.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000087666124001106/0000876661-24-001106-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102145",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:04.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102145/0001213900-24-102145-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102146",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:04.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102146/0001213900-24-102146-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102147",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:07.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102147/0001213900-24-102147-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102148",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:10.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102148/0001213900-24-102148-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102149",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:12.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102149/0001213900-24-102149-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102150",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:13.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102150/0001213900-24-102150-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102151",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:17.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102151/0001213900-24-102151-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102152",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:18.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102152/0001213900-24-102152-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102153",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:20.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102153/0001213900-24-102153-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-102154",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:05:21.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000121390024102154/0001213900-24-102154-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000921895-24-002810",
+   "form": "SC 13D/A",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:40:41.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000092189524002810/0000921895-24-002810-index.htm",
+   "filed_by": [
+    "Impactive Capital LP"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "The filing is a holder's Schedule 13D/A reporting that the merger became effective on November 25, 2024, with Envestnet shares converted into the right to receive $63.15 in cash, so the reporting persons no longer hold any shares.",
+    "evidence": "Effective November 25, 2024, among other things, Merger Sub merged with and into the Issuer (the \u201cMerger\u201d) with the Issuer surviving the Merger as a wholly-owned subsidiary of Parent.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4943,
+    "output_tokens": 639,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000864,
+    "llm_seconds": 4.21,
+    "cached_calls": 0,
+    "wall_seconds": 4.23
+   }
+  },
+  {
+   "accession": "0000921895-24-002811",
+   "form": "4",
+   "filing_date": "2024-11-25",
+   "acceptance": "2024-11-25T21:43:59.000Z",
+   "role": "target",
+   "cik": "0001337619",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337619/000092189524002811/0000921895-24-002811-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 52,
+  "to_model": 19,
+  "relevant": 13,
+  "action": 0,
+  "info": 10,
+  "notes": 5,
+  "llm_calls": 82,
+  "cost_usd": 0.060081,
+  "cached_calls": 1,
+  "by_step": {
+   "triage": {
+    "calls": 19,
+    "cost_usd": 0.015567
+   },
+   "update": {
+    "calls": 58,
+    "cost_usd": 0.023271
+   },
+   "note": {
+    "calls": 5,
+    "cost_usd": 0.021243
+   }
+  },
+  "llm_seconds": 259.1,
+  "base_cost_usd": 0.024556
+ }
+}

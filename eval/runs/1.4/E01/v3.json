@@ -1,0 +1,1290 @@
+{
+ "pipeline": "1.4",
+ "code_version": "1.4",
+ "fresh_cache": false,
+ "deal_id": "E01",
+ "company": "Apartment Income REIT Corp.",
+ "cik": "0001820877",
+ "announce_date": "2024-04-09",
+ "version": "v3",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 20,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 6,
+  "given": 20,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Apex Purchaser LLC, Aries Purchaser LLC and Astro Purchaser LLC (collectively, Parent)",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Apex Purchaser LLC, a Delaware limited liability company (\u201cBuyer 1\u201d), Aries Purchaser LLC, a Delaware limited liability company (\u201cBuyer"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-04-07",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of April 7, 2024, is entered into by and among Apartment"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 39.12,
+   "section": "3.01",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect of the Merger on Capital Stock",
+   "quote": "an amount in cash equal to $39.12 per share"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 39.12,
+   "section": "3.01",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect of the Merger on Capital Stock",
+   "quote": "an amount in cash equal to $39.12 per share"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "3.01",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect of the Merger on Capital Stock",
+   "quote": "an amount in cash equal to $39.12 per share"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "PRE",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub will merge with and into the Company, with the Company surviving such merger"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "(a) Required Approvals. The Required Company Stockholder Approval shall have been obtained."
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.02",
+   "section_id": "5.02",
+   "section_label": "Section 5.02 Authority",
+   "quote": "No vote of, or consent by, the holders of any equity interests of Parent is necessary to authorize"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "subject to the satisfaction (or written waiver by all parties, if permissible under Applicable Law) at or prior to the Closing of each of the following conditions"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "7.01",
+   "section_id": null,
+   "section_label": null,
+   "quote": "subject to the satisfaction (or written waiver by all parties, if permissible under Applicable Law) at or prior to the Closing of each of the following conditions"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "7.01",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "subject to the satisfaction (or written waiver by all parties, if permissible under Applicable Law) at or prior to the Closing of each of the following conditions"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "7.01",
+   "section_id": null,
+   "section_label": null,
+   "quote": "subject to the satisfaction (or written waiver by all parties, if permissible under Applicable Law) at or prior to the Closing of each of the following conditions"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "5.08-p2",
+   "section_id": "5.08-p2",
+   "section_label": "Section 5.08 Financial Capacity",
+   "quote": "are not subject to, or conditioned on, Parent\u2019s or Merger Sub\u2019s receipt of financing."
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 183000000.0,
+   "section": "1.01-p7",
+   "section_id": "1.01-p7",
+   "section_label": "Section 1.01 Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means an amount in cash equal to $183,000,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 550000000.0,
+   "section": "8.03",
+   "section_id": "8.03",
+   "section_label": "Section 8.03 Termination Fee",
+   "quote": "an amount equal to $550,000,000 (the \u201cParent Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Company termination under Section 8.01(f) (Parent or Merger Sub breach) or Section 8.01(i) (Parent fails to close when required)",
+   "section": "8.03",
+   "section_id": "8.03",
+   "section_label": "Section 8.03 Termination Fee",
+   "quote": "validly terminated by the Company pursuant to Section 8.01(f) or Section 8.01(i), then Parent shall pay"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-10-07",
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "if the Closing shall not have occurred on or before 5:00 p.m. (Eastern Time) on October 7, 2024"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Extendable at option of Parent or the Company by written notice to January 7, 2025, if the Section 7.01(b) no-injunction condition is unsatisfied solely due to a Governmental Order from a Governmental Authority proceeding, and other conditions are satisfied or waived",
+   "section": "8.01",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "the End Date may be extended at the option of Parent or the Company, by written notice to the other party, to 5:00 p.m. (Eastern Time) on January 7, 2025"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-05-12",
+   "section": "1.01-p8",
+   "section_id": "1.01-p8",
+   "section_label": "Section 1.01 Definitions (definition of \u201cExcluded Party\u201d)",
+   "quote": "prior to 11:59 p.m. (New York City time) on May 12, 2024 (the \u201cFirst Period Expiration Time\u201d)"
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 92000000.0,
+   "section": "8.03",
+   "section_id": "8.03",
+   "section_label": "Section 8.03 Termination Fee",
+   "quote": "the Company shall instead pay, or cause to be paid, to Parent $92,000,000 prior to or concurrently with such termination"
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the third quarter of 2024",
+   "section": "PR-2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "I expect the transaction will close in the third quarter of 2024."
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "9.02",
+   "section_id": "9.02",
+   "section_label": "Section 9.02 Remedies Cumulative; Specific Performance",
+   "quote": "the Parent Parties shall be entitled to an injunction or injunctions, specific performance and other equitable relief"
+  }
+ },
+ "usage": {
+  "llm_calls": 20,
+  "input_tokens": 847093,
+  "output_tokens": 18943,
+  "cache_read_tokens": 773596,
+  "cost_usd": 0.026391,
+  "llm_seconds": 114.95,
+  "cached_calls": 20,
+  "wall_seconds": 0.17
+ },
+ "timing": {
+  "days": 112.7,
+  "date": "2024-07-31",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 91.9,
+  "hi_days": 161.0,
+  "lo_date": "2024-07-10",
+  "hi_date": "2024-09-17",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2024-07-01",
+  "hi": "2024-09-30",
+  "mid": "2024-08-15",
+  "lo_days": 83,
+  "hi_days": 174,
+  "days": 128,
+  "text": "in the third quarter of 2024"
+ },
+ "notes": [],
+ "submissions": 1,
+ "first_submission_summary": {
+  "pass": 20,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 6,
+  "given": 20,
+  "pass_rate": 1.0
+ },
+ "trace": [
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "merger agreement dated as of Apartment Income REIT Corp.",
+   "hits": [
+    "SIG",
+    "SIG-p5",
+    "PRE",
+    "SIG-p3",
+    "SIG-p2"
+   ],
+   "labels": [
+    "Signatures and exhibits (definitions \u201cEquity Securities\u201d to \u201cMerger\u201d) (part 1/5)",
+    "Signatures and exhibits Charter (part 5/5)",
+    "Preamble Parties and recitals (part 1/2)",
+    "Signatures and exhibits Charter (part 3/5)",
+    "Signatures and exhibits (definitions \u201cMerger Agreement\u201d to \u201cshareholder\u201d) (part 2/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Company Termination Fee End Date Termination Fee",
+   "hits": [
+    "8.03",
+    "8.01-p3",
+    "8.03-p2",
+    "8.03-p4",
+    "8.03-p3",
+    "8.01",
+    "8.01-p2",
+    "6.18"
+   ],
+   "labels": [
+    "Section 8.03 Termination Fee (part 1/4)",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 8.03 Termination Fee (part 2/4)",
+    "Section 8.03 Termination Fee (part 4/4)",
+    "Section 8.03 Termination Fee (part 3/4)",
+    "Section 8.01 Termination (part 1/3)",
+    "Section 8.01 Termination (part 2/3)",
+    "Section 6.18 Termination of Related Person Agreements; Resignations"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 0,
+   "query": "Exchange Ratio Merger Consideration per share cash",
+   "hits": [
+    "3.01",
+    "3.02-p2",
+    "3.02-p3",
+    "3.02",
+    "3.05",
+    "3.01-p2",
+    "3.02-p4",
+    "5.07"
+   ],
+   "labels": [
+    "Section 3.01 Effect of the Merger on Capital Stock (part 1/2)",
+    "Section 3.02 Surrender and Payment (part 2/4)",
+    "Section 3.02 Surrender and Payment (part 3/4)",
+    "Section 3.02 Surrender and Payment (part 1/4)",
+    "Section 3.05 Treatment of Company Stock Awards (part 1/2)",
+    "Section 3.01 Effect of the Merger on Capital Stock (part 2/2)",
+    "Section 3.02 Surrender and Payment (part 4/4)",
+    "Section 5.07 Ownership of Company Capital Stock"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PRE",
+   "label": "Preamble Parties and recitals (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "3.01",
+   "label": "Section 3.01 Effect of the Merger on Capital Stock (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.03",
+   "label": "Section 8.03 Termination Fee (part 1/4)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "8.01",
+   "label": "Section 8.01 Termination (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 1,
+   "id": "PR-1",
+   "label": "Press release (1/5)"
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "\"Company Termination Fee\" means an amount equal to",
+   "hits": [
+    "8.03",
+    "8.03-p2",
+    "8.03-p3",
+    "8.01-p3",
+    "8.03-p4",
+    "8.02",
+    "9.02-p2",
+    "1.01-p7"
+   ],
+   "labels": [
+    "Section 8.03 Termination Fee (part 1/4)",
+    "Section 8.03 Termination Fee (part 2/4)",
+    "Section 8.03 Termination Fee (part 3/4)",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 8.03 Termination Fee (part 4/4)",
+    "Section 8.02 Effect of Termination (part 1/2)",
+    "Section 9.02 Remedies Cumulative; Specific Performance (part 2/3)",
+    "Section 1.01 Definitions (definitions \u201cCompany Option\u201d to \u201cCOVID-19\u201d) (part 7/19)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Go-Shop Period Excluded Party Superior Proposal",
+   "hits": [
+    "6.02-p4",
+    "1.01-p8",
+    "1.01-p16",
+    "6.02-p3",
+    "6.02-p5",
+    "8.01-p2",
+    "6.02-p2",
+    "6.02-p6"
+   ],
+   "labels": [
+    "Section 6.02 No Solicitation (part 4/6)",
+    "Section 1.01 Definitions (definitions \u201cEnvironmental Permit\u201d to \u201cGovernmental Authority\u201d) (part 8/19)",
+    "Section 1.01 Definitions (definitions \u201cSuperior Proposal\u201d to \u201cTaxing Authority\u201d) (part 16/19)",
+    "Section 6.02 No Solicitation (part 3/6)",
+    "Section 6.02 No Solicitation (part 5/6)",
+    "Section 8.01 Termination (part 2/3)",
+    "Section 6.02 No Solicitation (part 2/6)",
+    "Section 6.02 No Solicitation (part 6/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "HSR Act waiting period expiration condition CFIUS foreign antitrust approval",
+   "hits": [
+    "8.01-p2",
+    "6.16",
+    "1.01-p8",
+    "8.01",
+    "4.03",
+    "4.02",
+    "6.02-p5",
+    "6.02-p4"
+   ],
+   "labels": [
+    "Section 8.01 Termination (part 2/3)",
+    "Section 6.16 Conduct of Business by Parent Pending the Merger",
+    "Section 1.01 Definitions (definitions \u201cEnvironmental Permit\u201d to \u201cGovernmental Authority\u201d) (part 8/19)",
+    "Section 8.01 Termination (part 1/3)",
+    "Section 4.03 Company Board Approval; Fairness Opinion",
+    "Section 4.02 Authority",
+    "Section 6.02 No Solicitation (part 5/6)",
+    "Section 6.02 No Solicitation (part 4/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "specific performance equity commitment financing condition",
+   "hits": [
+    "5.08-p2",
+    "5.08",
+    "9.02",
+    "6.17-p6",
+    "9.02-p2",
+    "9.02-p3",
+    "6.17",
+    "1.01-p8"
+   ],
+   "labels": [
+    "Section 5.08 Financial Capacity (part 2/2)",
+    "Section 5.08 Financial Capacity (part 1/2)",
+    "Section 9.02 Remedies Cumulative; Specific Performance (part 1/3)",
+    "Section 6.17 Financing Cooperation (part 6/7)",
+    "Section 9.02 Remedies Cumulative; Specific Performance (part 2/3)",
+    "Section 9.02 Remedies Cumulative; Specific Performance (part 3/3)",
+    "Section 6.17 Financing Cooperation (part 1/7)",
+    "Section 1.01 Definitions (definitions \u201cEnvironmental Permit\u201d to \u201cGovernmental Authority\u201d) (part 8/19)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 2,
+   "query": "Company Stockholder Approval Required Company Stockholder Approval Parent stockholder vote",
+   "hits": [
+    "4.02",
+    "6.04-p3",
+    "5.07",
+    "6.04-p2",
+    "4.03",
+    "8.01",
+    "6.21-p2",
+    "6.08"
+   ],
+   "labels": [
+    "Section 4.02 Authority",
+    "Section 6.04 Proxy Statement (part 3/3)",
+    "Section 5.07 Ownership of Company Capital Stock",
+    "Section 6.04 Proxy Statement (part 2/3)",
+    "Section 4.03 Company Board Approval; Fairness Opinion",
+    "Section 8.01 Termination (part 1/3)",
+    "Section 6.21 Parent Approved Transactions (part 2/2)",
+    "Section 6.08 Section 16 Matters"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.03-p2",
+   "label": "Section 8.03 Termination Fee (part 2/4)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "8.01-p2",
+   "label": "Section 8.01 Termination (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 3,
+   "id": "3.01-p2",
+   "label": "Section 3.01 Effect of the Merger on Capital Stock (part 2/2)"
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Conditions to Obligations of Parent and Merger Sub HSR Act Required Company Stockholder Approval Section 7.01",
+   "hits": [
+    "7.01",
+    "7.02",
+    "7.03",
+    "8.01-p2",
+    "7.02-p2",
+    "5.01",
+    "7.04",
+    "5.08-p2"
+   ],
+   "labels": [
+    "Section 7.01 Conditions to the Obligations of Each Party",
+    "Section 7.02 Conditions to the Obligations of Parent and Merger Sub (part 1/2)",
+    "Section 7.03 Conditions to the Obligations of the Company",
+    "Section 8.01 Termination (part 2/3)",
+    "Section 7.02 Conditions to the Obligations of Parent and Merger Sub (part 2/2)",
+    "Section 5.01 Organization",
+    "Section 7.04 Frustration of Closing Conditions",
+    "Section 5.08 Financial Capacity (part 2/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 3,
+   "query": "Company Termination Fee definition $ Acquisition Proposal fifteen percent Excluded Party",
+   "hits": [
+    "8.03",
+    "8.03-p3",
+    "8.03-p2",
+    "1.01-p8",
+    "1.01-p16",
+    "8.01-p3",
+    "6.02",
+    "1.01"
+   ],
+   "labels": [
+    "Section 8.03 Termination Fee (part 1/4)",
+    "Section 8.03 Termination Fee (part 3/4)",
+    "Section 8.03 Termination Fee (part 2/4)",
+    "Section 1.01 Definitions (definitions \u201cEnvironmental Permit\u201d to \u201cGovernmental Authority\u201d) (part 8/19)",
+    "Section 1.01 Definitions (definitions \u201cSuperior Proposal\u201d to \u201cTaxing Authority\u201d) (part 16/19)",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 6.02 No Solicitation (part 1/6)",
+    "Section 1.01 Definitions (definitions \u201cAcceptable Confidentiality Agreement\u201d to \u201cAcquisition Proposal\u201d) (part 1/19)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.01",
+   "label": "Section 7.01 Conditions to the Obligations of Each Party"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "7.02",
+   "label": "Section 7.02 Conditions to the Obligations of Parent and Merger Sub (part 1/2)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "8.01-p3",
+   "label": "Section 8.01 Termination (part 3/3)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "9.02",
+   "label": "Section 9.02 Remedies Cumulative; Specific Performance (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 4,
+   "id": "1.01",
+   "label": "Section 1.01 Definitions (definitions \u201cAcceptable Confidentiality Agreement\u201d to \u201cAcquisition Proposal\u201d) (part 1/19)"
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "\"Company Termination Fee\" means $ Termination Fee definition Company Termination Fee amount",
+   "hits": [
+    "8.03",
+    "8.03-p2",
+    "8.03-p3",
+    "8.01-p3",
+    "8.03-p4",
+    "6.18",
+    "1.01-p7",
+    "8.02"
+   ],
+   "labels": [
+    "Section 8.03 Termination Fee (part 1/4)",
+    "Section 8.03 Termination Fee (part 2/4)",
+    "Section 8.03 Termination Fee (part 3/4)",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 8.03 Termination Fee (part 4/4)",
+    "Section 6.18 Termination of Related Person Agreements; Resignations",
+    "Section 1.01 Definitions (definitions \u201cCompany Option\u201d to \u201cCOVID-19\u201d) (part 7/19)",
+    "Section 8.02 Effect of Termination (part 1/2)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "HSR Act Antitrust Laws Regulatory Approvals expiration or termination waiting period",
+   "hits": [
+    "6.16",
+    "1.01-p8",
+    "7.01",
+    "8.01-p3",
+    "5.04",
+    "8.01-p2",
+    "5.03",
+    "6.02-p5"
+   ],
+   "labels": [
+    "Section 6.16 Conduct of Business by Parent Pending the Merger",
+    "Section 1.01 Definitions (definitions \u201cEnvironmental Permit\u201d to \u201cGovernmental Authority\u201d) (part 8/19)",
+    "Section 7.01 Conditions to the Obligations of Each Party",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 5.04 Non-Contravention",
+    "Section 8.01 Termination (part 2/3)",
+    "Section 5.03 Governmental Authorization",
+    "Section 6.02 No Solicitation (part 5/6)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 5,
+   "query": "Expected closing timing press release expected to close",
+   "hits": [
+    "PR-2",
+    "PR-4",
+    "PR-3",
+    "6.06",
+    "5.08-p2",
+    "2.01",
+    "6.04-p2",
+    "7.02-p2"
+   ],
+   "labels": [
+    "Press release (2/5)",
+    "Press release (4/5)",
+    "Press release (3/5)",
+    "Section 6.06 Confidentiality; Public Announcements",
+    "Section 5.08 Financial Capacity (part 2/2)",
+    "Section 2.01 The Closing",
+    "Section 6.04 Proxy Statement (part 2/3)",
+    "Section 7.02 Conditions to the Obligations of Parent and Merger Sub (part 2/2)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 5,
+   "id": "PR-2",
+   "label": "Press release (2/5)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "7.02-p2",
+   "label": "Section 7.02 Conditions to the Obligations of Parent and Merger Sub (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "8.03-p4",
+   "label": "Section 8.03 Termination Fee (part 4/4)"
+  },
+  {
+   "step": "read",
+   "turn": 6,
+   "id": "8.02",
+   "label": "Section 8.02 Effect of Termination (part 1/2)"
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "\"Company Termination Fee\u201d means $ \"Parent Termination Fee\" Required Company Stockholder Approval definition",
+   "hits": [
+    "8.03",
+    "8.03-p2",
+    "8.03-p4",
+    "8.03-p3",
+    "8.01-p3",
+    "8.01",
+    "8.01-p2",
+    "6.04-p3"
+   ],
+   "labels": [
+    "Section 8.03 Termination Fee (part 1/4)",
+    "Section 8.03 Termination Fee (part 2/4)",
+    "Section 8.03 Termination Fee (part 4/4)",
+    "Section 8.03 Termination Fee (part 3/4)",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 8.01 Termination (part 1/3)",
+    "Section 8.01 Termination (part 2/3)",
+    "Section 6.04 Proxy Statement (part 3/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 6,
+   "query": "Antitrust Laws HSR Act Foreign Investment CFIUS Governmental Authority approval closing condition Parent",
+   "hits": [
+    "5.03",
+    "8.01",
+    "7.01",
+    "6.17-p4",
+    "4.04",
+    "6.03-p3",
+    "5.02",
+    "8.01-p2"
+   ],
+   "labels": [
+    "Section 5.03 Governmental Authorization",
+    "Section 8.01 Termination (part 1/3)",
+    "Section 7.01 Conditions to the Obligations of Each Party",
+    "Section 6.17 Financing Cooperation (part 4/7)",
+    "Section 4.04 Governmental Authorization",
+    "Section 6.03 Governmental Consents and Filings (part 3/3)",
+    "Section 5.02 Authority",
+    "Section 8.01 Termination (part 2/3)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 7,
+   "query": "Company Termination Fee $ definitions Company Option to COVID-19 Company Termination Fee means",
+   "hits": [
+    "1.01-p7",
+    "8.03",
+    "8.03-p2",
+    "8.03-p3",
+    "8.01-p3",
+    "8.03-p4",
+    "1.01-p5",
+    "9.02-p2"
+   ],
+   "labels": [
+    "Section 1.01 Definitions (definitions \u201cCompany Option\u201d to \u201cCOVID-19\u201d) (part 7/19)",
+    "Section 8.03 Termination Fee (part 1/4)",
+    "Section 8.03 Termination Fee (part 2/4)",
+    "Section 8.03 Termination Fee (part 3/4)",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 8.03 Termination Fee (part 4/4)",
+    "Section 1.01 Definitions: Company Material Adverse Effect (part 5/19)",
+    "Section 9.02 Remedies Cumulative; Specific Performance (part 2/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "6.03-p3",
+   "label": "Section 6.03 Governmental Consents and Filings (part 3/3)"
+  },
+  {
+   "step": "read",
+   "turn": 7,
+   "id": "8.01-p2",
+   "label": "Section 8.01 Termination (part 2/3)"
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Excluded Party means Third Party Company Board Excluded Party",
+   "hits": [
+    "1.01-p8",
+    "1.01-p17",
+    "6.02-p2",
+    "6.02-p6",
+    "1.01-p16",
+    "1.01-p2",
+    "1.01-p11",
+    "7.01"
+   ],
+   "labels": [
+    "Section 1.01 Definitions (definitions \u201cEnvironmental Permit\u201d to \u201cGovernmental Authority\u201d) (part 8/19)",
+    "Section 1.01 Definitions (definitions \u201cThird Party\u201d to \u201cVDR\u201d) (part 17/19)",
+    "Section 6.02 No Solicitation (part 2/6)",
+    "Section 6.02 No Solicitation (part 6/6)",
+    "Section 1.01 Definitions (definitions \u201cSuperior Proposal\u201d to \u201cTaxing Authority\u201d) (part 16/19)",
+    "Section 1.01 Definitions (definitions \u201cAffiliate\u201d to \u201cClass Two Partnership Preferred Units\u201d) (part 2/19)",
+    "Section 1.01 Definitions (definitions \u201cIntervening Event\u201d to \u201cLeased Real Property\u201d) (part 11/19)",
+    "Section 7.01 Conditions to the Obligations of Each Party"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Section 6.03 Governmental Consents and Filings HSR Act filing",
+   "hits": [
+    "6.03",
+    "6.03-p2",
+    "6.03-p3",
+    "6.11",
+    "5.03",
+    "9.03",
+    "5.04",
+    "6.20"
+   ],
+   "labels": [
+    "Section 6.03 Governmental Consents and Filings (part 1/3)",
+    "Section 6.03 Governmental Consents and Filings (part 2/3)",
+    "Section 6.03 Governmental Consents and Filings (part 3/3)",
+    "Section 6.11 Third-Party Consents",
+    "Section 5.03 Governmental Authorization",
+    "Section 9.03 Expenses",
+    "Section 5.04 Non-Contravention",
+    "Section 6.20 Certain Tax Matters"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 8,
+   "query": "Company Common Stock closing price unaffected premium Blackstone 25% premium",
+   "hits": [
+    "3.01",
+    "3.02-p3",
+    "3.01-p2",
+    "4.06-p2",
+    "6.03-p3",
+    "PR-1",
+    "3.05",
+    "4.08"
+   ],
+   "labels": [
+    "Section 3.01 Effect of the Merger on Capital Stock (part 1/2)",
+    "Section 3.02 Surrender and Payment (part 3/4)",
+    "Section 3.01 Effect of the Merger on Capital Stock (part 2/2)",
+    "Section 4.06 Capitalization; Subsidiaries (part 2/4)",
+    "Section 6.03 Governmental Consents and Filings (part 3/3)",
+    "Press release (1/5)",
+    "Section 3.05 Treatment of Company Stock Awards (part 1/2)",
+    "Section 4.08 Absence of Certain Changes"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 8,
+   "id": "6.03",
+   "label": "Section 6.03 Governmental Consents and Filings (part 1/3)"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "7.03",
+   "label": "Section 7.03 Conditions to the Obligations of the Company"
+  },
+  {
+   "step": "read",
+   "turn": 9,
+   "id": "6.02-p2",
+   "label": "Section 6.02 No Solicitation (part 2/6)"
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "Company Termination Fee equal to $ Initial Fee End Date Superior Proposal fee amount",
+   "hits": [
+    "8.03",
+    "8.03-p3",
+    "8.01-p3",
+    "8.03-p2",
+    "8.03-p4",
+    "8.01",
+    "8.01-p2",
+    "1.01-p16"
+   ],
+   "labels": [
+    "Section 8.03 Termination Fee (part 1/4)",
+    "Section 8.03 Termination Fee (part 3/4)",
+    "Section 8.01 Termination (part 3/3)",
+    "Section 8.03 Termination Fee (part 2/4)",
+    "Section 8.03 Termination Fee (part 4/4)",
+    "Section 8.01 Termination (part 1/3)",
+    "Section 8.01 Termination (part 2/3)",
+    "Section 1.01 Definitions (definitions \u201cSuperior Proposal\u201d to \u201cTaxing Authority\u201d) (part 16/19)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 9,
+   "query": "press release closing share price per share cash Blackstone transaction value enterprise value",
+   "hits": [
+    "PR-1",
+    "6.06",
+    "3.01",
+    "4.06-p2",
+    "SIG-p4",
+    "SIG-p3",
+    "6.03-p3",
+    "PR-2"
+   ],
+   "labels": [
+    "Press release (1/5)",
+    "Section 6.06 Confidentiality; Public Announcements",
+    "Section 3.01 Effect of the Merger on Capital Stock (part 1/2)",
+    "Section 4.06 Capitalization; Subsidiaries (part 2/4)",
+    "Signatures and exhibits Charter (part 4/5)",
+    "Signatures and exhibits Charter (part 3/5)",
+    "Section 6.03 Governmental Consents and Filings (part 3/3)",
+    "Press release (2/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "PR-3",
+   "label": "Press release (3/5)"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "1.01-p3",
+   "label": "Section 1.01 Definitions (definitions \u201cClass Six Partnership Preferred Units\u201d to \u201cCompany Bylaws\u201d) (part 3/19)"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "1.01-p4",
+   "label": "Section 1.01 Definitions (definitions \u201cCompany IP\u201d to \u201cCompany IT Assets\u201d) (part 4/19)"
+  },
+  {
+   "step": "read",
+   "turn": 10,
+   "id": "PR-5",
+   "label": "Press release (5/5)"
+  },
+  {
+   "step": "read",
+   "turn": 11,
+   "id": "PR-4",
+   "label": "Press release (4/5)"
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Excluded Party Acquisition Proposal received prior to May 27, 2024 go-shop solicitation period",
+   "hits": [
+    "6.02-p5",
+    "6.02",
+    "6.02-p6",
+    "1.01-p8",
+    "6.02-p2",
+    "6.02-p4",
+    "6.02-p3",
+    "1.01-p16"
+   ],
+   "labels": [
+    "Section 6.02 No Solicitation (part 5/6)",
+    "Section 6.02 No Solicitation (part 1/6)",
+    "Section 6.02 No Solicitation (part 6/6)",
+    "Section 1.01 Definitions (definitions \u201cEnvironmental Permit\u201d to \u201cGovernmental Authority\u201d) (part 8/19)",
+    "Section 6.02 No Solicitation (part 2/6)",
+    "Section 6.02 No Solicitation (part 4/6)",
+    "Section 6.02 No Solicitation (part 3/6)",
+    "Section 1.01 Definitions (definitions \u201cSuperior Proposal\u201d to \u201cTaxing Authority\u201d) (part 16/19)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 11,
+   "query": "Parent Stockholder approval Parent shareholders vote Merger Sub Parent is sole stockholder Section 251",
+   "hits": [
+    "5.07",
+    "6.15",
+    "4.02",
+    "5.02",
+    "6.04-p3",
+    "5.12",
+    "5.01",
+    "6.04-p2"
+   ],
+   "labels": [
+    "Section 5.07 Ownership of Company Capital Stock",
+    "Section 6.15 Merger Sub",
+    "Section 4.02 Authority",
+    "Section 5.02 Authority",
+    "Section 6.04 Proxy Statement (part 3/3)",
+    "Section 5.12 Ownership of Merger Sub; No Prior Activities",
+    "Section 5.01 Organization",
+    "Section 6.04 Proxy Statement (part 2/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "1.01-p2",
+   "label": "Section 1.01 Definitions (definitions \u201cAffiliate\u201d to \u201cClass Two Partnership Preferred Units\u201d) (part 2/19)"
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "1.01-p5",
+   "label": "Section 1.01 Definitions: Company Material Adverse Effect (part 5/19)"
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "6.02",
+   "label": "Section 6.02 No Solicitation (part 1/6)"
+  },
+  {
+   "step": "read",
+   "turn": 12,
+   "id": "6.02-p3",
+   "label": "Section 6.02 No Solicitation (part 3/6)"
+  },
+  {
+   "step": "read",
+   "turn": 13,
+   "id": "1.01-p6",
+   "label": "Section 1.01 Definitions: Company Material Adverse Effect (part 6/19)"
+  },
+  {
+   "step": "read",
+   "turn": 13,
+   "id": "1.01-p7",
+   "label": "Section 1.01 Definitions (definitions \u201cCompany Option\u201d to \u201cCOVID-19\u201d) (part 7/19)"
+  },
+  {
+   "step": "read",
+   "turn": 13,
+   "id": "6.02-p4",
+   "label": "Section 6.02 No Solicitation (part 4/6)"
+  },
+  {
+   "step": "read",
+   "turn": 14,
+   "id": "5.08",
+   "label": "Section 5.08 Financial Capacity (part 1/2)"
+  },
+  {
+   "step": "search",
+   "turn": 14,
+   "query": "not subject to any condition regarding Parent or Merger Sub obtaining financing",
+   "hits": [
+    "5.08-p2",
+    "6.15",
+    "6.17-p6",
+    "7.04",
+    "6.16"
+   ],
+   "labels": [
+    "Section 5.08 Financial Capacity (part 2/2)",
+    "Section 6.15 Merger Sub",
+    "Section 6.17 Financing Cooperation (part 6/7)",
+    "Section 7.04 Frustration of Closing Conditions",
+    "Section 6.16 Conduct of Business by Parent Pending the Merger"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 14,
+   "query": "Required Company Stockholder Approval means the affirmative vote of holders of",
+   "hits": [
+    "4.02",
+    "7.01",
+    "9.05",
+    "4.03",
+    "6.04-p3"
+   ],
+   "labels": [
+    "Section 4.02 Authority",
+    "Section 7.01 Conditions to the Obligations of Each Party",
+    "Section 9.05 Amendments and Waivers",
+    "Section 4.03 Company Board Approval; Fairness Opinion",
+    "Section 6.04 Proxy Statement (part 3/3)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 15,
+   "id": "6.02-p5",
+   "label": "Section 6.02 No Solicitation (part 5/6)"
+  },
+  {
+   "step": "read",
+   "turn": 15,
+   "id": "4.02",
+   "label": "Section 4.02 Authority"
+  },
+  {
+   "step": "read",
+   "turn": 15,
+   "id": "5.08-p2",
+   "label": "Section 5.08 Financial Capacity (part 2/2)"
+  },
+  {
+   "step": "read",
+   "turn": 15,
+   "id": "1.01-p8",
+   "label": "Section 1.01 Definitions (definitions \u201cEnvironmental Permit\u201d to \u201cGovernmental Authority\u201d) (part 8/19)"
+  },
+  {
+   "step": "search",
+   "turn": 16,
+   "query": "HSR Act Hart-Scott-Rodino waiting period Antitrust Laws",
+   "hits": [
+    "6.16",
+    "6.02-p4",
+    "6.01-p6",
+    "6.02-p5",
+    "5.04",
+    "6.08",
+    "5.03",
+    "SIG-p4"
+   ],
+   "labels": [
+    "Section 6.16 Conduct of Business by Parent Pending the Merger",
+    "Section 6.02 No Solicitation (part 4/6)",
+    "Section 6.01 Conduct of the Company Pending the Merger (part 6/6)",
+    "Section 6.02 No Solicitation (part 5/6)",
+    "Section 5.04 Non-Contravention",
+    "Section 6.08 Section 16 Matters",
+    "Section 5.03 Governmental Authorization",
+    "Signatures and exhibits Charter (part 4/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 16,
+   "id": "6.03-p2",
+   "label": "Section 6.03 Governmental Consents and Filings (part 2/3)"
+  },
+  {
+   "step": "read",
+   "turn": 16,
+   "id": "PR-1",
+   "label": "Press release (1/5)"
+  },
+  {
+   "step": "search",
+   "turn": 17,
+   "query": "CFIUS Exon-Florio foreign investment review clearance",
+   "hits": [
+    "6.04",
+    "6.04-p2",
+    "4.07-p3",
+    "4.22",
+    "4.01",
+    "PR-4"
+   ],
+   "labels": [
+    "Section 6.04 Proxy Statement (part 1/3)",
+    "Section 6.04 Proxy Statement (part 2/3)",
+    "Section 4.07 Company SEC Documents; Company Financial Statements; Disclosure Controls; Indebtedness (part 3/3)",
+    "Section 4.22 No Brokers",
+    "Section 4.01 Organization (part 1/2)",
+    "Press release (4/5)"
+   ]
+  },
+  {
+   "step": "search",
+   "turn": 17,
+   "query": "unaffected share price closing price April 5, 2024 premium",
+   "hits": [
+    "4.06-p2",
+    "4.06",
+    "SIG-p4",
+    "6.01-p6",
+    "7.02-p2",
+    "SIG-p3"
+   ],
+   "labels": [
+    "Section 4.06 Capitalization; Subsidiaries (part 2/4)",
+    "Section 4.06 Capitalization; Subsidiaries (part 1/4)",
+    "Signatures and exhibits Charter (part 4/5)",
+    "Section 6.01 Conduct of the Company Pending the Merger (part 6/6)",
+    "Section 7.02 Conditions to the Obligations of Parent and Merger Sub (part 2/2)",
+    "Signatures and exhibits Charter (part 3/5)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 17,
+   "id": "5.02",
+   "label": "Section 5.02 Authority"
+  },
+  {
+   "step": "read",
+   "turn": 17,
+   "id": "9.02-p2",
+   "label": "Section 9.02 Remedies Cumulative; Specific Performance (part 2/3)"
+  },
+  {
+   "step": "search",
+   "turn": 18,
+   "query": "$39.12 per share cash premium closing price",
+   "hits": [
+    "3.01",
+    "3.02-p3",
+    "6.01-p6",
+    "4.06",
+    "4.06-p2"
+   ],
+   "labels": [
+    "Section 3.01 Effect of the Merger on Capital Stock (part 1/2)",
+    "Section 3.02 Surrender and Payment (part 3/4)",
+    "Section 6.01 Conduct of the Company Pending the Merger (part 6/6)",
+    "Section 4.06 Capitalization; Subsidiaries (part 1/4)",
+    "Section 4.06 Capitalization; Subsidiaries (part 2/4)"
+   ]
+  },
+  {
+   "step": "read",
+   "turn": 18,
+   "id": "8.03-p3",
+   "label": "Section 8.03 Termination Fee (part 3/4)"
+  },
+  {
+   "step": "submit",
+   "turn": 19,
+   "n": 1,
+   "pass": 20,
+   "fail": [],
+   "not_stated": 6
+  }
+ ]
+}

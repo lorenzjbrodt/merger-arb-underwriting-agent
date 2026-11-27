@@ -42,7 +42,13 @@ sheet. The PM can run a check by hand (`python -m mua.monitor --deal X`).
 - The triage reads the openings of a filing (about 16,000 characters). An event buried deep in a long proxy or 10-Q
   is missed; 10-Q and 10-K are skipped by rule.
 - Event types come from the model; the fields they unlock and the urgency are code, so a wrong event type means a
-  wrong or missing update. String fields (litigation, financing, delay) are compared as text, so a restatement in
-  new words counts as a change.
+  wrong or missing update. Free-text fields (litigation, financing, delay) change only when a new number or date
+  appears, a heuristic.
+- One watched deal is one agreement with one buyer. A switch of buyer (E19: Netflix, then Paramount) mixes the two
+  bidders' terms and the termination of the first agreement stops the monitor. Elections between two considerations
+  flip the price field; a restated history (an old rival bid in a proxy supplement) is read as news. Each contested
+  tender amendment raises a new action item.
 - The base run is pipeline 1.3 unchanged, with its known errors (`results/eval_error_analysis_1.1.md`).
-- Backtest results: `results/monitor_backtest_1.4.md`.
+- Backtest on the 18 closed held-out deals (`results/monitor_backtest_1.4.md`, run once): 87% of 87 metadata events
+  detected (every closing, 9 of 14 votes, 47 of 51 tender amendments), 2 of 12 earnings 8-Ks flagged, 99% of updated
+  values verified, $2.30 in all ($0.13 per deal).

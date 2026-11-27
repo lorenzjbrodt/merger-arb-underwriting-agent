@@ -1,0 +1,4095 @@
+{
+ "deal_id": "E04",
+ "company": "Terran Orbital Corp",
+ "cik": "0001835512",
+ "announce_date": "2024-08-21",
+ "end": "2024-10-30",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 403.9,
+ "entry": {
+  "deal": "E04",
+  "target_cik": "0001835512",
+  "buyer_ciks": [],
+  "target": "Terran Orbital Corp",
+  "buyer": "Lockheed Martin Corporation",
+  "announce_date": "2024-08-21",
+  "last_accession": {
+   "0001835512": "9999999995-24-003314"
+  },
+  "last_check": "2026-11-26T17:36:35",
+  "stage": "agreement",
+  "base": {
+   "slug": "CIK1835512_2024-08-21",
+   "accession": "0000950170-24-099534",
+   "sic": "3760",
+   "fiscal_year_end": "1231",
+   "ticker": null,
+   "deal_value_usd": 51088878.75,
+   "unaffected_price": null,
+   "acquirer_price": null,
+   "verify": {
+    "pass": 16,
+    "fail": 0,
+    "missing": 0,
+    "not_stated": 10,
+    "given": 16,
+    "pass_rate": 1.0
+   },
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 427840,
+    "output_tokens": 17101,
+    "cache_read_tokens": 378348,
+    "cost_usd": 0.018521,
+    "llm_seconds": 96.25,
+    "cached_calls": 14,
+    "wall_seconds": 0.18
+   },
+   "memo_gate": null,
+   "pipeline_version": "1.4"
+  },
+  "base_done": true,
+  "terms": {
+   "acquirer": {
+    "value": "Lockheed Martin Corporation",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "is among Lockheed Martin Corporation, a Maryland corporation (\u201cParent\u201d)",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "agreement_date": {
+    "value": "2024-08-15",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "dated this 15th day of August 2024",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "offer_price_per_share": {
+    "value": 0.25,
+    "status": "pass",
+    "section_id": "2.01",
+    "section_label": "Section 2.01 Effect on Capital Stock",
+    "quote": "right to receive $0.25 per Share in cash, without interest",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "cash_per_share": {
+    "value": 0.25,
+    "status": "pass",
+    "section_id": "2.01",
+    "section_label": "Section 2.01 Effect on Capital Stock",
+    "quote": "right to receive $0.25 per Share in cash, without interest",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "exchange_ratio": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "consideration_type": {
+    "value": "cash",
+    "status": "pass",
+    "section_id": "2.01",
+    "section_label": "Section 2.01 Effect on Capital Stock",
+    "quote": "right to receive $0.25 per Share in cash, without interest",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "collar": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "cvr": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "unaffected_price": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "structure": {
+    "value": "one_step_merger",
+    "status": "pass",
+    "section_id": "PRE",
+    "section_label": "Preamble Parties and recitals",
+    "quote": "Merger Sub will be merged with and into the Company (the \u201cMerger\u201d)",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "target_shareholder_vote": {
+    "value": true,
+    "status": "pass",
+    "section_id": "7.01",
+    "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation To Effect the Transactions",
+    "quote": "the Stockholder Approval shall have been obtained",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "acquirer_shareholder_vote": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "hsr_required": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "other_antitrust_or_foreign_approvals": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "cfius_required": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "sector_regulators": {
+    "value": [
+     "FCC"
+    ],
+    "status": "pass",
+    "section_id": "7.02",
+    "section_label": "Section 7.02 Conditions to Obligations of Parent and Merger Sub",
+    "quote": "approval of the Telecommunications Applications shall have been obtained.",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "financing_condition": {
+    "value": null,
+    "status": "not stated",
+    "section_id": null,
+    "section_label": null,
+    "quote": null,
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "target_termination_fee_usd": {
+    "value": 1680000.0,
+    "status": "pass",
+    "section_id": "8.04",
+    "section_label": "Section 8.04 Termination Fee",
+    "quote": "a fee of $1,680,000 in cash (the \u201cTermination Fee\u201d)",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "reverse_termination_fee_usd": {
+    "value": 1680000.0,
+    "status": "pass",
+    "section_id": "8.04-p3",
+    "section_label": "Section 8.04 Termination Fee",
+    "quote": "Parent shall pay to Company a fee of $1,680,000 (the \u201cParent Regulatory Termination Fee\u201d)",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "reverse_fee_trigger": {
+    "value": "Regulatory failure: termination under the End Date provision (8.01(b)(i)) while a regulatory condition (7.01(b), (c) or (d)) is unsatisfied, or Parent termination for litigation by a Governmental Entity (8.01(c)(iv))",
+    "status": "pass",
+    "section_id": "8.04-p3",
+    "section_label": "Section 8.04 Termination Fee",
+    "quote": "validly terminated by Parent or the Company pursuant to (i) Section 8.01(b)(i) and on the date of such termination the condition set forth in Section 7.01(b)",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "outside_date": {
+    "value": "2025-02-14",
+    "status": "pass",
+    "section_id": "8.01",
+    "section_label": "Section 8.01 Termination",
+    "quote": "if the Closing has not occurred on or before February 14, 2025",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "outside_date_extension": {
+    "value": "Parent may extend the End Date by written notice for up to two successive three-month periods if regulatory conditions are unsatisfied; the End Date is also extended automatically while a suit to enforce the Agreement is pending, plus 20 Business Days",
+    "status": "pass",
+    "section_id": "9.10",
+    "section_label": "Section 9.10 Enforcement",
+    "quote": "the End Date shall automatically be extended by (A) the amount of time during which such suit, action or proceeding is pending, plus twenty (20) Business Days",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "go_shop_days": {
+    "value": "2024-09-13",
+    "status": "pass",
+    "section_id": "6.10",
+    "section_label": "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation",
+    "quote": "continuing until 11:59 p.m. (New York City time) on September 13, 2024",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "go_shop_reduced_fee_usd": {
+    "value": 840000.0,
+    "status": "pass",
+    "section_id": "8.04",
+    "section_label": "Section 8.04 Termination Fee",
+    "quote": "the Termination Fee shall mean $840,000 in the event the Company terminates this Agreement pursuant to Section 8.01(d)(ii) prior to the No-Shop Period Start Date",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "expected_closing": {
+    "value": "fourth quarter of 2024",
+    "status": "pass",
+    "section_id": "D1-86",
+    "section_label": "PREM14A (main document) PREM14A",
+    "quote": "Although we currently expect to complete the merger during the fourth quarter of 2024, we cannot guarantee that the merger will be completed in a timely fashion or at all.",
+    "source": {
+     "accession": "0001193125-24-216001",
+     "form": "PREM14A",
+     "filing_date": "2024-09-09",
+     "by": "update"
+    }
+   },
+   "specific_performance": {
+    "value": true,
+    "status": "pass",
+    "section_id": "9.10",
+    "section_label": "Section 9.10 Enforcement",
+    "quote": "shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the terms and provisions of this Agreement",
+    "source": {
+     "accession": "0000950170-24-099534",
+     "form": "8-K",
+     "filing_date": "2024-08-21",
+     "by": "base run"
+    }
+   },
+   "vote_date": {
+    "value": "2024-10-29",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "DEFM14A (main document) DEFM14A (part 1/259)",
+    "quote": "to be held on October 29, 2024 at 11:00 a.m., Eastern Time. The special meeting will be conducted exclusively online",
+    "source": {
+     "accession": "0001193125-24-232740",
+     "form": "DEFM14A",
+     "filing_date": "2024-10-04",
+     "by": "update"
+    }
+   },
+   "litigation": {
+    "value": "Federal suits filed by stockholders Knisely (S.D.N.Y.) and Lewitter (S.D. Fla.); two New York state suits (Lewis, Collins) filed, seeking to enjoin the merger and/or recover damages.",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K (part 2/9)",
+    "quote": "Two lawsuits, John Knisely v. Terran Orbital Corporation, et al., No. 1:24-cv-07143 (S.D.N.Y.) and Michael Lewitter v. Terran Orbital Corporation, et al., No. 9:24-cv-81191 (S.D. Fla.), have been filed in federal court.",
+    "source": {
+     "accession": "0000950170-24-115945",
+     "form": "8-K",
+     "filing_date": "2024-10-21",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2024-10-30",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) 8-K (part 1/6)",
+    "quote": "On October 30, 2024 (the \u201cClosing Date\u201d), Terran Orbital Corporation, a Delaware corporation (\u201cTerran\u201d or the \u201cCompany\u201d), completed its previously announced merger",
+    "source": {
+     "accession": "0000950170-24-118608",
+     "form": "8-K",
+     "filing_date": "2024-10-30",
+     "by": "update"
+    }
+   }
+  },
+  "position": {
+   "status": "closed",
+   "as_of": "2024-10-30",
+   "closing_date": "2024-10-30"
+  },
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2024-10-30",
+   "prose": {
+    "headline": "Lockheed Martin completes Terran Orbital merger on October 30, 2024",
+    "what_changed": "Terran Orbital's 8-K filed 2024-10-30 says the merger closed on October 30, 2024; the closing date had not been stated before. The earlier forecast close was 2024-10-16, and the company had guided to the fourth quarter of 2024.",
+    "so_what": "The deal is closed, so the position no longer carries deal-completion risk or a spread to track."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2024-08-21",
+  "card_replaced": false
+ },
+ "timeline": [
+  {
+   "accession": "0000950170-24-099534",
+   "form": "8-K",
+   "filing_date": "2024-08-21",
+   "acceptance": "2024-08-21T20:45:14.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024099534/0000950170-24-099534-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "llap-ex2_1.htm",
+     "description": "EX-2.1"
+    },
+    {
+     "type": "EX-4.2",
+     "filename": "llap-ex4_2.htm",
+     "description": "EX-4.2"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "llap-ex10_1.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-10.2",
+     "filename": "llap-ex10_2.htm",
+     "description": "EX-10.2"
+    },
+    {
+     "type": "EX-10.3",
+     "filename": "llap-ex10_3.htm",
+     "description": "EX-10.3"
+    },
+    {
+     "type": "EX-10.4",
+     "filename": "llap-ex10_4.htm",
+     "description": "EX-10.4"
+    },
+    {
+     "type": "EX-10.5",
+     "filename": "llap-ex10_5.htm",
+     "description": "EX-10.5"
+    },
+    {
+     "type": "EX-10.6",
+     "filename": "llap-ex10_6.htm",
+     "description": "EX-10.6"
+    },
+    {
+     "type": "EX-10.7",
+     "filename": "llap-ex10_7.htm",
+     "description": "EX-10.7"
+    },
+    {
+     "type": "EX-10.8",
+     "filename": "llap-ex10_8.htm",
+     "description": "EX-10.8"
+    },
+    {
+     "type": "EX-10.9",
+     "filename": "llap-ex10_9.htm",
+     "description": "EX-10.9"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "llap-20240815.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950170-24-099534-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "llap-20240815_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "2.03",
+    "3.03",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "merger agreement filed: full base run"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement: base run",
+    "replaced_card": false,
+    "kept_from_card": [],
+    "verify": {
+     "pass": 16,
+     "fail": 0,
+     "missing": 0,
+     "not_stated": 10,
+     "given": 16,
+     "pass_rate": 1.0
+    },
+    "slug": "CIK1835512_2024-08-21",
+    "cached_calls": 14,
+    "base_cost_usd": 0.018521,
+    "memo": null
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Terran Orbital and Lockheed Martin signed a merger agreement dated August 15, 2024, under which each share of Terran common stock converts into the right to receive $0.25 in cash, and the filing identifies Lockheed Martin as the buyer, which the deal record lacked.",
+    "evidence": "entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) with Lockheed Martin Corporation, a Maryland corporation",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "base_terms": {
+    "acquirer": {
+     "value": "Lockheed Martin Corporation",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "is among Lockheed Martin Corporation, a Maryland corporation (\u201cParent\u201d)"
+    },
+    "agreement_date": {
+     "value": "2024-08-15",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "dated this 15th day of August 2024"
+    },
+    "offer_price_per_share": {
+     "value": 0.25,
+     "status": "pass",
+     "section_label": "Section 2.01 Effect on Capital Stock",
+     "quote": "right to receive $0.25 per Share in cash, without interest"
+    },
+    "cash_per_share": {
+     "value": 0.25,
+     "status": "pass",
+     "section_label": "Section 2.01 Effect on Capital Stock",
+     "quote": "right to receive $0.25 per Share in cash, without interest"
+    },
+    "exchange_ratio": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "consideration_type": {
+     "value": "cash",
+     "status": "pass",
+     "section_label": "Section 2.01 Effect on Capital Stock",
+     "quote": "right to receive $0.25 per Share in cash, without interest"
+    },
+    "collar": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cvr": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "unaffected_price": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "structure": {
+     "value": "one_step_merger",
+     "status": "pass",
+     "section_label": "Preamble Parties and recitals",
+     "quote": "Merger Sub will be merged with and into the Company (the \u201cMerger\u201d)"
+    },
+    "target_shareholder_vote": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation To Effect the Transactions",
+     "quote": "the Stockholder Approval shall have been obtained"
+    },
+    "acquirer_shareholder_vote": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "hsr_required": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "other_antitrust_or_foreign_approvals": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "cfius_required": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "sector_regulators": {
+     "value": [
+      "FCC"
+     ],
+     "status": "pass",
+     "section_label": "Section 7.02 Conditions to Obligations of Parent and Merger Sub",
+     "quote": "approval of the Telecommunications Applications shall have been obtained."
+    },
+    "financing_condition": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "target_termination_fee_usd": {
+     "value": 1680000.0,
+     "status": "pass",
+     "section_label": "Section 8.04 Termination Fee",
+     "quote": "a fee of $1,680,000 in cash (the \u201cTermination Fee\u201d)"
+    },
+    "reverse_termination_fee_usd": {
+     "value": 1680000.0,
+     "status": "pass",
+     "section_label": "Section 8.04 Termination Fee",
+     "quote": "Parent shall pay to Company a fee of $1,680,000 (the \u201cParent Regulatory Termination Fee\u201d)"
+    },
+    "reverse_fee_trigger": {
+     "value": "Regulatory failure: termination under the End Date provision (8.01(b)(i)) while a regulatory condition (7.01(b), (c) or (d)) is unsatisfied, or Parent termination for litigation by a Governmental Entity (8.01(c)(iv))",
+     "status": "pass",
+     "section_label": "Section 8.04 Termination Fee",
+     "quote": "validly terminated by Parent or the Company pursuant to (i) Section 8.01(b)(i) and on the date of such termination the condition set forth in Section 7.01(b)"
+    },
+    "outside_date": {
+     "value": "2025-02-14",
+     "status": "pass",
+     "section_label": "Section 8.01 Termination",
+     "quote": "if the Closing has not occurred on or before February 14, 2025"
+    },
+    "outside_date_extension": {
+     "value": "Parent may extend the End Date by written notice for up to two successive three-month periods if regulatory conditions are unsatisfied; the End Date is also extended automatically while a suit to enforce the Agreement is pending, plus 20 Business Days",
+     "status": "pass",
+     "section_label": "Section 9.10 Enforcement",
+     "quote": "the End Date shall automatically be extended by (A) the amount of time during which such suit, action or proceeding is pending, plus twenty (20) Business Days"
+    },
+    "go_shop_days": {
+     "value": "2024-09-13",
+     "status": "pass",
+     "section_label": "Section 6.10 Go-Shop; Covenants Regarding Non-Solicitation",
+     "quote": "continuing until 11:59 p.m. (New York City time) on September 13, 2024"
+    },
+    "go_shop_reduced_fee_usd": {
+     "value": 840000.0,
+     "status": "pass",
+     "section_label": "Section 8.04 Termination Fee",
+     "quote": "the Termination Fee shall mean $840,000 in the event the Company terminates this Agreement pursuant to Section 8.01(d)(ii) prior to the No-Shop Period Start Date"
+    },
+    "expected_closing": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null
+    },
+    "specific_performance": {
+     "value": true,
+     "status": "pass",
+     "section_label": "Section 9.10 Enforcement",
+     "quote": "shall be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the terms and provisions of this Agreement"
+    }
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-08-21",
+    "forecast_close": "2024-10-22",
+    "forecast_days": 61.5,
+    "remaining_days": 61.5,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5907,
+    "output_tokens": 716,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001023,
+    "llm_seconds": 4.95,
+    "cached_calls": 0,
+    "wall_seconds": 5.42
+   }
+  },
+  {
+   "accession": "0000950170-24-099720",
+   "form": "DEFA14A",
+   "filing_date": "2024-08-22",
+   "acceptance": "2024-08-22T14:46:45.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024099720/0000950170-24-099720-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-2.1",
+     "filename": "llap-ex2_1.htm",
+     "description": "EX-2.1"
+    },
+    {
+     "type": "EX-4.2",
+     "filename": "llap-ex4_2.htm",
+     "description": "EX-4.2"
+    },
+    {
+     "type": "EX-10.1",
+     "filename": "llap-ex10_1.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-10.2",
+     "filename": "llap-ex10_2.htm",
+     "description": "EX-10.2"
+    },
+    {
+     "type": "EX-10.3",
+     "filename": "llap-ex10_3.htm",
+     "description": "EX-10.3"
+    },
+    {
+     "type": "EX-10.4",
+     "filename": "llap-ex10_4.htm",
+     "description": "EX-10.4"
+    },
+    {
+     "type": "EX-10.5",
+     "filename": "llap-ex10_5.htm",
+     "description": "EX-10.5"
+    },
+    {
+     "type": "EX-10.6",
+     "filename": "llap-ex10_6.htm",
+     "description": "EX-10.6"
+    },
+    {
+     "type": "EX-10.7",
+     "filename": "llap-ex10_7.htm",
+     "description": "EX-10.7"
+    },
+    {
+     "type": "EX-10.8",
+     "filename": "llap-ex10_8.htm",
+     "description": "EX-10.8"
+    },
+    {
+     "type": "EX-10.9",
+     "filename": "llap-ex10_9.htm",
+     "description": "EX-10.9"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Terran Orbital's 8-K, filed as soliciting material, publishes the full August 15, 2024 Merger Agreement with Lockheed Martin, including the $0.25 per share cash consideration, treatment of options, RSUs, warrants and notes, and a go-shop provision (Section 6.10).",
+    "evidence": "will be cancelled and converted automatically into the right to receive $0.25 per share in cash, without interest",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-08-21",
+    "forecast_close": "2024-10-22",
+    "forecast_days": 61.5,
+    "remaining_days": 61.5,
+    "stated_closing": null,
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 13,
+    "input_tokens": 108517,
+    "output_tokens": 2872,
+    "cache_read_tokens": 89542,
+    "cost_usd": 0.004702,
+    "llm_seconds": 34.62,
+    "cached_calls": 0,
+    "wall_seconds": 71.3
+   }
+  },
+  {
+   "accession": "0000950170-24-100320",
+   "form": "DEFA14A",
+   "filing_date": "2024-08-26",
+   "acceptance": "2024-08-26T10:04:06.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024100320/0000950170-24-100320-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This soliciting-material 8-K reports the NYSE's move to delist Terran Orbital's warrants for abnormally low trading prices and says the delisting is not expected to affect the previously announced Lockheed Martin merger; it adds no new deal terms, timing, approvals, or filings.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4005,
+    "output_tokens": 630,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000742,
+    "llm_seconds": 4.79,
+    "cached_calls": 0,
+    "wall_seconds": 4.8
+   }
+  },
+  {
+   "accession": "0000950170-24-100319",
+   "form": "8-K",
+   "filing_date": "2024-08-26",
+   "acceptance": "2024-08-26T10:04:11.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024100319/0000950170-24-100319-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "llap-20240821.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950170-24-100319-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "llap-20240821_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "3.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K reports NYSE proceedings to delist Terran Orbital's warrants for an abnormally low selling price and notes the common stock's continued-listing cure period. It says the warrant delisting is not expected to affect the previously announced Lockheed Martin merger, and it does not change any deal term, timing, approval, or vote.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4027,
+    "output_tokens": 553,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000707,
+    "llm_seconds": 4.16,
+    "cached_calls": 0,
+    "wall_seconds": 4.18
+   }
+  },
+  {
+   "accession": "0000921895-24-002080",
+   "form": "SC 13D/A",
+   "filing_date": "2024-09-03",
+   "acceptance": "2024-09-03T21:30:11.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000092189524002080/0000921895-24-002080-index.htm",
+   "filed_by": [
+    "SOPHIS INVESTMENTS LLC"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Sophis Investments and affiliated holders file Amendment No. 3 to their Schedule 13D, updating their beneficial ownership of Terran Orbital shares (about 7.1% for Sophis). It is a holder report and does not report any event in the Lockheed Martin merger.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6118,
+    "output_tokens": 264,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000824,
+    "llm_seconds": 2.85,
+    "cached_calls": 0,
+    "wall_seconds": 2.86
+   }
+  },
+  {
+   "accession": "0001193125-24-216001",
+   "form": "PREM14A",
+   "filing_date": "2024-09-09",
+   "acceptance": "2024-09-09T21:16:36.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000119312524216001/0001193125-24-216001-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-FILING FEES",
+     "filename": "d887705dexfilingfees.htm",
+     "description": "EX-FILING FEES"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705dsp1a.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705dsp1b.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705dsp1c.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705dsp1dd.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705g0903160248431.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "expected_closing",
+     "name": "Stated expected closing",
+     "before": null,
+     "after": "fourth quarter of 2024",
+     "quote": "Although we currently expect to complete the merger during the fourth quarter of 2024, we cannot guarantee that the merger will be completed in a timely fashion or at all.",
+     "section": "PREM14A (main document) PREM14A",
+     "source": {
+      "accession": "0001193125-24-216001",
+      "form": "PREM14A",
+      "filing_date": "2024-09-09",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Terran Orbital proxy states Q4 2024 expected closing",
+     "what_changed": "Terran Orbital's PREM14A, filed 2024-09-09, now states an expected closing in the fourth quarter of 2024, where none was stated before. The filing also cautions that completion in a timely fashion, or at all, cannot be guaranteed. The forecast close moved from 2024-10-22 to 2024-10-16.",
+     "so_what": "The stated Q4 2024 window is consistent with the forecast close of 2024-10-16, but no price is in the facts, so spread and return cannot be assessed."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Terran Orbital Corp",
+      "buyer": "Lockheed Martin Corporation",
+      "announced": "2024-08-21"
+     },
+     "filing": {
+      "form": "PREM14A",
+      "filed": "2024-09-09",
+      "filed_by": [
+       "Terran Orbital Corp"
+      ]
+     },
+     "events": [
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Stated expected closing",
+       "before": "not stated",
+       "after": "fourth quarter of 2024",
+       "quote": "Although we currently expect to complete the merger during the fourth quarter of 2024, we cannot guarantee that the merger will be completed in a timely fashion or at all."
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-22",
+      "price": null,
+      "offer_value": "$0.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": null
+     },
+     "after": {
+      "forecast_close": "2024-10-16",
+      "price": null,
+      "offer_value": "$0.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "fourth quarter of 2024"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "fourth quarter of 2024",
+      "status": "pass",
+      "section_label": "PREM14A (main document) PREM14A",
+      "quote": "Although we currently expect to complete the merger during the fourth quarter of 2024, we cannot guarantee that the merger will be completed in a timely fashion or at all.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-86": {
+      "label": "PREM14A (main document) PREM14A (part 86/259)",
+      "text": "held by Lockheed Martin shall be repaid in full (after giving effect to the FP/BP Letter Agreement) in cash upon the closing of the merger agreement.\n\nClosing and Effective Time of the Merger\n\nThe closing of the merger will occur at 10:00 a.m. New York time on the second business day after the\nsatisfaction or waiver of the closing conditions set forth in the merger agreement (other than those conditions that by their nature are to be satisfied by actions to be taken at the closing, but subject to the satisfaction or waiver of such\nconditions) or at such other place, date or time as the Company and Lockheed Martin may agree in writing. The merger will become effective upon the filing of a certificate of merger with the Secretary of State of the State of Delaware (or at such\nlater time as is agreed between the parties and specified in the certificate of merger in accordance with the DGCL), which we refer to as the \u201ceffective time.\u201d We intend to complete the merger as promptly as practicable, subject to receipt\nof the stockholder approval and the satisfaction of the other closing conditions. Although we currently expect to complete the merger during the fourth quarter of 2024, we cannot guarantee that the merger will be completed in a timely fashion or at\nall.\n\nProcedures for Payment of Merger Consideration\n\nAs soon as reasonably practicable after the effective time and in any event not later than the second business day after the effective time, the surviving\ncorporation will instruct the paying agent (as defined below) to mail to each holder of record of shares of Company common stock that were converted into the merger consideration a letter of transmittal and instructions for use in effecting the\nsurrender of the certificates representing shares of Company common stock, which we refer to as \u201ccertificates\u201d or non-certificated book-entry shares of Company common stock, which we refer to as\n\u201cbook-entry shares,\u201d in exchange for the merger consideration. Upon surrender of a certificate or book-entry shares to the paying agent together with such letter of transmittal, duly completed and validly executed in accordance with the\ninstructions provided by the paying agent, and such other documents as may be reasonably required by the paying agent, the holder of such certificates (or effective affidavits of loss in lieu thereof) or book-entry shares will be entitled to receive\nfrom the exchange fund an amount in cash equal to the product of (x) the number of shares represented by such holder\u2019s properly surrendered certificates (or effective affidavits of loss in lieu thereof) or book-entry shares and\n(y) the merger consideration. No interest will be paid or accrued on any amount payable upon surrender of certificates (or effective affidavits of loss in lieu thereof) or book-entry shares. In the event of a transfer of ownership of shares of\nCompany common stock that is not registered in the transfer records of the Company, payment upon surrender of the certificate may be paid to such a transferee if the certificate formerly representing such shares of Company common stock is presented\nto the paying agent, accompanied by all documents to evidence and effect such transfer and to evidence that any applicable stock transfer taxes have been paid or are not applicable.\n\nYou should not return your stock certificates with the enclosed proxy card, and you should not forward your stock certificates to the paying agent"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Terran Orbital filed its first preliminary proxy statement for the stockholder vote on the Lockheed Martin merger, under which each share converts into $0.25 in cash, with the special meeting date still blank.",
+    "evidence": "PRELIMINARY PROXY STATEMENT DATED SEPTEMBER 9, 2024\u2014SUBJECT TO COMPLETION",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-09-09",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 37.3,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 57964,
+    "output_tokens": 2897,
+    "cache_read_tokens": 42492,
+    "cost_usd": 0.007693,
+    "llm_seconds": 26.71,
+    "cached_calls": 0,
+    "wall_seconds": 56.86
+   }
+  },
+  {
+   "accession": "0000876661-24-000841",
+   "form": "25-NSE",
+   "filing_date": "2024-09-10",
+   "acceptance": "2024-09-10T13:23:41.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000087666124000841/0000876661-24-000841-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-09-09",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 37.3,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-105997",
+   "form": "8-K",
+   "filing_date": "2024-09-12",
+   "acceptance": "2024-09-12T21:05:08.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024105997/0000950170-24-105997-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "llap-ex99_1.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "llap-20240906.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950170-24-105997-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "llap-20240906_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K furnishes a preliminary proxy extract disclosing a $9,000,000 transaction bonus pool for executives and employees, payable in cash at closing, a routine compensation disclosure that is immaterial to the deal terms and spread.",
+    "evidence": "the Board approved a transaction bonus pool of $9,000,000, which we refer to as the \u201cTransaction Bonus Pool.\u201d",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4436,
+    "output_tokens": 1127,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001045,
+    "llm_seconds": 6.78,
+    "cached_calls": 0,
+    "wall_seconds": 6.8
+   }
+  },
+  {
+   "accession": "0000950170-24-106000",
+   "form": "DEFA14A",
+   "filing_date": "2024-09-12",
+   "acceptance": "2024-09-12T21:10:02.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024106000/0000950170-24-106000-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "llap-ex99_1.htm",
+     "description": "EX-99.1"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other",
+    "proxy or tender document"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other",
+     "proxy_or_tender_document"
+    ],
+    "summary": "Terran Orbital's preliminary proxy statement, filed September 9, 2024 and excerpted here, discloses a $9,000,000 transaction bonus pool approved by the board on September 6, 2024, payable in cash at closing to executives and employees, with $6,000,000 going to CEO Marc Bell.",
+    "evidence": "the Board approved a transaction bonus pool of $9,000,000, which we refer to as the \u201cTransaction Bonus Pool.\u201d",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-09-09",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 37.3,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 25903,
+    "output_tokens": 1727,
+    "cache_read_tokens": 13827,
+    "cost_usd": 0.002511,
+    "llm_seconds": 15.09,
+    "cached_calls": 0,
+    "wall_seconds": 15.72
+   }
+  },
+  {
+   "accession": "0000000000-24-010613",
+   "form": "UPLOAD",
+   "filing_date": "2024-09-19",
+   "acceptance": "2024-09-19T16:36:08.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000000000024010613/0000000000-24-010613-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-108842",
+   "form": "CORRESP",
+   "filing_date": "2024-09-23",
+   "acceptance": "2024-09-23T22:15:01.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024108842/0000950170-24-108842-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form CORRESP: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000921895-24-002220",
+   "form": "SC 13D/A",
+   "filing_date": "2024-10-02",
+   "acceptance": "2024-10-02T20:51:20.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000092189524002220/0000921895-24-002220-index.htm",
+   "filed_by": [
+    "SOPHIS INVESTMENTS LLC"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Sophis Investments and affiliated holders file Amendment No. 4 to their Schedule 13D, updating their Terran Orbital share counts (about 5.8% for Sophis) as of September 27, 2024, which is a holder report with no new deal terms, vote, approval, or other deal event shown in the excerpt.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6111,
+    "output_tokens": 424,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000903,
+    "llm_seconds": 4.06,
+    "cached_calls": 0,
+    "wall_seconds": 4.08
+   }
+  },
+  {
+   "accession": "0000000000-24-011159",
+   "form": "UPLOAD",
+   "filing_date": "2024-10-03",
+   "acceptance": "2024-10-03T14:36:07.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000000000024011159/0000000000-24-011159-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001193125-24-232740",
+   "form": "DEFM14A",
+   "filing_date": "2024-10-04",
+   "acceptance": "2024-10-04T14:17:58.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000119312524232740/0001193125-24-232740-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705dsp1a.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705dsp1b.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705dsp1c.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705dsp1dd.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "g887705g0903160248431.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_date",
+     "name": "Shareholder meeting",
+     "before": null,
+     "after": "2024-10-29",
+     "quote": "to be held on October 29, 2024 at 11:00 a.m., Eastern Time. The special meeting will be conducted exclusively online",
+     "section": "DEFM14A (main document) DEFM14A (part 1/259)",
+     "source": {
+      "accession": "0001193125-24-232740",
+      "form": "DEFM14A",
+      "filing_date": "2024-10-04",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Terran Orbital sets shareholder vote for October 29",
+     "what_changed": "Terran Orbital filed its definitive proxy (DEFM14A) on 2024-10-04, setting the special shareholder meeting for 2024-10-29 at 11:00 a.m. Eastern, held exclusively online. No meeting date was stated before. The company still states expected closing in the fourth quarter of 2024.",
+     "so_what": "The forecast close of 2024-10-16 is unchanged but falls before the 2024-10-29 vote, so it looks too early; no price is in the facts, so no spread or return can be given."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Terran Orbital Corp",
+      "buyer": "Lockheed Martin Corporation",
+      "announced": "2024-08-21"
+     },
+     "filing": {
+      "form": "DEFM14A",
+      "filed": "2024-10-04",
+      "filed_by": [
+       "Terran Orbital Corp"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder meeting",
+       "before": "not stated",
+       "after": "2024-10-29",
+       "quote": "to be held on October 29, 2024 at 11:00 a.m., Eastern Time. The special meeting will be conducted exclusively online"
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-16",
+      "price": null,
+      "offer_value": "$0.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "fourth quarter of 2024"
+     },
+     "after": {
+      "forecast_close": "2024-10-16",
+      "price": null,
+      "offer_value": "$0.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "fourth quarter of 2024"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2024-10-29",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A (part 1/259)",
+      "quote": "to be held on October 29, 2024 at 11:00 a.m., Eastern Time. The special meeting will be conducted exclusively online",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": "fourth quarter of 2024",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) DEFM14A",
+      "quote": "we currently anticipate that the merger will be consummated during the fourth quarter of 2024.",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "DEFM14A (main document) DEFM14A (part 1/259)",
+      "text": "DEFM14A\n\nTable of Contents\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nSCHEDULE 14A\n\nProxy\nStatement Pursuant to Section 14(a) of the\n\nSecurities Exchange Act of 1934\n\n(Amendment No. )\n\nFiled by the\nRegistrant \u2612\n\nFiled by a Party other than the Registrant \u2610\n\nCheck the appropriate box:\n\n\u2610\n\nPreliminary Proxy Statement\n\n\u2610\n\nConfidential, for Use of the Commission Only (as permitted by\nRule 14a-6(e)(2))\n\n\u2612\n\nDefinitive Proxy Statement\n\n\u2610\n\nDefinitive Additional Materials\n\n\u2610\n\nSoliciting Material under \u00a7 240.14a-12\n\nTerran Orbital Corporation\n\n(Name of Registrant as Specified in its Charter)\n\n(Name of Person(s) Filing Proxy Statement, if other than the Registrant)\n\nPayment of Filing Fee (Check all boxes that apply):\n\n\u2610\n\nNo fee required.\n\n\u2612\n\nFee paid previously with preliminary materials.\n\n\u2610\n\nFee computed on table in exhibit required by Item 25(b) per Exchange Act\nRules 14a-6(i)(1) and 0-11.\n\nTable of Contents\n\nOctober 4, 2024\n\nDear Stockholder:\n\nWe cordially invite you to attend a\nspecial meeting, which we refer to as the \u201cspecial meeting,\u201d of the stockholders of Terran Orbital Corporation, a Delaware corporation, which we refer to as \u201cwe,\u201d \u201cus,\u201d \u201cour,\u201d \u201cTerran\u201d or the\n\u201cCompany,\u201d to be held on October 29, 2024 at 11:00 a.m., Eastern Time. The special meeting will be conducted exclusively online through a live audio webcast to facilitate stockholder attendance and to enable stockholders to participate\nfully and equally, regardless of size of holdings, resources or physical location. You will be able to attend the special meeting virtually by visiting www.virtualshareholdermeeting.com/LLAP2024SM, where you will be able to listen to the meeting\nlive and vote online.\n\nOn August 15, 2024, the Company entered into an Agreement and Plan of Merger, which we refer to as the \u201cmerger\nagreement,\u201d with Lockheed Martin Corporation, a Maryland corporation, which we refer to as \u201cLockheed Martin,\u201d or \u201cParent\u201d and Tholian Merger Sub, Inc., a Delaware corporation and wholly owned subsidiary of Lockheed Martin,\nwhich we refer to as \u201cMerger Sub,\u201d providing for the merger of Merger Sub with and into the Company, with the Company surviving the merger as a wholly owned subsidiary of Lockheed Martin, which we refer to as the \u201cmerger.\u201d\n\nIf the merger is consummated, each share of Company common stock, par value $0.0001 per share, which we refer to as \u201cCompany common stock,\u201d issued\nand outstanding immediately prior to the effective time of the merger will, other than cancelled shares and dissenting shares (each as defined in the accompanying proxy statement), be converted into the right to receive $0.25 in cash, without\ninterest.\n\nAt the special meeting, you will be asked to consider and vote on the following matters:\n\n\u2022\n\na proposal to approve the adoption of the merger agreement and the merger (which we refer to as the \u201cmerger\nagreement proposal\u201d);\n\n\u2022\n\na proposal to approve, on a nonbinding advisory basis, compensation that will or may become payable to our named\nexecutive officers in connection with the merger (which we refer to as the \u201cnonbinding merger-related compensation proposal\u201d); and\n\n\u2022\n\na proposal to approve one or more adjournments of the special meeting, if necessary or appropriate, to solicit\nadditional proxies if there are insufficient votes at the time of the special meeting to approve the merger agreement proposal (which we refer to as the \u201cadjournment proposal\u201d).\n"
+     },
+     "D1-27": {
+      "label": "DEFM14A (main document) DEFM14A (part 27/259)",
+      "text": "We are working towards completing the merger as soon as possible. Assuming timely satisfaction of necessary\nclosing conditions, including the approval by our stockholders of the merger agreement proposal, we currently anticipate that the merger will be consummated during the fourth quarter of 2024. However, we cannot guarantee that the merger will be\ncompleted in a timely fashion or at all.\n\nQ.\n\nWhat happens if the merger is not consummated?\n\nA.\n\nIn the event that the merger agreement proposal is not approved by our stockholders or if the merger is not\ncompleted for any other reason, our stockholders will not receive any consideration from Lockheed Martin or Merger Sub for their shares of Company common stock. Instead, we would remain an independent public company, shares of Company common stock\nwould continue to be listed and traded on the NYSE (as long as we are able to meet the NYSE continued listing requirements), we would continue to be required to file periodic reports with the SEC and our stockholders would continue to be subject to\nthe same risks to which they currently are subject with respect to their ownership of Company common stock as previously disclosed in the SEC filings incorporated by reference in this proxy statement.\n\nMore importantly, the maturity date of the bridge notes is the earlier of (i) October 25, 2024, (ii) the closing of the merger, and\n(iii) the date that the bridge notes are accelerated because of the occurrence of an event of default under the bridge note purchase agreement (which would include, among others, the failure to obtain stockholder approval of the merger\nagreement or completion of the merger). As described in the section entitled \u201cThe Merger\u2014Reasons for the Merger; Recommendation of the Board of Directors,\u201d the Company does not have sufficient liquidity or alternative financing\navailable to be able to repay the amounts due under the bridge note purchase agreement and its other existing debt agreements. Accordingly, unless the Purchasers agree to extend the maturity date of the bridge notes beyond October 25, 2024 or the\nCompany is able to obtain sufficient liquidity, if either (a) the merger agreement is not approved and adopted by our stockholders to permit the closing of the merger prior to October 25, 2024 or (b) the bridge notes are accelerated\nbecause of any other event of default under the bridge note purchase agreement, in either case, we will be forced to seek bankruptcy protection or other insolvency proceedings in order to preserve the value of our assets as much as possible as we\nwould seek an orderly liquidation of the Company.\n\nUnder specified circumstances, the Company may be required to pay to Lockheed\nMartin a fee with respect to the termination of the merger agreement or Lockheed Martin may be required to pay to the Company a fee with respect to the termination of the merger agreement, as described in the section entitled \u201cThe Merger\nAgreement (Proposal 1)\u2014Termination Fees\u201d beginning on page 98.\n\nQ.\n\nIs the merger expected to be taxable to me?\n\nA.\n\nThe exchange of shares of Company common stock for cash pursuant to the merger generally will be a taxable\ntransaction for U.S. federal income tax purposes to U.S. holders. A U.S. holder that exchanges shares of Company common stock for cash in the merger generally will recognize gain or loss for U.S. federal income tax purposes in an amount equal to the"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "shareholder_vote"
+    ],
+    "summary": "Terran Orbital's definitive proxy statement, dated October 4, 2024, sets a special stockholder meeting for October 29, 2024 to vote on the merger agreement with Lockheed Martin, which offers $0.25 per share in cash.",
+    "evidence": "to be held on October 29, 2024 at 11:00 a.m., Eastern Time.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-10-04",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 12.3,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 70938,
+    "output_tokens": 2658,
+    "cache_read_tokens": 51160,
+    "cost_usd": 0.012143,
+    "llm_seconds": 27.89,
+    "cached_calls": 0,
+    "wall_seconds": 50.45
+   }
+  },
+  {
+   "accession": "0000950170-24-114682",
+   "form": "DEFA14A",
+   "filing_date": "2024-10-15",
+   "acceptance": "2024-10-15T20:15:02.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024114682/0000950170-24-114682-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "img19860466_0.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This DEFA14A is a reminder letter urging stockholders to vote before the October 29, 2024 special meeting on the Lockheed Martin merger; it restates the $0.25 cash consideration and the meeting date, which were already disclosed in the definitive proxy filed October 4, 2024, so it reports nothing new about the deal.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4077,
+    "output_tokens": 551,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000712,
+    "llm_seconds": 4.15,
+    "cached_calls": 0,
+    "wall_seconds": 4.17
+   }
+  },
+  {
+   "accession": "0002012383-24-000586",
+   "form": "SC 13G",
+   "filing_date": "2024-10-18",
+   "acceptance": "2024-10-18T19:31:24.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000201238324000586/0002012383-24-000586-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SC 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-115739",
+   "form": "DEFA14A",
+   "filing_date": "2024-10-21",
+   "acceptance": "2024-10-19T01:28:07.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024115739/0000950170-24-115739-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "img95609913_0.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Terran Orbital announced that proxy advisers Glass Lewis and ISS both recommend stockholders vote FOR the Lockheed Martin merger, and restated the October 29, 2024 special meeting date, which was already set in the proxy statement.",
+    "evidence": "leading independent proxy advisory firms Glass Lewis & Co. (\u201cGlass Lewis\u201d) and Institutional Shareholder Services (\u201cISS\u201d), recommend that Terran Orbital Stockholders vote \u201cFOR\u201d the adoption of the Agreement",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-10-04",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 12.3,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 28052,
+    "output_tokens": 1655,
+    "cache_read_tokens": 17914,
+    "cost_usd": 0.002273,
+    "llm_seconds": 15.47,
+    "cached_calls": 0,
+    "wall_seconds": 17.88
+   }
+  },
+  {
+   "accession": "0000950170-24-115945",
+   "form": "8-K",
+   "filing_date": "2024-10-21",
+   "acceptance": "2024-10-21T20:15:09.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024115945/0000950170-24-115945-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "llap-20241021.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950170-24-115945-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "llap-20241021_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "8.01"
+   ],
+   "changes": [
+    {
+     "field": "litigation",
+     "name": "Litigation",
+     "before": null,
+     "after": "Federal suits filed by stockholders Knisely (S.D.N.Y.) and Lewitter (S.D. Fla.); two New York state suits (Lewis, Collins) filed, seeking to enjoin the merger and/or recover damages.",
+     "quote": "Two lawsuits, John Knisely v. Terran Orbital Corporation, et al., No. 1:24-cv-07143 (S.D.N.Y.) and Michael Lewitter v. Terran Orbital Corporation, et al., No. 9:24-cv-81191 (S.D. Fla.), have been filed in federal court.",
+     "section": "Section 8-K (main document) 8-K (part 2/9)",
+     "source": {
+      "accession": "0000950170-24-115945",
+      "form": "8-K",
+      "filing_date": "2024-10-21",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Terran Orbital 8-K discloses four stockholder suits against Lockheed merger",
+     "what_changed": "Terran Orbital's 8-K newly discloses stockholder litigation, where none was stated before. Federal suits by Knisely (S.D.N.Y.) and Lewitter (S.D. Fla.) and two New York state suits (Lewis, Collins) seek to enjoin the merger and/or recover damages. The filing's stated expected closing is unchanged at the fourth quarter of 2024.",
+     "so_what": "The suits add legal noise but the filing shows no change to timing, and with no price or spread in the data there is no return impact to report."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Terran Orbital Corp",
+      "buyer": "Lockheed Martin Corporation",
+      "announced": "2024-08-21"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-10-21",
+      "filed_by": [
+       "Terran Orbital Corp"
+      ]
+     },
+     "events": [
+      "proxy or tender document",
+      "litigation"
+     ],
+     "changes": [
+      {
+       "field": "Litigation",
+       "before": "not stated",
+       "after": "Federal suits filed by stockholders Knisely (S.D.N.Y.) and Lewitter (S.D. Fla.); two New York state suits (Lewis, Collins) filed, seeking to enjoin the merger and/or recover damages.",
+       "quote": "Two lawsuits, John Knisely v. Terran Orbital Corporation, et al., No. 1:24-cv-07143 (S.D.N.Y.) and Michael Lewitter v. Terran Orbital Corporation, et al., No. 9:24-cv-81191 (S.D. Fla.), have been filed in federal court."
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-16",
+      "price": null,
+      "offer_value": "$0.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "fourth quarter of 2024"
+     },
+     "after": {
+      "forecast_close": "2024-10-16",
+      "price": null,
+      "offer_value": "$0.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "fourth quarter of 2024"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document",
+      "litigation"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Federal suits filed by stockholders Knisely (S.D.N.Y.) and Lewitter (S.D. Fla.); two New York state suits (Lewis, Collins) filed, seeking to enjoin the merger and/or recover damages.",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/9)",
+      "quote": "Two lawsuits, John Knisely v. Terran Orbital Corporation, et al., No. 1:24-cv-07143 (S.D.N.Y.) and Michael Lewitter v. Terran Orbital Corporation, et al., No. 9:24-cv-81191 (S.D. Fla.), have been filed in federal court.",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/9)",
+      "text": "In connection with the Merger, Terran filed a definitive proxy statement (the \u201cProxy Statement\u201d or the \u201cMerger Proxy Statement\u201d) with the U.S. Securities and Exchange Commission (the \u201cSEC\u201d) on October 4, 2024 and a Preliminary Proxy Statement (the \u201cPreliminary Proxy\u201d) on September 9, 2024. As is common in transactions of this type, since the filing of the Preliminary Proxy, Terran has received several demand letters (collectively, the \u201cDemand Letters\u201d) from purported stockholders of Terran with respect to the proposed Merger that generally allege that the disclosures contained in the Preliminary Proxy or Proxy Statement are deficient and demand that certain corrective disclosures be made and in some cases make a demand for certain books and records of Terran related to the Merger. In addition, purported stockholders have threatened several lawsuits related to the Merger. Two lawsuits, John Knisely v. Terran Orbital Corporation, et al., No. 1:24-cv-07143 (S.D.N.Y.) and Michael Lewitter v. Terran Orbital Corporation, et al., No. 9:24-cv-81191 (S.D. Fla.), have been filed in federal court. The Kniselycomplaint alleges in applicable part that the preliminary proxy statement filed with the SEC in connection with the Merger on September 9, 2024 is materially incomplete and misleading by allegedly failing to disclose or misrepresenting certain purportedly material information in violation of Section 14(a) of the Securities Exchange Act of 1934, as amended. The Lewitter complaint alleges that Terran made materially false and misleading statements in the period between August 15, 2023, and August 14, 2024, regarding Terran\u2019s business, operations, and prospects. Two additional lawsuits has been filed in New York state court, Lewis v. Terran Orbital Corporation, et al., No. 241009-56 and Collins v. Terran Orbital Corporation, et al., No. 241011-42, which both allege common law negligence and negligent misrepresentation in relation to the Merger, and state that they seek to enjoin the Merger and/or recover damages.\n\nTerran believes that the claims made in the stockholder demands and lawsuits referenced above are without merit and no supplemental disclosures are required under applicable law. However, including to eliminate the burden, expense, and uncertainties inherent in such litigation, and without admitting any liability or wrongdoing, Terran is voluntarily making certain supplemental disclosures to the Proxy Statement, set forth below. Nothing in these supplemental disclosures shall be deemed an admission of the legal necessity or materiality under applicable law of any of the disclosures set forth herein. Terran specifically denies all allegations in the relevant complaints, including that any additional disclosure was or is required.\n\nThe supplemental disclosures contained below should be read in conjunction with the Proxy Statement, which is available on the website maintained by the SEC at www.sec.gov, along with the periodic reports and other information Terran files with the SEC. To the extent that the information set forth herein differs from or updates information contained in the Proxy Statement, the information set forth herein shall supersede or supplement the information in the Proxy Statement. All page references are to pages in the Proxy Statement, and terms used below, unless otherwise defined, have the meanings set forth in the Proxy Statement.\n\nSupplemental Proxy Statement Disclosures\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "Terran files supplemental disclosures amending its October 4, 2024 merger proxy in response to stockholder demand letters and several newly disclosed lawsuits, including two federal suits and two New York state suits, which it says are without merit.",
+    "evidence": "Terran is voluntarily making certain supplemental disclosures to the Proxy Statement, set forth below.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-10-21",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 10.0,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 61508,
+    "output_tokens": 4281,
+    "cache_read_tokens": 45660,
+    "cost_usd": 0.012163,
+    "llm_seconds": 35.87,
+    "cached_calls": 0,
+    "wall_seconds": 36.87
+   }
+  },
+  {
+   "accession": "0000950170-24-115953",
+   "form": "DEFA14A",
+   "filing_date": "2024-10-21",
+   "acceptance": "2024-10-21T20:18:02.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024115953/0000950170-24-115953-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document",
+    "litigation"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "litigation": {
+      "value": "Federal stockholder suits filed by John Knisely (S.D.N.Y., No. 1:24-cv-07143) and Michael Lewitter (S.D. Fla., No. 9:24-cv-81191) against Terran and directors; Knisely alleges the preliminary proxy violates Section 14(a). Two further suits in New York state court (Lewis and Collins) allege negligence and negligent misrepresentation and seek to enjoin the Merger and/or damages. Terran denies the claims.",
+      "status": "fail",
+      "section_label": "DEFA14A (main document) DEFA14A (part 2/9)",
+      "quote": "Two lawsuits, John Knisely v. Terran Orbital Corporation, et al., No. 1:24-cv-07143 (S.D.N.Y.) and Michael Lewitter v. Terran Orbital Corporation, et al., No. 9:24-cv-81191 (S.D. Fla.), have been filed in federal court.",
+      "reasons": [
+       "value has 14.0 but the quote does not"
+      ]
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 1,
+     "not_stated": 3
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "DEFA14A (main document) DEFA14A (part 2/9)",
+      "text": "In connection with the Merger, Terran filed a definitive proxy statement (the \u201cProxy Statement\u201d or the \u201cMerger Proxy Statement\u201d) with the U.S. Securities and Exchange Commission (the \u201cSEC\u201d) on October 4, 2024 and a Preliminary Proxy Statement (the \u201cPreliminary Proxy\u201d) on September 9, 2024. As is common in transactions of this type, since the filing of the Preliminary Proxy, Terran has received several demand letters (collectively, the \u201cDemand Letters\u201d) from purported stockholders of Terran with respect to the proposed Merger that generally allege that the disclosures contained in the Preliminary Proxy or Proxy Statement are deficient and demand that certain corrective disclosures be made and in some cases make a demand for certain books and records of Terran related to the Merger. In addition, purported stockholders have threatened several lawsuits related to the Merger. Two lawsuits, John Knisely v. Terran Orbital Corporation, et al., No. 1:24-cv-07143 (S.D.N.Y.) and Michael Lewitter v. Terran Orbital Corporation, et al., No. 9:24-cv-81191 (S.D. Fla.), have been filed in federal court. The Knisely complaint alleges in applicable part that the preliminary proxy statement filed with the SEC in connection with the Merger on September 9, 2024 is materially incomplete and misleading by allegedly failing to disclose or misrepresenting certain purportedly material information in violation of Section 14(a) of the Securities Exchange Act of 1934, as amended. The Lewitter complaint alleges that Terran made materially false and misleading statements in the period between August 15, 2023, and August 14, 2024, regarding Terran\u2019s business, operations, and prospects. Two additional lawsuits has been filed in New York state court, Lewis v. Terran Orbital Corporation, et al., No. 241009-56 and Collins v. Terran Orbital Corporation, et al., No. 241011-42, which both allege common law negligence and negligent misrepresentation in relation to the Merger, and state that they seek to enjoin the Merger and/or recover damages.\n\nTerran believes that the claims made in the stockholder demands and lawsuits referenced above are without merit and no supplemental disclosures are required under applicable law. However, including to eliminate the burden, expense, and uncertainties inherent in such litigation, and without admitting any liability or wrongdoing, Terran is voluntarily making certain supplemental disclosures to the Proxy Statement, set forth below. Nothing in these supplemental disclosures shall be deemed an admission of the legal necessity or materiality under applicable law of any of the disclosures set forth herein. Terran specifically denies all allegations in the relevant complaints, including that any additional disclosure was or is required.\n\nThe supplemental disclosures contained below should be read in conjunction with the Proxy Statement, which is available on the website maintained by the SEC at www.sec.gov, along with the periodic reports and other information Terran files with the SEC. To the extent that the information set forth herein differs from or updates information contained in the Proxy Statement, the information set forth herein shall supersede or supplement the information in the Proxy Statement. All page references are to pages in the Proxy Statement, and terms used below, unless otherwise defined, have the meanings set forth in the Proxy Statement.\n\nSupplemental Proxy Statement Disclosures\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document",
+     "litigation"
+    ],
+    "summary": "Terran filed supplemental proxy disclosures on Jefferies' fees and conflicts and its engagement history, and disclosed stockholder demand letters and several lawsuits (federal and New York state) challenging the Lockheed Martin merger, which the company says are without merit.",
+    "evidence": "Two lawsuits, John Knisely v. Terran Orbital Corporation, et al., No. 1:24-cv-07143 (S.D.N.Y.) and Michael Lewitter v. Terran Orbital Corporation, et al., No. 9:24-cv-81191 (S.D. Fla.), have been filed in federal court.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-10-21",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 10.0,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 11,
+    "input_tokens": 112362,
+    "output_tokens": 4976,
+    "cache_read_tokens": 92438,
+    "cost_usd": 0.005903,
+    "llm_seconds": 36.96,
+    "cached_calls": 0,
+    "wall_seconds": 48.52
+   }
+  },
+  {
+   "accession": "0000921895-24-002349",
+   "form": "SC 13D/A",
+   "filing_date": "2024-10-23",
+   "acceptance": "2024-10-23T23:09:43.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000092189524002349/0000921895-24-002349-index.htm",
+   "filed_by": [
+    "SOPHIS INVESTMENTS LLC"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Sophis Investments and related reporting persons file Amendment No. 5 to their Schedule 13D on Terran Orbital, restating their Item 5 holdings (about 3.2% for Sophis and 1.0% to 1.2% for other individuals and entities) as of October 21, 2024, with no deal-specific development disclosed in the excerpt.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6122,
+    "output_tokens": 360,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000872,
+    "llm_seconds": 3.46,
+    "cached_calls": 0,
+    "wall_seconds": 3.48
+   }
+  },
+  {
+   "accession": "0000950170-24-117100",
+   "form": "8-K",
+   "filing_date": "2024-10-24",
+   "acceptance": "2024-10-24T21:05:08.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024117100/0000950170-24-117100-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-10.1",
+     "filename": "llap-ex10_1.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "llap-20241024.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950170-24-117100-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "llap-20241024_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Terran Orbital amended its bridge note purchase agreement, which includes Lockheed Martin as a purchaser, to push the bridge notes' maturity from October 25 to November 1, 2024, a short extension that signals near-term liquidity needs but does not change the merger terms.",
+    "evidence": "the maturity date for the Bridge Notes issued under the Bridge Note Purchase Agreement has been extended from October 25, 2024 to November 1, 2024",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-10-21",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 10.0,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 4,
+    "input_tokens": 13344,
+    "output_tokens": 1199,
+    "cache_read_tokens": 5350,
+    "cost_usd": 0.001651,
+    "llm_seconds": 12.2,
+    "cached_calls": 0,
+    "wall_seconds": 12.55
+   }
+  },
+  {
+   "accession": "0000950170-24-117102",
+   "form": "DEFA14A",
+   "filing_date": "2024-10-24",
+   "acceptance": "2024-10-24T21:08:02.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024117102/0000950170-24-117102-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-10.1",
+     "filename": "llap-ex10_1.htm",
+     "description": "EX-10.1"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Terran amended its $30 million senior secured bridge note purchase agreement, extending the Bridge Notes' maturity from October 25, 2024 to November 1, 2024. Lockheed Martin, the acquirer, is one of the purchasers, and the rest of the filing restates the previously filed proxy solicitation legend.",
+    "evidence": "the maturity date for the Bridge Notes issued under the Bridge Note Purchase Agreement has been extended from October 25, 2024 to November 1, 2024",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-10-21",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 10.0,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 27314,
+    "output_tokens": 1596,
+    "cache_read_tokens": 16903,
+    "cost_usd": 0.002269,
+    "llm_seconds": 16.5,
+    "cached_calls": 0,
+    "wall_seconds": 17.6
+   }
+  },
+  {
+   "accession": "0000950170-24-117549",
+   "form": "8-K",
+   "filing_date": "2024-10-28",
+   "acceptance": "2024-10-28T10:12:33.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024117549/0000950170-24-117549-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-10.1",
+     "filename": "llap-ex10_1.htm",
+     "description": "EX-10.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "llap-20241025.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950170-24-117549-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "llap-20241025_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Terran Orbital amended its February 2024 settlement and release-of-claims agreement with the Sophis investor group, paying $1,000,000 and mutually releasing claims. The filing does not mention the Lockheed Martin merger or any term, vote, approval or litigation about the deal.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 2640,
+    "output_tokens": 425,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000469,
+    "llm_seconds": 3.63,
+    "cached_calls": 0,
+    "wall_seconds": 3.65
+   }
+  },
+  {
+   "accession": "0000876661-24-001023",
+   "form": "25-NSE",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:24:17.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000087666124001023/0000876661-24-001023-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": {
+    "status": "pending",
+    "as_of": "2024-10-21",
+    "forecast_close": "2024-10-16",
+    "forecast_days": 56.3,
+    "remaining_days": 10.0,
+    "stated_closing": "fourth quarter of 2024",
+    "price_source": null,
+    "offer_value": 0.25,
+    "price": null,
+    "spread": null,
+    "annualized_spread": null,
+    "p_break": null,
+    "break_even_p_break": null,
+    "expected_return": null,
+    "expected_annualized_return": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118608",
+   "form": "8-K",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:46:39.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118608/0000950170-24-118608-index.htm",
+   "filed_by": [
+    "Terran Orbital Corp"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "llap-ex3_1.htm",
+     "description": "EX-3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "llap-ex3_2.htm",
+     "description": "EX-3.2"
+    },
+    {
+     "type": "EX-99.1",
+     "filename": "llap-ex99_1.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "img168581206_0.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "llap-20241029.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0000950170-24-118608-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "llap-20241029_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.02",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "5.07",
+    "7.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2024-10-30",
+     "quote": "On October 30, 2024 (the \u201cClosing Date\u201d), Terran Orbital Corporation, a Delaware corporation (\u201cTerran\u201d or the \u201cCompany\u201d), completed its previously announced merger",
+     "section": "Section 8-K (main document) 8-K (part 1/6)",
+     "source": {
+      "accession": "0000950170-24-118608",
+      "form": "8-K",
+      "filing_date": "2024-10-30",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Lockheed Martin completes Terran Orbital merger on October 30, 2024",
+     "what_changed": "Terran Orbital's 8-K filed 2024-10-30 says the merger closed on October 30, 2024; the closing date had not been stated before. The earlier forecast close was 2024-10-16, and the company had guided to the fourth quarter of 2024.",
+     "so_what": "The deal is closed, so the position no longer carries deal-completion risk or a spread to track."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Terran Orbital Corp",
+      "buyer": "Lockheed Martin Corporation",
+      "announced": "2024-08-21"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2024-10-30",
+      "filed_by": [
+       "Terran Orbital Corp"
+      ]
+     },
+     "events": [
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2024-10-30",
+       "quote": "On October 30, 2024 (the \u201cClosing Date\u201d), Terran Orbital Corporation, a Delaware corporation (\u201cTerran\u201d or the \u201cCompany\u201d), completed its previously announced merger"
+      }
+     ],
+     "before": {
+      "forecast_close": "2024-10-16",
+      "price": null,
+      "offer_value": "$0.25",
+      "spread": null,
+      "annualized_spread": null,
+      "expected_annualized_return": null,
+      "stated_expected_closing": "fourth quarter of 2024"
+     },
+     "after": {
+      "status": "closed",
+      "closing_date": "2024-10-30"
+     },
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2024-10-30",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/6)",
+      "quote": "On October 30, 2024 (the \u201cClosing Date\u201d), Terran Orbital Corporation, a Delaware corporation (\u201cTerran\u201d or the \u201cCompany\u201d), completed its previously announced merger",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/6)",
+      "text": "8-K\n\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported): October 29, 2024\n\nTERRAN ORBITAL CORPORATION\n\n(Exact name of Registrant as Specified in Its Charter)\n\nDelaware\n\n001-40170\n\n98-1572314\n\n(State or Other Jurisdiction\nof Incorporation)\n\n(Commission File Number)\n\n(IRS Employer\nIdentification No.)\n\n6800 Broken Sound Parkway NW, Suite 200\n\nBoca Raton, Florida 33487\n\n(Address of Principal Executive Offices)\n\n(561) 988-1704\n\n(Registrant's telephone number, including area code)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\nSymbols\n\nName of each exchange on which registered\n\nCommon stock, par value $0.0001 per share\n\nLLAP\n\nNew York Stock Exchange\n\nPreferred Stock Purchase Rights\n\nNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7\u202f230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7\u202f240.12b-2 of this chapter).\n\nEmerging growth company \u2612\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nIntroductory Note\n\nOn October 30, 2024 (the \u201cClosing Date\u201d), Terran Orbital Corporation, a Delaware corporation (\u201cTerran\u201d or the \u201cCompany\u201d), completed its previously announced merger pursuant to the Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), dated as of August 15, 2024, by and among the Company, Lockheed Martin Corporation, a Maryland corporation (\u201cParent\u201d), and Tholian Merger Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Parent (\u201cMerger Sub\u201d). Upon filing of a certificate of merger with the Secretary of State of the State of Delaware (the \u201cEffective Time\u201d), Merger Sub merged with and into Terran (the \u201cMerger\u201d), with Terran continuing as the surviving corporation and a wholly owned subsidiary of Parent.\n\nItem 1.02. Termination of a Material Definitive Agreement.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Terran Orbital reports that its merger with Lockheed Martin was completed on October 30, 2024, with each common share converted into $0.25 in cash, and that it requested NYSE delisting and deregistration.",
+    "evidence": "On October 30, 2024 (the \u201cClosing Date\u201d), Terran Orbital Corporation, a Delaware corporation (\u201cTerran\u201d or the \u201cCompany\u201d), completed its previously announced merger pursuant to the Agreement and Plan of Merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": {
+    "status": "closed",
+    "as_of": "2024-10-30",
+    "closing_date": "2024-10-30"
+   },
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 13865,
+    "output_tokens": 1032,
+    "cache_read_tokens": 5016,
+    "cost_usd": 0.005038,
+    "llm_seconds": 12.59,
+    "cached_calls": 0,
+    "wall_seconds": 13.38
+   }
+  },
+  {
+   "accession": "0000950170-24-118610",
+   "form": "S-8 POS",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:49:38.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118610/0000950170-24-118610-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118611",
+   "form": "S-8 POS",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:50:07.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118611/0000950170-24-118611-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118612",
+   "form": "S-8 POS",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:50:29.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118612/0000950170-24-118612-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118613",
+   "form": "POS AM",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:50:43.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118613/0000950170-24-118613-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118614",
+   "form": "POS AM",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:50:58.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118614/0000950170-24-118614-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118615",
+   "form": "POS AM",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:51:12.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118615/0000950170-24-118615-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118616",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:52:35.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118616/0000950170-24-118616-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118617",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:52:45.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118617/0000950170-24-118617-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118618",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:53:02.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118618/0000950170-24-118618-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118619",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:53:14.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118619/0000950170-24-118619-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118620",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:53:26.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118620/0000950170-24-118620-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118621",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:53:44.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118621/0000950170-24-118621-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118622",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:53:58.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118622/0000950170-24-118622-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118623",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:54:10.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118623/0000950170-24-118623-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118624",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:54:19.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118624/0000950170-24-118624-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118625",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:54:27.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118625/0000950170-24-118625-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118627",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:54:37.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118627/0000950170-24-118627-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118628",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:54:47.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118628/0000950170-24-118628-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118629",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:54:59.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118629/0000950170-24-118629-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118630",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:55:09.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118630/0000950170-24-118630-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118631",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:55:22.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118631/0000950170-24-118631-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118632",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:55:30.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118632/0000950170-24-118632-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118633",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:55:39.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118633/0000950170-24-118633-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118634",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:55:48.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118634/0000950170-24-118634-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000950170-24-118635",
+   "form": "SC 13D/A",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:56:01.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118635/0000950170-24-118635-index.htm",
+   "filed_by": [
+    "BELL MARC H"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Although filed as an insider exit amendment by a former 5% holder, the filing reports that the Terran Orbital merger with Lockheed Martin was completed on October 30, 2024, with each share converted into $0.25 in cash.",
+    "evidence": "Terran completed its previously announced merger pursuant to the Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), dated as of August 15, 2024",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3239,
+    "output_tokens": 448,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000556,
+    "llm_seconds": 3.37,
+    "cached_calls": 0,
+    "wall_seconds": 3.4
+   }
+  },
+  {
+   "accession": "0000950170-24-118636",
+   "form": "SC 13D/A",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T12:56:10.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/000095017024118636/0000950170-24-118636-index.htm",
+   "filed_by": [
+    "STATON DANIEL C"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "The filing reports that the Lockheed Martin merger closed on October 30, 2024, with Terran becoming a wholly owned subsidiary and each share converted into $0.25 in cash, and that the reporting holders have exited their 13D position.",
+    "evidence": "On October 30, 2024 (the \u201cEffective Date\u201d), Terran completed its previously announced merger pursuant to the Agreement and Plan of Merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true,
+    "note": "deal already closed"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4619,
+    "output_tokens": 530,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000769,
+    "llm_seconds": 3.74,
+    "cached_calls": 0,
+    "wall_seconds": 3.76
+   }
+  },
+  {
+   "accession": "9999999995-24-003311",
+   "form": "EFFECT",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-31T04:15:04.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/999999999524003311/9999999995-24-003311-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [
+    "POS AM",
+    "0000950170-24-118614",
+    "2024-10-30"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form EFFECT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "9999999995-24-003312",
+   "form": "EFFECT",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-31T04:15:05.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/999999999524003312/9999999995-24-003312-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [
+    "POS AM",
+    "0000950170-24-118615",
+    "2024-10-30"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form EFFECT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "9999999995-24-003314",
+   "form": "EFFECT",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-31T04:15:08.000Z",
+   "role": "target",
+   "cik": "0001835512",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835512/999999999524003314/9999999995-24-003314-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [
+    "POS AM",
+    "0000950170-24-118613",
+    "2024-10-30"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form EFFECT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  }
+ ],
+ "totals": {
+  "filings": 54,
+  "to_model": 21,
+  "relevant": 15,
+  "action": 0,
+  "info": 13,
+  "notes": 4,
+  "llm_calls": 88,
+  "cost_usd": 0.064968,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 21,
+    "cost_usd": 0.017476
+   },
+   "update": {
+    "calls": 63,
+    "cost_usd": 0.02363
+   },
+   "note": {
+    "calls": 4,
+    "cost_usd": 0.023862
+   }
+  },
+  "llm_seconds": 279.8,
+  "base_cost_usd": 0.018521
+ }
+}

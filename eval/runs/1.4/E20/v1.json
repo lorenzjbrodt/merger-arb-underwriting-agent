@@ -1,0 +1,314 @@
+{
+ "pipeline": "1.4",
+ "code_version": "1.4",
+ "fresh_cache": false,
+ "deal_id": "E20",
+ "company": "HERITAGE COMMERCE CORP",
+ "cik": "0001053352",
+ "announce_date": "2025-12-23",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 14,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 11,
+  "given": 15,
+  "pass_rate": 0.933
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "CVB Financial Corp.",
+   "section": "S1",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "CVB Financial Corp., a California corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-12-17",
+   "section": "S1",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "AND PLAN OF REORGANIZATION AND MERGER, dated as of December 17, 2025"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "S20",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect on Capital Stock",
+   "quote": "shall be converted into the right to receive 0.65 shares"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.65,
+   "section": "S20",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect on Capital Stock",
+   "quote": "converted into the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "S20",
+   "section_id": "3.01",
+   "section_label": "Section 3.01 Effect on Capital Stock",
+   "quote": "converted into the right to receive 0.65 shares (the \u201cExchange Ratio\u201d) of Parent Common Stock"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S17",
+   "section_id": "2.01",
+   "section_label": "Section 2.01 The Merger",
+   "quote": "at the Effective Time, Company shall merge with and into Parent, Parent shall be the Surviving Corporation in the Merger"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S155",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+   "quote": "The Company Shareholder Approval and Parent Shareholder Approval shall have been obtained."
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S13",
+   "section_id": "1.01-p11",
+   "section_label": "Section 1.01 Certain Definitions (definition of \u201cParent Shareholder Approval\u201d)",
+   "quote": "the approval of the principal terms of this Agreement and the Merger, including the Parent Share Issuance"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S14",
+   "section_id": "1.01-p12",
+   "section_label": "Section 1.01 Certain Definitions (definition of \u201cRequisite Regulatory Approvals\u201d)",
+   "quote": "\u201cRequisite Regulatory Approvals\u201d means the approvals of the Federal Reserve and OCC that are required to consummate the Merger and the Bank Merger."
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S33",
+   "section_id": null,
+   "section_label": null,
+   "quote": "no consents or approvals of, or filings or registrations with any Governmental Authority are necessary in connection with the consummation of the Mergers"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S155",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+   "quote": "The respective obligation of each Party to effect the Merger is subject to the satisfaction or written waiver at or prior to the Effective Time of each of the following conditions:"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "Federal Reserve",
+    "OCC"
+   ],
+   "section": "S14",
+   "section_id": "1.01-p12",
+   "section_label": "Section 1.01 Certain Definitions (definition of \u201cRequisite Regulatory Approvals\u201d)",
+   "quote": "\u201cRequisite Regulatory Approvals\u201d means the approvals of the Federal Reserve and OCC that are required to consummate the Merger and the Bank Merger."
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S155",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to Each Party\u2019s Obligation to Effect the Merger",
+   "quote": "The respective obligation of each Party to effect the Merger is subject to the satisfaction or written waiver at or prior to the Effective Time of each of the following conditions:"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32450000.0,
+   "section": "S161",
+   "section_id": "8.02",
+   "section_label": "Section 8.02 Effect of Termination",
+   "quote": "a fee equal to $32,450,000 (the \u201cTermination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2027-01-15",
+   "section": "S160",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "the Merger is not consummated by January 15, 2027 (the \u201cOutside Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S175",
+   "section_id": "9.11",
+   "section_label": "Section 9.11 Enforcement of the Agreement",
+   "quote": "the Parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement and to enforce specifically the terms and provisions hereof"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 169924,
+  "output_tokens": 3873,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.11495,
+  "llm_seconds": 40.6,
+  "cached_calls": 1,
+  "wall_seconds": 0.0
+ },
+ "timing": {
+  "days": 172.7,
+  "date": "2026-06-14",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 105.1,
+  "hi_days": 296.5,
+  "lo_date": "2026-04-07",
+  "hi_date": "2026-10-16",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

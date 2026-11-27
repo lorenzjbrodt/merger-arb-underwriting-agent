@@ -1,0 +1,5442 @@
+{
+ "deal_id": "E05",
+ "company": "Stronghold Digital Mining, Inc.",
+ "cik": "0001856028",
+ "announce_date": "2024-08-22",
+ "end": "2025-03-20",
+ "pipeline": "1.4",
+ "complete": true,
+ "wall_seconds": 380.5,
+ "entry": {
+  "deal": "E05",
+  "target_cik": "0001856028",
+  "buyer_ciks": [],
+  "target": "Stronghold Digital Mining, Inc.",
+  "buyer": "Bitfarms Ltd.",
+  "announce_date": "2024-08-22",
+  "last_accession": {
+   "0001856028": "0001140361-25-009694"
+  },
+  "last_check": "2026-11-26T17:40:24",
+  "stage": "agreement pending",
+  "base": null,
+  "base_done": false,
+  "terms": {
+   "acquirer": {
+    "value": "Bitfarms Ltd.",
+    "status": "pass",
+    "section_id": "PR-1",
+    "section_label": "Press release",
+    "quote": "proposed acquisition (the \u201cTransaction\u201d) by Bitfarms Ltd. (\u201cBitfarms\u201d or the \u201cCompany\u201d)",
+    "source": {
+     "accession": "0001213900-24-071580",
+     "form": "425",
+     "filing_date": "2024-08-22",
+     "document": "ea021201213-425_bitfarms.htm",
+     "by": "preliminary card"
+    }
+   },
+   "vote_date": {
+    "value": "2025-02-27",
+    "status": "pass",
+    "section_id": "D1-5",
+    "section_label": "DEFM14A (main document) PROXY STATEMENT (part 5/374)",
+    "quote": "will be held at 10:00 a.m., Eastern Time, on February 27, 2025.",
+    "source": {
+     "accession": "0001213900-25-010950",
+     "form": "DEFM14A",
+     "filing_date": "2025-02-06",
+     "by": "update"
+    }
+   },
+   "vote_result": {
+    "value": "approved",
+    "status": "pass",
+    "section_id": "D1-2",
+    "section_label": "Section 8-K (main document) 8-K (part 2/2)",
+    "quote": "At the Special Meeting, the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the shares of Stronghold Common Stock outstanding on the record date",
+    "source": {
+     "accession": "0001140361-25-006287",
+     "form": "8-K",
+     "filing_date": "2025-02-27",
+     "by": "update"
+    }
+   },
+   "closing_date": {
+    "value": "2025-03-14",
+    "status": "pass",
+    "section_id": "D1-1",
+    "section_label": "Section 8-K (main document) 8-K (part 1/6)",
+    "quote": "on March 14, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a wholly owned, indirect subsidiary of Bitfarms",
+    "source": {
+     "accession": "0001140361-25-009694",
+     "form": "8-K",
+     "filing_date": "2025-03-20",
+     "by": "update"
+    }
+   }
+  },
+  "position": null,
+  "last_memo": {
+   "kind": "note",
+   "filing_date": "2025-03-20",
+   "prose": {
+    "headline": "Bitfarms completes Stronghold Digital Mining acquisition on March 14, 2025",
+    "what_changed": "Stronghold's 8-K, filed 2025-03-20, says the merger closed on March 14, 2025. Merger Sub merged with and into Stronghold, which survives as a wholly owned, indirect subsidiary of Bitfarms. No closing date was stated before this filing.",
+    "so_what": "The deal is complete, so the position no longer carries deal-completion risk and the spread has been resolved."
+   },
+   "gate": "ship"
+  },
+  "status": "closed",
+  "since": "2024-08-22"
+ },
+ "timeline": [
+  {
+   "accession": "0001213900-24-071580",
+   "form": "425",
+   "filing_date": "2024-08-22",
+   "acceptance": "2024-08-22T00:53:59.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024071580/0001213900-24-071580-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "deal announced: preliminary card (agreement pending)"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": {
+    "to": "agreement pending: preliminary card",
+    "verify": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 4
+    }
+   },
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Bitfarms Ltd, the buyer, filed under Rule 425 a communication dated August 21, 2024 that announces its proposed acquisition of Stronghold, subject to Stronghold shareholder approval, TSX and other regulatory approvals, and closing; the filing is mostly forward-looking-statement boilerplate and also identifies the buyer, which the deal record lacked.",
+    "evidence": "The statements and information in this communication regarding receipt of the approval of the shareholders of Stronghold Digital Mining, Inc. (\u201cStronghold\u201d) for the proposed acquisition (the \u201cTransaction\u201d) by Bitfarms Ltd.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "card": {
+    "acquirer": {
+     "value": "Bitfarms Ltd.",
+     "status": "pass",
+     "section_label": "Press release",
+     "quote": "proposed acquisition (the \u201cTransaction\u201d) by Bitfarms Ltd. (\u201cBitfarms\u201d or the \u201cCompany\u201d)",
+     "reasons": []
+    },
+    "offer_price_per_share": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null,
+     "reasons": []
+    },
+    "consideration_type": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null,
+     "reasons": []
+    },
+    "expected_closing": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": null,
+     "reasons": []
+    },
+    "approvals_named": {
+     "value": null,
+     "status": "not stated",
+     "section_label": null,
+     "quote": "receipt of the approval of the shareholders of Stronghold and the Toronto Stock Exchange for the Transaction as well as other applicable regulatory approvals",
+     "reasons": []
+    }
+   },
+   "card_passages": {
+    "PR-1": "FILED BY BITFARMS LTD.\n\nPURSUANT TO RULE 425 UNDER THE SECURITIES ACT OF\n1933\n\nAND DEEMED FILED PURSUANT TO RULE 14a-12\n\nUNDER THE SECURITIES EXCHANGE ACT OF 1934\n\nSUBJECT COMPANY: STRONGHOLD DIGITAL MINING, INC.\n\nCOMMISSION FILE NO. 001-40931\n\nX/Twitter: August 21, 2024\n\nForward-Looking Statements\n\nThis communication contains certain \u201cforward-looking information\u201d\nand \u201cforward-looking statements\u201d (collectively, \u201cforward-looking information\u201d) that are based on expectations,\nestimates and projections as at the date of this communication and are covered by safe harbors under Canadian and United States securities\nlaws. The statements and information in this communication regarding receipt of the approval of the shareholders of Stronghold Digital\nMining, Inc. (\u201cStronghold\u201d) for the proposed acquisition (the \u201cTransaction\u201d) by Bitfarms Ltd. (\u201cBitfarms\u201d\nor the \u201cCompany\u201d) as well as all other applicable regulatory approvals, closing of the Transaction on a timely basis and on\nthe terms as announced, the benefits of the Transaction, the ability to gain access to additional electrical power and grow the hashrate\nof the Stronghold business, performance of the plants and equipment upgrades and the impact on operating capacity including the target\nhashrate to take the Stronghold business to 10 EH/s in 2025, to increase the Bitfarms energy portfolio to 950 MW by year-end 2025 and\nmulti-year expansion capacity up to 1.6 GW, the opportunities to leverage Bitfarms\u2019 proven expertise to successfully enhance energy\nefficiency and hashrate, reclamation and environmental benefits in general, the synergies of the combined business, carbon capture potential,\nhashrate growth in general, energy efficiency and cost savings in general, and the benefits of the growth strategy including to merge\nHPC / AI with Bitcoin mining operations and other statements regarding future plans and objectives of the Company are forward-looking\ninformation. Any statements that involve discussions with respect to predictions, expectations, beliefs, plans, projections, objectives,\nassumptions, future events or performance (often but not always using phrases such as \u201cexpects\u201d, or \u201cdoes not expect\u201d,\n\u201cis expected\u201d, \u201canticipates\u201d or \u201cdoes not anticipate\u201d, \u201cplans\u201d, \u201cbudget\u201d,\n\u201cscheduled\u201d, \u201cforecasts\u201d, \u201cestimates\u201d, \u201cprospects\u201d, \u201cbelieves\u201d or \u201cintends\u201d\nor variations of such words and phrases or stating that certain actions, events or results \u201cmay\u201d or \u201ccould\u201d, \u201cwould\u201d,",
+    "PR-2": "\u201cmight\u201d or \u201cwill\u201d be taken to occur or be achieved) are not statements of historical fact and may be forward-looking\ninformation.\n\nThis forward-looking information is based on assumptions and estimates\nof management of the Company at the time they were made, and involves known and unknown risks, uncertainties and other factors which may\ncause the actual results, performance, or achievements of the Company to be materially different from any future results, performance\nor achievements expressed or implied by such forward-looking information. Such factors include, among others, risks relating to: receipt\nof the approval of the shareholders of Stronghold and the Toronto Stock Exchange for the Transaction as well as other applicable regulatory\napprovals; that the Transaction may not close within the timeframe anticipated or at all or may not close on the terms and conditions\ncurrently anticipated by the Company for a number of reasons including, without limitation, as a result of a failure to satisfy the conditions\nto closing of the Transaction; the inability of the Company to operate the plants as anticipated following consummation of the Transaction;\nfailure of the equipment upgrades to be installed and operated as planned; the availability of additional power may not occur as currently\nplanned, or at all; expansion may not materialize as currently anticipated, or at all; the power purchase agreements and economics thereof\nmay not be as advantageous as expected; potential environmental cost and regulatory penalties due to the operation of the Stronghold plants\nwhich entail environmental risk and certain additional risk factors particular to the business of Stronghold including, land reclamation\nrequirements may be burdensome and expensive, changes in tax credits related to coal refuse power generation could have a material adverse\neffect on the business, financial condition, results of operations and future development efforts, competition in power markets may have\na material adverse effect on the results of operations, cash flows and the market value of the assets, the business is subject to substantial\nenergy regulation and may be adversely affected by legislative or regulatory changes, as well as liability under, or any future inability\nto comply with, existing or future energy regulations or requirements, the operations are subject to a number of risks arising out of",
+    "PR-3": "the threat of climate change, and environmental laws, energy transitions policies and initiatives and regulations relating to emissions\nand coal residue management, which could result in increased operating and capital costs and reduce the extent of business activities,\noperation of power generation facilities involves significant risks and hazards customary to the power industry that could have a material\nadverse effect on our revenues and results of operations, and there may not have adequate insurance to cover these risks and hazards,\nemployees, contractors, customers and the general public may be exposed to a risk of injury due to the nature of the operations, limited\nexperience with carbon capture programs and initiatives and dependence on third-parties, including consultants, contractors and suppliers\nto develop and advance carbon capture programs and initiatives, and failure to properly manage these relationships, or the failure of\nthese consultants, contractors and suppliers to perform as expected, could have a material adverse effect on the business, prospects or\noperations; the digital currency market; the ability to successfully mine digital currency; revenue may not increase as currently anticipated,\nor at all; it may not be possible to profitably liquidate the current digital currency inventory, or at all; a decline in digital currency\nprices may have a significant negative impact on operations; an increase in network difficulty may have a significant negative impact\non operations; the volatility of digital currency prices; the anticipated growth and sustainability of hydroelectricity for the purposes\nof cryptocurrency mining in the applicable jurisdictions; the inability to maintain reliable and economical sources of power to operate\ncryptocurrency mining assets; the risks of an increase in electricity costs, cost of natural gas, changes in currency exchange rates,\nenergy curtailment or regulatory changes in the energy regimes in the jurisdictions in which the Company operates and the potential adverse\nimpact on profitability; future capital needs and the ability to complete current and future financings, including the Company\u2019s\nability to utilize an at-the-market offering program (the \u201cATM Program\u201d) and the prices at which securities may be sold in\nthe ATM Program, as well as capital market conditions in general; share dilution resulting from the ATM Program and from other equity",
+    "PR-4": "issuances; volatile securities markets impacting security pricing unrelated to operating performance; the risk that a material weakness\nin internal control over financial reporting could result in a misstatement of the Company\u2019s financial position that may lead to\na material misstatement of the annual or interim consolidated financial statements if not prevented or detected on a timely basis; historical\nprices of digital currencies and the ability to mine digital currencies that will be consistent with historical prices; and the adoption\nor expansion of any regulation or law that will prevent Bitfarms from operating its business, or make it more costly to do so. For further\ninformation concerning these and other risks and uncertainties, refer to the Company\u2019s filings on www.sedarplus.ca (which are also\navailable on the website of the U.S. Securities and Exchange Commission (the \u201cSEC\") at www.sec.gov), including the MD&A\nfor the year-ended December 31, 2023, filed on March 7, 2024 and the MD&A for the three and six months ended June 30, 2024 filed on\nAugust 8, 2024. Although the Company has attempted to identify important factors that could cause actual results to differ materially\nfrom those expressed in forward-looking statements, there may be other factors that cause results not to be as anticipated, estimated\nor intended, including factors that are currently unknown to or deemed immaterial by the Company. There can be no assurance that such\nstatements will prove to be accurate as actual results and future events could differ materially from those anticipated in such statements.\nAccordingly, readers should not place undue reliance on any forward-looking information. The Company undertakes no obligation to revise\nor update any forward-looking information other than as required by law.\n\n2\n\nAdditional Information about the Merger and\nWhere to Find It\n\nThis communication relates to a proposed merger\nbetween Stronghold and Bitfarms. In connection with the proposed merger, Bitfarms intends to file with the SEC a registration statement\non Form F-4, which will include a proxy statement of Stronghold that also constitutes a prospectus of Bitfarms. After the registration\nstatement is declared effective, Stronghold will mail the proxy statement/prospectus to its shareholders. This communication is not a\nsubstitute for the registration statement, the proxy statement/prospectus or any other relevant documents Bitfarms and Stronghold has",
+    "PR-5": "filed or will file with the SEC. Investors are urged to read the proxy statement/prospectus (including all amendments and supplements\nthereto) and other relevant documents filed with the SEC carefully and in their entirety if and when they become available because they\nwill contain important information about the proposed merger and related matters.\n\nInvestors may obtain free copies of the registration\nstatement, the proxy statement/prospectus and other relevant documents filed by Bitfarms and Stronghold with the SEC, when they become\navailable, through the website maintained by the SEC at www sec.gov. Copies of the documents may also be obtained for free from Bitfarms\nby contacting Bitfarms' Investor Relations Department at investors@bitfarms.com and from Stronghold by contacting Stronghold's Investor\nRelations Department at SDIG@gateway-grp.com.\n\nNo Offer or Solicitation\n\nThis communication is not intended to and does\nnot constitute an offer to sell or the solicitation of an offer to buy, sell or solicit any securities or any proxy, vote or approval,\nnor shall there be any sale of securities in any jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration\nor qualification under the securities laws of any such jurisdiction. No offer of securities shall be deemed to be made except by means\nof a prospectus meeting the requirements of Section 10 of the Securities Act of 1933, as amended.\n\nParticipants in Solicitation Relating to the\nMerger\n\nBitfarms, Stronghold, their respective directors\nand certain of their respective executive officers may be deemed to be participants in the solicitation of proxies from Stronghold's shareholders\nin respect of the proposed merger. Information regarding Bitfarms\u2019 directors and executive officers can be found in Bitfarms\u2019\nannual information form for the year ended December 31, 2023, filed on March 7, 2024, as well as its other filings with the SEC. Information\nregarding Stronghold\u2019s directors and executive officers can be found in Stronghold\u2019s proxy statement for its 2024 annual meeting\nof stockholders, filed with the SEC on April 29, 2024, and supplemented on June 7, 2024, and in its Form 10-K for the year ended December\n31, 2023, filed with the SEC on March 8, 2024. This communication may be deemed to be solicitation material in respect of the proposed\nmerger. Additional information regarding the interests of such potential participants, including their respective interests by security",
+    "PR-6": "holdings or otherwise, will be set forth in the proxy statement/prospectus and other relevant documents filed with the SEC in connection\nwith the proposed merger if and when they become available. These documents are available free of charge on the SEC\u2019s website and\nfrom Bitfarms and Stronghold using the sources indicated above.\n\n3"
+   },
+   "note_text": null,
+   "usage": {
+    "llm_calls": 2,
+    "input_tokens": 8186,
+    "output_tokens": 2490,
+    "cache_read_tokens": 1301,
+    "cost_usd": 0.002118,
+    "llm_seconds": 13.36,
+    "cached_calls": 0,
+    "wall_seconds": 13.4
+   }
+  },
+  {
+   "accession": "0001213900-24-071929",
+   "form": "425",
+   "filing_date": "2024-08-22",
+   "acceptance": "2024-08-22T21:25:02.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024071929/0001213900-24-071929-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_002.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_003.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "announcement"
+    ],
+    "summary": "Bitfarms filed its Rule 425 communication on the announcement date, presenting its proposed acquisition of Stronghold Digital Mining, which is subject to Stronghold shareholder approval and other regulatory approvals.",
+    "evidence": "receipt of the approval of the shareholders of Stronghold Digital Mining, Inc. (\u201cStronghold\u201d) for the proposed acquisition (the \u201cTransaction\u201d) by Bitfarms Ltd.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3505,
+    "output_tokens": 819,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000774,
+    "llm_seconds": 5.26,
+    "cached_calls": 0,
+    "wall_seconds": 5.28
+   }
+  },
+  {
+   "accession": "0001856028-24-000048",
+   "form": "4",
+   "filing_date": "2024-08-23",
+   "acceptance": "2024-08-23T20:21:52.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000048/0001856028-24-000048-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000935836-24-000547",
+   "form": "3",
+   "filing_date": "2024-08-23",
+   "acceptance": "2024-08-23T20:30:15.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000093583624000547/0000935836-24-000547-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 3: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000935836-24-000548",
+   "form": "4",
+   "filing_date": "2024-08-23",
+   "acceptance": "2024-08-23T20:31:16.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000093583624000548/0000935836-24-000548-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000935836-24-000549",
+   "form": "SC 13G",
+   "filing_date": "2024-08-23",
+   "acceptance": "2024-08-23T20:32:22.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000093583624000549/0000935836-24-000549-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SC 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-072302",
+   "form": "425",
+   "filing_date": "2024-08-26",
+   "acceptance": "2024-08-23T22:10:53.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024072302/0001213900-24-072302-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_002.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Bitfarms' Rule 425 filing contains only its August 23, 2024 social media communication about the Stronghold acquisition, mostly boilerplate forward-looking statements and previously announced deal benefits, with no new terms, approvals, votes, or other deal developments.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3504,
+    "output_tokens": 512,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000621,
+    "llm_seconds": 4.0,
+    "cached_calls": 0,
+    "wall_seconds": 4.02
+   }
+  },
+  {
+   "accession": "0001213900-24-072303",
+   "form": "425",
+   "filing_date": "2024-08-26",
+   "acceptance": "2024-08-23T22:11:52.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024072303/0001213900-24-072303-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Bitfarms' CEO discusses the already-announced Stronghold deal's strategic rationale, U.S. power exposure and hash-cost benefits, but the excerpt discloses no new deal terms, approvals, votes, amendments or other deal-status changes.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3809,
+    "output_tokens": 374,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00059,
+    "llm_seconds": 3.82,
+    "cached_calls": 0,
+    "wall_seconds": 3.84
+   }
+  },
+  {
+   "accession": "0001213900-24-072304",
+   "form": "425",
+   "filing_date": "2024-08-26",
+   "acceptance": "2024-08-23T22:12:57.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024072304/0001213900-24-072304-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_002.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_003.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing is a Bitfarms employee newsletter filed under Rule 425 that repeats previously announced Stronghold transaction terms and forward-looking risk language, and reports no new deal event such as a vote result, approval, amendment, or delay.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3499,
+    "output_tokens": 323,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000526,
+    "llm_seconds": 3.07,
+    "cached_calls": 0,
+    "wall_seconds": 3.09
+   }
+  },
+  {
+   "accession": "0001140361-24-038430",
+   "form": "SC 13D/A",
+   "filing_date": "2024-08-23",
+   "acceptance": "2024-08-24T00:35:14.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124038430/0001140361-24-038430-index.htm",
+   "filed_by": [
+    "Q Power LLC"
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.F",
+     "filename": "ef20034735_ex99-f.htm",
+     "description": "EXHIBIT F"
+    },
+    {
+     "type": "EX-99.G",
+     "filename": "ef20034735_ex99-g.htm",
+     "description": "EXHIBIT G"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Q Power LLC's Amendment No. 2 to Schedule 13D reports its holdings in Stronghold and attaches the Bitfarms merger agreement and a voting agreement, both dated August 21, 2024. This is a holder report that repeats deal terms already announced on August 22, 2024, and it reports no new deal event.",
+    "evidence": "Each Holder hereby irrevocably and unconditionally agrees that, from the date of this Agreement and until the Expiration Time (as defined in Article V)",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 8059,
+    "output_tokens": 1016,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.001442,
+    "llm_seconds": 6.45,
+    "cached_calls": 0,
+    "wall_seconds": 6.47
+   }
+  },
+  {
+   "accession": "0001213900-24-073506",
+   "form": "425",
+   "filing_date": "2024-08-29",
+   "acceptance": "2024-08-29T01:57:04.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024073506/0001213900-24-073506-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_002.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The visible text is a Rule 425 cover page and forward-looking-statements boilerplate for Bitfarms' Aug 28, 2024 social-media communication about the Stronghold deal. It refers to the pending Stronghold shareholder approval as a future event and reports no vote result, new terms, or other deal milestone, and the excerpt is truncated before any substantive content.",
+    "evidence": "The statements and information in this communication regarding receipt of the approval of the shareholders of Stronghold Digital Mining, Inc. (\u201cStronghold\u201d) for the proposed acquisition",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3505,
+    "output_tokens": 929,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000829,
+    "llm_seconds": 5.86,
+    "cached_calls": 0,
+    "wall_seconds": 5.88
+   }
+  },
+  {
+   "accession": "0001213900-24-073508",
+   "form": "425",
+   "filing_date": "2024-08-29",
+   "acceptance": "2024-08-29T01:58:20.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024073508/0001213900-24-073508-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "A Bitfarms CEO interview reprinted in a Rule 425 filing repeats the announced terms (about $125M in stock, about $50M of debt, Q1 closing after regulatory approval) and gives strategic rationale, adding no new deal terms, timing, or status changes.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3722,
+    "output_tokens": 538,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000661,
+    "llm_seconds": 4.28,
+    "cached_calls": 0,
+    "wall_seconds": 4.29
+   }
+  },
+  {
+   "accession": "0001213900-24-075301",
+   "form": "425",
+   "filing_date": "2024-09-04",
+   "acceptance": "2024-09-04T01:39:45.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024075301/0001213900-24-075301-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Bitfarms' August 2024 monthly production report, filed under Rule 425, repeats the already-announced Stronghold acquisition and reports no new deal terms, approvals, timing or status change, so it is routine operational news rather than a material deal event.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4195,
+    "output_tokens": 684,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000793,
+    "llm_seconds": 5.0,
+    "cached_calls": 0,
+    "wall_seconds": 5.01
+   }
+  },
+  {
+   "accession": "0001213900-24-075302",
+   "form": "425",
+   "filing_date": "2024-09-04",
+   "acceptance": "2024-09-04T01:40:20.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024075302/0001213900-24-075302-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_002.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 425 excerpt is Bitfarms' standard forward-looking-statements legend for the Stronghold transaction. It mentions the pending shareholder approval and regulatory approvals only as anticipated items and reports no new vote, approval, amendment, price change or other deal event.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3504,
+    "output_tokens": 391,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00056,
+    "llm_seconds": 3.64,
+    "cached_calls": 0,
+    "wall_seconds": 3.66
+   }
+  },
+  {
+   "accession": "0001628280-24-039226",
+   "form": "8-K",
+   "filing_date": "2024-09-04",
+   "acceptance": "2024-09-04T12:00:43.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000162828024039226/0001628280-24-039226-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "sdigaugust2024bitcoinminin.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "sdig-20240904.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "sdig-20240904_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "sdig-20240904_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_0.jpg",
+     "description": ""
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001628280-24-039226-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "sdig-20240904_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "7.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The 8-K furnishes a monthly August 2024 Bitcoin mining operational update; it does not mention the Bitfarms merger, its terms, or any approval, vote, or amendment.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3504,
+    "output_tokens": 155,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000442,
+    "llm_seconds": 2.16,
+    "cached_calls": 0,
+    "wall_seconds": 2.18
+   }
+  },
+  {
+   "accession": "0001213900-24-075638",
+   "form": "425",
+   "filing_date": "2024-09-04",
+   "acceptance": "2024-09-04T21:02:05.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024075638/0001213900-24-075638-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Bitfarms' press release responds to Riot's amended requisition for a Bitfarms special meeting and restates the Stronghold acquisition rationale and capacity figures without changing any deal terms, timing, approvals or status.",
+    "evidence": "Our recent proposed acquisition of Stronghold is consistent with our strategy to diversify our access to power and also rebalances our energy portfolio towards the U.S.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3801,
+    "output_tokens": 667,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000735,
+    "llm_seconds": 4.91,
+    "cached_calls": 0,
+    "wall_seconds": 4.94
+   }
+  },
+  {
+   "accession": "0001213900-24-076200",
+   "form": "425",
+   "filing_date": "2024-09-05",
+   "acceptance": "2024-09-05T21:29:23.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024076200/0001213900-24-076200-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_002.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_003.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_004.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The filing re-posts a podcast transcript in which commentators discuss the already-announced Bitfarms-Stronghold share swap and the $125M price plus $50M debt purchase, with no new terms, vote date, approvals, or other deal milestone from either company.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3627,
+    "output_tokens": 660,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00071,
+    "llm_seconds": 5.01,
+    "cached_calls": 0,
+    "wall_seconds": 5.02
+   }
+  },
+  {
+   "accession": "0001140361-24-040729",
+   "form": "CORRESP",
+   "filing_date": "2024-09-10",
+   "acceptance": "2024-09-10T20:26:51.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124040729/0001140361-24-040729-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form CORRESP: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-24-077856",
+   "form": "425",
+   "filing_date": "2024-09-12",
+   "acceptance": "2024-09-12T01:47:00.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024077856/0001213900-24-077856-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Bitfarms' CEO, in a conference transcript filed under Rule 425, restates the previously announced Stronghold deal terms (all-stock, two Pennsylvania power plants, expected Q1 closing) and adds growth commentary, with no new terms, approvals, votes, or other deal-changing events.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3680,
+    "output_tokens": 607,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00069,
+    "llm_seconds": 4.62,
+    "cached_calls": 0,
+    "wall_seconds": 4.63
+   }
+  },
+  {
+   "accession": "0001140361-24-041065",
+   "form": "8-K",
+   "filing_date": "2024-09-13",
+   "acceptance": "2024-09-13T20:30:19.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124041065/0001140361-24-041065-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-10.1",
+     "filename": "ef20035878_ex10-1.htm",
+     "description": "EXHIBIT 10.1"
+    },
+    {
+     "type": "EX-10.2",
+     "filename": "ef20035878_ex10-2.htm",
+     "description": "EXHIBIT 10.2"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "sdig-20240912.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "sdig-20240912_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "sdig-20240912_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-041065-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20035878_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "agreement amendment",
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "offer_price_per_share": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "cash_per_share": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "exchange_ratio": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "consideration_type": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "outside_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "target_termination_fee_usd": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "reverse_termination_fee_usd": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 8
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "agreement_amendment",
+     "other"
+    ],
+    "summary": "Stronghold and Bitfarms amended the merger agreement to add a $5.0 million Parent Termination Fee offset tied to a Bitfarms hosting agreement, and to require Bitfarms' consent for at-the-market equity issuances.",
+    "evidence": "The Merger Agreement Amendment revised the Merger Agreement to provide for the Parent Termination Fee Offset, require the consent of Bitfarms for any issuances of equity interests of the Company pursuant its at-the-market offering program",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 57083,
+    "output_tokens": 2526,
+    "cache_read_tokens": 39717,
+    "cost_usd": 0.003832,
+    "llm_seconds": 24.46,
+    "cached_calls": 0,
+    "wall_seconds": 25.09
+   }
+  },
+  {
+   "accession": "0001140361-24-041066",
+   "form": "425",
+   "filing_date": "2024-09-13",
+   "acceptance": "2024-09-13T20:32:02.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124041066/0001140361-24-041066-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-10.1",
+     "filename": "ef20035878_ex10-1.htm",
+     "description": "EXHIBIT 10.1"
+    },
+    {
+     "type": "EX-10.2",
+     "filename": "ef20035878_ex10-2.htm",
+     "description": "EXHIBIT 10.2"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4033,
+    "output_tokens": 803,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000832,
+    "llm_seconds": 4.46,
+    "cached_calls": 0,
+    "wall_seconds": 4.48
+   }
+  },
+  {
+   "accession": "0001950047-24-007218",
+   "form": "144",
+   "filing_date": "2024-09-18",
+   "acceptance": "2024-09-18T20:36:01.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000195004724007218/0001950047-24-007218-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001950047-24-007235",
+   "form": "144",
+   "filing_date": "2024-09-18",
+   "acceptance": "2024-09-18T20:41:43.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000195004724007235/0001950047-24-007235-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000000000-24-010619",
+   "form": "UPLOAD",
+   "filing_date": "2024-09-19",
+   "acceptance": "2024-09-19T17:36:08.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000000000024010619/0000000000-24-010619-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000050",
+   "form": "4",
+   "filing_date": "2024-09-19",
+   "acceptance": "2024-09-19T20:35:22.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000050/0001856028-24-000050-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000051",
+   "form": "4",
+   "filing_date": "2024-09-19",
+   "acceptance": "2024-09-19T20:35:33.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000051/0001856028-24-000051-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000052",
+   "form": "4",
+   "filing_date": "2024-09-19",
+   "acceptance": "2024-09-19T20:35:45.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000052/0001856028-24-000052-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000053",
+   "form": "4",
+   "filing_date": "2024-09-19",
+   "acceptance": "2024-09-19T20:35:56.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000053/0001856028-24-000053-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-041847",
+   "form": "CORRESP",
+   "filing_date": "2024-09-25",
+   "acceptance": "2024-09-25T13:43:14.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124041847/0001140361-24-041847-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form CORRESP: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-042203",
+   "form": "425",
+   "filing_date": "2024-09-27",
+   "acceptance": "2024-09-27T20:30:33.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124042203/0001140361-24-042203-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "A Stronghold HR message to employees announces October integration site visits by Bitfarms team members, which is a routine employee communication with no new deal terms, approvals, or timing changes.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 1201,
+    "output_tokens": 179,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000166,
+    "llm_seconds": 3.12,
+    "cached_calls": 0,
+    "wall_seconds": 3.14
+   }
+  },
+  {
+   "accession": "0001213900-24-082876",
+   "form": "425",
+   "filing_date": "2024-09-30",
+   "acceptance": "2024-09-28T01:58:12.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024082876/0001213900-24-082876-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_002.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image_003.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "The Form 425 re-files a September 26, 2024 CEO interview in which Bitfarms' CEO describes the rationale for acquiring Stronghold; it reports no new terms, amendment, approval, vote, or other deal event.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3597,
+    "output_tokens": 393,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000573,
+    "llm_seconds": 3.52,
+    "cached_calls": 0,
+    "wall_seconds": 3.54
+   }
+  },
+  {
+   "accession": "0001950047-24-007655",
+   "form": "144",
+   "filing_date": "2024-10-10",
+   "acceptance": "2024-10-10T20:16:28.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000195004724007655/0001950047-24-007655-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000054",
+   "form": "4",
+   "filing_date": "2024-10-10",
+   "acceptance": "2024-10-10T22:09:29.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000054/0001856028-24-000054-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000055",
+   "form": "4",
+   "filing_date": "2024-10-11",
+   "acceptance": "2024-10-11T20:12:28.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000055/0001856028-24-000055-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000056",
+   "form": "4",
+   "filing_date": "2024-10-11",
+   "acceptance": "2024-10-11T20:12:38.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000056/0001856028-24-000056-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000057",
+   "form": "4",
+   "filing_date": "2024-10-11",
+   "acceptance": "2024-10-11T20:12:47.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000057/0001856028-24-000057-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000058",
+   "form": "4",
+   "filing_date": "2024-10-11",
+   "acceptance": "2024-10-11T20:12:57.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000058/0001856028-24-000058-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000059",
+   "form": "4",
+   "filing_date": "2024-10-11",
+   "acceptance": "2024-10-11T20:13:07.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000059/0001856028-24-000059-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000060",
+   "form": "4",
+   "filing_date": "2024-10-11",
+   "acceptance": "2024-10-11T20:13:18.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000060/0001856028-24-000060-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000000000-24-011735",
+   "form": "UPLOAD",
+   "filing_date": "2024-10-18",
+   "acceptance": "2024-10-18T19:36:10.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000000000024011735/0000000000-24-011735-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-044279",
+   "form": "8-K",
+   "filing_date": "2024-10-25",
+   "acceptance": "2024-10-25T20:30:29.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124044279/0001140361-24-044279-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "ef20037711_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "sdig-20241021.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "sdig-20241021_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "sdig-20241021_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "image0.jpg",
+     "description": ""
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-044279-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20037711_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Stronghold announces that CFO Matthew Smith will resign effective November 15, 2024, and leave the board, with no mention of the Bitfarms acquisition or any change to its terms or status.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5050,
+    "output_tokens": 209,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000663,
+    "llm_seconds": 4.99,
+    "cached_calls": 0,
+    "wall_seconds": 5.0
+   }
+  },
+  {
+   "accession": "0001140361-24-044443",
+   "form": "CORRESP",
+   "filing_date": "2024-10-28",
+   "acceptance": "2024-10-28T21:10:58.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124044443/0001140361-24-044443-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form CORRESP: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001950047-24-007927",
+   "form": "144",
+   "filing_date": "2024-10-29",
+   "acceptance": "2024-10-29T20:14:44.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000195004724007927/0001950047-24-007927-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000061",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T20:32:17.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000061/0001856028-24-000061-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000062",
+   "form": "4",
+   "filing_date": "2024-10-30",
+   "acceptance": "2024-10-30T20:32:29.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000062/0001856028-24-000062-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-044717",
+   "form": "8-K",
+   "filing_date": "2024-10-31",
+   "acceptance": "2024-10-31T12:53:31.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124044717/0001140361-24-044717-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-10.1",
+     "filename": "ef20037928_ex10-1.htm",
+     "description": "EXHIBIT 10.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "sdig-20241029.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "sdig-20241029_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "sdig-20241029_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-044717-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20037928_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Stronghold's subsidiary signed a hosting agreement with Bitfarms' subsidiary Backbone Mining Solutions, with a $7.8M refundable deposit, during the pendency of the merger. It is a side commercial arrangement and does not change the merger's terms.",
+    "evidence": "entered into a Hosting Agreement (the \u201cHosting Agreement\u201d) with Backbone Mining Solutions LLC (\u201cBMS\u201d), a Delaware limited liability company and a subsidiary of Bitfarms Ltd.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 29785,
+    "output_tokens": 1720,
+    "cache_read_tokens": 17826,
+    "cost_usd": 0.002533,
+    "llm_seconds": 16.75,
+    "cached_calls": 0,
+    "wall_seconds": 17.5
+   }
+  },
+  {
+   "accession": "0001140361-24-044720",
+   "form": "425",
+   "filing_date": "2024-10-31",
+   "acceptance": "2024-10-31T13:00:06.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124044720/0001140361-24-044720-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Stronghold's Rule 425 filing reports a commercial Hosting Agreement, entered on October 29, 2024, between a Stronghold subsidiary and a Bitfarms subsidiary, under which Bitfarms' subsidiary places about 10,000 miners at Stronghold's facilities for a fee; it does not change the merger's price, terms, approvals, vote, financing, timing or closing.",
+    "evidence": "pursuant to which BMS will deliver approximately 10,000 Bitmain T21 or similar miners owned by BMS (the \u201cBMS Miners\u201d) to the Company\u2019s mining facilities",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3909,
+    "output_tokens": 979,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000905,
+    "llm_seconds": 5.94,
+    "cached_calls": 0,
+    "wall_seconds": 5.99
+   }
+  },
+  {
+   "accession": "0001213900-24-093686",
+   "form": "425",
+   "filing_date": "2024-11-04",
+   "acceptance": "2024-11-02T00:55:04.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390024093686/0001213900-24-093686-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Bitfarms, the buyer, announces a second commercial miner-hosting agreement with Stronghold's subsidiary at Scrubgrass, Pennsylvania, and reaffirms it expects to complete the acquisition. The release does not change the deal price, terms, timing, approvals, or conditions.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3770,
+    "output_tokens": 523,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00066,
+    "llm_seconds": 4.21,
+    "cached_calls": 0,
+    "wall_seconds": 4.24
+   }
+  },
+  {
+   "accession": "0001140361-24-045858",
+   "form": "CORRESP",
+   "filing_date": "2024-11-08",
+   "acceptance": "2024-11-08T21:22:48.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124045858/0001140361-24-045858-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form CORRESP: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-24-047435",
+   "form": "8-K",
+   "filing_date": "2024-11-13",
+   "acceptance": "2024-11-13T13:14:03.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000162828024047435/0001628280-24-047435-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "earningspressreleaseq32024.htm",
+     "description": "EX-99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "sdig-20241113.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "sdig-20241113_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "sdig-20241113_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "sdiglogo-epr.jpg",
+     "description": ""
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001628280-24-047435-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "sdig-20241113_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "This Q3 2024 earnings release from the target restates the previously announced Bitfarms merger terms and expected Q1 2025 closing, and describes Bitfarms hosting agreements that do not change the deal's terms or status.",
+    "evidence": "The Merger Agreement has been unanimously approved by the Boards of Directors of both companies and is expected to close in the first quarter of 2025",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3659,
+    "output_tokens": 907,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000838,
+    "llm_seconds": 11.47,
+    "cached_calls": 0,
+    "wall_seconds": 11.49
+   }
+  },
+  {
+   "accession": "0000935836-24-000656",
+   "form": "SC 13G/A",
+   "filing_date": "2024-11-13",
+   "acceptance": "2024-11-13T18:17:45.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000093583624000656/0000935836-24-000656-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SC 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-24-047680",
+   "form": "10-Q",
+   "filing_date": "2024-11-13",
+   "acceptance": "2024-11-13T22:28:45.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000162828024047680/0001628280-24-047680-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000921895-24-002687",
+   "form": "SC 13G/A",
+   "filing_date": "2024-11-14",
+   "acceptance": "2024-11-14T17:43:55.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000092189524002687/0000921895-24-002687-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SC 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001172661-24-005253",
+   "form": "SC 13G/A",
+   "filing_date": "2024-11-14",
+   "acceptance": "2024-11-14T21:30:22.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000117266124005253/0001172661-24-005253-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SC 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001628280-24-051214",
+   "form": "10-Q/A",
+   "filing_date": "2024-12-13",
+   "acceptance": "2024-12-13T21:51:52.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000162828024051214/0001628280-24-051214-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 10-Q/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-24-049546",
+   "form": "8-K",
+   "filing_date": "2024-12-13",
+   "acceptance": "2024-12-13T22:16:31.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124049546/0001140361-24-049546-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-101.SCH",
+     "filename": "sdig-20241210.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "sdig-20241210_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "sdig-20241210_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-24-049546-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20040060_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "4.02",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Stronghold restates its unaudited Q3 2024 Form 10-Q financials after the SEC disagreed with its materiality assessment, and reports a material weakness in internal control. The filing does not mention the Bitfarms merger's terms, timing, approvals, or any deal-related effect beyond standard forward-looking-statement boilerplate.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3858,
+    "output_tokens": 1110,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000964,
+    "llm_seconds": 8.16,
+    "cached_calls": 0,
+    "wall_seconds": 8.18
+   }
+  },
+  {
+   "accession": "0001140361-24-049547",
+   "form": "425",
+   "filing_date": "2024-12-13",
+   "acceptance": "2024-12-13T22:17:46.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036124049547/0001140361-24-049547-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Stronghold, filed under Rule 425 in the deal context, discloses non-reliance on its Q3 2024 10-Q because of a revenue-recognition error (a $3.1M revenue reclassification) that the SEC challenged, and reports a material weakness in internal controls. The filing does not change the deal terms, but it is a new target-side disclosure issue that could bear on deal documents and closing risk.",
+    "evidence": "the Company's management, in consultation with its advisors, reevaluated its materiality assessment for the 2024 quarterly periods and concluded that the Original Form 10-Q should no longer be relied upon",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 31132,
+    "output_tokens": 1940,
+    "cache_read_tokens": 19286,
+    "cost_usd": 0.002642,
+    "llm_seconds": 17.74,
+    "cached_calls": 0,
+    "wall_seconds": 18.86
+   }
+  },
+  {
+   "accession": "0000000000-24-013989",
+   "form": "UPLOAD",
+   "filing_date": "2024-12-18",
+   "acceptance": "2024-12-18T20:36:18.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000000000024013989/0000000000-24-013989-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form UPLOAD: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001950047-24-010038",
+   "form": "144",
+   "filing_date": "2024-12-23",
+   "acceptance": "2024-12-23T21:26:07.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000195004724010038/0001950047-24-010038-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-24-000063",
+   "form": "4",
+   "filing_date": "2024-12-26",
+   "acceptance": "2024-12-26T22:06:45.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602824000063/0001856028-24-000063-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001633724-25-000001",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-01-02",
+   "acceptance": "2025-01-02T12:46:40.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000163372425000001/0001633724-25-000001-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-25-000453",
+   "form": "425",
+   "filing_date": "2025-01-02",
+   "acceptance": "2025-01-02T22:28:07.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390025000453/0001213900-25-000453-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Bitfarms' monthly production update for December 2024 says only that the Stronghold acquisition is on track to close in Q1 2025, which repeats the existing timing and adds no new deal terms, status change, or approval.",
+    "evidence": "Acquisition of Stronghold Digital Mining on track to close in Q1 2025",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 4150,
+    "output_tokens": 368,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.00063,
+    "llm_seconds": 3.27,
+    "cached_calls": 0,
+    "wall_seconds": 3.28
+   }
+  },
+  {
+   "accession": "0001950047-25-000198",
+   "form": "144",
+   "filing_date": "2025-01-10",
+   "acceptance": "2025-01-10T21:21:01.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000195004725000198/0001950047-25-000198-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 144: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000001",
+   "form": "4",
+   "filing_date": "2025-01-13",
+   "acceptance": "2025-01-13T21:45:37.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000001/0001856028-25-000001-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000002",
+   "form": "4",
+   "filing_date": "2025-01-13",
+   "acceptance": "2025-01-13T21:45:47.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000002/0001856028-25-000002-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000003",
+   "form": "4",
+   "filing_date": "2025-01-13",
+   "acceptance": "2025-01-13T21:45:56.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000003/0001856028-25-000003-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000004",
+   "form": "4",
+   "filing_date": "2025-01-13",
+   "acceptance": "2025-01-13T21:46:06.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000004/0001856028-25-000004-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000005",
+   "form": "4",
+   "filing_date": "2025-01-13",
+   "acceptance": "2025-01-13T21:46:17.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000005/0001856028-25-000005-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000006",
+   "form": "4",
+   "filing_date": "2025-01-13",
+   "acceptance": "2025-01-13T21:46:26.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000006/0001856028-25-000006-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000007",
+   "form": "4",
+   "filing_date": "2025-01-13",
+   "acceptance": "2025-01-13T21:46:37.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000007/0001856028-25-000007-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000008",
+   "form": "4",
+   "filing_date": "2025-01-14",
+   "acceptance": "2025-01-14T21:26:34.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000008/0001856028-25-000008-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000009",
+   "form": "4/A",
+   "filing_date": "2025-01-14",
+   "acceptance": "2025-01-14T21:26:44.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000009/0001856028-25-000009-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001963860-25-000004",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-01-16",
+   "acceptance": "2025-01-16T15:02:14.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000196386025000004/0001963860-25-000004-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-25-007622",
+   "form": "425",
+   "filing_date": "2025-01-29",
+   "acceptance": "2025-01-28T22:38:53.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390025007622/0001213900-25-007622-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Bitfarms, the buyer, announces a binding LOI to sell its Yguazu, Paraguay site to HIVE. The filing mentions the pending Stronghold acquisition only in passing, with no change to its terms, timing, approvals or conditions.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 3850,
+    "output_tokens": 592,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000704,
+    "llm_seconds": 5.4,
+    "cached_calls": 0,
+    "wall_seconds": 5.42
+   }
+  },
+  {
+   "accession": "0000769993-25-000031",
+   "form": "SCHEDULE 13G",
+   "filing_date": "2025-01-31",
+   "acceptance": "2025-01-31T19:59:03.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000076999325000031/0000769993-25-000031-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-002711",
+   "form": "RW",
+   "filing_date": "2025-01-31",
+   "acceptance": "2025-01-31T21:30:35.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125002711/0001140361-25-002711-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form RW: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0000935836-25-000104",
+   "form": "SCHEDULE 13G/A",
+   "filing_date": "2025-02-05",
+   "acceptance": "2025-02-05T21:07:20.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000093583625000104/0000935836-25-000104-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form SCHEDULE 13G/A: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001856028-25-000010",
+   "form": "4",
+   "filing_date": "2025-02-05",
+   "acceptance": "2025-02-05T21:29:34.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000185602825000010/0001856028-25-000010-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-25-010950",
+   "form": "DEFM14A",
+   "filing_date": "2025-02-06",
+   "acceptance": "2025-02-06T21:30:13.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390025010950/0001213900-25-010950-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "tbitfarms_logo.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tproxy_001.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tproxy_002.jpg",
+     "description": "GRAPHIC"
+    },
+    {
+     "type": "GRAPHIC",
+     "filename": "tstrongghold_logo.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [
+    {
+     "field": "vote_date",
+     "name": "Shareholder meeting",
+     "before": null,
+     "after": "2025-02-27",
+     "quote": "will be held at 10:00 a.m., Eastern Time, on February 27, 2025.",
+     "section": "DEFM14A (main document) PROXY STATEMENT (part 5/374)",
+     "source": {
+      "accession": "0001213900-25-010950",
+      "form": "DEFM14A",
+      "filing_date": "2025-02-06",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "proxy or tender document"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Stronghold files definitive proxy; shareholder meeting set for February 27, 2025",
+     "what_changed": "Stronghold Digital Mining filed its definitive proxy (DEFM14A) on 2025-02-06. It sets the shareholder meeting for 2025-02-27 at 10:00 a.m. Eastern Time; no date had been stated before.",
+     "so_what": "The shareholder vote now has a fixed date, which gives the position a concrete near-term milestone, though FACTS include no updated timing forecast or return figures."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Stronghold Digital Mining, Inc.",
+      "buyer": "Bitfarms Ltd.",
+      "announced": "2024-08-22"
+     },
+     "filing": {
+      "form": "DEFM14A",
+      "filed": "2025-02-06",
+      "filed_by": [
+       "Stronghold Digital Mining, Inc."
+      ]
+     },
+     "events": [
+      "proxy or tender document"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder meeting",
+       "before": "not stated",
+       "after": "2025-02-27",
+       "quote": "will be held at 10:00 a.m., Eastern Time, on February 27, 2025."
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "proxy or tender document"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-02-27",
+      "status": "pass",
+      "section_label": "DEFM14A (main document) PROXY STATEMENT (part 5/374)",
+      "quote": "will be held at 10:00 a.m., Eastern Time, on February 27, 2025.",
+      "reasons": []
+     },
+     "tender_expiration": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 2
+    },
+    "error": null,
+    "passages": {
+     "D1-5": {
+      "label": "DEFM14A (main document) PROXY STATEMENT (part 5/374)",
+      "text": "April 2024\n\n1.3504\n\n1.3821\n\nMarch 2024\n\n1.3471\n\n1.3593\n\nFebruary 2024\n\n1.3404\n\n1.3574\n\nJanuary 2024\n\n1.3316\n\n1.3522\n\nTable of Contents\n\nNOTICE OF SPECIAL MEETING OF COMMON STOCKHOLDERS\nTO BE HELD ON FEBRUARY 27, 2025\n\nTo the Stockholders of Stronghold Digital Mining, Inc.:\n\nA special meeting (the \u201cspecial meeting\u201d) of stockholders of Stronghold Digital Mining, Inc., a Delaware corporation (\u201cStronghold\u201d), will be held at 10:00 a.m., Eastern Time, on February 27, 2025. The special meeting will be a completely virtual meeting, which will be conducted through an audio webcast. You may attend by registering at www.virtualshareholdermeeting.com/SDIG2025SM and following the instructions provided during registration. You may be required to enter the control number included on the proxy card you received or in the instructions that accompanied your proxy materials. The special meeting is being held to consider and vote on a proposal (the \u201cmerger proposal\u201d) to approve and adopt the Agreement and Plan of Merger (the \u201cinitial merger agreement\u201d), dated as of August 21, 2024, which was amended by amendment no. 1 thereto dated as of September 12, 2024 (\u201camendment no. 1,\u201d and together with the initial merger agreement and as may be further amended from time to time, the \u201cmerger agreement\u201d), by and among Stronghold, Bitfarms Ltd., a corporation organized under the Business Corporations Act (Ontario) (\u201cBitfarms\u201d), Backbone Mining Solutions LLC, a Delaware limited liability company and an indirect, wholly-owned subsidiary of Bitfarms (\u201cBMS\u201d) and HPC & AI Megacorp, Inc., a Delaware corporation and a direct, wholly-owned subsidiary of BMS (\u201cMerger Sub\u201d), pursuant to which, among other things, Merger Sub will merge with and into Stronghold, with Stronghold surviving the merger as an indirect, wholly-owned subsidiary of Bitfarms (the \u201cmerger\u201d).\n\nStronghold will transact no other business at the special meeting, except such business as may properly be brought before the special meeting or any adjournments or postponements thereof. A copy of the initial merger agreement is attached as Annex A-1 and a copy of amendment no. 1 is attached as Annex A-2 to the proxy statement/prospectus accompanying this notice. The merger proposal and the related transactions are described in detail in the accompanying proxy statement/prospectus, which you should read before you vote. If the merger proposal is not approved by the affirmative vote of the holders of a majority of the outstanding shares entitled to vote thereon of Stronghold\u2019s Class A common stock, par value $0.0001 per share (\u201cStronghold Class A common stock\u201d) and Stronghold\u2019s Class V common stock, par value $0.0001 per share (\u201cStronghold Class V common stock\u201d and, together with the Stronghold Class A common stock, \u201cStronghold common stock\u201d), voting together as a single class, the merger will not be completed. Abstentions, broker non-votes and the failure to submit a proxy will have the same effect as a vote \u201cAGAINST\u201d the merger proposal.\n"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "proxy_or_tender_document"
+    ],
+    "summary": "Stronghold's definitive proxy statement/prospectus for the stock-for-stock merger with Bitfarms, with a fixed 2.520 Bitfarms share exchange ratio. The implied value fell from about $5.95 at announcement to about $3.53 on January 27, 2025, and stockholders holding about 16.4% have signed a voting agreement.",
+    "evidence": "Stronghold is holding a special meeting of its stockholders (the \u201cspecial meeting\u201d) to vote on the approval and adoption of the merger agreement and the transactions contemplated thereby, including the merger.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 14,
+    "input_tokens": 163580,
+    "output_tokens": 3666,
+    "cache_read_tokens": 137248,
+    "cost_usd": 0.009705,
+    "llm_seconds": 42.15,
+    "cached_calls": 0,
+    "wall_seconds": 78.98
+   }
+  },
+  {
+   "accession": "0001140361-25-005121",
+   "form": "8-K",
+   "filing_date": "2025-02-19",
+   "acceptance": "2025-02-19T21:27:43.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125005121/0001140361-25-005121-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "ef20043951_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "sdig-20250219.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "sdig-20250219_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "sdig-20250219_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-005121-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20043951_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Stronghold announced that ISS and Glass Lewis have each recommended that stockholders vote FOR the Bitfarms merger at the February 27, 2025 special meeting, reducing shareholder-vote risk. The filing does not change deal terms, the meeting date, or any approval status.",
+    "evidence": "the world\u2019s leading independent proxy advisory firms, Institutional Shareholder Services and Glass Lewis & Co., have each recommended that Company stockholders vote \u201cFOR\u201d the pending merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 7,
+    "input_tokens": 47400,
+    "output_tokens": 1662,
+    "cache_read_tokens": 29394,
+    "cost_usd": 0.003375,
+    "llm_seconds": 21.56,
+    "cached_calls": 0,
+    "wall_seconds": 22.96
+   }
+  },
+  {
+   "accession": "0001140361-25-005123",
+   "form": "425",
+   "filing_date": "2025-02-19",
+   "acceptance": "2025-02-19T21:31:51.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125005123/0001140361-25-005123-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "ef20043951_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "other"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "expected_closing": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 0,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {}
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "other"
+    ],
+    "summary": "Stronghold reports that ISS and Glass Lewis both recommend stockholders vote FOR the Bitfarms merger at the special meeting on February 27, 2025, adding proxy-adviser support to the board's unanimous recommendation.",
+    "evidence": "Institutional Shareholder Services (\u201cISS\u201d) and Glass Lewis & Co. (\u201cGlass Lewis\u201d), have each recommended that Stronghold stockholders vote \u201cFOR\u201d the pending merger",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 9,
+    "input_tokens": 77055,
+    "output_tokens": 1938,
+    "cache_read_tokens": 58748,
+    "cost_usd": 0.003845,
+    "llm_seconds": 25.71,
+    "cached_calls": 0,
+    "wall_seconds": 26.56
+   }
+  },
+  {
+   "accession": "0001140361-25-006287",
+   "form": "8-K",
+   "filing_date": "2025-02-27",
+   "acceptance": "2025-02-27T21:28:54.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125006287/0001140361-25-006287-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-99.1",
+     "filename": "ef20044521_ex99-1.htm",
+     "description": "EXHIBIT 99.1"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "sdig-20250227.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "sdig-20250227_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "sdig-20250227_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-006287-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20044521_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "5.07",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "vote_result",
+     "name": "Shareholder vote",
+     "before": null,
+     "after": "approved",
+     "quote": "At the Special Meeting, the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the shares of Stronghold Common Stock outstanding on the record date",
+     "section": "Section 8-K (main document) 8-K (part 2/2)",
+     "source": {
+      "accession": "0001140361-25-006287",
+      "form": "8-K",
+      "filing_date": "2025-02-27",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Stronghold shareholders approve merger with Bitfarms",
+     "what_changed": "Stronghold Digital Mining filed an 8-K on 2025-02-27 reporting that the Merger Agreement Proposal was approved at the Special Meeting. It passed by the affirmative vote of holders of a majority of Stronghold Common Stock outstanding on the record date. Before this filing, the vote result was not stated.",
+     "so_what": "The Stronghold shareholder vote is now done, and FACTS give no updated timing forecast or return figures."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Stronghold Digital Mining, Inc.",
+      "buyer": "Bitfarms Ltd.",
+      "announced": "2024-08-22"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-02-27",
+      "filed_by": [
+       "Stronghold Digital Mining, Inc."
+      ]
+     },
+     "events": [
+      "shareholder vote"
+     ],
+     "changes": [
+      {
+       "field": "Shareholder vote",
+       "before": "not stated",
+       "after": "approved",
+       "quote": "At the Special Meeting, the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the shares of Stronghold Common Stock outstanding on the record date"
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "shareholder vote"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": "2025-02-27",
+      "status": "pass",
+      "section_label": "EX-99.1 EXHIBIT 99.1 (part 1/3)",
+      "quote": "On February 27, 2025, Stronghold held a special meeting of the Company\u2019s stockholders (the \u201cSpecial Meeting\u201d).",
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 2/2)",
+      "quote": "At the Special Meeting, the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the shares of Stronghold Common Stock outstanding on the record date",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 2,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-2": {
+      "label": "Section 8-K (main document) 8-K (part 2/2)",
+      "text": "shares of the Company\u2019s Class A common stock, par value $0.0001 per share, and 2,405,760 shares of Stronghold Class V common stock, par value $0.0001 per share (together, the \u201cStronghold Common Stock\u201d), outstanding and entitled to vote. 9,504,909\nshares of Stronghold Common Stock were represented virtually or by proxy at the Special Meeting, which constituted a quorum to conduct business at the meeting.\n\nAt the Special Meeting, the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the shares of Stronghold Common\nStock outstanding on the record date and entitled to vote thereon.\n\nThe following are the final voting results on the Merger Agreement Proposal, which is more fully described in the Proxy Statement.\n\nFor\n\nAgainst\n\nAbstain\n\nBroker Non-Votes\n\n9,471,349\n\n30,404\n\n3,156\n\nN/A\n\nItem 7.01 \u2013 Regulation FD Disclosure\n\nOn February 27, 2025, the Company issued a press release announcing the results of the Special Meeting. A copy of the press release is furnished\nherewith as Exhibit 99.1 and is incorporated into this Item 7.01 by reference.\n\nIn accordance with General Instruction B.2 of Form 8-K, the information furnished pursuant to this Item 7.01 in this Current Report on Form 8-K,\nincluding Exhibit 99.1, shall not be deemed \u201cfiled\u201d for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to the liability of that section, nor shall it be deemed incorporated by reference in any\nfiling under the Securities Act of 1933, as amended, except as shall be expressly set forth by specific reference in such a filing.\n\nItem 8.01 \u2013 Other Events\n\nWith the approval of the Merger Agreement Proposal, the Company expects the closing of the merger to occur in March 2025, subject to the satisfaction\nor waiver of the remaining conditions to close.\n\n2\n\nItem 9.01 \u2013 Financial Statements and Exhibits\n\n(d)\n\nExhibits.\n\nExhibit Number\n\nDescription\n\n99.1*\n\nPress Release, dated February 27, 2025.\n\n104\n\nCover Page Interactive Data File (embedded within the Inline XBRL document).\n\n*\n\nFurnished herewith.\n\n3\n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the\nundersigned hereunto duly authorized.\n\nSTRONGHOLD DIGITAL MINING, INC.\n\nBy:\n\n/s/ Gregory A. Beard\n\nName:\n\nGregory A. Beard\n\nTitle:\n\nChief Executive Officer and Chairman\n\nDate: February 27, 2025\n\n4"
+     },
+     "D2-1": {
+      "label": "EX-99.1 EXHIBIT 99.1 (part 1/3)",
+      "text": "Exhibit 99.1\n\nStronghold Stockholders Overwhelmingly Approve Merger with Bitfarms\n\nFebruary 27, 2025\n\nNEW YORK, Feb. 27, 2025 (GLOBE NEWSWIRE) -- Stronghold Digital Mining, Inc. (NASDAQ:\nSDIG) (\u201cStronghold\u201d, the \u201cCompany\u201d, or \u201cwe\u201d) today announced that its stockholders have overwhelmingly voted \u201cFOR\u201d the pending merger (the \u201cMerger\u201d)\nbetween Stronghold and Bitfarms Ltd. (NASDAQ/TSX: BITF) (\u201cBitfarms\u201d).\n\n\u201cI'm incredibly proud of what we've accomplished at Stronghold,\u201d said Gregory Beard, Chief Executive Officer and Chairman of Stronghold. \u201cWe are thrilled by the strong\nendorsement from our stockholders, who recognize the significant value and potential of this merger and look forward to the next chapter for our stockholders as a part of Bitfarms.\u201d\n\nOn February 27, 2025, Stronghold held a special meeting of the Company\u2019s stockholders (the \u201cSpecial Meeting\u201d). At the Special Meeting, the Company\u2019s stockholders voted\non and approved a proposal (the \u201cMerger Agreement Proposal\u201d) to approve and adopt the Agreement and Plan of Merger, dated as of August 21, 2024, as amended by Amendment No. 1 to the Agreement and Plan of Merger, dated as of September 12, 2024, by and\namong Bitfarms, Backbone Mining Solutions LLC, a Delaware limited liability company and an indirect, wholly owned subsidiary of Bitfarms (\u201cBMS\u201d), HPC & AI Megacorp, Inc., a Delaware corporation and a direct, wholly owned subsidiary of BMS, and\nthe Company, and the related agreements and transactions. Approximately 99.6% of the votes cast at the Special Meeting \u2013 which is approximately 54.5% of the issued and outstanding shares of Stronghold Class A common stock and Class V common stock,\nvoting together as a single class, entitled to vote at the Special Meeting \u2013 voted to approve the Merger Agreement Proposal.\n\nWith the approval of the Merger Agreement Proposal, the Company expects the closing of the Merger to occur in March 2025, subject to the satisfaction or waiver of the\nremaining conditions to close. A final report on the results of the Special Meeting will be made on a Form 8-K to be filed with the Securities and Exchange Commission (\u201cSEC\u201d).\n\nAbout Stronghold Digital Mining, Inc.\n\nStronghold is a vertically integrated Bitcoin mining company with an emphasis on environmentally beneficial operations. Stronghold houses its miners at its wholly owned\nand operated Scrubgrass and Panther Creek plants, both of which are low-cost, environmentally beneficial coal refuse power generation facilities in Pennsylvania.\n\nForward-Looking Statements\n\nThis communication contains \u201cforward-looking statements\u201d within the meaning of the federal securities laws, including Section 27A of the Securities Act of 1933, as\namended, and Section 21E of the Securities Exchange Act of 1934, as amended. In this context, forward-looking statements often address future business and financial events, conditions, expectations, plans or ambitions, and often contain words such as\n\u201cexpect,\u201d \u201canticipate,\u201d \u201cintend,\u201d \u201cplan,\u201d \u201cbelieve,\u201d \u201cseek,\u201d \u201csee,\u201d \u201cwill,\u201d \u201cwould,\u201d \u201ctarget,\u201d similar expressions, and variations or negatives of these words, but not all forward-looking statements include such words. Forward-looking statements by\ntheir nature address matters that are, to different degrees, uncertain, such as statements about the consummation of the proposed transaction and the anticipated benefits thereof. All such forward-looking statements are based upon current plans,"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote"
+    ],
+    "summary": "Stronghold's stockholders approved the Bitfarms merger agreement at the February 27, 2025 special meeting, with about 99.6% of votes cast in favor, and the company expects closing in March 2025 subject to remaining conditions.",
+    "evidence": "At the Special Meeting, the Merger Agreement Proposal was approved by the affirmative vote of holders of a majority of the shares of Stronghold Common Stock outstanding on the record date and entitled to vote thereon.",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 14876,
+    "output_tokens": 1386,
+    "cache_read_tokens": 6082,
+    "cost_usd": 0.005138,
+    "llm_seconds": 12.99,
+    "cached_calls": 0,
+    "wall_seconds": 13.53
+   }
+  },
+  {
+   "accession": "0001140361-25-006520",
+   "form": "S-8",
+   "filing_date": "2025-02-28",
+   "acceptance": "2025-02-28T21:05:59.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125006520/0001140361-25-006520-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001213900-25-020733",
+   "form": "425",
+   "filing_date": "2025-03-05",
+   "acceptance": "2025-03-05T21:25:33.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000121390025020733/0001213900-25-020733-index.htm",
+   "filed_by": [
+    "Bitfarms Ltd"
+   ],
+   "exhibits": [
+    {
+     "type": "GRAPHIC",
+     "filename": "image_001.jpg",
+     "description": "GRAPHIC"
+    }
+   ],
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "shareholder vote"
+   ],
+   "note": null,
+   "update": {
+    "fields": {
+     "vote_date": {
+      "value": null,
+      "status": "not stated",
+      "section_label": null,
+      "quote": null,
+      "reasons": []
+     },
+     "vote_result": {
+      "value": "approved",
+      "status": "pass",
+      "section_label": "Section 425 (main document) FORM 425 (part 1/5)",
+      "quote": "following the recent successful shareholder vote which Stronghold shareholders voted overwhelmingly in support",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 1
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 425 (main document) FORM 425 (part 1/5)",
+      "text": "FILED\nBY BITFARMS LTD.\n\nPURSUANT\nTO RULE 425 UNDER THE SECURITIES ACT OF 1933\n\nAND\nDEEMED FILED PURSUANT TO RULE 14a-12\n\nUNDER\nTHE SECURITIES EXCHANGE ACT OF 1934\n\nSUBJECT\nCOMPANY: STRONGHOLD DIGITAL MINING, INC.\n\nCOMMISSION\nFILE NO. 001-40931\n\nBitfarms\nProvides February 2025 Production\n\nand Operations Update\n\n-\nOperational hashrate of 16.1 EH/s \u2013\n\n-\nAcquisition of Stronghold Digital Mining & sale of Yguazu site on track for Q1 2025 close \u2013\n\n-Appoints\nCraig Hibbard to SVP of Infrastructure-\n\nThis news\nrelease constitutes a \u201cdesignated news release\u201d for the purposes of the Company\u2019s second amended and restated prospectus\nsupplement dated December 17, 2024, to its short form base shelf prospectus dated November 10, 2023.\n\nToronto,\nOntario (March 3, 2025) - Bitfarms Ltd. (NASDAQ/TSX: BITF), a global Bitcoin and vertically integrated data center company, today\nissued its latest monthly production report. All financial references are in U.S. dollars.\n\nCEO\nBen Gagnon stated, \u201cWe are on track to close our acquisition of Stronghold Digital Mining (\u201cStronghold\u201d) following\nthe recent successful shareholder vote which Stronghold shareholders voted overwhelmingly in support. Combined with the strategic sale\nof our 200 MW Yguazu, Paraguay data center, also on track for a Q1 2025 close, these accretive transactions will improve our energy portfolio\nand transform Bitfarms into a North American energy and compute infrastructure company with lower-cost energy and high-quality assets,\nsuitable for both HPC/AI and Bitcoin mining.\n\n\u201cIn\naddition, I am thrilled to welcome our new SVP of Infrastructure, Craig Hibbard. Craig joins us from Mawson Infrastructure Group where\nhe was Chief Development Officer. He has over 25 years of experience leading large-scale real estate development projects, including\nthe recent rapid design and construction of over 200 MW of digital infrastructure for a U.S. firm specializing in digital assets and\nHPC/AI. Based in Pennsylvania, Craig will play a critical role in managing infrastructure development for our rapidly expanding PJM portfolio\nand advancing our HPC/AI business.\u201d\n\nSVP\nof Global Mining Operations Alex Brammer said, \u201cDuring February we grew our operational hashrate 6% to 16.1 EH/s and grew our average\noperational hashrate 20% to 13.4 EH/s, achieving new all-time highs in three out of four countries. This growth will continue as we deploy\nminers in the U.S. and Argentina and optimize performance across all of our data centers.\u201d\n\nFebruary\n2025 Select Operating Highlights\n\nKey\nPerformance Indicators\nFebruary\n2025\nJanuary\n2025\n\nTotal BTC earned\n213\n201\n\nMonth End Operating EH/s\n16.1\n15.2\n\nBTC/Avg. EH/s\n16\n18\n\nAverage Operating EH/s\n13.4\n11.2\n\nEnergized Capacity (MW)\n437\n437\n\nHydropower (MW)\n256\n256\n\nWatts/Terahash Efficiency (w/TH)\n20\n20\n\nBTC Sold\n75\n42\n\n\u25cf 16.1\nEH/s operational at February 28, 2025, up 6% M/M.\n\n\u25cf 13.4\nEH/s average operational, up 20% M/M.\n\n\u25cf 16\nBTC/average EH/s, 11% lower M/M.\n\n\u25cf 213\nBTC earned, 6% higher M/M.\n\n\u25cf 7.6\nBTC earned daily on average, equal to ~$638,400 per day based on a BTC price of $84,000 at\nFebruary 28, 2025.\n\nFebruary\n2025 Financial Update\n\n\u25cf Sold\n75 of the 213 BTC earned as part of the Company\u2019s regular treasury management practice\nfor total proceeds of $6.5 million.\n\n\u25cf Added\n108 BTC, bringing Treasury to 1,260 BTC, up from 1,152 BTC last month and representing $105.8\nmillion based on the Bitcoin price of $84,000 at February 28, 2025. This includes the transfer"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "shareholder_vote"
+    ],
+    "summary": "Bitfarms' monthly production update, filed under Rule 425, reports that Stronghold shareholders approved the merger by an overwhelming margin and reaffirms a Q1 2025 closing, with no change to terms.",
+    "evidence": "following the recent successful shareholder vote which Stronghold shareholders voted overwhelmingly in support",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 6,
+    "input_tokens": 30908,
+    "output_tokens": 2113,
+    "cache_read_tokens": 19478,
+    "cost_usd": 0.00268,
+    "llm_seconds": 18.51,
+    "cached_calls": 0,
+    "wall_seconds": 19.11
+   }
+  },
+  {
+   "accession": "0001354457-25-000201",
+   "form": "25-NSE",
+   "filing_date": "2025-03-14",
+   "acceptance": "2025-03-14T20:59:11.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000135445725000201/0001354457-25-000201-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "Form 25-NSE: the target's shares are delisted or deregistered.",
+    "by": "rule: delisting / deregistration form",
+    "evidence": null
+   },
+   "position": null,
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009022",
+   "form": "RW",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:05:15.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009022/0001140361-25-009022-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form RW: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009027",
+   "form": "POS AM",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:07:56.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009027/0001140361-25-009027-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009037",
+   "form": "POS AM",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:10:54.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009037/0001140361-25-009037-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009038",
+   "form": "POS AM",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:10:55.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009038/0001140361-25-009038-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009039",
+   "form": "POS AM",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:10:56.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009039/0001140361-25-009039-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form POS AM: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009047",
+   "form": "S-8 POS",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:13:15.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009047/0001140361-25-009047-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009048",
+   "form": "S-8 POS",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:13:16.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009048/0001140361-25-009048-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009049",
+   "form": "S-8 POS",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:13:17.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009049/0001140361-25-009049-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009050",
+   "form": "S-8 POS",
+   "filing_date": "2025-03-17",
+   "acceptance": "2025-03-17T20:13:18.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009050/0001140361-25-009050-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form S-8 POS: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009307",
+   "form": "4",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-18T22:34:38.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009307/0001140361-25-009307-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009308",
+   "form": "4",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-18T22:34:40.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009308/0001140361-25-009308-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009309",
+   "form": "4",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-18T22:34:42.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009309/0001140361-25-009309-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009311",
+   "form": "4",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-18T22:34:42.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009311/0001140361-25-009311-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009310",
+   "form": "4",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-18T22:34:43.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009310/0001140361-25-009310-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009312",
+   "form": "4",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-18T22:34:43.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009312/0001140361-25-009312-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009313",
+   "form": "4",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-18T22:34:45.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009313/0001140361-25-009313-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009314",
+   "form": "4",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-18T22:34:48.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009314/0001140361-25-009314-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form 4: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "9999999995-25-000707",
+   "form": "EFFECT",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-19T04:15:07.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/999999999525000707/9999999995-25-000707-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form EFFECT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "9999999995-25-000708",
+   "form": "EFFECT",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-19T04:15:09.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/999999999525000708/9999999995-25-000708-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form EFFECT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "9999999995-25-000709",
+   "form": "EFFECT",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-19T04:15:10.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/999999999525000709/9999999995-25-000709-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form EFFECT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "9999999995-25-000710",
+   "form": "EFFECT",
+   "filing_date": "2025-03-18",
+   "acceptance": "2025-03-19T04:15:11.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/999999999525000710/9999999995-25-000710-index.htm",
+   "filed_by": null,
+   "exhibits": null,
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Form EFFECT: never deal news (rule).",
+    "by": "rule: form type",
+    "evidence": null
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cost_usd": 0,
+    "llm_seconds": 0,
+    "cached_calls": 0,
+    "wall_seconds": 0.0
+   }
+  },
+  {
+   "accession": "0001140361-25-009524",
+   "form": "SCHEDULE 13D/A",
+   "filing_date": "2025-03-19",
+   "acceptance": "2025-03-20T00:32:29.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009524/0001140361-25-009524-index.htm",
+   "filed_by": [
+    "Q Power LLC"
+   ],
+   "exhibits": [],
+   "items": [],
+   "changes": [],
+   "urgency": "none",
+   "urgency_reasons": [],
+   "note": null,
+   "update": null,
+   "stage_change": null,
+   "triage": {
+    "relevant": false,
+    "events": [],
+    "summary": "Q Power LLC's Schedule 13D/A, filed 2025-03-19 on the target's filing list, is a holder report, which falls under the not-relevant category, and no filing text was provided to show any deal-specific event.",
+    "evidence": null,
+    "by": "model (claude-haiku-5-5)"
+   },
+   "note_text": "no material change",
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 736,
+    "output_tokens": 292,
+    "cache_read_tokens": 636,
+    "cost_usd": 0.000165,
+    "llm_seconds": 3.09,
+    "cached_calls": 0,
+    "wall_seconds": 3.11
+   }
+  },
+  {
+   "accession": "0001140361-25-009694",
+   "form": "8-K",
+   "filing_date": "2025-03-20",
+   "acceptance": "2025-03-20T20:27:30.000Z",
+   "role": "target",
+   "cik": "0001856028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036125009694/0001140361-25-009694-index.htm",
+   "filed_by": [
+    "Stronghold Digital Mining, Inc."
+   ],
+   "exhibits": [
+    {
+     "type": "EX-3.1",
+     "filename": "ef20045926_ex3-1.htm",
+     "description": "EXHIBIT 3.1"
+    },
+    {
+     "type": "EX-3.2",
+     "filename": "ef20045926_ex3-2.htm",
+     "description": "EXHIBIT 3.2"
+    },
+    {
+     "type": "EX-101.SCH",
+     "filename": "sdig-20250314.xsd",
+     "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+    },
+    {
+     "type": "EX-101.LAB",
+     "filename": "sdig-20250314_lab.xml",
+     "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+    },
+    {
+     "type": "EX-101.PRE",
+     "filename": "sdig-20250314_pre.xml",
+     "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+    },
+    {
+     "type": "XML",
+     "filename": "R1.htm",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "EXCEL",
+     "filename": "Financial_Report.xlsx",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "Show.js",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "report.css",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "FilingSummary.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "JSON",
+     "filename": "MetaLinks.json",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "ZIP",
+     "filename": "0001140361-25-009694-xbrl.zip",
+     "description": "IDEA: XBRL DOCUMENT"
+    },
+    {
+     "type": "XML",
+     "filename": "ef20045926_8k_htm.xml",
+     "description": "IDEA: XBRL DOCUMENT"
+    }
+   ],
+   "items": [
+    "1.02",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "9.01"
+   ],
+   "changes": [
+    {
+     "field": "closing_date",
+     "name": "Closing date",
+     "before": null,
+     "after": "2025-03-14",
+     "quote": "on March 14, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a wholly owned, indirect subsidiary of Bitfarms",
+     "section": "Section 8-K (main document) 8-K (part 1/6)",
+     "source": {
+      "accession": "0001140361-25-009694",
+      "form": "8-K",
+      "filing_date": "2025-03-20",
+      "by": "update"
+     }
+    }
+   ],
+   "urgency": "info",
+   "urgency_reasons": [
+    "closing"
+   ],
+   "note": {
+    "prose": {
+     "headline": "Bitfarms completes Stronghold Digital Mining acquisition on March 14, 2025",
+     "what_changed": "Stronghold's 8-K, filed 2025-03-20, says the merger closed on March 14, 2025. Merger Sub merged with and into Stronghold, which survives as a wholly owned, indirect subsidiary of Bitfarms. No closing date was stated before this filing.",
+     "so_what": "The deal is complete, so the position no longer carries deal-completion risk and the spread has been resolved."
+    },
+    "gate": "ship",
+    "problems": [],
+    "model": "claude-sonnet-5-5",
+    "facts": {
+     "deal": {
+      "target": "Stronghold Digital Mining, Inc.",
+      "buyer": "Bitfarms Ltd.",
+      "announced": "2024-08-22"
+     },
+     "filing": {
+      "form": "8-K",
+      "filed": "2025-03-20",
+      "filed_by": [
+       "Stronghold Digital Mining, Inc."
+      ]
+     },
+     "events": [
+      "closing"
+     ],
+     "changes": [
+      {
+       "field": "Closing date",
+       "before": "not stated",
+       "after": "2025-03-14",
+       "quote": "on March 14, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a wholly owned, indirect subsidiary of Bitfarms"
+      }
+     ],
+     "before": null,
+     "after": null,
+     "urgency": "info",
+     "urgency_reasons": [
+      "closing"
+     ]
+    }
+   },
+   "update": {
+    "fields": {
+     "closing_date": {
+      "value": "2025-03-14",
+      "status": "pass",
+      "section_label": "Section 8-K (main document) 8-K (part 1/6)",
+      "quote": "on March 14, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a wholly owned, indirect subsidiary of Bitfarms",
+      "reasons": []
+     }
+    },
+    "summary": {
+     "pass": 1,
+     "fail": 0,
+     "not_stated": 0
+    },
+    "error": null,
+    "passages": {
+     "D1-1": {
+      "label": "Section 8-K (main document) 8-K (part 1/6)",
+      "text": "UNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported): March 14, 2025\n\nStronghold Digital Mining, Inc.\n\n(Exact name of registrant as specified in its charter)\n\nDelaware\n\n001-40931\n\n86-2759890\n\n(State or other jurisdiction of incorporation)\n\n(Commission File Number)\n\n(IRS Employer Identification No.)\n\n595 Madison Avenue, 28th Floor\n\nNew York,\nNew York\n\n10022\n\n(Address of principal executive offices)\n\n(Zip Code)\n\nRegistrant\u2019s telephone number, including area code: (212) 967-5294\n\nNot applicable\n\n(Former name or former address, if changed since last report.)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Securities Exchange Act of 1934:\n\nTitle of each class\n\nTrading Symbol(s)\n\nName of each exchange on which registered\n\nClass A common stock, par value $0.0001 per share\n\nSDIG\n\nThe Nasdaq Stock Market LLC\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of\nthe Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2612\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised\nfinancial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nIntroductory Note\n\nAs previously reported, on August 21, 2024, Stronghold Digital Mining, Inc., a Delaware corporation (the \u201cCompany\u201d), entered into an Agreement and\nPlan of Merger (the \u201cInitial Merger Agreement\u201d and, as amended by Amendment No. 1 to the Initial Merger Agreement, dated as of September 12, 2024, the \u201cMerger Agreement\u201d) by and among the Company, Bitfarms Ltd., a corporation organized under the\nBusiness Corporations Act (Ontario) (\u201cBitfarms\u201d), Backbone Mining Solutions LLC, a Delaware limited liability company and an indirect, wholly owned subsidiary of Bitfarms (\u201cBMS\u201d), HPC & AI Megacorp, Inc., a Delaware corporation and a direct,\nwholly owned subsidiary of BMS (\u201cMerger Sub\u201d). Upon the terms and subject to the conditions set forth in the Merger Agreement, on March 14, 2025, Merger Sub merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger as a\nwholly owned, indirect subsidiary of Bitfarms (the \u201cSurviving Corporation\u201d). Capitalized terms used and not otherwise defined herein have the meaning set forth in the Initial Merger Agreement, which is attached hereto as Exhibit 2.1, as amended by\nAmendment No. 1 to the Initial Merger Agreement, which is attached hereto as Exhibit 2.2.\n\nAt the effective time of the Merger (the \u201cEffective Time\u201d), each share of Class A common stock, par value $0.0001 per share, of the Company (the"
+     }
+    }
+   },
+   "stage_change": null,
+   "triage": {
+    "relevant": true,
+    "events": [
+     "closing"
+    ],
+    "summary": "The 8-K reports that the merger closed on March 14, 2025, with Merger Sub merging into Stronghold, which became a wholly owned subsidiary of Bitfarms, and that each Class A share converted into 2.520 Bitfarms common shares.",
+    "evidence": "Upon the terms and subject to the conditions set forth in the Merger Agreement, on March 14, 2025, Merger Sub merged with and into the Company",
+    "by": "model (claude-haiku-5-5)",
+    "evidence_valid": true
+   },
+   "position": null,
+   "usage": {
+    "llm_calls": 5,
+    "input_tokens": 14321,
+    "output_tokens": 1308,
+    "cache_read_tokens": 5742,
+    "cost_usd": 0.004997,
+    "llm_seconds": 12.86,
+    "cached_calls": 0,
+    "wall_seconds": 13.49
+   }
+  }
+ ],
+ "totals": {
+  "filings": 108,
+  "to_model": 34,
+  "relevant": 12,
+  "action": 0,
+  "info": 11,
+  "notes": 3,
+  "llm_calls": 91,
+  "cost_usd": 0.057338,
+  "cached_calls": 0,
+  "by_step": {
+   "triage": {
+    "calls": 34,
+    "cost_usd": 0.025181
+   },
+   "card": {
+    "calls": 1,
+    "cost_usd": 0.001235
+   },
+   "update": {
+    "calls": 53,
+    "cost_usd": 0.020703
+   },
+   "note": {
+    "calls": 3,
+    "cost_usd": 0.010219
+   }
+  },
+  "llm_seconds": 321.8,
+  "base_cost_usd": 0
+ }
+}

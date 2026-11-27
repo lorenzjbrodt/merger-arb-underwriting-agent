@@ -246,3 +246,57 @@ Every choice made while building the agent without asking, with the reason. Newe
     `sk-parley-your-key-here` in `.env.example`, now excepted. The most Project 1 targets in one file is 11, in
     `eval/labels_template.csv`: 11 of the 20 evaluation targets also appear in Project 1's Capital IQ table, as public
     US deals do; their names come from EDGAR and no Capital IQ field is used.
+
+## Monitoring mode (pipeline 1.4)
+
+40. **Scope of 1.4.** A monitor that follows a deal from the announcement to the closing (`mua/monitor.py`,
+    `docs/monitoring.md`). The base run is untouched: extraction prompts, schema, verifier, `edgar.find_announcement`
+    and the rest of `mua/` are byte-identical to `pipeline-1.3` (only `mua/__init__.py` gained the version string);
+    `python eval/compare_runs.py 1.1 1.4` shows all 80 base run files identical, every call a cache hit (371 of 371).
+    Developed only on the dev deals EA, Cidara, Kenvue, Couchbase and PTC; the held-out deals were touched only after
+    the freeze, except for a count of their filings by form type (metadata, no documents, no LLM) for the cost estimate.
+41. **Triage = rules, then Haiku.** Form rules skip what never carries deal news (Forms 3/4/5, 144, S-8, POS AM, EFFECT,
+    13G, 10-Q, 10-K, ...; the brief names earnings and 10-Qs as irrelevant); delisting forms (25, 15) mean closing; a
+    buyer filing that does not name the target is skipped. Everything else goes to Haiku with the form, filer, exhibit
+    list and the openings of the documents (about 16,000 characters). The model returns relevant or not, event types
+    from a closed list, a one-sentence summary and a verbatim evidence excerpt (checked). **The 8-K item numbers are
+    never an input**: they are not passed as metadata, and item numbers and the standard item headings ("Submission of
+    Matters to a Vote of Security Holders", ...) are masked in the text, so the backtest's ground truth is not leaked.
+    The exhibit types are passed (a PM sees them): for the amendment class this gives part of the answer away (an
+    EX-2 exhibit), which the backtest report says.
+42. **Update = the v3 pattern on one filing.** Each event type unlocks a fixed list of fields (vote: meeting date,
+    result; amendment: price, consideration, outside date, fees; approval: approvals received, expected closing; ...).
+    Haiku gets search and read tools over the new filing's passages, never the whole document, returns each field
+    with a verbatim quote, and one verifier retry. Base-schema fields go through `verifier.check_field` itself; the new
+    status fields get the same checks (type, quote verbatim in the cited passage, every number and date of the value in
+    the quote). Out of turns, one forced `submit_updates` call (found on Cidara's SC 14D9, which searched 14 turns).
+43. **Diff rules** (from Kenvue and EA): only verified values change the state; a list field grows by new items; an
+    expected closing that parses to the same window is unchanged ("second half of 2026" vs "in the second half of
+    2026"); a free-text field (litigation, financing, delay, competing bid) changes only when the new text carries a
+    number or date the old one does not; "the filing does not describe ..." is no value (also said in the prompt).
+44. **Note and urgency.** A note (Sonnet, prose only) only when a verified field changed or the urgency is action;
+    otherwise "no material change" and no call. Its numbers are checked by the memo's number check and the
+    spread-versus-probability rule, with one rewrite. Urgency is code: action for termination, price change (event or
+    verified field), second request or other delay, competing bid, outside date extended or passed without a closing
+    (flagged once); info for the other deal events; none otherwise.
+45. **Stage 0 came after the test results.** The preliminary card (press release before the agreement, "agreement
+    pending") addresses the error class of E20, where the base run found no press release within its two-day window
+    and so missed the expected closing; it was designed knowing that held-out failure. It was developed on Cidara
+    (Merck's tender press release came 76 minutes before the agreement 8-K) and changes nothing in the base run: when
+    the agreement arrives the base run replaces the card, and a card value fills a field only where the base run says
+    "not stated", with the card named as its source. The headline numbers stay those of 1.1.
+46. **Backtest, pre-registered** (`eval/monitor_backtest.py`, written before the freeze): the 18 closed held-out
+    deals, every filing under the target's CIK from the announcement to the completion 8-K, ground truth from EDGAR
+    metadata only (5.07 vote, 2.01 closing, 1.02 without 2.01 termination, 1.01 with an EX-2 other than the base
+    filing amendment, SC TO-T/A tender amendment), false alarms on earnings 8-Ks (items 2.02 and 9.01 only). Target CIK
+    only: buyers' and bidders' deal filings (425, SC TO-T, DFAN14A) are listed under the target as subject company.
+    Cost estimated first from the metadata and the dev deals' cost per filing ($1.58 for 485 filings read by the model;
+    dev deals ran at about $0.003 per such filing including notes); run once with a hard stop at $5 of new spend.
+47. **The backtest ran once** (18 deals, 1,158 filings, $2.28 of new spend; `results/monitor_backtest_1.4.md`) and
+    nothing in the monitor was changed after it. Two fixes went into the report script only, both to match the
+    pre-registered text: the filing "the base run read" had matched the preliminary card's stage label too, which
+    scored two announcement 8-Ks as amendments; and the JSON file name lost its version suffix. The report hides the
+    per-filing details of the five spot-check deals (E02, E03, E07, E08, E09) while `eval/spotcheck_lorenz.csv` is
+    empty; their counts are in every number. What the backtest found (one agreement per watched deal, elections, history
+    read as news, repeated alerts on contested tenders, a parse failure read as "irrelevant") is "after seeing test
+    failures": any fix is developed on dev deals, frozen as a new version and run once, next to 1.4.
