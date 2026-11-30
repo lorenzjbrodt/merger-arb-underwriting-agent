@@ -1,0 +1,313 @@
+{
+ "pipeline": "1.1-rep3",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E19",
+ "company": "Warner Bros. Discovery, Inc.",
+ "cik": "0001437107",
+ "announce_date": "2025-12-05",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 16,
+  "fail": 2,
+  "missing": 0,
+  "not_stated": 8,
+  "given": 18,
+  "pass_rate": 0.889
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Netflix, Inc.",
+   "section": "S9",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Netflix, Inc., a Delaware corporation (\u201cBuyer\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-12-04",
+   "section": "S9",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of December 4, 2025"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 27.75,
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "transaction is valued at $27.75 per WBD share"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 23.25,
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "each WBD shareholder will receive $23.25 in cash and $4.501 in shares of Netflix common stock"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "mixed",
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "each WBD shareholder will receive $23.25 in cash and $4.501 in shares of Netflix common stock"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "fail",
+   "reasons": [
+    "value has 15, 97.91, 119.67, 97.91, 0.046, 119.67, 0.0376 but the quote does not"
+   ],
+   "value": "Stock component valued at $4.50 per share if the 15-day VWAP of Netflix stock is between $97.91 and $119.67; below $97.91 the exchange ratio is fixed at 0.0460 Netflix shares, and above $119.67 it is fixed at 0.0376 Netflix shares.",
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "The stock component is subject to a collar under which WBD shareholders will receive Netflix stock valued at $4.50 per share"
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S12",
+   "section_id": "1.1",
+   "section_label": "Section 1.1 The Merger",
+   "quote": "Merger Sub shall be merged with and into the Company"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S163",
+   "section_id": "EXA5",
+   "section_label": "Annex A-5 (definition of \u201cCompany Stockholder Approval\u201d)",
+   "quote": "\u201cCompany Stockholder Approval\u201d means the adoption of this Agreement by the affirmative vote of the holders of a majority of the outstanding shares of Company Stock"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S72",
+   "section_id": "5.3",
+   "section_label": "Section 5.3 Corporate Authority and Approval",
+   "quote": "No vote of the holders of any class of equity securities of Buyer or Merger Sub is required for the execution and delivery of this Agreement"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S131",
+   "section_id": "6.16-p9",
+   "section_label": "Section 6.16 Financing",
+   "quote": "Any applicable waiting period under the HSR Act relating to the Merger shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S131",
+   "section_id": null,
+   "section_label": null,
+   "quote": "any applicable mandatory waiting period, clearance or affirmative approval of any governmental body"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S131",
+   "section_id": null,
+   "section_label": null,
+   "quote": "any applicable mandatory waiting period, clearance or affirmative approval of any governmental body"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S130",
+   "section_id": "6.16-p8",
+   "section_label": "Section 6.16 Financing",
+   "quote": "are not conditioned in any manner upon Buyer obtaining the Financing"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 2800000000.0,
+   "section": "S138",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Termination Fees",
+   "quote": "a fee of $2,800,000,000 in cash (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 5800000000.0,
+   "section": "S138",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Termination Fees",
+   "quote": "a fee of $5,800,000,000 in cash (the \u201cRegulatory Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Regulatory failure: payable if the agreement is terminated at the End Date (or by a governmental order) because antitrust or foreign regulatory conditions are not satisfied while all other conditions are satisfied.",
+   "section": "S138",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Termination Fees",
+   "quote": "or (B) by the Company or Buyer pursuant to Section 8.1(b)(ii) due to any Antitrust Law or Foreign Regulatory Law"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2027-03-04",
+   "section": "S135",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination or Abandonment",
+   "quote": "shall not have occurred on or before March 4, 2027"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "value has 2027-09-04 but the quote does not"
+   ],
+   "value": "Automatically extended to June 4, 2027, and then to September 4, 2027, if the antitrust or foreign regulatory closing conditions are unsatisfied; also extended to the Specified Date if all other conditions are met but the Specified Date falls after the End Date.",
+   "section": "S135",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination or Abandonment",
+   "quote": "then the End Date shall be automatically extended, without any further action on the part of any Party hereto, to June 4, 2027"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in 12-18 months",
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "The transaction is expected to close in 12-18 months."
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S144",
+   "section_id": "9.5",
+   "section_label": "Section 9.5 Specific Performance",
+   "quote": "each Party shall be entitled to enforce specifically the terms and provisions of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 378014,
+  "output_tokens": 6115,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.250611,
+  "llm_seconds": 75.27,
+  "cached_calls": 0,
+  "wall_seconds": 75.29
+ },
+ "timing": {
+  "days": 250.7,
+  "date": "2026-08-13",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 85.8,
+  "hi_days": 387.9,
+  "lo_date": "2026-03-01",
+  "hi_date": "2026-12-28",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

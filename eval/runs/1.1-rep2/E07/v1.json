@@ -1,0 +1,311 @@
+{
+ "pipeline": "1.1-rep2",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E07",
+ "company": "Enfusion, Inc.",
+ "cik": "0001868912",
+ "announce_date": "2025-01-13",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 13,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 12,
+  "given": 14,
+  "pass_rate": 0.929
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Clearwater Analytics Holdings, Inc.",
+   "section": "S18",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Clearwater Analytics Holdings, Inc., a Delaware corporation (\u201cParent\u201d), Poseidon Acquirer, Inc., a Delaware corporation and a direct, wholly-owned subsidiary of Parent"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-01-10",
+   "section": "S18",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated January 10, 2025, is entered into by and among Enfusion, Inc., a Delaware corporation"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 5.85,
+   "section": "S47",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares and Units",
+   "quote": "means (i) cash in an amount equal to $5.85 and (ii) a number of shares of Parent Class A"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "mixed",
+   "section": "S47",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares and Units",
+   "quote": "Per Share Mixed Consideration, (ii) the Per Share Stock Consideration or (iii) the Per Share Cash Consideration"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "fail",
+   "reasons": [
+    "value has 5.4, 0.1766, 30.5718 but the quote does not"
+   ],
+   "value": "Per Share Parent Stock Amount = $5.40 divided by Final Parent Stock Price; fixed at 0.2159 if Final Parent Stock Price is less than or equal to $25.0133 and fixed at 0.1766 if greater than or equal to $30.5718",
+   "section": "S47",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares and Units",
+   "quote": "provided that (x) if the Final Parent Stock Price is less than or equal to $25.0133, then the Per Share Parent Stock Amount shall be deemed to be 0.2159"
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S69",
+   "section_id": "4.02-p2",
+   "section_label": "Section 4.02 Corporate Authorization",
+   "quote": "The only vote or action of holders of capital stock of the Company, or any class or series of capital stock of the Company, necessary to adopt this Agreement"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S69",
+   "section_id": "4.02-p2",
+   "section_label": "Section 4.02 Corporate Authorization",
+   "quote": "The only vote or action of holders of capital stock of the Company, or any class or series of capital stock of the Company, necessary to adopt this Agreement"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S111",
+   "section_id": "5.06",
+   "section_label": "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+   "quote": "No vote or consent of the holders of any class or series of capital stock of Parent or the holders of any other securities of Parent (equity or otherwise) is necessary"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S172",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "the applicable waiting period (and any extension thereof) applicable to the Mergers under the HSR Act"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S172",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the obligation of each party hereto to consummate the Mergers is subject to the satisfaction"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S122",
+   "section_id": "5.15",
+   "section_label": "Section 5.15 Foreign Person",
+   "quote": "None of Parent, Acquirer, Merger Sub, or Merger Sub II is a foreign person, as defined in 31 C.F.R. \u00a7 800.224"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S172",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the obligation of each party hereto to consummate the Mergers is subject to the satisfaction"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S116",
+   "section_id": "5.10-p2",
+   "section_label": "Section 5.10 Available Funds; Financing",
+   "quote": "In no event shall the receipt or availability of any funds or financing (including the Debt Financing) by Parent or any of its Affiliates"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 52325000.0,
+   "section": "S26",
+   "section_id": "1.01-p7",
+   "section_label": "Section 1.01 Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means an amount equal to $52,325,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-07-09",
+   "section": "S176",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "if the Closing has not occurred on or before 11:59 p.m., New York City time, on July 9, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S188",
+   "section_id": "9.09",
+   "section_label": "Section 9.09 Specific Performance",
+   "quote": "the parties hereto shall be entitled to seek an injunction or injunctions, specific performance and other equitable relief"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 152533,
+  "output_tokens": 6147,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.109765,
+  "llm_seconds": 47.88,
+  "cached_calls": 0,
+  "wall_seconds": 47.9
+ },
+ "timing": {
+  "days": 83.4,
+  "date": "2025-04-06",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 68.5,
+  "hi_days": 170.3,
+  "lo_date": "2025-03-22",
+  "hi_date": "2025-07-02",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

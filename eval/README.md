@@ -42,10 +42,12 @@ minutes per deal. The review was not blind, and no agreement rate was recorded."
 - **Significance** ([eval_stats_1.1](../results/eval_stats_1.1.md)). v3 beats v2 by 13.0 points [6.2, 19.6]
   (exact McNemar on the same cells, 31 against 6, p = 4e-5). Against v1 the gain of 3.1 points [-4.1, 14.3] is not
   significant (14 against 8, p = 0.29): v1 does well when its whole-document reply is usable and scores 0% on one deal.
-- **Stability** ([eval_stability_1.1](../results/eval_stability_1.1.md)). Two repeats of v3 without the cache:
-  field accuracy 89.6%, 89.1% and 92.7% (range 3.6 points, inside the interval above); 92.3% of the scored answers and
-  86.9% of all raw values are identical in the three runs. Five cells changed between two verified values
-  (consideration type, a reverse fee, other approvals); those fields go to a person ([deployment](../docs/deployment.md)).
+- **Stability and ladder** ([eval_stability_1.1](../results/eval_stability_1.1.md),
+  [eval_ladder_1.1](../results/eval_ladder_1.1.md)). Two repeats of every version without the response cache (spread
+  only; the original run stays the result): field accuracy ranges over 1.0 points for v0, 5.2 for v1, 4.7 for v2 and
+  3.6 for v3 (89.1% to 92.7%). v1's 0% on E19 came from its 8,000-token output limit and did not recur; without E19,
+  v1 and v3 are level (original run 91.3% against 89.6%, McNemar p = 0.58). Five v3 cells changed between two verified
+  values (consideration type, a reverse fee, other approvals); those fields go to a person ([deployment](../docs/deployment.md)).
 - **Model** ([eval_ablation_sonnet_1.1](../results/eval_ablation_sonnet_1.1.md), pre-registered, run once). Sonnet 5.5
   instead of Haiku 5.5: 91.2% against 89.6%, +1.6 points [-2.6, 5.8], p = 0.58; $0.199 against $0.020 per deal; 53
   against 96 LLM seconds. The headline stays Haiku.

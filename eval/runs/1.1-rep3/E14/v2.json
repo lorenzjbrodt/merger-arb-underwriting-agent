@@ -1,0 +1,317 @@
+{
+ "pipeline": "1.1-rep3",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E14",
+ "company": "Olo Inc.",
+ "cik": "0001431695",
+ "announce_date": "2025-07-03",
+ "version": "v2",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 12,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 14,
+  "given": 12,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Project Hospitality Parent, LLC",
+   "section": "S4",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Project Hospitality Parent, LLC, a Delaware limited liability company (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-07-03",
+   "section": "S4",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "THIS AGREEMENT AND PLAN OF MERGER (this \u201cAgreement\u201d), dated July 3, 2025"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 10.25,
+   "section": "S7",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares",
+   "quote": "the right to receive $10.25 in cash without interest"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 10.25,
+   "section": "S7",
+   "section_id": "2.03",
+   "section_label": "Section 2.03 Conversion of Shares",
+   "quote": "the right to receive $10.25 in cash without interest"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S18",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "in an all-cash transaction valuing Olo at approximately $2.0 billion in equity value"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "pass",
+   "reasons": [],
+   "value": 6.2,
+   "section": "S18",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "premium of 65% over Olo\u2019s unaffected share price of $6.20 as of April 30, 2025"
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S4",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub shall be merged with and into the Company (the \u201cMerger\u201d), with the Company surviving the Merger"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S27",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "the Stockholder Approval shall have been obtained"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S25",
+   "section_id": "5.06",
+   "section_label": "Section 5.06 No Vote of Parent Stockholders; Required Approval",
+   "quote": "No vote or consent of the holders of any class or series of capital stock of Parent"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S27",
+   "section_id": "7.01",
+   "section_label": "Section 7.01 Conditions to the Obligations of Each Party",
+   "quote": "applicable to the Merger under the HSR Act shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S36",
+   "section_id": "5.08",
+   "section_label": "Section 5.08 Available Funds",
+   "quote": "are not subject to any conditions regarding Parent\u2019s, Merger Sub\u2019s, their respective Affiliates\u2019 or any other Person\u2019s"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "by the end of calendar year 2025",
+   "section": "S19",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "is expected to close by the end of calendar year 2025"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 35296,
+  "output_tokens": 3865,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.006157,
+  "llm_seconds": 19.71,
+  "cached_calls": 0,
+  "wall_seconds": 19.86
+ },
+ "timing": {
+  "days": 63.1,
+  "date": "2025-09-04",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 53.7,
+  "hi_days": 145.5,
+  "lo_date": "2025-08-26",
+  "hi_date": "2025-11-26",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-07-03",
+  "hi": "2025-12-31",
+  "mid": "2025-10-01",
+  "lo_days": 0,
+  "hi_days": 181,
+  "days": 90,
+  "text": "by the end of calendar year 2025"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

@@ -1,0 +1,313 @@
+{
+ "pipeline": "1.1-rep2",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E06",
+ "company": "Shutterstock, Inc.",
+ "cik": "0001549346",
+ "announce_date": "2025-01-07",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 16,
+  "fail": 2,
+  "missing": 0,
+  "not_stated": 8,
+  "given": 18,
+  "pass_rate": 0.889
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Getty Images Holdings, Inc.",
+   "section": "S10",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Getty Images Holdings, Inc., a Delaware corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-01-06",
+   "section": "S10",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of January 6, 2025, is by and among Shutterstock, Inc."
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 28.8487,
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "$28.84870 per share in cash for each share of Shutterstock common stock they own"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 9.5,
+   "section": "S23",
+   "section_id": "2.1-p3",
+   "section_label": "Section 2.1 Effect on Capital Stock (definition of \u201cMixed Election Per Share Cash Consideration\u201d)",
+   "quote": "\u201cMixed Election Per Share Cash Consideration\u201d means $9.50."
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 9.17,
+   "section": "S23",
+   "section_id": "2.1-p3",
+   "section_label": "Section 2.1 Effect on Capital Stock (definition of \u201cMixed Election Exchange Ratio\u201d)",
+   "quote": "\u201cMixed Election Exchange Ratio\u201d means 9.17."
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "mixed",
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "a mixed consideration of 9.17 shares of Getty Images common stock plus $9.50 in cash"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S40",
+   "section_id": "3.1-p2",
+   "section_label": "Section 3.1 Organization; Authority; Enforceability",
+   "quote": "The affirmative vote of the holders of a majority of the issued and outstanding shares of Company Common Stock in favor of the adoption of this Agreement (the \u201cCompany Stockholder Approval\u201d)"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S40",
+   "section_id": "3.1-p2",
+   "section_label": "Section 3.1 Organization; Authority; Enforceability",
+   "quote": "The affirmative vote of the holders of a majority of the issued and outstanding shares of Company Common Stock in favor of the adoption of this Agreement"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S11",
+   "section_id": "PRE-p2",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "resolved to submit the Parent Share Issuance to the stockholders of the Parent"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S179",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "(i) Any waiting period applicable to the Transactions under the HSR Act shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S179",
+   "section_id": null,
+   "section_label": null,
+   "quote": "(ii) those clearances and approvals set forth on Section 5.7(a) of the Company Disclosure Schedule"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S179",
+   "section_id": "6.1",
+   "section_label": "Section 6.1 Conditions to Each Party\u2019s Obligation to Effect the Transactions",
+   "quote": "(d) Regulatory Approval. (i) Any waiting period applicable to the Transactions under the HSR Act shall have expired or been terminated"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S179",
+   "section_id": null,
+   "section_label": null,
+   "quote": "(e) Listing. The shares of Parent Common Stock to be issued in the Merger shall have been approved for listing on the NYSE"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S115",
+   "section_id": "4.26",
+   "section_label": "Section 4.26 Sufficient Funds",
+   "quote": "their obligations under this Agreement, including their obligations to consummate the Transactions, are not subject to, or conditioned on, the receipt or availability of any funds or financing."
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32700000.0,
+   "section": "S187",
+   "section_id": "7.3",
+   "section_label": "Section 7.3 Company Termination Fee",
+   "quote": "\u201cCompany Termination Fee\u201d means thirty two million seven hundred thousand dollars ($32,700,000),"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 32700000.0,
+   "section": "S190",
+   "section_id": "7.4-p2",
+   "section_label": "Section 7.4 Parent Termination Fee",
+   "quote": "\u201cParent Termination Fee\u201d means thirty two million seven hundred thousand dollars ($32,700,000), in cash."
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "fail",
+   "reasons": [
+    "value has 32700000 but the quote does not"
+   ],
+   "value": "Parent Termination Fee ($32,700,000) payable on Parent Adverse Recommendation Change, Company stockholder vote failure after such change, or termination for Parent Superior Proposal or Parent Terminable Breach-linked takeover; Parent Additional Termination Fee ($40,000,000) payable if Existing Debt Modifications are not obtained or funds are insufficient.",
+   "section": "S190",
+   "section_id": "7.4-p2",
+   "section_label": "Section 7.4 Parent Termination Fee",
+   "quote": "\u201cParent Additional Termination Fee\u201d means forty million dollars ($40,000,000), in cash."
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-01-06",
+   "section": "S183",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination or Abandonment",
+   "quote": "shall not have occurred on or prior to 11:59 p.m., Eastern Time, on January 6, 2026"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "value has 2026-04-06, 2026-07-06 but the quote does not"
+   ],
+   "value": "Automatically extended to April 6, 2026, then July 6, 2026, if only regulatory or Section 6.1(d) conditions remain unsatisfied; extended to October 6, 2026 (Outside End Date) if a Regulatory Law proceeding is pending at the Second Extended End Date.",
+   "section": "S183",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Termination or Abandonment",
+   "quote": "the Second Extended End Date will automatically be extended to 11:59 p.m., Eastern Time, on October 6, 2026"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S196",
+   "section_id": "8.5",
+   "section_label": "Section 8.5 Jurisdiction; Specific Enforcement",
+   "quote": "be entitled to an injunction or injunctions to prevent breaches of this Agreement and to enforce specifically the terms and provisions of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 187336,
+  "output_tokens": 5347,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.129517,
+  "llm_seconds": 45.41,
+  "cached_calls": 0,
+  "wall_seconds": 45.43
+ },
+ "timing": {
+  "days": 131.7,
+  "date": "2025-05-19",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 85.9,
+  "hi_days": 211.4,
+  "lo_date": "2025-04-03",
+  "hi_date": "2025-08-06",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

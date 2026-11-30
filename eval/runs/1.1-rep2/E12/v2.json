@@ -1,0 +1,309 @@
+{
+ "pipeline": "1.1-rep2",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E12",
+ "company": "PHX MINERALS INC.",
+ "cik": "0000315131",
+ "announce_date": "2025-05-12",
+ "version": "v2",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 11,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 15,
+  "given": 11,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "WhiteHawk Acquisition, Inc.",
+   "section": "S4",
+   "section_id": "EXAx",
+   "section_label": "Exhibit A",
+   "quote": "WhiteHawk Acquisition, Inc., a Delaware corporation (\u201cParent\u201d); WhiteHawk Merger Sub, Inc., a Delaware corporation"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 4.35,
+   "section": "S7",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "at a price of $4.35 per Company Common Share, net to the holder thereof, in cash, without interest thereon"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 4.35,
+   "section": "S7",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "at a price of $4.35 per Company Common Share, net to the holder thereof, in cash, without interest thereon"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S7",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "commence a cash tender offer (as it may be extended, amended or supplemented from time to time"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "S7",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Merger Sub has agreed to, commence a cash tender offer"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S7",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "without a vote or approval of the Company Stockholders in accordance with Section 251(h) of the DGCL"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S16",
+   "section_id": "5.12-p2",
+   "section_label": "Section 5.12 Financing",
+   "quote": "obligation to consummate the transactions contemplated by this Agreement is not in any way contingent upon or otherwise subject to Parent and Merger Sub\u2019s consummation of any financing arrangements"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Payable by Parent if the Company terminates under Section 8.1(i) (Merger Sub fails to consummate the Offer), or under Section 8.1(b) in circumstances where the Company could have terminated under Section 8.1(i)",
+   "section": "S38",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Fees and Expenses",
+   "quote": "if this Agreement is terminated by the Company pursuant to (x) Section 8.1(i) or (y) Section 8.1(b)"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-11-10",
+   "section": "S40",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "shall not have occurred on or before November 10, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "May be extended by the mutual written consent of the parties hereto",
+   "section": "S40",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "as such date may be extended by the mutual written consent of the parties hereto"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S20",
+   "section_id": "1.1-p3",
+   "section_label": "Section 1.1 The Offer",
+   "quote": "brings or shall have brought any action in accordance with Section 9.16 that is pending to enforce specifically the performance of the terms and provisions of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 40325,
+  "output_tokens": 3422,
+  "cache_read_tokens": 40321,
+  "cost_usd": 0.002115,
+  "llm_seconds": 18.85,
+  "cached_calls": 0,
+  "wall_seconds": 18.99
+ },
+ "timing": {
+  "days": 64.2,
+  "date": "2025-07-15",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 28.2,
+  "hi_days": 153.4,
+  "lo_date": "2025-06-09",
+  "hi_date": "2025-10-12",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

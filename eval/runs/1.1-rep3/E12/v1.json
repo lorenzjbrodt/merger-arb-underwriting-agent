@@ -1,0 +1,309 @@
+{
+ "pipeline": "1.1-rep3",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E12",
+ "company": "PHX MINERALS INC.",
+ "cik": "0000315131",
+ "announce_date": "2025-05-12",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 15,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 11,
+  "given": 15,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "WhiteHawk Acquisition, Inc.",
+   "section": "S163",
+   "section_id": "SIG",
+   "section_label": "Signatures",
+   "quote": "WHITEHAWK ACQUISITION, INC."
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 4.35,
+   "section": "S13",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "at a price of $4.35 per Company Common Share, net to the holder thereof, in cash"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 4.35,
+   "section": "S13",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "at a price of $4.35 per Company Common Share, net to the holder thereof, in cash"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S13",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "commence a cash tender offer"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "tender_offer",
+   "section": "S13",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "commence a cash tender offer"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S13",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "without a vote or approval of the Company Stockholders in accordance with Section 251(h) of the DGCL"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S164",
+   "section_id": "EXA",
+   "section_label": "Annex A",
+   "quote": "the Minimum Condition and the additional conditions set forth in clauses (a) through (g) below"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S164",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the Minimum Condition and the additional conditions set forth in clauses (a) through (g) below"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S164",
+   "section_id": "EXA",
+   "section_label": "Annex A",
+   "quote": "the Minimum Condition and the additional conditions set forth in clauses (a) through (g) below"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S164",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the Minimum Condition and the additional conditions set forth in clauses (a) through (g) below"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S84",
+   "section_id": "5.12-p2",
+   "section_label": "Section 5.12 Financing",
+   "quote": "Parent and Merger Sub\u2019s obligation to consummate the transactions contemplated by this Agreement is not in any way contingent upon or otherwise subject to"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 6800000.0,
+   "section": "S140",
+   "section_id": "9.6-p7",
+   "section_label": "Section 9.6 Certain Definitions (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "Company Termination Fee\u201d means an amount in cash equal to $6,800,000.00."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 6800000.0,
+   "section": "S144",
+   "section_id": "9.6-p11",
+   "section_label": "Section 9.6 Certain Definitions (definition of \u201cParent Termination Fee\u201d)",
+   "quote": "Parent Termination Fee\u201d means an amount in cash equal to $6,800,000.00."
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Termination by the Company under Section 8.1(i) (Merger Sub fails to consummate the Offer after conditions are satisfied), or under Section 8.1(b) where the Company could have terminated under Section 8.1(i)",
+   "section": "S127",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Fees and Expenses",
+   "quote": "Parent shall pay to the Company, within two Business Days following such termination, the Parent Termination Fee"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-11-10",
+   "section": "S124",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "if the Acceptance Time shall not have occurred on or before November 10, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Extendable by mutual written consent of the parties; no unilateral extension is stated in Section 8.1(b)",
+   "section": "S124",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "as such date may be extended by the mutual written consent of the parties hereto"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S159",
+   "section_id": "9.16",
+   "section_label": "Section 9.16 Specific Performance",
+   "quote": "the parties hereto shall be entitled to an injunction or injunctions to prevent or remedy breaches of this Agreement and to specific performance of the terms hereof"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 149134,
+  "output_tokens": 4815,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.104311,
+  "llm_seconds": 38.87,
+  "cached_calls": 0,
+  "wall_seconds": 38.89
+ },
+ "timing": {
+  "days": 78.5,
+  "date": "2025-07-30",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 32.9,
+  "hi_days": 166.0,
+  "lo_date": "2025-06-14",
+  "hi_date": "2025-10-25",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

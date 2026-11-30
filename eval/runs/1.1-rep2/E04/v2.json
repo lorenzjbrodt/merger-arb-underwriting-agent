@@ -1,0 +1,311 @@
+{
+ "pipeline": "1.1-rep2",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E04",
+ "company": "Terran Orbital Corp",
+ "cik": "0001835512",
+ "announce_date": "2024-08-21",
+ "version": "v2",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 15,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 11,
+  "given": 15,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Lockheed Martin Corporation",
+   "section": "S3",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "Lockheed Martin Corporation, a Maryland corporation (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-08-15",
+   "section": "S3",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated this 15th day of August 2024"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.25,
+   "section": "S6",
+   "section_id": "2.01",
+   "section_label": "Section 2.01 Effect on Capital Stock",
+   "quote": "shall be converted automatically into the right to receive $0.25 per Share in cash, without interest"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.25,
+   "section": "S6",
+   "section_id": "2.01",
+   "section_label": "Section 2.01 Effect on Capital Stock",
+   "quote": "shall be converted automatically into the right to receive $0.25 per Share in cash, without interest"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S6",
+   "section_id": "2.01",
+   "section_label": "Section 2.01 Effect on Capital Stock",
+   "quote": "shall be converted automatically into the right to receive $0.25 per Share in cash, without interest"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S4",
+   "section_id": "1.01",
+   "section_label": "Section 1.01 The Merger",
+   "quote": "Merger Sub shall be merged with and into the Company"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S21",
+   "section_id": "3.04",
+   "section_label": "Section 3.04 Authority; Execution and Delivery; Enforceability",
+   "quote": "The only vote or consent of holders of any class or series of capital stock of the Company necessary to approve this Agreement and the Merger is the affirmative vote of holders of a majority"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S1",
+   "section_id": "4.03",
+   "section_label": "Section 4.03 Authority; Execution and Delivery; Enforceability",
+   "quote": "No vote of the holders of capital stock of Parent is necessary to approve this Agreement and the Transactions."
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "pass",
+   "reasons": [],
+   "value": [
+    "FCC"
+   ],
+   "section": "S32",
+   "section_id": "6.14",
+   "section_label": "Section 6.14 Telecommunications and FCC Applications",
+   "quote": "Until such time as the FCC Consent shall have been obtained"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 1680000.0,
+   "section": "S37",
+   "section_id": "8.04",
+   "section_label": "Section 8.04 Termination Fee",
+   "quote": "a fee of $1,680,000 in cash (the \u201cTermination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 1680000.0,
+   "section": "S25",
+   "section_id": "8.04-p3",
+   "section_label": "Section 8.04 Termination Fee",
+   "quote": "Parent shall pay to Company a fee of $1,680,000 (the \u201cParent Regulatory Termination Fee\u201d)"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Termination under Section 8.01(b)(i) or Section 8.01(c)(iv) (including a governmental litigation termination) where a regulatory condition in Section 7.01(b), (c) or (d) is unsatisfied",
+   "section": "S25",
+   "section_id": "8.04-p3",
+   "section_label": "Section 8.04 Termination Fee",
+   "quote": "the condition set forth in Section 7.01(b), Section 7.01(c) or Section 7.01(d) has not been satisfied or waived"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-02-14",
+   "section": "S39",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "if the Closing has not occurred on or before February 14, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "Parent may extend the End Date by written notice for up to two successive periods of three months each, if the conditions in Section 7.01(b), 7.01(c), 7.01(d) or 7.02(e) are unsatisfied at the End Date while other conditions are satisfied or waived",
+   "section": "S39",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Termination",
+   "quote": "then Parent may extend the End Date by written notice to the Company for up to two (2) successive periods of three (3) months each"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 840000.0,
+   "section": "S37",
+   "section_id": "8.04",
+   "section_label": "Section 8.04 Termination Fee",
+   "quote": "the Termination Fee shall mean $840,000 in the event the Company terminates this Agreement pursuant to Section 8.01(d)(ii) prior to the No-Shop Period Start Date"
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 28789,
+  "output_tokens": 4474,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.005649,
+  "llm_seconds": 20.71,
+  "cached_calls": 0,
+  "wall_seconds": 20.86
+ },
+ "timing": {
+  "days": 61.2,
+  "date": "2024-10-21",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 51.5,
+  "hi_days": 191.2,
+  "lo_date": "2024-10-11",
+  "hi_date": "2025-02-28",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": null,
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

@@ -1,0 +1,319 @@
+{
+ "pipeline": "1.1-rep2",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E15",
+ "company": "Core Scientific, Inc./tx",
+ "cik": "0001839341",
+ "announce_date": "2025-07-07",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 16,
+  "fail": 1,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 0.941
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "CoreWeave, Inc.",
+   "section": "S10",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "CoreWeave, Inc. (\u201cParent\u201d), a Delaware corporation, Miami Merger Sub I, Inc., a Delaware corporation and a wholly owned Subsidiary of Parent"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-07-07",
+   "section": "S10",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "is made and entered into as of July 7, 2025, by and among CoreWeave, Inc. (\u201cParent\u201d)"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 20.4,
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "This represents a $20.40 per share value based on the closing price of CoreWeave Class A common stock as of July 3, 2025"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "CoreWeave will acquire Core Scientific in an all-stock transaction."
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 0.1235,
+   "section": "S18",
+   "section_id": "1.01-p7",
+   "section_label": "Section 1.01 Certain Definitions (definition of \u201cExchange Ratio\u201d)",
+   "quote": "\u201cExchange Ratio\u201d means 0.1235."
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "CoreWeave will acquire Core Scientific in an all-stock transaction."
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "pass",
+   "reasons": [],
+   "value": 12.3,
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "unaffected Core Scientific closing share price of $12.30 on June 25, 2025"
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S34",
+   "section_id": "2.01",
+   "section_label": "Section 2.01 The Merger",
+   "quote": "Merger Sub shall be merged with and into the Company, the separate corporate existence of Merger Sub shall cease"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S52",
+   "section_id": "4.02",
+   "section_label": "Section 4.02 Authorization; Valid and Binding Agreement",
+   "quote": "subject, in the case of the Merger, to the receipt of the affirmative vote of the holders of a majority of the issued and outstanding shares of Company Common Stock"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S99",
+   "section_id": "5.02",
+   "section_label": "Section 5.02 Authorization; Valid and Binding Agreement",
+   "quote": "Except for the Parent Board Approvals and the Merger Sub Consent, no other corporate proceeding, including pursuant to the laws of the State of Delaware"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S171",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Conditions to All Parties\u2019 Obligations",
+   "quote": "under the HSR Act shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S171",
+   "section_id": "8.01",
+   "section_label": "Section 8.01 Conditions to All Parties\u2019 Obligations",
+   "quote": "The obligations of Parent, Merger Sub and the Company to consummate the Contemplated Transactions are subject to the satisfaction or waiver"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S166",
+   "section_id": "7.22-p3",
+   "section_label": "Section 7.22 Financing",
+   "quote": "In no event shall the receipt or availability of any funds or financing by Parent, any of its Affiliates or any other financing or other transactions be a condition to any of Parent\u2019s obligations"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 270000000.0,
+   "section": "S178",
+   "section_id": "9.03-p2",
+   "section_label": "Section 9.03 Termination Fees",
+   "quote": "\u201cTermination Fee\u201d shall mean (a) $270,000,000."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2026-04-07",
+   "section": "S174",
+   "section_id": "9.01",
+   "section_label": "Section 9.01 Termination",
+   "quote": "by 5:00 p.m., New York time on April 7, 2026 (the \u201cEnd Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the fourth quarter of 2025",
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "The transaction is expected to close in the fourth quarter of 2025, subject to customary closing conditions"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S188",
+   "section_id": "10.11",
+   "section_label": "Section 10.11 Severability",
+   "quote": "the Company shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement by Parent or Merger Sub"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 140225,
+  "output_tokens": 4577,
+  "cache_read_tokens": 140221,
+  "cost_usd": 0.018456,
+  "llm_seconds": 36.34,
+  "cached_calls": 0,
+  "wall_seconds": 36.36
+ },
+ "timing": {
+  "days": 158.5,
+  "date": "2025-12-12",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 114.6,
+  "hi_days": 217.6,
+  "lo_date": "2025-10-30",
+  "hi_date": "2026-02-10",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-10-01",
+  "hi": "2025-12-31",
+  "mid": "2025-11-15",
+  "lo_days": 86,
+  "hi_days": 177,
+  "days": 131,
+  "text": "in the fourth quarter of 2025"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

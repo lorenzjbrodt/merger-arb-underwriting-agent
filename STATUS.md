@@ -1,4 +1,4 @@
-# Status (2026-11-27)
+# Status (2026-11-30)
 
 ## What works
 
@@ -58,9 +58,17 @@
 
   - *Significance* (`results/eval_stats_1.1.md`, 10,000 deal-level bootstrap draws, exact McNemar): v3 beats v2
     (+13.0 points [6.2, 19.6], p = 4e-5); v3 against v1 is not significant (+3.1 [-4.1, 14.3], p = 0.29).
-  - *Stability* (`results/eval_stability_1.1.md`, two repeats without the cache): field accuracy 89.6%, 89.1%, 92.7%;
-    92.3% of the scored answers and 86.9% of all raw values identical in the three runs; 14 of 193 labelled cells flip
-    between right and wrong; 5 cells changed between two verified values.
+  - *Stability* (`results/eval_stability_1.1.md`, two repeats of every version without the response cache; the
+    original run stays the reported result, the repeats give spread only). Field accuracy over the three runs: v0 25.4%
+    to 26.4% (1.0 points), v1 86.5% to 91.7% (5.2), v2 72.0% to 76.7% (4.7), v3 89.1% to 92.7% (3.6); 34, 18, 12 and 14
+    of 193 labelled cells flip between right and wrong. v3: 92.3% of the scored answers identical in the three runs, 5
+    cells changed between two verified values.
+  - *Agent ladder* (`results/eval_ladder_1.1.md`): criteria in rows, v0 to v3 and the Sonnet ablation in columns.
+  - *Sensitivity without E19:* v1's 0% on E19 in the original run came from its 8,000-token output limit (the JSON was
+    cut off at 378,014 input tokens). I left the limit as it was set before the labels existed; the truncation did not
+    recur in rep2 or rep3 (v2 hit its own cap once, rep3 on E07). Without E19, v1 scores 91.3%, 91.8%, 89.1% and v3
+    89.6%, 89.1%, 92.3%; McNemar v3 vs v1 on the original run without E19: 5 against 8, p = 0.58. v3's lead over v1 on
+    accuracy rests on that one deal; its advantage is reliability, citation validity and cost.
   - *Model ablation* (`results/eval_ablation_sonnet_1.1.md`, pre-registered, once): Sonnet 5.5 91.2% against Haiku
     89.6% (+1.6 [-2.6, 5.8], p = 0.58) at $0.199 against $0.020 per deal and 53 against 96 seconds. Headline stays Haiku.
   - *Errors* (`results/eval_error_analysis_1.1.md`, all 20 deals): of the 21 disagreements, 14 come from
@@ -75,8 +83,8 @@
   - *Timing* on the 18 closed deals: 27.3 days off, against 34.2 for P1's median by deal type and 37.5 for the stated
     date (13 deals).
 - **Licence and secret scan** (`python scripts/license_scan.py --p1-deals ../merger-arb/data/interim/deals.parquet
-  --worktree`): all 14 earlier commits on all refs (667 blobs, 604 paths ever committed, every commit message) and
-  the 604 files this commit records. **Nothing found:** no blocked path (.env, data/, models/local/, parquet, pickle,
+  --worktree`): all 15 earlier commits on all refs (693 blobs, 604 paths ever committed, every commit message) and
+  the 727 files this commit records. **Nothing found:** no blocked path (.env, data/, models/local/, parquet, pickle,
   Excel, PDF, notebooks), no key and none of the local `.env` values, no Capital IQ identifier (none of Project 1's 9,278 deal and
   company IDs, no other ID in that format) or mnemonic, no header or records with Capital IQ, CRSP or Compustat column
   names, no list of Project 1 targets (at most 11 in one file: the evaluation deals that Project 1's table also
@@ -122,16 +130,17 @@ approvals 8-K.
 ## Spend
 
 LLM spend for the whole project (ledger `data/logs/llm_calls.jsonl`, estimated from token usage at list prices):
-**$11.25**. This round (monitor, pipeline 1.4) $2.85 of the $8 allowed: the backtest $2.28 (estimated $1.58 beforehand
-from metadata and the dev deals' cost per filing), development on the five dev deals and the PTC recording $0.57, the
-1.4 base-extraction pass $0 (all cache hits). Earlier rounds: $4.94 (ablation, repeats, memo 1.3) and $3.45 (v0-v3,
-memos). Estimated Parley balance: about **$18.00** ($26.70 when the ledger stood at $2.55); the $8 reserve is intact
+**$14.68**. This round (repeats of v0, v1 and v2 for the ladder) $3.43 against an estimate of $4.45 and a hard stop at
+$6.00 (guard set to a ledger of $17.00); it came in lower because rep2 and rep3 ran in parallel and shared the API's
+prompt cache. Earlier rounds: $2.85 (monitor, pipeline 1.4), $4.94 (ablation, repeats, memo 1.3) and $3.45 (v0 to v3,
+memos). Estimated Parley balance: about **$14.57** ($26.70 when the ledger stood at $2.55); the $8 reserve is intact
 and the budget guard stops at $20 in total.
 
 ## Open questions
 
-1. Should v1 stay in the ladder? It costs about $0.10 per deal (whole agreements exceed 100K tokens), and its 3-point
-   gap to v3 is not significant; v3 is the more reliable of the two (worst deal 77.8% against 0%).
+1. Should v1 stay in the ladder? It costs about $0.10 per deal (whole agreements exceed 100K tokens) and is as accurate
+   as v3 once E19 is left out; it stands for the analyst with a chat LLM, and its single call can lose a whole deal
+   (E19 in the original run), while v3's worst deal stayed at 77.8% in all three runs.
 2. Is agreement between two runs worth a second call per deal as a gate for automatic fields? It would be a new
    version, developed on the dev deals and tested once on the held-out set.
 

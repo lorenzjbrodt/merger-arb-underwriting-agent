@@ -5,108 +5,3723 @@
   "1.1-rep3"
  ],
  "deals": 20,
- "raw_values_identical": 0.8692307692307693,
- "raw_cells": 520,
- "status_identical": 0.9346153846153846,
- "scored_answers_identical": 0.9227272727272727,
- "scored_cells": 220,
- "label_cells": 193,
- "correct_in_all": 167,
- "wrong_in_all": 12,
- "mixed": 14,
- "deals_all_scored_identical": 8,
- "per_field_deals_identical": {
-  "offer_price": 20,
-  "consideration_type": 18,
-  "structure": 20,
-  "target_fee_usd_m": 20,
-  "reverse_fee_usd_m": 17,
-  "outside_date": 20,
-  "hsr_required": 19,
-  "other_approvals": 13,
-  "financing_condition": 16,
-  "go_shop_days": 20,
-  "shareholder_vote": 20
- },
- "per_field_differing_value_vs_not_stated_and_two_values": {
-  "offer_price": [
-   0,
-   0
-  ],
-  "consideration_type": [
-   0,
-   2
-  ],
-  "structure": [
-   0,
-   0
-  ],
-  "target_fee_usd_m": [
-   0,
-   0
-  ],
-  "reverse_fee_usd_m": [
-   2,
-   1
-  ],
-  "outside_date": [
-   0,
-   0
-  ],
-  "hsr_required": [
-   1,
-   0
-  ],
-  "other_approvals": [
-   5,
-   2
-  ],
-  "financing_condition": [
-   4,
-   0
-  ],
-  "go_shop_days": [
-   0,
-   0
-  ],
-  "shareholder_vote": [
-   0,
-   0
-  ]
- },
- "field_accuracy": {
-  "1.1": 0.8963730569948186,
-  "1.1-rep2": 0.8911917098445595,
-  "1.1-rep3": 0.927461139896373
- },
- "field_accuracy_range": [
-  0.8911917098445595,
-  0.927461139896373
- ],
- "per_run": {
-  "1.1": {
-   "verified_accuracy": 0.9813664596273292,
-   "citation_validity": 0.9703264094955489,
-   "abstention_precision": 0.65,
-   "hallucination_rate": 0.037037037037037035,
-   "cost_per_deal": 0.020364550000000002,
-   "seconds_per_deal": 95.885
+ "primary_run": "1.1",
+ "versions": {
+  "v0": {
+   "field_accuracy": {
+    "1.1": 0.2538860103626943,
+    "1.1-rep2": 0.26424870466321243,
+    "1.1-rep3": 0.25906735751295334
+   },
+   "min": 0.2538860103626943,
+   "median": 0.25906735751295334,
+   "max": 0.26424870466321243,
+   "range": 0.010362694300518116,
+   "label_cells": 193,
+   "correct": {
+    "1.1": 49,
+    "1.1-rep2": 51,
+    "1.1-rep3": 50
+   },
+   "correct_in_all": 32,
+   "wrong_in_all": 127,
+   "flip": 34,
+   "raw_values_identical": 0.8115384615384615,
+   "raw_cells": 520,
+   "status_identical": 0.5365384615384615,
+   "scored_answers_identical": 0.7818181818181819,
+   "scored_cells": 220,
+   "deals_all_scored_identical": 7,
+   "per_field_deals_identical": {
+    "offer_price": 11,
+    "consideration_type": 15,
+    "structure": 13,
+    "target_fee_usd_m": 19,
+    "reverse_fee_usd_m": 20,
+    "outside_date": 20,
+    "hsr_required": 15,
+    "other_approvals": 11,
+    "financing_condition": 13,
+    "go_shop_days": 20,
+    "shareholder_vote": 15
+   },
+   "per_field_differing_value_vs_not_stated_and_two_values": {
+    "offer_price": [
+     5,
+     4
+    ],
+    "consideration_type": [
+     5,
+     0
+    ],
+    "structure": [
+     7,
+     0
+    ],
+    "target_fee_usd_m": [
+     1,
+     0
+    ],
+    "reverse_fee_usd_m": [
+     0,
+     0
+    ],
+    "outside_date": [
+     0,
+     0
+    ],
+    "hsr_required": [
+     5,
+     0
+    ],
+    "other_approvals": [
+     9,
+     0
+    ],
+    "financing_condition": [
+     7,
+     0
+    ],
+    "go_shop_days": [
+     0,
+     0
+    ],
+    "shareholder_vote": [
+     5,
+     0
+    ]
+   },
+   "per_deal_accuracy": {
+    "1.1": {
+     "E01": 0.2,
+     "E02": 0.4,
+     "E03": 0.6,
+     "E04": 0.0,
+     "E05": 0.0,
+     "E06": 0.2,
+     "E07": 0.0,
+     "E08": 0.0,
+     "E09": 0.6666666666666666,
+     "E10": 0.0,
+     "E11": 0.4,
+     "E12": 0.0,
+     "E13": 0.0,
+     "E14": 0.6666666666666666,
+     "E15": 0.4444444444444444,
+     "E16": 0.1111111111111111,
+     "E17": 0.0,
+     "E18": 0.6,
+     "E19": 0.8,
+     "E20": 0.0
+    },
+    "1.1-rep2": {
+     "E01": 0.0,
+     "E02": 0.5,
+     "E03": 0.0,
+     "E04": 0.36363636363636365,
+     "E05": 0.0,
+     "E06": 0.4,
+     "E07": 0.2222222222222222,
+     "E08": 0.0,
+     "E09": 0.6666666666666666,
+     "E10": 0.0,
+     "E11": 0.7,
+     "E12": 0.0,
+     "E13": 0.0,
+     "E14": 0.2222222222222222,
+     "E15": 0.5555555555555556,
+     "E16": 0.2222222222222222,
+     "E17": 0.0,
+     "E18": 0.6,
+     "E19": 0.8,
+     "E20": 0.0
+    },
+    "1.1-rep3": {
+     "E01": 0.0,
+     "E02": 0.4,
+     "E03": 0.5,
+     "E04": 0.09090909090909091,
+     "E05": 0.0,
+     "E06": 0.4,
+     "E07": 0.3333333333333333,
+     "E08": 0.0,
+     "E09": 0.5555555555555556,
+     "E10": 0.0,
+     "E11": 0.0,
+     "E12": 0.0,
+     "E13": 0.0,
+     "E14": 0.6666666666666666,
+     "E15": 0.6666666666666666,
+     "E16": 0.1111111111111111,
+     "E17": 0.0,
+     "E18": 0.7,
+     "E19": 0.8,
+     "E20": 0.0
+    }
+   },
+   "per_deal_cells": {
+    "1.1": {
+     "E01": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E02": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E04": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E05": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E06": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "E07": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E08": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E09": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E10": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "E12": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E13": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E16": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E17": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ]
+    },
+    "1.1-rep2": {
+     "E01": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E02": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E03": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E04": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E05": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E06": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E08": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E09": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E10": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E12": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E13": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E14": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E15": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E16": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E17": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ]
+    },
+    "1.1-rep3": {
+     "E01": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E02": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E04": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E05": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E06": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "E08": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E09": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E10": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E11": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E12": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E13": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E16": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E17": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ]
+    }
+   },
+   "worst_deal": {
+    "1.1": {
+     "deal": "E04",
+     "company": "Terran Orbital Corp",
+     "accuracy": 0.0,
+     "why": "no usable reply: no JSON in the reply (no JSON object in the reply)"
+    },
+    "1.1-rep2": {
+     "deal": "E01",
+     "company": "Apartment Income REIT Corp.",
+     "accuracy": 0.0,
+     "why": "no usable reply: no JSON in the reply (no JSON object in the reply)"
+    },
+    "1.1-rep3": {
+     "deal": "E01",
+     "company": "Apartment Income REIT Corp.",
+     "accuracy": 0.0,
+     "why": "every field returned as not stated"
+    }
+   },
+   "usage": {
+    "1.1": {
+     "cost_per_deal": 0.00090075,
+     "seconds_per_deal": 9.044,
+     "cache_hits": 20
+    },
+    "1.1-rep2": {
+     "cost_per_deal": 0.0009374499999999999,
+     "seconds_per_deal": 9.404,
+     "cache_hits": 0
+    },
+    "1.1-rep3": {
+     "cost_per_deal": 0.00093665,
+     "seconds_per_deal": 9.2215,
+     "cache_hits": 0
+    }
+   },
+   "per_run_scores": {
+    "1.1": {
+     "field_accuracy": 0.2538860103626943,
+     "verified_accuracy": null,
+     "citation_validity": 0.0,
+     "abstention_precision": 0.16463414634146342,
+     "hallucination_rate": 0.0
+    },
+    "1.1-rep2": {
+     "field_accuracy": 0.26424870466321243,
+     "verified_accuracy": null,
+     "citation_validity": 0.0,
+     "abstention_precision": 0.17197452229299362,
+     "hallucination_rate": 0.0
+    },
+    "1.1-rep3": {
+     "field_accuracy": 0.25906735751295334,
+     "verified_accuracy": null,
+     "citation_validity": 0.0,
+     "abstention_precision": 0.16875,
+     "hallucination_rate": 0.0
+    }
+   }
   },
-  "1.1-rep2": {
-   "verified_accuracy": 1.0,
-   "citation_validity": 0.9789156626506024,
-   "abstention_precision": 0.5813953488372093,
-   "hallucination_rate": 0.07407407407407407,
-   "cost_per_deal": 0.0201784,
-   "seconds_per_deal": 93.125
+  "v1": {
+   "field_accuracy": {
+    "1.1": 0.8652849740932642,
+    "1.1-rep2": 0.917098445595855,
+    "1.1-rep3": 0.8911917098445595
+   },
+   "min": 0.8652849740932642,
+   "median": 0.8911917098445595,
+   "max": 0.917098445595855,
+   "range": 0.05181347150259075,
+   "label_cells": 193,
+   "correct": {
+    "1.1": 167,
+    "1.1-rep2": 177,
+    "1.1-rep3": 172
+   },
+   "correct_in_all": 161,
+   "wrong_in_all": 14,
+   "flip": 18,
+   "raw_values_identical": 0.8673076923076923,
+   "raw_cells": 520,
+   "status_identical": 0.8942307692307693,
+   "scored_answers_identical": 0.9,
+   "scored_cells": 220,
+   "deals_all_scored_identical": 11,
+   "per_field_deals_identical": {
+    "offer_price": 18,
+    "consideration_type": 19,
+    "structure": 19,
+    "target_fee_usd_m": 19,
+    "reverse_fee_usd_m": 19,
+    "outside_date": 19,
+    "hsr_required": 15,
+    "other_approvals": 14,
+    "financing_condition": 17,
+    "go_shop_days": 20,
+    "shareholder_vote": 19
+   },
+   "per_field_differing_value_vs_not_stated_and_two_values": {
+    "offer_price": [
+     2,
+     0
+    ],
+    "consideration_type": [
+     1,
+     0
+    ],
+    "structure": [
+     1,
+     0
+    ],
+    "target_fee_usd_m": [
+     1,
+     0
+    ],
+    "reverse_fee_usd_m": [
+     1,
+     0
+    ],
+    "outside_date": [
+     1,
+     0
+    ],
+    "hsr_required": [
+     5,
+     0
+    ],
+    "other_approvals": [
+     5,
+     1
+    ],
+    "financing_condition": [
+     3,
+     0
+    ],
+    "go_shop_days": [
+     0,
+     0
+    ],
+    "shareholder_vote": [
+     1,
+     0
+    ]
+   },
+   "per_deal_accuracy": {
+    "1.1": {
+     "E01": 1.0,
+     "E02": 0.9,
+     "E03": 1.0,
+     "E04": 0.9090909090909091,
+     "E05": 0.8,
+     "E06": 0.8,
+     "E07": 0.8888888888888888,
+     "E08": 0.9,
+     "E09": 1.0,
+     "E10": 0.8,
+     "E11": 1.0,
+     "E12": 1.0,
+     "E13": 0.7777777777777778,
+     "E14": 0.8888888888888888,
+     "E15": 1.0,
+     "E16": 0.8888888888888888,
+     "E17": 1.0,
+     "E18": 1.0,
+     "E19": 0.0,
+     "E20": 0.8
+    },
+    "1.1-rep2": {
+     "E01": 1.0,
+     "E02": 0.9,
+     "E03": 1.0,
+     "E04": 0.9090909090909091,
+     "E05": 0.8,
+     "E06": 0.9,
+     "E07": 0.8888888888888888,
+     "E08": 0.9,
+     "E09": 1.0,
+     "E10": 0.9,
+     "E11": 1.0,
+     "E12": 1.0,
+     "E13": 0.7777777777777778,
+     "E14": 0.8888888888888888,
+     "E15": 1.0,
+     "E16": 1.0,
+     "E17": 1.0,
+     "E18": 1.0,
+     "E19": 0.9,
+     "E20": 0.6
+    },
+    "1.1-rep3": {
+     "E01": 1.0,
+     "E02": 0.9,
+     "E03": 0.9,
+     "E04": 0.8181818181818182,
+     "E05": 0.8,
+     "E06": 0.9,
+     "E07": 0.8888888888888888,
+     "E08": 0.8,
+     "E09": 1.0,
+     "E10": 0.8,
+     "E11": 1.0,
+     "E12": 1.0,
+     "E13": 0.7777777777777778,
+     "E14": 0.8888888888888888,
+     "E15": 1.0,
+     "E16": 1.0,
+     "E17": 1.0,
+     "E18": 0.9,
+     "E19": 0.9,
+     "E20": 0.6
+    }
+   },
+   "per_deal_cells": {
+    "1.1": {
+     "E01": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E02": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E04": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E05": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E06": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E08": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E09": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E10": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E12": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E13": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E16": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E17": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E19": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E20": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "1.1-rep2": {
+     "E01": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E02": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E04": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E05": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E06": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E08": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E09": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E10": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E12": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E13": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E16": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E17": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true
+     ]
+    },
+    "1.1-rep3": {
+     "E01": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E02": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E04": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E05": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E06": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E08": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true
+     ],
+     "E09": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E10": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E12": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E13": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E16": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E17": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true
+     ]
+    }
+   },
+   "worst_deal": {
+    "1.1": {
+     "deal": "E19",
+     "company": "Warner Bros. Discovery, Inc.",
+     "accuracy": 0.0,
+     "why": "reply cut off at the 8,000-token output cap at 378,014 input tokens; no field could be read"
+    },
+    "1.1-rep2": {
+     "deal": "E20",
+     "company": "HERITAGE COMMERCE CORP",
+     "accuracy": 0.6,
+     "why": "11 values passed, 1 failed, 14 not stated"
+    },
+    "1.1-rep3": {
+     "deal": "E20",
+     "company": "HERITAGE COMMERCE CORP",
+     "accuracy": 0.6,
+     "why": "11 values passed, 1 failed, 14 not stated"
+    }
+   },
+   "usage": {
+    "1.1": {
+     "cost_per_deal": 0.103966,
+     "seconds_per_deal": 42.097500000000004,
+     "cache_hits": 20
+    },
+    "1.1-rep2": {
+     "cost_per_deal": 0.068066,
+     "seconds_per_deal": 42.0595,
+     "cache_hits": 0
+    },
+    "1.1-rep3": {
+     "cost_per_deal": 0.0916377,
+     "seconds_per_deal": 42.107,
+     "cache_hits": 0
+    }
+   },
+   "per_run_scores": {
+    "1.1": {
+     "field_accuracy": 0.8652849740932642,
+     "verified_accuracy": 0.9935483870967742,
+     "citation_validity": 0.9384615384615385,
+     "abstention_precision": 0.5434782608695652,
+     "hallucination_rate": 0.07407407407407407
+    },
+    "1.1-rep2": {
+     "field_accuracy": 0.917098445595855,
+     "verified_accuracy": 1.0,
+     "citation_validity": 0.938953488372093,
+     "abstention_precision": 0.6944444444444444,
+     "hallucination_rate": 0.07407407407407407
+    },
+    "1.1-rep3": {
+     "field_accuracy": 0.8911917098445595,
+     "verified_accuracy": 1.0,
+     "citation_validity": 0.9313432835820895,
+     "abstention_precision": 0.5813953488372093,
+     "hallucination_rate": 0.07407407407407407
+    }
+   }
   },
-  "1.1-rep3": {
-   "verified_accuracy": 1.0,
-   "citation_validity": 0.9678362573099415,
-   "abstention_precision": 0.7027027027027027,
-   "hallucination_rate": 0.037037037037037035,
-   "cost_per_deal": 0.02115905,
-   "seconds_per_deal": 101.50899999999999
+  "v2": {
+   "field_accuracy": {
+    "1.1": 0.7668393782383419,
+    "1.1-rep2": 0.7616580310880829,
+    "1.1-rep3": 0.7202072538860104
+   },
+   "min": 0.7202072538860104,
+   "median": 0.7616580310880829,
+   "max": 0.7668393782383419,
+   "range": 0.04663212435233155,
+   "label_cells": 193,
+   "correct": {
+    "1.1": 148,
+    "1.1-rep2": 147,
+    "1.1-rep3": 139
+   },
+   "correct_in_all": 137,
+   "wrong_in_all": 44,
+   "flip": 12,
+   "raw_values_identical": 0.8923076923076924,
+   "raw_cells": 520,
+   "status_identical": 0.8942307692307693,
+   "scored_answers_identical": 0.9409090909090909,
+   "scored_cells": 220,
+   "deals_all_scored_identical": 12,
+   "per_field_deals_identical": {
+    "offer_price": 20,
+    "consideration_type": 19,
+    "structure": 19,
+    "target_fee_usd_m": 20,
+    "reverse_fee_usd_m": 18,
+    "outside_date": 20,
+    "hsr_required": 19,
+    "other_approvals": 14,
+    "financing_condition": 19,
+    "go_shop_days": 20,
+    "shareholder_vote": 19
+   },
+   "per_field_differing_value_vs_not_stated_and_two_values": {
+    "offer_price": [
+     0,
+     0
+    ],
+    "consideration_type": [
+     1,
+     0
+    ],
+    "structure": [
+     1,
+     0
+    ],
+    "target_fee_usd_m": [
+     0,
+     0
+    ],
+    "reverse_fee_usd_m": [
+     2,
+     0
+    ],
+    "outside_date": [
+     0,
+     0
+    ],
+    "hsr_required": [
+     1,
+     0
+    ],
+    "other_approvals": [
+     6,
+     0
+    ],
+    "financing_condition": [
+     1,
+     0
+    ],
+    "go_shop_days": [
+     0,
+     0
+    ],
+    "shareholder_vote": [
+     1,
+     0
+    ]
+   },
+   "per_deal_accuracy": {
+    "1.1": {
+     "E01": 0.6,
+     "E02": 0.8,
+     "E03": 0.7,
+     "E04": 0.7272727272727273,
+     "E05": 0.6,
+     "E06": 0.8,
+     "E07": 0.6666666666666666,
+     "E08": 0.8,
+     "E09": 1.0,
+     "E10": 0.7,
+     "E11": 0.8,
+     "E12": 0.6,
+     "E13": 0.7777777777777778,
+     "E14": 0.6666666666666666,
+     "E15": 0.8888888888888888,
+     "E16": 0.7777777777777778,
+     "E17": 0.875,
+     "E18": 1.0,
+     "E19": 0.9,
+     "E20": 0.7
+    },
+    "1.1-rep2": {
+     "E01": 0.6,
+     "E02": 0.8,
+     "E03": 0.7,
+     "E04": 0.7272727272727273,
+     "E05": 0.6,
+     "E06": 0.8,
+     "E07": 0.6666666666666666,
+     "E08": 0.8,
+     "E09": 0.8888888888888888,
+     "E10": 0.8,
+     "E11": 0.8,
+     "E12": 0.6,
+     "E13": 0.7777777777777778,
+     "E14": 0.6666666666666666,
+     "E15": 0.8888888888888888,
+     "E16": 0.7777777777777778,
+     "E17": 0.875,
+     "E18": 0.9,
+     "E19": 0.9,
+     "E20": 0.7
+    },
+    "1.1-rep3": {
+     "E01": 0.6,
+     "E02": 0.8,
+     "E03": 0.7,
+     "E04": 0.7272727272727273,
+     "E05": 0.6,
+     "E06": 0.8,
+     "E07": 0.0,
+     "E08": 0.8,
+     "E09": 1.0,
+     "E10": 0.7,
+     "E11": 0.7,
+     "E12": 0.6,
+     "E13": 0.7777777777777778,
+     "E14": 0.6666666666666666,
+     "E15": 0.8888888888888888,
+     "E16": 0.7777777777777778,
+     "E17": 0.875,
+     "E18": 1.0,
+     "E19": 0.8,
+     "E20": 0.6
+    }
+   },
+   "per_deal_cells": {
+    "1.1": {
+     "E01": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      true
+     ],
+     "E02": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "E04": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E05": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E06": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E08": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "E09": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E10": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E12": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true
+     ],
+     "E13": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E16": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E17": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ]
+    },
+    "1.1-rep2": {
+     "E01": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      true
+     ],
+     "E02": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "E04": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E05": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E06": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E08": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "E09": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E10": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E12": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true
+     ],
+     "E13": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E16": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E17": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ]
+    },
+    "1.1-rep3": {
+     "E01": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      true
+     ],
+     "E02": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "E04": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E05": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E06": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E07": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "E08": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "E09": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E10": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E12": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true
+     ],
+     "E13": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E16": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E17": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true
+     ]
+    }
+   },
+   "worst_deal": {
+    "1.1": {
+     "deal": "E01",
+     "company": "Apartment Income REIT Corp.",
+     "accuracy": 0.6,
+     "why": "15 values passed, 0 failed, 11 not stated"
+    },
+    "1.1-rep2": {
+     "deal": "E01",
+     "company": "Apartment Income REIT Corp.",
+     "accuracy": 0.6,
+     "why": "15 values passed, 0 failed, 11 not stated"
+    },
+    "1.1-rep3": {
+     "deal": "E07",
+     "company": "Enfusion, Inc.",
+     "accuracy": 0.0,
+     "why": "reply cut off at the 8,000-token output cap at 36,748 input tokens; no field could be read"
+    }
+   },
+   "usage": {
+    "1.1": {
+     "cost_per_deal": 0.0064697,
+     "seconds_per_deal": 22.3795,
+     "cache_hits": 20
+    },
+    "1.1-rep2": {
+     "cost_per_deal": 0.0040893,
+     "seconds_per_deal": 23.2365,
+     "cache_hits": 0
+    },
+    "1.1-rep3": {
+     "cost_per_deal": 0.005969,
+     "seconds_per_deal": 23.200499999999998,
+     "cache_hits": 0
+    }
+   },
+   "per_run_scores": {
+    "1.1": {
+     "field_accuracy": 0.7668393782383419,
+     "verified_accuracy": 0.9925925925925926,
+     "citation_validity": 0.9368421052631579,
+     "abstention_precision": 0.37142857142857144,
+     "hallucination_rate": 0.037037037037037035
+    },
+    "1.1-rep2": {
+     "field_accuracy": 0.7616580310880829,
+     "verified_accuracy": 0.9927536231884058,
+     "citation_validity": 0.9446366782006921,
+     "abstention_precision": 0.37142857142857144,
+     "hallucination_rate": 0.037037037037037035
+    },
+    "1.1-rep3": {
+     "field_accuracy": 0.7202072538860104,
+     "verified_accuracy": 0.9923076923076923,
+     "citation_validity": 0.9442379182156134,
+     "abstention_precision": 0.3291139240506329,
+     "hallucination_rate": 0.037037037037037035
+    }
+   }
+  },
+  "v3": {
+   "field_accuracy": {
+    "1.1": 0.8963730569948186,
+    "1.1-rep2": 0.8911917098445595,
+    "1.1-rep3": 0.927461139896373
+   },
+   "min": 0.8911917098445595,
+   "median": 0.8963730569948186,
+   "max": 0.927461139896373,
+   "range": 0.03626943005181349,
+   "label_cells": 193,
+   "correct": {
+    "1.1": 173,
+    "1.1-rep2": 172,
+    "1.1-rep3": 179
+   },
+   "correct_in_all": 167,
+   "wrong_in_all": 12,
+   "flip": 14,
+   "raw_values_identical": 0.8692307692307693,
+   "raw_cells": 520,
+   "status_identical": 0.9346153846153846,
+   "scored_answers_identical": 0.9227272727272727,
+   "scored_cells": 220,
+   "deals_all_scored_identical": 8,
+   "per_field_deals_identical": {
+    "offer_price": 20,
+    "consideration_type": 18,
+    "structure": 20,
+    "target_fee_usd_m": 20,
+    "reverse_fee_usd_m": 17,
+    "outside_date": 20,
+    "hsr_required": 19,
+    "other_approvals": 13,
+    "financing_condition": 16,
+    "go_shop_days": 20,
+    "shareholder_vote": 20
+   },
+   "per_field_differing_value_vs_not_stated_and_two_values": {
+    "offer_price": [
+     0,
+     0
+    ],
+    "consideration_type": [
+     0,
+     2
+    ],
+    "structure": [
+     0,
+     0
+    ],
+    "target_fee_usd_m": [
+     0,
+     0
+    ],
+    "reverse_fee_usd_m": [
+     2,
+     1
+    ],
+    "outside_date": [
+     0,
+     0
+    ],
+    "hsr_required": [
+     1,
+     0
+    ],
+    "other_approvals": [
+     5,
+     2
+    ],
+    "financing_condition": [
+     4,
+     0
+    ],
+    "go_shop_days": [
+     0,
+     0
+    ],
+    "shareholder_vote": [
+     0,
+     0
+    ]
+   },
+   "per_deal_accuracy": {
+    "1.1": {
+     "E01": 1.0,
+     "E02": 1.0,
+     "E03": 1.0,
+     "E04": 0.8181818181818182,
+     "E05": 0.8,
+     "E06": 0.9,
+     "E07": 0.8888888888888888,
+     "E08": 0.8,
+     "E09": 0.8888888888888888,
+     "E10": 0.8,
+     "E11": 1.0,
+     "E12": 1.0,
+     "E13": 0.7777777777777778,
+     "E14": 0.8888888888888888,
+     "E15": 1.0,
+     "E16": 1.0,
+     "E17": 0.875,
+     "E18": 0.8,
+     "E19": 0.9,
+     "E20": 0.8
+    },
+    "1.1-rep2": {
+     "E01": 0.9,
+     "E02": 0.9,
+     "E03": 1.0,
+     "E04": 0.9090909090909091,
+     "E05": 0.8,
+     "E06": 0.8,
+     "E07": 0.8888888888888888,
+     "E08": 0.8,
+     "E09": 1.0,
+     "E10": 0.8,
+     "E11": 1.0,
+     "E12": 1.0,
+     "E13": 0.7777777777777778,
+     "E14": 0.8888888888888888,
+     "E15": 1.0,
+     "E16": 1.0,
+     "E17": 0.875,
+     "E18": 0.8,
+     "E19": 0.9,
+     "E20": 0.8
+    },
+    "1.1-rep3": {
+     "E01": 1.0,
+     "E02": 0.9,
+     "E03": 1.0,
+     "E04": 0.9090909090909091,
+     "E05": 0.9,
+     "E06": 0.8,
+     "E07": 0.8888888888888888,
+     "E08": 1.0,
+     "E09": 1.0,
+     "E10": 0.9,
+     "E11": 1.0,
+     "E12": 1.0,
+     "E13": 0.7777777777777778,
+     "E14": 0.8888888888888888,
+     "E15": 1.0,
+     "E16": 1.0,
+     "E17": 0.875,
+     "E18": 0.9,
+     "E19": 1.0,
+     "E20": 0.8
+    }
+   },
+   "per_deal_cells": {
+    "1.1": {
+     "E01": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E02": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E04": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E05": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E06": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E08": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E09": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E10": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E12": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E13": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E16": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E17": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "E18": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ]
+    },
+    "1.1-rep2": {
+     "E01": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "E02": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E04": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E05": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E06": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E08": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E09": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E10": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E12": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E13": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E16": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E17": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ]
+    },
+    "1.1-rep3": {
+     "E01": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E02": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E03": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E04": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E05": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E06": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "E07": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E08": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E09": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E10": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "E11": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E12": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E13": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "E14": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "E15": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E16": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E17": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "E18": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "E19": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "E20": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ]
+    }
+   },
+   "worst_deal": {
+    "1.1": {
+     "deal": "E13",
+     "company": "GUARANTY BANCSHARES INC /TX/",
+     "accuracy": 0.7777777777777778,
+     "why": "13 values passed, 1 failed, 12 not stated"
+    },
+    "1.1-rep2": {
+     "deal": "E13",
+     "company": "GUARANTY BANCSHARES INC /TX/",
+     "accuracy": 0.7777777777777778,
+     "why": "13 values passed, 1 failed, 12 not stated"
+    },
+    "1.1-rep3": {
+     "deal": "E13",
+     "company": "GUARANTY BANCSHARES INC /TX/",
+     "accuracy": 0.7777777777777778,
+     "why": "14 values passed, 1 failed, 11 not stated"
+    }
+   },
+   "usage": {
+    "1.1": {
+     "cost_per_deal": 0.020364550000000002,
+     "seconds_per_deal": 95.885,
+     "cache_hits": 300
+    },
+    "1.1-rep2": {
+     "cost_per_deal": 0.0201784,
+     "seconds_per_deal": 93.125,
+     "cache_hits": 0
+    },
+    "1.1-rep3": {
+     "cost_per_deal": 0.02115905,
+     "seconds_per_deal": 101.50899999999999,
+     "cache_hits": 0
+    }
+   },
+   "per_run_scores": {
+    "1.1": {
+     "field_accuracy": 0.8963730569948186,
+     "verified_accuracy": 0.9813664596273292,
+     "citation_validity": 0.9703264094955489,
+     "abstention_precision": 0.65,
+     "hallucination_rate": 0.037037037037037035
+    },
+    "1.1-rep2": {
+     "field_accuracy": 0.8911917098445595,
+     "verified_accuracy": 1.0,
+     "citation_validity": 0.9789156626506024,
+     "abstention_precision": 0.5813953488372093,
+     "hallucination_rate": 0.07407407407407407
+    },
+    "1.1-rep3": {
+     "field_accuracy": 0.927461139896373,
+     "verified_accuracy": 1.0,
+     "citation_validity": 0.9678362573099415,
+     "abstention_precision": 0.7027027027027027,
+     "hallucination_rate": 0.037037037037037035
+    }
+   }
   }
+ },
+ "sensitivity_without_E19": {
+  "dropped": "E19",
+  "deals": 19,
+  "field_accuracy": {
+   "v1": {
+    "1.1": 0.912568306010929,
+    "1.1-rep2": 0.9180327868852459,
+    "1.1-rep3": 0.8907103825136612
+   },
+   "v3": {
+    "1.1": 0.8961748633879781,
+    "1.1-rep2": 0.8907103825136612,
+    "1.1-rep3": 0.9234972677595629
+   }
+  },
+  "mcnemar_v3_vs_v1_original": {
+   "cells": 183,
+   "first_right_second_wrong": 5,
+   "first_wrong_second_right": 8,
+   "p_exact": 0.5810546875
+  },
+  "mcnemar_v3_vs_v1_original_all_deals": {
+   "cells": 193,
+   "first_right_second_wrong": 14,
+   "first_wrong_second_right": 8,
+   "p_exact": 0.28627872467041016
+  },
+  "v1_output_cap_hit": {
+   "1.1": [
+    "E19"
+   ],
+   "1.1-rep2": [],
+   "1.1-rep3": []
+  },
+  "v1_output_cap": 8000
  }
 }

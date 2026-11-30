@@ -1,0 +1,178 @@
+{
+ "primary_run": "1.1",
+ "columns": [
+  "v0",
+  "v1",
+  "v2",
+  "v3",
+  "v3-sonnet"
+ ],
+ "values": {
+  "v0": {
+   "deals": 20,
+   "given_per_deal": 5.15,
+   "not_stated_per_deal": 12.2,
+   "field_accuracy": 0.2538860103626943,
+   "n_fields": 193,
+   "verified_accuracy": null,
+   "citation_validity": 0.0,
+   "abstention_precision": 0.16463414634146342,
+   "n_abstentions": 164,
+   "hallucination_rate": 0.0,
+   "n_label_absent": 27,
+   "cost_per_deal": 0.00090075,
+   "seconds_per_deal": 9.044,
+   "timing_mae_days": 45.77777777777778,
+   "timing_deals": 18,
+   "field_accuracy_ci95": [
+    0.13756613756613756,
+    0.37823834196891193
+   ],
+   "range_3_runs": {
+    "min": 0.2538860103626943,
+    "median": 0.25906735751295334,
+    "max": 0.26424870466321243,
+    "points": 1.0362694300518116
+   }
+  },
+  "v1": {
+   "deals": 20,
+   "given_per_deal": 16.25,
+   "not_stated_per_deal": 8.45,
+   "field_accuracy": 0.8652849740932642,
+   "n_fields": 193,
+   "verified_accuracy": 0.9935483870967742,
+   "citation_validity": 0.9384615384615385,
+   "abstention_precision": 0.5434782608695652,
+   "n_abstentions": 46,
+   "hallucination_rate": 0.07407407407407407,
+   "n_label_absent": 27,
+   "cost_per_deal": 0.103966,
+   "seconds_per_deal": 42.097500000000004,
+   "timing_mae_days": 37.72222222222222,
+   "timing_deals": 18,
+   "field_accuracy_ci95": [
+    0.7550726573351854,
+    0.9384615384615385
+   ],
+   "range_3_runs": {
+    "min": 0.8652849740932642,
+    "median": 0.8911917098445595,
+    "max": 0.917098445595855,
+    "points": 5.181347150259075
+   }
+  },
+  "v2": {
+   "deals": 20,
+   "given_per_deal": 14.25,
+   "not_stated_per_deal": 11.75,
+   "field_accuracy": 0.7668393782383419,
+   "n_fields": 193,
+   "verified_accuracy": 0.9925925925925926,
+   "citation_validity": 0.9368421052631579,
+   "abstention_precision": 0.37142857142857144,
+   "n_abstentions": 70,
+   "hallucination_rate": 0.037037037037037035,
+   "n_label_absent": 27,
+   "cost_per_deal": 0.0064697,
+   "seconds_per_deal": 22.3795,
+   "timing_mae_days": 25.0,
+   "timing_deals": 18,
+   "field_accuracy_ci95": [
+    0.7164948453608248,
+    0.8186528497409327
+   ],
+   "range_3_runs": {
+    "min": 0.7202072538860104,
+    "median": 0.7616580310880829,
+    "max": 0.7668393782383419,
+    "points": 4.663212435233155
+   }
+  },
+  "v3": {
+   "deals": 20,
+   "given_per_deal": 16.85,
+   "not_stated_per_deal": 9.15,
+   "field_accuracy": 0.8963730569948186,
+   "n_fields": 193,
+   "verified_accuracy": 0.9813664596273292,
+   "citation_validity": 0.9703264094955489,
+   "abstention_precision": 0.65,
+   "n_abstentions": 40,
+   "hallucination_rate": 0.037037037037037035,
+   "n_label_absent": 27,
+   "cost_per_deal": 0.020364550000000002,
+   "seconds_per_deal": 95.885,
+   "timing_mae_days": 27.27777777777778,
+   "timing_deals": 18,
+   "field_accuracy_ci95": [
+    0.859375,
+    0.9333333333333333
+   ],
+   "range_3_runs": {
+    "min": 0.8911917098445595,
+    "median": 0.8963730569948186,
+    "max": 0.927461139896373,
+    "points": 3.626943005181349
+   }
+  },
+  "v3-sonnet": {
+   "deals": 20,
+   "given_per_deal": 16.9,
+   "not_stated_per_deal": 9.1,
+   "field_accuracy": 0.9119170984455959,
+   "n_fields": 193,
+   "verified_accuracy": 0.9939024390243902,
+   "citation_validity": 0.9881656804733728,
+   "abstention_precision": 0.627906976744186,
+   "n_abstentions": 43,
+   "hallucination_rate": 0.0,
+   "n_label_absent": 27,
+   "cost_per_deal": 0.198711,
+   "seconds_per_deal": 53.0425,
+   "timing_mae_days": 27.333333333333332,
+   "timing_deals": 18,
+   "field_accuracy_ci95": [
+    0.875,
+    0.9479166666666666
+   ],
+   "range_3_runs": null
+  },
+  "sensitivity_without_E19": {
+   "dropped": "E19",
+   "deals": 19,
+   "field_accuracy": {
+    "v1": {
+     "1.1": 0.912568306010929,
+     "1.1-rep2": 0.9180327868852459,
+     "1.1-rep3": 0.8907103825136612
+    },
+    "v3": {
+     "1.1": 0.8961748633879781,
+     "1.1-rep2": 0.8907103825136612,
+     "1.1-rep3": 0.9234972677595629
+    }
+   },
+   "mcnemar_v3_vs_v1_original": {
+    "cells": 183,
+    "first_right_second_wrong": 5,
+    "first_wrong_second_right": 8,
+    "p_exact": 0.5810546875
+   },
+   "mcnemar_v3_vs_v1_original_all_deals": {
+    "cells": 193,
+    "first_right_second_wrong": 14,
+    "first_wrong_second_right": 8,
+    "p_exact": 0.28627872467041016
+   },
+   "v1_output_cap_hit": {
+    "1.1": [
+     "E19"
+    ],
+    "1.1-rep2": [],
+    "1.1-rep3": []
+   },
+   "v1_output_cap": 8000
+  }
+ }
+}

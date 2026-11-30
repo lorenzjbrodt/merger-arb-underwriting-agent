@@ -1,0 +1,317 @@
+{
+ "pipeline": "1.1-rep2",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E02",
+ "company": "AssetMark Financial Holdings, Inc.",
+ "cik": "0001591587",
+ "announce_date": "2024-04-25",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 17,
+  "fail": 0,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 1.0
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "GTCR Everest Borrower, LLC",
+   "section": "S7",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "GTCR Everest Borrower, LLC, a Delaware limited liability company (\u201cParent\u201d)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-04-25",
+   "section": "S7",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "dated as of April 25, 2024 by and among AssetMark Financial Holdings, Inc., a Delaware corporation"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 35.25,
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "AssetMark stockholders will receive $35.25 per share in cash"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 35.25,
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "AssetMark stockholders will receive $35.25 per share in cash"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "cash",
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "AssetMark stockholders will receive $35.25 per share in cash"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S22",
+   "section_id": "2.01",
+   "section_label": "Section 2.01 The Merger",
+   "quote": "Merger Sub shall be merged (the \u201cMerger\u201d) with and into the Company"
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S36",
+   "section_id": "4.02",
+   "section_label": "Section 4.02 Corporate Authorization",
+   "quote": "The affirmative vote of the holders of a majority of the outstanding shares of Company Stock (including by obtaining the Written Consent) is the only vote"
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S146",
+   "section_id": "9.01",
+   "section_label": "Section 9.01 Conditions to the Obligations of Each Party",
+   "quote": "any applicable waiting period (and any extension thereof) under the HSR Act relating to the Merger shall have expired or been terminated"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S97",
+   "section_id": "5.18",
+   "section_label": "Section 5.18 Not a Foreign Person",
+   "quote": "Parent is not a foreign Person as defined at 31 CFR \u00a7 800.224"
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S88",
+   "section_id": "5.08-p2",
+   "section_label": "Section 5.08 Financing",
+   "quote": "the consummation of any debt or equity financing in connection with the transactions contemplated hereby shall not be a condition"
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 80760870.0,
+   "section": "S155",
+   "section_id": "11.04",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "$80,760,870 (the \u201cCompany Termination Fee\u201d)"
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 161521740.0,
+   "section": "S155",
+   "section_id": "11.04",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "then Parent shall pay or cause to be paid to the Company in immediately available funds $161,521,740"
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Company terminates for an uncured Parent or Merger Sub breach or representation failure (Section 10.01(d)(ii)), or for Parent's failure to close when required (Section 10.01(d)(iii))",
+   "section": "S155",
+   "section_id": "11.04",
+   "section_label": "Section 11.04 Expenses",
+   "quote": "then Parent shall pay or cause to be paid to the Company in immediately available funds $161,521,740"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-05-01",
+   "section": "S149",
+   "section_id": "10.01",
+   "section_label": "Section 10.01 Termination",
+   "quote": "the Merger has not been consummated on or before May 1, 2025"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "pass",
+   "reasons": [],
+   "value": "May be extended pursuant to Section 11.03 or the written agreement of the Parties",
+   "section": "S149",
+   "section_id": "10.01",
+   "section_label": "Section 10.01 Termination",
+   "quote": "as such date may be extended pursuant to"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in Q4 2024",
+   "section": "S2",
+   "section_id": "PR-2",
+   "section_label": "Press release",
+   "quote": "is expected to close in Q4 2024"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S167",
+   "section_id": "11.13",
+   "section_label": "Section 11.13 Specific Performance",
+   "quote": "the Parties shall be entitled to an injunction or injunctions to prevent breaches or threatened breaches of this Agreement"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 124619,
+  "output_tokens": 5255,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.090089,
+  "llm_seconds": 37.62,
+  "cached_calls": 0,
+  "wall_seconds": 37.64
+ },
+ "timing": {
+  "days": 168.4,
+  "date": "2024-10-10",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 111.5,
+  "hi_days": 284.4,
+  "lo_date": "2024-08-14",
+  "hi_date": "2025-02-03",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2024-10-01",
+  "hi": "2024-12-31",
+  "mid": "2024-11-15",
+  "lo_days": 159,
+  "hi_days": 250,
+  "days": 204,
+  "text": "in Q4 2024"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}

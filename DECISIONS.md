@@ -323,3 +323,28 @@ Every choice made while building the agent without asking, with the reason. Newe
 49. **First person.** The texts people read (README, STATUS, DECISIONS, eval/README, docs, results, the app) speak as
     "I" and "my", not as "the author", "the PM" (where that meant me) or "the user"; report scripts carry the same
     wording. Quotes from filings, label files, run files and replays are unchanged.
+
+## Agent ladder (spread for every version)
+
+50. **Repeats of v0, v1 and v2.** Only v3 had three runs. I ran v0, v1 and v2 twice more on the 20 held-out deals into
+    the existing repeat folders (`eval/run_eval.py --label 1.1-rep2 --fresh --versions v0,v1,v2`, the same for rep3):
+    same model (claude-haiku-5-5), effort (low), prompts and verifier; the extraction code is identical to tag
+    pipeline-1.1 (no diff in extract, schema, verifier, retrieval, chunking, edgar, llm, config or pipeline), and every
+    call was made anew (no response cache hit). Cost estimated first at $4.45 from the original run's cost per deal;
+    hard stop at $6.00 through the budget guard (`MUA_BUDGET_USD=17.0` against a ledger of $11.25). Actual: $3.43,
+    lower because rep2 and rep3 ran in parallel and shared the API's prompt cache (cheaper input, same replies). The
+    original run stays the reported result for accuracy, intervals and McNemar tests; the repeats give spread only.
+    `eval/stability.py` now covers all four versions (accuracy per run with min, median, max and range, flipping cells,
+    lowest deal per run with its reason, cost and seconds per run), and `eval/ladder.py` writes the ladder table
+    (`results/eval_ladder_1.1.md`: criteria in rows, v0 to v3 plus the Sonnet ablation in columns, "n/a" where a
+    criterion does not apply). Nothing was tuned on the repeats.
+51. **E19 sensitivity and the v1 output limit.** v1 scored 0% on E19 in the original run because its single reply hit
+    the 8,000-token output limit (`max_tokens` in `mua/extract.py`) at 378,014 input tokens: the JSON was cut off and no
+    field could be parsed. I left the limit unchanged. It was set in the first prototype commit (bf10018, 2026-11-25
+    20:23), before `eval/labels.csv` existed (21:20 the same day), and raising it now would be a change made after
+    seeing a test failure. The truncation did not recur in rep2 or rep3 (v1 gave 16 and 19 verified values on E19); v2
+    hit its own 8,000-token cap once (rep3, E07, 36,748 input tokens). As a sensitivity line, not a new headline, the
+    stability and ladder reports give v1 and v3 without E19 for all three runs (v1 91.3%, 91.8%, 89.1%; v3 89.6%,
+    89.1%, 92.3%) and McNemar v3 vs v1 on the original run without E19 (5 against 8, p = 0.58). v3's lead over v1 on
+    accuracy rests on E19; the case for v3 is reliability (no lost deal, worst deal 77.8% in every run), citation
+    validity and cost, which is how README and docs/deployment.md already frame it.

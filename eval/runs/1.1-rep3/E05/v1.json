@@ -1,0 +1,321 @@
+{
+ "pipeline": "1.1-rep3",
+ "code_version": "1.4",
+ "fresh_cache": true,
+ "deal_id": "E05",
+ "company": "Stronghold Digital Mining, Inc.",
+ "cik": "0001856028",
+ "announce_date": "2024-08-22",
+ "version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "error": null,
+ "summary": {
+  "pass": 15,
+  "fail": 2,
+  "missing": 0,
+  "not_stated": 9,
+  "given": 17,
+  "pass_rate": 0.882
+ },
+ "fields": {
+  "acquirer": {
+   "field": "acquirer",
+   "status": "pass",
+   "reasons": [],
+   "value": "Bitfarms Ltd.",
+   "section": "S11",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "AGREEMENT AND PLAN OF MERGER, dated as of August 21, 2024 (this \u201cAgreement\u201d), among Bitfarms Ltd., a corporation organized under the Business Corporations Act (Ontario)"
+  },
+  "agreement_date": {
+   "field": "agreement_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2024-08-21",
+   "section": "S11",
+   "section_id": "PRE",
+   "section_label": "Preamble Parties and recitals",
+   "quote": "AGREEMENT AND PLAN OF MERGER, dated as of August 21, 2024 (this \u201cAgreement\u201d)"
+  },
+  "offer_price_per_share": {
+   "field": "offer_price_per_share",
+   "status": "pass",
+   "reasons": [],
+   "value": 6.02,
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "representing consideration per share of U.S. $6.02 and a 71% premium to the Stronghold 90-day"
+  },
+  "cash_per_share": {
+   "field": "cash_per_share",
+   "status": "fail",
+   "reasons": [
+    "value has 0 but the quote does not"
+   ],
+   "value": 0.0,
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "under which Bitfarms will acquire Stronghold in a stock-for-stock merger transaction (the \u201cTransaction\u201d)"
+  },
+  "exchange_ratio": {
+   "field": "exchange_ratio",
+   "status": "pass",
+   "reasons": [],
+   "value": 2.52,
+   "section": "S22",
+   "section_id": "3.1",
+   "section_label": "Section 3.1 Effect of the Merger on Capital Stock",
+   "quote": "shall be converted into the right to receive 2.520 (the \u201cExchange Ratio\u201d) fully paid and nonassessable Parent Common Shares"
+  },
+  "consideration_type": {
+   "field": "consideration_type",
+   "status": "pass",
+   "reasons": [],
+   "value": "stock",
+   "section": "S1",
+   "section_id": "PR-1",
+   "section_label": "Press release",
+   "quote": "under which Bitfarms will acquire Stronghold in a stock-for-stock merger transaction (the \u201cTransaction\u201d)"
+  },
+  "collar": {
+   "field": "collar",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "cvr": {
+   "field": "cvr",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "unaffected_price": {
+   "field": "unaffected_price",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "structure": {
+   "field": "structure",
+   "status": "pass",
+   "reasons": [],
+   "value": "one_step_merger",
+   "section": "S116",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Consummate the Merger",
+   "quote": "The Company Stockholder Approval shall have been obtained in accordance with applicable Law and the Organizational Documents of the Company."
+  },
+  "target_shareholder_vote": {
+   "field": "target_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S116",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Consummate the Merger",
+   "quote": "The Company Stockholder Approval shall have been obtained in accordance with applicable Law and the Organizational Documents of the Company."
+  },
+  "acquirer_shareholder_vote": {
+   "field": "acquirer_shareholder_vote",
+   "status": "pass",
+   "reasons": [],
+   "value": false,
+   "section": "S77",
+   "section_id": "5.15",
+   "section_label": "Section 5.15 No Vote/Approval Required",
+   "quote": "No vote or consent of the holders of any class or series of shares in the capital of Parent is necessary to approve this Agreement or the Merger"
+  },
+  "hsr_required": {
+   "field": "hsr_required",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S116",
+   "section_id": "7.1",
+   "section_label": "Section 7.1 Conditions to Each Party\u2019s Obligation to Consummate the Merger",
+   "quote": "Any waiting period applicable to the Transactions under the HSR Act shall have been terminated or shall have expired"
+  },
+  "other_antitrust_or_foreign_approvals": {
+   "field": "other_antitrust_or_foreign_approvals",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S99",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the Parties shall make the filings and notifications as may be required by foreign competition laws and merger regulations"
+  },
+  "cfius_required": {
+   "field": "cfius_required",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "sector_regulators": {
+   "field": "sector_regulators",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": "S116",
+   "section_id": null,
+   "section_label": null,
+   "quote": "the Consents from Governmental Entities shall have been obtained, and the filings and petitions with Governmental Entities shall have been made, in each case as set forth on Schedule 4.4"
+  },
+  "financing_condition": {
+   "field": "financing_condition",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "target_termination_fee_usd": {
+   "field": "target_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 5000000.0,
+   "section": "Annex A (definitions \u201cCompany Option\u201d to \u201cCompany Warrants\u201d) (part 4/15)",
+   "section_id": "EXA-p4",
+   "section_label": "Annex A (definition of \u201cCompany Termination Fee\u201d)",
+   "quote": "\u201cCompany Termination Fee\u201d means $5,000,000, payable in cash and/or Bitcoin as elected by the Company."
+  },
+  "reverse_termination_fee_usd": {
+   "field": "reverse_termination_fee_usd",
+   "status": "pass",
+   "reasons": [],
+   "value": 12500000.0,
+   "section": "Annex A (definitions \u201cParent Options\u201d to \u201cParent Termination Fee\u201d) (part 11/15)",
+   "section_id": "EXA-p11",
+   "section_label": "Annex A (definition of \u201cParent Termination Fee\u201d)",
+   "quote": "\u201cParent Termination Fee\u201d means $12,500,000, payable in cash and/or Bitcoin as elected by Parent."
+  },
+  "reverse_fee_trigger": {
+   "field": "reverse_fee_trigger",
+   "status": "pass",
+   "reasons": [],
+   "value": "Payable by Parent if the Company terminates under Section 8.1(e) (Parent fails to consummate the Closing after the Company confirms it is ready to close)",
+   "section": "S123",
+   "section_id": "8.3",
+   "section_label": "Section 8.3 Expenses",
+   "quote": "If the Company terminates this Agreement pursuant to Section 8.1(e) (Closing Failure), then Parent shall pay the Company the Parent Termination Fee"
+  },
+  "outside_date": {
+   "field": "outside_date",
+   "status": "pass",
+   "reasons": [],
+   "value": "2025-05-21",
+   "section": "S120",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "if the Merger shall not have been consummated on or before 5:00 p.m. New York, New York time, on May 21, 2025 (such date being the \u201cEnd Date\u201d)"
+  },
+  "outside_date_extension": {
+   "field": "outside_date_extension",
+   "status": "fail",
+   "reasons": [
+    "value has 2025-02-21, 2025-05-21 but the quote does not"
+   ],
+   "value": "Automatically extended to August 21, 2025 if, at May 21, 2025, the Section 7.1(c) (registration statement) condition or, if satisfied after February 21, 2025, the Section 7.1(a) (stockholder approval) condition is unsatisfied; also extended if a party sues for specific performance before the End Date",
+   "section": "S120",
+   "section_id": "8.1",
+   "section_label": "Section 8.1 Termination",
+   "quote": "the End Date shall be automatically extended, without any further action on the part of any Party, to August 21, 2025"
+  },
+  "go_shop_days": {
+   "field": "go_shop_days",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "go_shop_reduced_fee_usd": {
+   "field": "go_shop_reduced_fee_usd",
+   "status": "not stated",
+   "reasons": [],
+   "value": null,
+   "section": null,
+   "section_id": null,
+   "section_label": null,
+   "quote": null
+  },
+  "expected_closing": {
+   "field": "expected_closing",
+   "status": "pass",
+   "reasons": [],
+   "value": "in the first quarter of 2025",
+   "section": "S3",
+   "section_id": "PR-3",
+   "section_label": "Press release",
+   "quote": "is expected to close in the first quarter of 2025, subject to the receipt of Stronghold shareholder approval"
+  },
+  "specific_performance": {
+   "field": "specific_performance",
+   "status": "pass",
+   "reasons": [],
+   "value": true,
+   "section": "S138",
+   "section_id": "9.11",
+   "section_label": "Section 9.11 Specific Performance",
+   "quote": "the Parties shall be entitled to an injunction or injunctions, or any other appropriate form of specific performance or equitable relief"
+  }
+ },
+ "usage": {
+  "llm_calls": 1,
+  "input_tokens": 112442,
+  "output_tokens": 4946,
+  "cache_read_tokens": 1626,
+  "cost_usd": 0.081706,
+  "llm_seconds": 34.34,
+  "cached_calls": 0,
+  "wall_seconds": 34.36
+ },
+ "timing": {
+  "days": 143.8,
+  "date": "2025-01-13",
+  "model": "real",
+  "model_label": "trained on P1 deals 2001-2018 (local, licensed inputs)",
+  "lo_days": 123.0,
+  "hi_days": 223.6,
+  "lo_date": "2024-12-23",
+  "hi_date": "2025-04-03",
+  "interval": "80% (conformal)"
+ },
+ "stated_closing": {
+  "lo": "2025-01-01",
+  "hi": "2025-03-31",
+  "mid": "2025-02-14",
+  "lo_days": 132,
+  "hi_days": 221,
+  "days": 176,
+  "text": "in the first quarter of 2025"
+ },
+ "notes": [],
+ "submissions": null,
+ "first_submission_summary": null,
+ "trace": []
+}
