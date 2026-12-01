@@ -348,3 +348,32 @@ Every choice made while building the agent without asking, with the reason. Newe
     89.1%, 92.3%) and McNemar v3 vs v1 on the original run without E19 (5 against 8, p = 0.58). v3's lead over v1 on
     accuracy rests on E19; the case for v3 is reliability (no lost deal, worst deal 77.8% in every run), citation
     validity and cost, which is how README and docs/deployment.md already frame it.
+
+## Deck numbers and the check before publication
+
+52. **Deck numbers from the repo.** `scripts/deck_numbers.py` recomputes every number on my slide deck from finished
+    result files only (the ladder, scores, stats, stability, Sonnet ablation, error analysis, monitor backtest and the
+    PTC memo); no model call, and no existing result file changes. It writes `results/deck_numbers.md` and `.json`
+    with each figure, its formula and its source, and compares each with the deck at the deck's own decimals. Choices:
+    (1) every figure is computed from unrounded inputs and rounded only for display, so a deck figure built on a
+    rounded intermediate shows as a mismatch; for those I also show the same formula with the intermediate rounded
+    first. Three mismatches, all of this kind, none edited away: minutes saved 70.78% (deck 70.77%, from 18.40 / 26),
+    model bill per 100 deals $17.76 (deck $17.80, from $0.178 times 100) and the PTC break-even 12.83% (deck 12.82%,
+    from the spread rounded to 4.59%). (2) The number of labelled deals per field is not stored in the score files;
+    I recover it as the smallest count that makes every version's per-field accuracy a whole number of cells and
+    check that the 11 fields add up to the 193 label cells (offer price 19, reverse fee 13, go-shop 1, the rest 20).
+    (3) The impact inputs are assumptions from my hand review, not measurements: 15.00 + 5.00 + 6.00 = 26.00 minutes
+    by hand (6.00 is the midpoint of 5 to 7), and with the agent v3's LLM seconds per deal / 60 plus 6.00 minutes of
+    review, assumed equal to the double-check by hand. The model bill per deal is $0.05 for the run with memo
+    (rounded, as in `docs/deployment.md`) plus the monitor's $0.128 per deal. (4) Dollar amounts under $1 are shown with
+    three decimals, as on the deck; everything else with two.
+53. **History scan before publication (report only).** Before the repo goes public I scanned all 16 commits on all
+    refs, not only the working tree: `scripts/license_scan.py --p1-deals ... --worktree` (blocked paths, key formats,
+    the local `.env` values, Capital IQ identifiers and mnemonics, Capital IQ, CRSP and Compustat column headers,
+    Project 1 target lists, large CSVs and blobs) and a separate pass over `git log --all -p` for the Parley, Anthropic,
+    OpenAI style, GitHub and AWS key formats, private keys, bearer tokens, key or token assignments, the `.env` values
+    (whole and in part) and long token-like strings. Nothing found: the only key-format hit is the placeholder in
+    `.env.example`, every long token-like string is a path, URL or hash, and the licensed sources are named only in
+    prose, the scan rules and two scripts that read Project 1's files locally. What is committed from Project 1 is
+    aggregates (`models/p1_constants.json`: model coefficients and summary statistics; `results/timing_eval.md`:
+    errors of the timing models), never rows. I did not rewrite history and did not change the repo's visibility.

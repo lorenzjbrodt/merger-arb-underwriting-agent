@@ -1,4 +1,4 @@
-# Status (2026-11-30)
+# Status (2026-12-01)
 
 ## What works
 
@@ -83,13 +83,15 @@
   - *Timing* on the 18 closed deals: 27.3 days off, against 34.2 for P1's median by deal type and 37.5 for the stated
     date (13 deals).
 - **Licence and secret scan** (`python scripts/license_scan.py --p1-deals ../merger-arb/data/interim/deals.parquet
-  --worktree`): all 15 earlier commits on all refs (693 blobs, 604 paths ever committed, every commit message) and
-  the 727 files this commit records. **Nothing found:** no blocked path (.env, data/, models/local/, parquet, pickle,
+  --worktree`): all 16 earlier commits on all refs (826 blobs, 727 paths ever committed, every commit message) and
+  the 730 files this commit records. **Nothing found:** no blocked path (.env, data/, models/local/, parquet, pickle,
   Excel, PDF, notebooks), no key and none of the local `.env` values, no Capital IQ identifier (none of Project 1's 9,278 deal and
   company IDs, no other ID in that format) or mnemonic, no header or records with Capital IQ, CRSP or Compustat column
   names, no list of Project 1 targets (at most 11 in one file: the evaluation deals that Project 1's table also
   holds), no CSV over 100 rows, no blob over 2 MB. The one hit, the placeholder `sk-parley-your-key-here` in
   `.env.example`, is excepted. The repository stays private.
+- **Deck numbers:** `scripts/deck_numbers.py` recomputes every deck number from the result files
+  (`results/deck_numbers.md`); 130 of 133 match, the 3 others differ only by rounding an intermediate figure.
 - **Deployment plan:** `docs/deployment.md` (shadow mode, first draft with sign-off, default; field rules; EDGAR
   trigger; deal sheet; monitoring; governance; risks).
 

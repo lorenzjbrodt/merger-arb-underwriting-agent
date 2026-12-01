@@ -63,6 +63,7 @@ minutes per deal. The review was not blind, and no agreement rate was recorded."
   alone; all 80 of their run files equal 1.1's (`eval/compare_runs.py`).
 - **Monitor backtest** ([monitor_backtest_1.4](../results/monitor_backtest_1.4.md), `eval/monitor_backtest.py`, run once
   on the 18 closed deals, ground truth from EDGAR metadata): 87% of events detected, 99% of updated values verified.
+- **Deck numbers** ([deck_numbers](../results/deck_numbers.md), `scripts/deck_numbers.py`): every number on my slide deck recomputed from these result files, with its formula and a check against the deck.
 
 ## Labeling a new sample (do this before opening any agent output)
 
