@@ -377,3 +377,29 @@ Every choice made while building the agent without asking, with the reason. Newe
     prose, the scan rules and two scripts that read Project 1's files locally. What is committed from Project 1 is
     aggregates (`models/p1_constants.json`: model coefficients and summary statistics; `results/timing_eval.md`:
     errors of the timing models), never rows. I did not rewrite history and did not change the repo's visibility.
+
+## Final deck
+
+54. **Deck numbers for the final deck.** I updated the deck values in `scripts/deck_numbers.py` and added the new
+    figures, each with its formula: the model bill split into reading (2.04 cents, part of the day-one run), the
+    day-one run (about 5 cents, an assumption), monitoring ($2.30 / 18) and the total per deal and per 100 deals; the
+    review break-even (26.00 minus the agent's 1.60 LLM minutes = 24.40 minutes); the five automatic terms (97 of 99
+    right, none wrong with a passing quote); verified values right as counts (158 of 161; the scores keep only the
+    rate, and 161 is the only count up to 193 that fits it, matching the three wrong verified cells of the error
+    analysis); the labeling-rule sensitivity (173 + 10 = 183 of 193 if the ten abstentions on an implicit "no" counted
+    as right; all ten labels are "no" or "none", which the scorer counts as values); and Sonnet over Haiku as about ten
+    times (9.76 unrounded, 9.74 from cents rounded first). 143 of 148 deck values match. The five mismatches all come
+    from rounding an intermediate figure first: the monitoring spend is $2.2968, so $2.30 / 18 = 12.78 cents on the
+    deck is 12.76 cents unrounded, and the total is 17.76 cents per deal and $17.76 per 100 deals (deck 17.78); the two
+    known ones (70.77% saved, 12.82% break-even) stay. I changed no figure to force a match.
+55. **Field rules and baseline in the deployment plan.** Automatic fill now covers only the five tested terms that had
+    no wrong value with a passing quote on the held-out deals (offer price, structure, target termination fee,
+    outside date, shareholder vote). Specific performance moved to a person: it is extracted but not among the 11
+    tested terms, so there is no evidence for it yet. The six other tested terms stay with a person by one rule: a
+    wrong value passed the check (go-shop, consideration type), the definition was unclear (reverse termination fee),
+    or agreements are often silent (HSR, other approvals, financing condition). Shadow mode also compares with vendor
+    data where the fund has it; the exit test is unchanged, with the held-out reference (89.64% overall, 97.98% on the
+    five automatic terms). The baseline is now the analyst who searches by hand and uses a chat LLM for wording (about
+    26 minutes); v1 is the stronger AI baseline, which would also replace the search. README and STATUS said v1
+    "stands for" the analyst with a chat LLM; I changed those sentences to match.
+

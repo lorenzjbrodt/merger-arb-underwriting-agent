@@ -1,4 +1,4 @@
-# Status (2026-12-01)
+# Status (2026-12-02)
 
 ## What works
 
@@ -83,7 +83,7 @@
   - *Timing* on the 18 closed deals: 27.3 days off, against 34.2 for P1's median by deal type and 37.5 for the stated
     date (13 deals).
 - **Licence and secret scan** (`python scripts/license_scan.py --p1-deals ../merger-arb/data/interim/deals.parquet
-  --worktree`): all 16 earlier commits on all refs (826 blobs, 727 paths ever committed, every commit message) and
+  --worktree`): all 17 earlier commits on all refs (832 blobs, 730 paths ever committed, every commit message) and
   the 730 files this commit records. **Nothing found:** no blocked path (.env, data/, models/local/, parquet, pickle,
   Excel, PDF, notebooks), no key and none of the local `.env` values, no Capital IQ identifier (none of Project 1's 9,278 deal and
   company IDs, no other ID in that format) or mnemonic, no header or records with Capital IQ, CRSP or Compustat column
@@ -91,7 +91,7 @@
   holds), no CSV over 100 rows, no blob over 2 MB. The one hit, the placeholder `sk-parley-your-key-here` in
   `.env.example`, is excepted. The repository stays private.
 - **Deck numbers:** `scripts/deck_numbers.py` recomputes every deck number from the result files
-  (`results/deck_numbers.md`); 130 of 133 match, the 3 others differ only by rounding an intermediate figure.
+  (`results/deck_numbers.md`); 143 of 148 match, the 5 others differ only by rounding an intermediate figure.
 - **Deployment plan:** `docs/deployment.md` (shadow mode, first draft with sign-off, default; field rules; EDGAR
   trigger; deal sheet; monitoring; governance; risks).
 
@@ -141,7 +141,8 @@ and the budget guard stops at $20 in total.
 ## Open questions
 
 1. Should v1 stay in the ladder? It costs about $0.10 per deal (whole agreements exceed 100K tokens) and is as accurate
-   as v3 once E19 is left out; it stands for the analyst with a chat LLM, and its single call can lose a whole deal
+   as v3 once E19 is left out; it is the stronger AI baseline (it would also replace
+   the analyst's search by hand), and its single call can lose a whole deal
    (E19 in the original run), while v3's worst deal stayed at 77.8% in all three runs.
 2. Is agreement between two runs worth a second call per deal as a gate for automatic fields? It would be a new
    version, developed on the dev deals and tested once on the held-out set.

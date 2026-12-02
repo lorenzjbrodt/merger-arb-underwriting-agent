@@ -31,7 +31,8 @@ HAND_SEARCH_MIN = 15.00      # search and read the passages, decide the value (a
 HAND_CHAT_MIN = 5.00         # paste passages into an AI chat to clarify legal wording (about 5 minutes)
 HAND_CHECK_MIN = 6.00        # double-check every value against the text (5 to 7 minutes, midpoint)
 AGENT_REVIEW_MIN = 6.00      # review of the agent's values, assumed equal to the double-check by hand; not measured
-RUN_WITH_MEMO_USD = 0.05     # one base run with memo per deal, rounded (docs/deployment.md, "about $0.05")
+RUN_WITH_MEMO_USD = 0.05     # day-one run per deal: extraction (reading) plus memo, rounded (docs/deployment.md, "about $0.05")
+AUTO_FIELDS = ["structure", "target_fee_usd_m", "outside_date", "shareholder_vote", "offer_price"]  # filled automatically
 
 # The values on my slide deck, as written there. Each key is a figure computed below.
 DECK = {
@@ -44,7 +45,9 @@ DECK = {
     "abst.v0": "16.46", "abst.v1": "54.35", "abst.v2": "37.14", "abst.v3": "65.00", "abst.sonnet": "62.79",
     "halluc.v0": "0.00", "halluc.v1": "7.41", "halluc.v2": "3.70", "halluc.v3": "3.70", "halluc.sonnet": "0.00",
     "cents.v0": "0.09", "cents.v1": "10.40", "cents.v2": "0.65", "cents.v3": "2.04", "cents.sonnet": "19.87",
-    "cents.v1_minus_v3": "8.36", "cost.sonnet_over_haiku": "9.76",
+    "cents.v1_minus_v3": "8.36", "cost.sonnet_over_haiku": "9.76", "cost.sonnet_over_haiku_cents_rounded": "9.74",
+    "cost.sonnet_over_haiku_about": "10",
+    "verified.v3.right": "158", "verified.v3.n": "161",
     "sec.v0": "9.04", "sec.v1": "42.10", "sec.v2": "22.38", "sec.v3": "95.89", "sec.sonnet": "53.04",
     "ci.v0.lo": "13.76", "ci.v0.hi": "37.82", "ci.v1.lo": "75.51", "ci.v1.hi": "93.85",
     "ci.v2.lo": "71.65", "ci.v2.hi": "81.87", "ci.v3.lo": "85.94", "ci.v3.hi": "93.33",
@@ -70,7 +73,11 @@ DECK = {
     "mon.cost": "2.30", "mon.deals": "18", "mon.cost_per_deal": "0.128",
     "mon.filings_median": "46.50", "mon.filings_max": "312", "mon.filings_min": "18",
     "imp.agent_llm_min": "1.60", "imp.agent_min": "7.60", "imp.saving_min": "18.40", "imp.saving_pct": "70.77",
-    "imp.saving_hours_100": "30.67", "imp.bill_per_deal": "0.178", "imp.bill_100": "17.80",
+    "imp.saving_hours_100": "30.67", "imp.review_breakeven_min": "24.40",
+    "imp.bill_reading_cents": "2.04", "imp.bill_monitor_cents": "12.78", "imp.bill_dayone_cents": "5.00",
+    "imp.bill_cents": "17.78", "imp.bill_100": "17.78",
+    "auto5.right": "97", "auto5.n": "99", "auto5.rate": "97.98", "auto5.verified_wrong": "0",
+    "labelrule.right": "183", "labelrule.n": "193", "labelrule.rate": "94.82",
     "ptc.spread": "4.59", "ptc.breakeven": "12.82",
 }
 
@@ -130,6 +137,20 @@ def main() -> None:
     add("cost.sonnet_over_haiku", S1, "Cost per deal, Sonnet over Haiku (v3)",
         lad["v3-sonnet"]["cost_per_deal"] / lad["v3"]["cost_per_deal"], "times",
         "`cost_per_deal(v3 Sonnet) / cost_per_deal(v3 Haiku)`", "eval_ladder_1.1.json")
+    add("cost.sonnet_over_haiku_cents_rounded", S1, "Cost per deal, Sonnet over Haiku, from cents rounded first",
+        round(100 * lad["v3-sonnet"]["cost_per_deal"], 2) / round(100 * lad["v3"]["cost_per_deal"], 2), "times",
+        "`19.87 / 2.04` (each cost rounded to cents first)", "eval_ladder_1.1.json")
+    add("cost.sonnet_over_haiku_about", S1, "Cost per deal, Sonnet over Haiku, as words (\"about ten times\")",
+        lad["v3-sonnet"]["cost_per_deal"] / lad["v3"]["cost_per_deal"], "times",
+        "unrounded ratio, compared at whole numbers", "eval_ladder_1.1.json")
+    v3s = lad["v3"]
+    cands = [n for n in range(1, v3s["n_fields"] + 1) if abs(v3s["verified_accuracy"] * n - round(v3s["verified_accuracy"] * n)) < 1e-9]
+    assert len(cands) == 1, cands      # only one count of scored verified values up to 193 fits the rate
+    nv = cands[0]
+    add("verified.v3.right", S1, "Verified values right, v3: right", round(v3s["verified_accuracy"] * nv), "values",
+        "`verified_accuracy * n`; n is the only count up to 193 that gives a whole number", "eval_ladder_1.1.json")
+    add("verified.v3.n", S1, "Verified values right, v3: values scored", nv, "values",
+        "only n up to 193 with `verified_accuracy * n` whole; checked against the error analysis below", "eval_ladder_1.1.json")
     for k, c in col.items():
         add(f"sec.{k}", S1, f"LLM seconds per deal, {k}", lad[c]["seconds_per_deal"], "s",
             "`sum of LLM seconds / 20 deals`", f"eval_ladder_1.1.json values.{c}.seconds_per_deal")
@@ -186,6 +207,32 @@ def main() -> None:
     add("miss.total", S4, "Misses in all", total, "cells",
         "`wrong label cells (193 - 173) + values where the label has none (1)`", "eval_error_analysis_1.1.md")
     add("miss.cells", S4, "Label cells", v3["deals"] * len(pf["v3"]), "cells", "`20 deals * 11 fields`", "eval_scores_1.1.json")
+    cells = {m.group(1): [c.strip() for c in m.group(2).split(",")]
+             for m in re.finditer(r"^\| \(([a-e])\) [^|]+ \| \d+ \| ([^|]+) \|", err, re.M)}
+    halluc = round(v3["n_label_absent"] * v3["hallucination_rate"])
+    # wrong values that passed the verifier, (d) and (e), less the value given where the label has none
+    assert len(cells["d"]) + len(cells["e"]) - halluc == nv - round(v3["verified_accuracy"] * nv)
+    right = round(v3["n_fields"] * v3["field_accuracy"])
+    n_a = len(cells["a"])
+    add("labelrule.right", S4, "Labeling-rule sensitivity: right if the (a) abstentions counted", right + n_a, "cells",
+        f"`right cells ({right}) + abstentions on an implicit no ({n_a})`", "eval_scores_1.1.json; eval_error_analysis_1.1.md")
+    add("labelrule.n", S4, "Labeling-rule sensitivity: label cells with a value", v3["n_fields"], "cells", "count",
+        "eval_scores_1.1.json")
+    add("labelrule.rate", S4, "Labeling-rule sensitivity: field accuracy", 100 * (right + n_a) / v3["n_fields"], "%",
+        f"`({right} + {n_a}) / {v3['n_fields']}`; all (a) labels are \"no\" or \"none\", which the scorer counts as values",
+        "derived")
+
+    S4b = "Five automatic terms (v3)"
+    r5 = sum(round(pf["v3"][f] * n_of[f]) for f in AUTO_FIELDS)
+    n5 = sum(n_of[f] for f in AUTO_FIELDS)
+    add("auto5.right", S4b, "Five automatic terms: right", r5, "cells",
+        "`sum of right cells over structure, target fee, outside date, shareholder vote, offer price`", "eval_scores_1.1.json per_field.v3")
+    add("auto5.n", S4b, "Five automatic terms: label cells", n5, "cells", "`20 + 20 + 20 + 20 + 19`", "derived above")
+    add("auto5.rate", S4b, "Five automatic terms: accuracy", 100 * r5 / n5, "%", f"`{r5} / {n5}`", "derived")
+    wrong5 = [c for k in ("d", "e") for c in cells[k] if c.split()[-1] in AUTO_FIELDS]
+    add("auto5.verified_wrong", S4b, "Five automatic terms: wrong values that passed the check", len(wrong5), "cells",
+        "cells of categories (d) and (e) in these five fields; the two offer price misses (E07, E20) are \"not stated\"",
+        "eval_error_analysis_1.1.md")
 
     # Closing date error (mean absolute error in days on the 18 closed deals)
     S5 = "Closing date error"
@@ -249,14 +296,27 @@ def main() -> None:
     add("imp.saving_min", S7, "Minutes saved per deal", saving, "min", "`hand - agent`", "derived")
     add("imp.saving_pct", S7, "Minutes saved per deal, percent", 100 * saving / hand, "%", "`saving / hand`", "derived")
     add("imp.saving_hours_100", S7, "Hours saved per 100 deals", saving * 100 / 60, "hours", "`saving * 100 / 60`", "derived")
-    bill = RUN_WITH_MEMO_USD + total_cost / len(cost)
-    add("imp.bill_per_deal", S7, "Model bill per deal", bill, "USD",
-        "`0.05 (run with memo, rounded; assumption) + monitor cost per deal`", "derived")
-    add("imp.bill_100", S7, "Model bill per 100 deals", 100 * bill, "USD", "`bill per deal * 100`", "derived")
+    add("imp.review_breakeven_min", S7, "Review break-even, minutes", hand - llm_min, "min",
+        "`hand - agent LLM minutes` (the review may take this long before the agent saves no time)", "derived")
+    mon_cents = 100 * total_cost / len(cost)
+    bill_cents = 100 * RUN_WITH_MEMO_USD + mon_cents
+    add("imp.bill_reading_cents", S7, "Model bill: reading (v3 extraction) per deal", 100 * lad["v3"]["cost_per_deal"], "US cents",
+        "`100 * cost_per_deal (v3)`; part of the day-one run", "eval_ladder_1.1.json")
+    add("imp.bill_dayone_cents", S7, "Model bill: day-one run (reading plus memo) per deal", 100 * RUN_WITH_MEMO_USD, "US cents",
+        "about 5 cents, rounded (assumption, docs/deployment.md)", "constant")
+    add("imp.bill_monitor_cents", S7, "Model bill: monitoring per deal", mon_cents, "US cents",
+        f"`100 * monitor spend / {len(cost)} deals`", "monitor_backtest_1.4.json cost")
+    add("imp.bill_cents", S7, "Model bill per deal", bill_cents, "US cents", "`day-one run + monitoring`", "derived")
+    add("imp.bill_100", S7, "Model bill per 100 deals", bill_cents, "USD", "`bill per deal in cents * 100 / 100`", "derived")
+    mon_r = 100 * round(total_cost, 2) / len(cost)
+    add("imp.bill_monitor_cents_rounded_first", S7, "Monitoring per deal, with the spend rounded to $2.30 first", mon_r,
+        "US cents", f"`100 * {round(total_cost, 2):.2f} / {len(cost)}`", "derived")
+    add("imp.bill_cents_rounded_first", S7, "Model bill per deal, with the monitoring rounded first",
+        100 * RUN_WITH_MEMO_USD + round(mon_r, 2), "US cents", f"`5.00 + {round(mon_r, 2):.2f}`", "derived")
+    add("imp.bill_100_rounded_first", S7, "Model bill per 100 deals, with the monitoring rounded first",
+        100 * RUN_WITH_MEMO_USD + round(mon_r, 2), "USD", f"`(5.00 + {round(mon_r, 2):.2f}) * 100 / 100`", "derived")
     add("imp.saving_pct_rounded_first", S7, "Minutes saved, percent, with the saving rounded first",
         100 * round(saving, 2) / hand, "%", f"`{round(saving, 2):.2f} / {hand:.2f}`", "derived")
-    add("imp.bill_100_rounded_first", S7, "Model bill per 100 deals, with the bill per deal rounded first",
-        100 * round(bill, 3), "USD", f"`{round(bill, 3):.3f} * 100`", "derived")
 
     # PTC memo
     S8 = "PTC memo"
@@ -322,8 +382,9 @@ def main() -> None:
          "**Impact assumptions.** These are not measurements. By hand: 15.00 minutes to search, read and decide, 5.00 "
          "minutes of AI chat on legal wording, 6.00 minutes to double-check (the midpoint of 5 to 7), from my hand review "
          "of five deals (`eval/README.md`). With the agent: v3's LLM seconds per deal / 60 plus 6.00 minutes of review, "
-         "assumed equal to the double-check by hand. Model bill per deal: $0.05 for the run with memo (rounded) plus the "
-         "monitor's cost per deal.", ""]
+         "assumed equal to the double-check by hand; the review break-even is the time the review may take before the agent "
+         "saves nothing (by hand minus LLM minutes). Model bill per deal: about 5 cents for the day-one run (reading, 2.04 "
+         "cents, plus the memo; rounded) plus the monitor's cost per deal.", ""]
     for sec in dict.fromkeys(f["section"] for f in figs):
         L += [f"## {sec}", "", "| Figure | Value | Unit | Formula | Source |", "|---|---:|---|---|---|"]
         L += [f"| {f['figure']} | {show(f)} | {f['unit']} | {f['formula']} | {f['source']} |" for f in figs if f["section"] == sec]

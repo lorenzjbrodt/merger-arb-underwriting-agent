@@ -4,7 +4,7 @@ MIT 15.071 The AI Edge, Project 2 (Lorenz J. Brodt), built on Project 1
 ([merger-deal-break-prediction](https://github.com/lorenzjbrodt/merger-deal-break-prediction)).
 
 **Problem.** On announcement day a merger-arbitrage PM usually has only the press release; the 100-page agreement
-follows by 8-K within four business days. Today an analyst reads it with a chat LLM. Project 1 showed what to trust:
+follows by 8-K within four business days. Today an analyst searches it by hand and asks a chat LLM about wording. Project 1 showed what to trust:
 a timing model, the market price for break risk, a 31% loss for sizing. From a ticker or CIK the agent pulls both
 from SEC EDGAR, extracts 26 terms with a section and a verbatim quote each, checks each quote in code, forecasts the
 closing, prices the deal with Project 1's break model and writes a memo with every number from code. Its monitor
@@ -41,7 +41,7 @@ python -m pytest -q
 ## Results ([eval/README.md](eval/README.md))
 
 - **89.6% field accuracy** (95% CI 85.9-93.3%) for v3 on 20 held-out deals; 98% of verified values are right.
-  v1 (whole agreement in one prompt) stands for the analyst with a chat LLM: 86.5%, not significantly lower. v3's
+  v1 (whole agreement in one prompt), the stronger AI baseline: 86.5%, not significantly lower. v3's
   gain is reliability: more valid quotes, a fifth of the cost, no failed deal.
 - **$0.02 and under two minutes per deal** for extraction, about $0.05 with the memo.
 - **Timing error of 50.4 days** on Project 1's 1,026 test deals from public inputs, against 63.5 for the median by

@@ -1,26 +1,32 @@
 # Deployment at the fund
 
-**Baseline.** Today an analyst reads the agreement with a chat LLM; v1 (the whole agreement in one prompt) stands for
-that practice. On the held-out deals v3 is not significantly more accurate than v1. What it adds is reliability: more
-of its quotes pass the verifier, it costs a fifth of v1 per deal, and no deal fails outright (v1 scored 0% on one
-whose whole-document reply was unusable). The rollout measures this against the analysts' own values.
+**Baseline.** Today an analyst searches the agreement by hand and uses a chat LLM for legal wording, about 26 minutes
+per deal (my hand review of five deals). v1, the whole agreement in one prompt, is the stronger AI baseline and would
+also replace the search. On the held-out deals v3 is not significantly more accurate than v1. Against v1 it adds more
+quotes that pass the check (97.03% against 93.85%), no deal lost to a cut-off answer (v1 scored 0% on E19, where its
+reply hit the output limit) and the monitor. The rollout measures this against the analysts' own values.
 
 **Rollout in three stages.** Move on only when the exit test holds for two consecutive months.
 1. *Shadow mode.* The agent runs on every new deal; analysts work as today (with their chat LLM) and nothing reaches
-   the PM. Analyst and agent values are compared field by field. Exit: field accuracy of at least 90% on the monthly sample and no wrong
-   value among the fields that will be filled automatically.
+   the PM. The agent's values are compared field by field with the analysts' and, where the fund has it, with vendor
+   data. Exit: at least 90% of terms right on the monthly sample and no wrong value among the terms that will be filled
+   automatically. For reference, the held-out run reached 89.64% overall and 97.98% on the five automatic terms.
 2. *First draft with mandatory sign-off.* Memo and term sheet arrive as a draft with the memo gate (ship / human
    review); an analyst signs off every key term before it enters the book. Exit: override rate below 10%.
 3. *Default.* Verified values flow into the deal sheet automatically; the fields below stay with a person.
 
 **Field rules.**
-- *Automatic:* verified values for offer price, structure, target termination fee, outside date, shareholder vote and
-  specific performance. On the held-out deals 98% of verified values were right, and the scored fields here gave
-  the same answer in all three repeated runs.
-- *Always a person:* regulatory approvals (HSR, foreign, CFIUS, sector), financing condition, go-shop, consideration
-  type, reverse termination fee, anything that points to a disclosure schedule, every "not stated" or failed field,
-  and every memo at "human review". The held-out errors and run-to-run differences cluster here: an implicit "no",
-  approvals named only in a schedule, a window-shop read as a go-shop, cash plus a CVR read as mixed.
+- *Automatic:* verified values for the five tested terms without a wrong checked value on the held-out deals: offer
+  price, structure, target termination fee, outside date and shareholder vote. They were right in 97 of 99 label
+  cells (97.98%; the two misses were "not stated", not wrong values), and each gave the same answer in all three
+  repeated runs. Specific performance is extracted but is not among the 11 tested terms, so it stays with a person
+  until it is tested.
+- *Always a person:* the six other tested terms, by one rule. A wrong value passed the check (go-shop, consideration
+  type: a window-shop read as a go-shop, cash plus a CVR read as mixed), the definition was unclear (reverse
+  termination fee: which step of a stepped fee counts), or agreements are often silent and the answer rests on an
+  absence or a disclosure schedule (HSR, other approvals, financing condition). Also with a person: other regulatory
+  approvals (foreign, CFIUS, sector), specific performance, anything that points to a disclosure schedule, every "not
+  stated" or failed field and every memo at "human review".
 
 **Trigger.** On announcement day there is usually only the press release; the agreement follows by 8-K (Item 1.01,
 EX-2.x) within four business days. The monitor's stage 0 covers day one: a preliminary card from the press release,

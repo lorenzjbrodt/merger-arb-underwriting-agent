@@ -2,7 +2,7 @@
 
 Every number on my slide deck, recomputed by `scripts/deck_numbers.py` from finished result files only (no model call, no new run). Values are computed at full precision and shown with two decimals (dollar amounts under $1 with three); the comparison rounds each computed value to the decimals the deck shows. Primary results are the original held-out run of pipeline 1.1; the monitor figures come from the one backtest of pipeline 1.4.
 
-**Impact assumptions.** These are not measurements. By hand: 15.00 minutes to search, read and decide, 5.00 minutes of AI chat on legal wording, 6.00 minutes to double-check (the midpoint of 5 to 7), from my hand review of five deals (`eval/README.md`). With the agent: v3's LLM seconds per deal / 60 plus 6.00 minutes of review, assumed equal to the double-check by hand. Model bill per deal: $0.05 for the run with memo (rounded) plus the monitor's cost per deal.
+**Impact assumptions.** These are not measurements. By hand: 15.00 minutes to search, read and decide, 5.00 minutes of AI chat on legal wording, 6.00 minutes to double-check (the midpoint of 5 to 7), from my hand review of five deals (`eval/README.md`). With the agent: v3's LLM seconds per deal / 60 plus 6.00 minutes of review, assumed equal to the double-check by hand; the review break-even is the time the review may take before the agent saves nothing (by hand minus LLM minutes). Model bill per deal: about 5 cents for the day-one run (reading, 2.04 cents, plus the memo; rounded) plus the monitor's cost per deal.
 
 ## Ladder (original run 1.1)
 
@@ -48,6 +48,10 @@ Every number on my slide deck, recomputed by `scripts/deck_numbers.py` from fini
 | Cost per deal, sonnet | 19.87 | US cents | `100 * cost_per_deal (USD)` | eval_ladder_1.1.json values.v3-sonnet.cost_per_deal |
 | Cost per deal, v1 minus v3 | 8.36 | US cents | `cents(v1) - cents(v3)` | eval_ladder_1.1.json |
 | Cost per deal, Sonnet over Haiku (v3) | 9.76 | times | `cost_per_deal(v3 Sonnet) / cost_per_deal(v3 Haiku)` | eval_ladder_1.1.json |
+| Cost per deal, Sonnet over Haiku, from cents rounded first | 9.74 | times | `19.87 / 2.04` (each cost rounded to cents first) | eval_ladder_1.1.json |
+| Cost per deal, Sonnet over Haiku, as words ("about ten times") | 9.76 | times | unrounded ratio, compared at whole numbers | eval_ladder_1.1.json |
+| Verified values right, v3: right | 158 | values | `verified_accuracy * n`; n is the only count up to 193 that gives a whole number | eval_ladder_1.1.json |
+| Verified values right, v3: values scored | 161 | values | only n up to 193 with `verified_accuracy * n` whole; checked against the error analysis below | eval_ladder_1.1.json |
 | LLM seconds per deal, v0 | 9.04 | s | `sum of LLM seconds / 20 deals` | eval_ladder_1.1.json values.v0.seconds_per_deal |
 | LLM seconds per deal, v1 | 42.10 | s | `sum of LLM seconds / 20 deals` | eval_ladder_1.1.json values.v1.seconds_per_deal |
 | LLM seconds per deal, v2 | 22.38 | s | `sum of LLM seconds / 20 deals` | eval_ladder_1.1.json values.v2.seconds_per_deal |
@@ -121,6 +125,18 @@ Every number on my slide deck, recomputed by `scripts/deck_numbers.py` from fini
 | Misses (d) Definitional question | 1 | cells | count in the category table | eval_error_analysis_1.1.md |
 | Misses in all | 21 | cells | `wrong label cells (193 - 173) + values where the label has none (1)` | eval_error_analysis_1.1.md |
 | Label cells | 220 | cells | `20 deals * 11 fields` | eval_scores_1.1.json |
+| Labeling-rule sensitivity: right if the (a) abstentions counted | 183 | cells | `right cells (173) + abstentions on an implicit no (10)` | eval_scores_1.1.json; eval_error_analysis_1.1.md |
+| Labeling-rule sensitivity: label cells with a value | 193 | cells | count | eval_scores_1.1.json |
+| Labeling-rule sensitivity: field accuracy | 94.82 | % | `(173 + 10) / 193`; all (a) labels are "no" or "none", which the scorer counts as values | derived |
+
+## Five automatic terms (v3)
+
+| Figure | Value | Unit | Formula | Source |
+|---|---:|---|---|---|
+| Five automatic terms: right | 97 | cells | `sum of right cells over structure, target fee, outside date, shareholder vote, offer price` | eval_scores_1.1.json per_field.v3 |
+| Five automatic terms: label cells | 99 | cells | `20 + 20 + 20 + 20 + 19` | derived above |
+| Five automatic terms: accuracy | 97.98 | % | `97 / 99` | derived |
+| Five automatic terms: wrong values that passed the check | 0 | cells | cells of categories (d) and (e) in these five fields; the two offer price misses (E07, E20) are "not stated" | eval_error_analysis_1.1.md |
 
 ## Closing date error
 
@@ -177,10 +193,16 @@ Every number on my slide deck, recomputed by `scripts/deck_numbers.py` from fini
 | Minutes saved per deal | 18.40 | min | `hand - agent` | derived |
 | Minutes saved per deal, percent | 70.78 | % | `saving / hand` | derived |
 | Hours saved per 100 deals | 30.67 | hours | `saving * 100 / 60` | derived |
-| Model bill per deal | $0.178 | USD | `0.05 (run with memo, rounded; assumption) + monitor cost per deal` | derived |
-| Model bill per 100 deals | $17.76 | USD | `bill per deal * 100` | derived |
+| Review break-even, minutes | 24.40 | min | `hand - agent LLM minutes` (the review may take this long before the agent saves no time) | derived |
+| Model bill: reading (v3 extraction) per deal | 2.04 | US cents | `100 * cost_per_deal (v3)`; part of the day-one run | eval_ladder_1.1.json |
+| Model bill: day-one run (reading plus memo) per deal | 5.00 | US cents | about 5 cents, rounded (assumption, docs/deployment.md) | constant |
+| Model bill: monitoring per deal | 12.76 | US cents | `100 * monitor spend / 18 deals` | monitor_backtest_1.4.json cost |
+| Model bill per deal | 17.76 | US cents | `day-one run + monitoring` | derived |
+| Model bill per 100 deals | $17.76 | USD | `bill per deal in cents * 100 / 100` | derived |
+| Monitoring per deal, with the spend rounded to $2.30 first | 12.78 | US cents | `100 * 2.30 / 18` | derived |
+| Model bill per deal, with the monitoring rounded first | 17.78 | US cents | `5.00 + 12.78` | derived |
+| Model bill per 100 deals, with the monitoring rounded first | $17.78 | USD | `(5.00 + 12.78) * 100 / 100` | derived |
 | Minutes saved, percent, with the saving rounded first | 70.77 | % | `18.40 / 26.00` | derived |
-| Model bill per 100 deals, with the bill per deal rounded first | $17.80 | USD | `0.178 * 100` | derived |
 
 ## PTC memo
 
@@ -193,12 +215,14 @@ Every number on my slide deck, recomputed by `scripts/deck_numbers.py` from fini
 
 ## Comparison with the deck
 
-133 deck values, 130 match, 3 do not. Mismatches first.
+148 deck values, 143 match, 5 do not. Mismatches first.
 
 | Figure | Deck value | Computed value | Match |
 |---|---:|---:|---|
 | Minutes saved per deal, percent | 70.77 | 70.78 | **no** |
-| Model bill per 100 deals | 17.80 | 17.76 | **no** |
+| Model bill: monitoring per deal | 12.78 | 12.76 | **no** |
+| Model bill per deal | 17.78 | 17.76 | **no** |
+| Model bill per 100 deals | 17.78 | 17.76 | **no** |
 | Break-even break probability | 12.82 | 12.83 | **no** |
 | Terms read correctly, v0 | 25.39 | 25.39 | yes |
 | Terms read correctly, v1 | 86.53 | 86.53 | yes |
@@ -239,6 +263,10 @@ Every number on my slide deck, recomputed by `scripts/deck_numbers.py` from fini
 | Cost per deal, sonnet | 19.87 | 19.87 | yes |
 | Cost per deal, v1 minus v3 | 8.36 | 8.36 | yes |
 | Cost per deal, Sonnet over Haiku (v3) | 9.76 | 9.76 | yes |
+| Cost per deal, Sonnet over Haiku, from cents rounded first | 9.74 | 9.74 | yes |
+| Cost per deal, Sonnet over Haiku, as words ("about ten times") | 10 | 10 | yes |
+| Verified values right, v3: right | 158 | 158 | yes |
+| Verified values right, v3: values scored | 161 | 161 | yes |
 | LLM seconds per deal, v0 | 9.04 | 9.04 | yes |
 | LLM seconds per deal, v1 | 42.10 | 42.10 | yes |
 | LLM seconds per deal, v2 | 22.38 | 22.38 | yes |
@@ -289,6 +317,13 @@ Every number on my slide deck, recomputed by `scripts/deck_numbers.py` from fini
 | Misses (d) Definitional question | 1 | 1 | yes |
 | Misses in all | 21 | 21 | yes |
 | Label cells | 220 | 220 | yes |
+| Labeling-rule sensitivity: right if the (a) abstentions counted | 183 | 183 | yes |
+| Labeling-rule sensitivity: label cells with a value | 193 | 193 | yes |
+| Labeling-rule sensitivity: field accuracy | 94.82 | 94.82 | yes |
+| Five automatic terms: right | 97 | 97 | yes |
+| Five automatic terms: label cells | 99 | 99 | yes |
+| Five automatic terms: accuracy | 97.98 | 97.98 | yes |
+| Five automatic terms: wrong values that passed the check | 0 | 0 | yes |
 | Closing date error, v0 | 45.78 | 45.78 | yes |
 | Closing date error, v1 | 37.72 | 37.72 | yes |
 | Closing date error, v2 | 25.00 | 25.00 | yes |
@@ -328,10 +363,14 @@ Every number on my slide deck, recomputed by `scripts/deck_numbers.py` from fini
 | Minutes per deal with the agent | 7.60 | 7.60 | yes |
 | Minutes saved per deal | 18.40 | 18.40 | yes |
 | Hours saved per 100 deals | 30.67 | 30.67 | yes |
-| Model bill per deal | 0.178 | 0.178 | yes |
+| Review break-even, minutes | 24.40 | 24.40 | yes |
+| Model bill: reading (v3 extraction) per deal | 2.04 | 2.04 | yes |
+| Model bill: day-one run (reading plus memo) per deal | 5.00 | 5.00 | yes |
 | Spread | 4.59 | 4.59 | yes |
 
 **Mismatches.** I computed every figure from unrounded inputs. For each mismatch, the same formula with the intermediate figure rounded first:
 - Minutes saved per deal, percent: 70.77 with rounding first (this is the deck's value, so the gap is rounding).
-- Model bill per 100 deals: 17.80 with rounding first (this is the deck's value, so the gap is rounding).
+- Model bill: monitoring per deal: 12.78 with rounding first (this is the deck's value, so the gap is rounding).
+- Model bill per deal: 17.78 with rounding first (this is the deck's value, so the gap is rounding).
+- Model bill per 100 deals: 17.78 with rounding first (this is the deck's value, so the gap is rounding).
 - Break-even break probability: 12.82 with rounding first (this is the deck's value, so the gap is rounding).
