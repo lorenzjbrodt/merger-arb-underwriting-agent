@@ -6,6 +6,7 @@ from replays/ (labelled as recorded), so the page always works.
 """
 from __future__ import annotations
 
+import html
 import json
 import sys
 from datetime import date
@@ -19,26 +20,106 @@ from mua import config as C  # noqa: E402
 from mua import llm, timing  # noqa: E402
 from mua import pipeline as P  # noqa: E402
 from mua import monitor as M  # noqa: E402
+from mua import memo as memo_mod  # noqa: E402
 from mua.extract import VERSIONS  # noqa: E402
 
 st.set_page_config(page_title="Deal Underwriting Agent", page_icon="📑", layout="wide")
-st.markdown("<style>.block-container{padding-top:3.6rem} div[data-testid='stMetricValue']{font-size:1.25rem}</style>",
-            unsafe_allow_html=True)
+INK, BLUE, GREY, LINE = "#0c1f3c", "#1f5fc8", "#7a8699", "#e3e8f0"
+st.markdown(f"""<style>
+/* Streamlit chrome off: header, toolbar, deploy button, main menu, footer, running/status widgets */
+header[data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stDecoration"], [data-testid="stStatusWidget"],
+[data-testid="stAppDeployButton"], .stDeployButton, #MainMenu, footer, [data-testid="stElementToolbar"] {{display:none !important}}
+.block-container {{padding-top:1.6rem; padding-bottom:2rem}}
+h1#deal-underwriting-agent, .st-key-head h1 {{font-size:30px; margin-bottom:0}}
+.top-note {{color:{GREY}; font-size:13px; text-align:right; padding-top:14px; white-space:nowrap}}
+div[data-testid="stMetricValue"] {{font-size:1.25rem}}
+div[data-testid="stMetricLabel"] p {{color:{GREY}}}
+/* PM memo */
+.st-key-memo h1 {{font-size:26px; line-height:1.25; margin:18px 0 6px}}
+.st-key-memo h2 {{font-size:20px; margin:22px 0 8px; padding:0}}
+.st-key-memo table, .clean {{border-collapse:collapse; width:100%; font-size:14.5px}}
+.st-key-memo th, .st-key-memo td, .clean th, .clean td {{border:1px solid {LINE}; padding:7px 12px; text-align:left; vertical-align:top}}
+.st-key-memo th, .clean th {{background:#f4f6fa; font-weight:600}}
+.st-key-memo td:first-child {{white-space:nowrap}}
+.st-key-memo table:has(th:nth-child(4)) {{table-layout:fixed}}
+.st-key-memo table:has(th:nth-child(4)) td:first-child {{white-space:normal}}
+.st-key-memo table:has(th:nth-child(4)) th:nth-child(1) {{width:25%}}
+.st-key-memo table:has(th:nth-child(4)) th:nth-child(2) {{width:29%}}
+.st-key-memo table:has(th:nth-child(4)) th:nth-child(3) {{width:34%}}
+.st-key-memo table:has(th:nth-child(4)) th:nth-child(4) {{width:12%; text-align:center; white-space:nowrap}}
+.st-key-memo table:has(th:nth-child(4)) td:nth-child(4) {{text-align:center}}
+[data-testid="stHeading"] h3 {{font-size:20px; padding-bottom:4px}}
+.st-key-memo thead:has(th:first-child:empty):has(th:last-child:empty) {{display:none}}
+.ok {{color:{BLUE}; font-weight:700}}
+.ns, .blank {{color:{GREY}}}
+.bad {{color:#b42318; font-weight:600}}
+/* behind the scenes */
+.clean {{font-size:13px; table-layout:fixed}}
+.clean th, .clean td {{padding:6px 8px}}
+.clean td:nth-child(2) {{white-space:nowrap}}
+.steps {{list-style:none; padding:0; margin:0; font-size:13.5px}}
+.steps li {{display:flex; gap:10px; padding:6px 2px; border-bottom:1px solid {LINE}; margin:0; line-height:1.4}}
+.steps li b {{flex:0 0 58px; color:{INK}}}
+.nw {{white-space:nowrap}}
+.steps li .fb {{color:{GREY}}}
+</style>""", unsafe_allow_html=True)
 
 has_key = llm.has_key()
 tm = timing.load()
 replays = P.list_replays()
 
-top = st.columns([5, 2])
+top = st.columns([3, 2])
 with top[0]:
     st.title("Deal Underwriting Agent")
-    st.caption("Merger arbitrage: from the SEC filings of a newly announced deal to a one-page investment-committee memo.")
 with top[1]:
-    replay_mode = st.toggle("Replay recorded runs", value=not has_key, disabled=not has_key,
-                            help="Recorded runs need no key and no network (Demo Day fallback).")
-    st.caption(("🔑 Parley key found" if has_key else "No API key: replay mode") +
-               f" · timing model: {'real (P1 data, local)' if tm.kind == 'real' else 'synthetic stand-in'}"
-               f" · LLM spend so far ${llm.spent():.2f} of ${C.BUDGET_USD:.2f}")
+    if has_key:   # live mode is possible: keep the switch; without a key the page is always a replay
+        replay_mode = st.toggle("Replay recorded runs", value=False,
+                                help="Recorded runs need no key and no network (Demo Day fallback).")
+    else:
+        replay_mode = True
+    top_note = st.empty()   # filled once the deal is picked: the recorded run's date
+st.caption("Merger arbitrage: from the SEC filings of a newly announced deal to a one-page investment-committee memo.")
+
+
+def recorded_note(run: dict | None) -> None:
+    if run and st.session_state.get("recorded"):
+        d = date.fromisoformat(run["created"][:10])
+        top_note.markdown(f"<div class='top-note'>Recorded run of {d:%B} {d.day}, {d.year}; no API call is made</div>",
+                          unsafe_allow_html=True)
+    elif has_key and not replay_mode:
+        top_note.markdown("<div class='top-note'>Live mode: runs call the model</div>", unsafe_allow_html=True)
+
+
+# Readable names for the behind-the-scenes panel (display only)
+FIELD_NAME = {**memo_mod.NICE, "target_termination_fee_usd": "Fee if the target walks away",
+              "reverse_termination_fee_usd": "Fee if the buyer walks away", "go_shop_reduced_fee_usd": "Reduced fee in the go-shop",
+              "go_shop_days": "Go-shop period", "hsr_required": "HSR clearance needed", "cfius_required": "CFIUS review needed"}
+QUANTITY = {"spread": "Spread", "annualized_spread": "Annualized spread", "p_mkt": "Market-implied break probability",
+            "p_break": "Break probability (P1)", "p_close": "Closing probability", "expected_return": "Expected return",
+            "expected_days": "Expected holding days", "expected_annualized_return": "Expected annualized return",
+            "break_even_p_break": "Break-even break probability", "loss_if_break": "Loss if the deal breaks",
+            "downside_price": "Downside price"}
+
+
+def nice(name: str) -> str:
+    return FIELD_NAME.get(name) or name.replace("_", " ").capitalize()
+
+
+def show_value(name: str, v) -> str:
+    """The value as the memo prints it; booleans as Yes/No, missing as blank."""
+    if v is None:
+        return ""
+    if isinstance(v, bool):
+        return "Yes" if v else "No"
+    try:
+        s = memo_mod.fmt_value(name, v)
+    except (TypeError, ValueError):
+        s = json.dumps(v) if isinstance(v, (list, dict)) else str(v)
+    return s
+
+
+def esc(s) -> str:
+    return html.escape("" if s is None else str(s)).replace("$", "&#36;")   # no stray LaTeX from dollar signs
 
 def underwriting_view() -> None:
     left, right = st.columns([3, 2], gap="large")
@@ -94,7 +175,9 @@ def underwriting_view() -> None:
                 st.info(f"Recorded run from {run['created'][:10]} (models and prompts of that run). No API call is made.")
             memo = run.get("memo")
             if memo:
-                st.markdown(memo["markdown"])
+                body = memo["markdown"].replace("| ✓ |", "| <span class='ok'>✓</span> |")   # display only: blue check
+                with st.container(key="memo"):
+                    st.markdown(body, unsafe_allow_html=True)
                 d1, d2 = st.columns(2)
                 d1.download_button("Memo (Markdown)", memo["markdown"], file_name=f"{run['slug']}_memo.md")
                 d2.download_button("Memo + facts (JSON)", json.dumps({"facts": memo["facts"], "prose": memo["prose"], "gate": memo["gate"]}, indent=1),
@@ -113,38 +196,47 @@ def underwriting_view() -> None:
         vs = list(run["versions"])
         v = st.radio("Version", vs, index=len(vs) - 1, horizontal=True, format_func=lambda x: f"{x}")
         e = run["versions"][v]
-        st.caption(f"**{v}: {VERSIONS[v]}** · {e['model']} · effort {e.get('effort')}")
+        st.caption(f"**{v}: {VERSIONS[v]}** · <span class='nw'>{e['model']}</span> · <span class='nw'>effort {e.get('effort')}</span>",
+                   unsafe_allow_html=True)
         s, u = e["verify"]["summary"], e["usage"]
-        m = st.columns(4)
+        m = st.columns(3)
         m[0].metric("Verified", f"{s['pass']}/{s['given']}" if s["given"] else "0/0")
         m[1].metric("Not stated", s["not_stated"])
-        m[2].metric("Tokens in / out", f"{u['input_tokens'] / 1000:.0f}k / {u['output_tokens'] / 1000:.1f}k")
-        m[3].metric("Cost · seconds", f"${u['cost_usd']:.3f} · {u['llm_seconds']:.0f}s")
+        m[2].metric("Cost · seconds", f"${u['cost_usd']:.3f} · {u['llm_seconds']:.0f}s")
         if e.get("error"):
             st.error(e["error"])
         tabs = st.tabs(["Verifier", "Tool calls" if v == "v3" else ("Retrieved" if v == "v2" else "Prompt"), "Sections", "Numbers", "Calls"])
         with tabs[0]:
-            mark = {"pass": "✅ pass", "fail": "❌ fail", "not stated": "· not stated"}
-            rows = [{"field": n, "status": mark.get(r["status"], r["status"]),
-                     "value": json.dumps(r["value"]) if isinstance(r["value"], (list, dict)) else (None if r["value"] is None else str(r["value"])),
-                     "section": r["section_label"] or r["section"], "why": "; ".join(r["reasons"]), "quote": r["quote"]}
-                    for n, r in e["verify"]["fields"].items()]
-            st.dataframe(pd.DataFrame(rows), hide_index=True, height=420)
+            status = {"pass": "<span class='ok'>✓ verified</span>", "fail": "<span class='bad'>✗ failed</span>",
+                      "not stated": "<span class='ns'>not stated</span>"}
+            rows = []
+            for n, r in e["verify"]["fields"].items():
+                rows.append(f"<tr><td>{esc(nice(n))}</td>"
+                            f"<td>{status.get(r['status'], esc(r['status']))}</td>"
+                            f"<td>{esc(show_value(n, r['value']))}</td>"
+                            f"<td>{esc(r['section_label'] or r['section'] or '')}</td></tr>")
+            with st.container(height=440, border=False):
+                st.markdown("<table class='clean'><colgroup><col style='width:27%'><col style='width:18%'><col style='width:24%'>"
+                            "<col style='width:31%'></colgroup><thead><tr><th>Field</th><th>Status</th><th>Value</th><th>Section</th></tr></thead>"
+                            f"<tbody>{''.join(rows)}</tbody></table>", unsafe_allow_html=True)
         with tabs[1]:
             if v == "v3":
+                items = []
                 for step in e.get("trace", []):
                     k = step["step"]
                     if k == "search":
-                        st.markdown(f"🔎 **search** `{step['query']}` → " + ", ".join(f"`{h}`" for h in step["hits"]))
+                        items.append(f"<li><b>Search</b> {esc(step['query'])}</li>")
                     elif k == "read":
-                        st.markdown(f"📖 **read** `{step['id']}` {step.get('label', '')}")
+                        items.append(f"<li><b>Read</b> {esc(step.get('label') or step['id'])}</li>")
                     elif k == "submit":
-                        st.markdown(f"📤 **submit #{step['n']}**: {step['pass']} pass, {len(step['fail'])} fail" +
-                                    (f" ({', '.join(step['fail'])})" if step["fail"] else ""))
+                        items.append(f"<li><b>Submit</b> {step['pass']} verified, {len(step['fail'])} failed"
+                                     + (f" ({esc(', '.join(nice(f) for f in step['fail']))})" if step["fail"] else "") + "</li>")
                     elif k == "verifier_feedback":
-                        st.warning(step["text"])
+                        items.append(f"<li><b>Verifier</b> <span class='fb'>{esc(step['text'])}</span></li>")
                     elif k == "note":
-                        st.caption(step["text"])
+                        items.append(f"<li><span class='fb'>{esc(step['text'])}</span></li>")
+                with st.container(height=440, border=False):
+                    st.markdown(f"<ul class='steps'>{''.join(items)}</ul>", unsafe_allow_html=True)
             elif v == "v2":
                 st.caption(f"One hybrid search per field (TF-IDF + bge-small embeddings, reciprocal rank fusion), top {3}. "
                            f"Method: {e.get('method')}.")
@@ -174,7 +266,7 @@ def underwriting_view() -> None:
             st.markdown(f"**Price**: {mk.get('price')} ({mk.get('price_source')}); offer value {rt.get('offer_value')} ({mk.get('offer_basis')}).")
             nums = {k: rt.get(k) for k in ("spread", "annualized_spread", "p_mkt", "p_break", "p_close", "expected_return", "expected_days",
                                            "expected_annualized_return", "break_even_p_break", "loss_if_break", "downside_price")}
-            st.dataframe(pd.DataFrame([{"quantity": k, "value": x} for k, x in nums.items()]), hide_index=True)
+            st.dataframe(pd.DataFrame([{"Quantity": QUANTITY.get(k, k), "Value": x} for k, x in nums.items()]), hide_index=True)
             if run.get("closing"):
                 pass
             cl = run["deal"].get("closing")
@@ -190,7 +282,7 @@ def underwriting_view() -> None:
 
 
 # ------------------------------------------------------------------ monitor
-URG = {"action": "🔴 action", "info": "🔵 info", "none": "· none"}
+URG = {"action": "Action", "info": "Info", "none": "None"}
 
 
 def _val(name: str, v) -> str:
@@ -230,11 +322,11 @@ def monitor_view() -> None:
         tri = ev["triage"]
         if not show_all and not tri["by"].startswith("model") and not tri["relevant"]:
             continue
-        rows.append({"filed": ev["filing_date"], "form": ev["form"], "by": ", ".join(ev.get("filed_by") or [])[:40] or ev["role"],
-                     "triage": ("relevant: " + ", ".join(tri["events"])) if tri["relevant"] else "irrelevant",
-                     "read by": "rule" if tri["by"].startswith("rule") else "model", "urgency": URG[ev["urgency"]],
-                     "changed": ", ".join(c["name"] for c in ev["changes"]) or (ev.get("stage_change") or {}).get("to", ""),
-                     "cost": round(ev["usage"]["cost_usd"], 4)})
+        rows.append({"Filed": ev["filing_date"], "Form": ev["form"], "Filed by": ", ".join(ev.get("filed_by") or [])[:40] or ev["role"],
+                     "Triage": ("Relevant: " + ", ".join(e_.replace("_", " ") for e_ in tri["events"])) if tri["relevant"] else "Not relevant",
+                     "Read by": "Rule" if tri["by"].startswith("rule") else "Model", "Urgency": URG[ev["urgency"]],
+                     "Changed": ", ".join(c["name"] for c in ev["changes"]) or (ev.get("stage_change") or {}).get("to", ""),
+                     "Cost (USD)": round(ev["usage"]["cost_usd"], 4)})
     st.dataframe(pd.DataFrame(rows), hide_index=True, height=min(460, 38 + 35 * len(rows)))
     st.markdown("**Relevant filings**")
     for ev in tl:
@@ -249,7 +341,7 @@ def monitor_view() -> None:
             sc = ev.get("stage_change")
             if sc and ev.get("card"):
                 st.warning("Preliminary card: **agreement pending** (press release only)")
-                st.dataframe(pd.DataFrame([{"field": M.NICE.get(n, n), "status": x["status"], "value": _val(n, x["value"]), "quote": x["quote"]}
+                st.dataframe(pd.DataFrame([{"Field": M.NICE.get(n, n), "Status": x["status"], "Value": _val(n, x["value"]), "Quote": x["quote"]}
                                            for n, x in ev["card"].items()]), hide_index=True)
             elif sc:
                 st.success(f"{sc['to']}" + (f" · verified {sc['verify']['pass']}, not stated {sc['verify']['not_stated']}" if sc.get("verify") else "")
@@ -258,8 +350,8 @@ def monitor_view() -> None:
                 if sc.get("memo"):
                     st.markdown(sc["memo"])
             if ev["changes"]:
-                st.dataframe(pd.DataFrame([{"field": c["name"], "before": _val(c["field"], c["before"]), "after": _val(c["field"], c["after"]),
-                                            "quote": c["quote"], "section": c["section"]} for c in ev["changes"]]), hide_index=True)
+                st.dataframe(pd.DataFrame([{"Field": c["name"], "Before": _val(c["field"], c["before"]), "After": _val(c["field"], c["after"]),
+                                            "Quote": c["quote"], "Section": c["section"]} for c in ev["changes"]]), hide_index=True)
             elif not sc:
                 st.caption("No verified field changed.")
             nt = ev.get("note")
@@ -277,5 +369,6 @@ def monitor_view() -> None:
 tab_u, tab_m = st.tabs(["Underwriting", "Monitor"])
 with tab_u:
     underwriting_view()
+    recorded_note(st.session_state.get("run"))
 with tab_m:
     monitor_view()

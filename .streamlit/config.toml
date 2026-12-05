@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6fa"
+textColor = "#0c1f3c"
+primaryColor = "#1f5fc8"
+linkColor = "#1f5fc8"
+borderColor = "#dfe4ec"
+font = "Helvetica Neue, Helvetica, Arial, sans-serif"
+headingFont = "Helvetica Neue, Helvetica, Arial, sans-serif"
+headingFontWeights = 600
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = true
