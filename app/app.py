@@ -35,6 +35,7 @@ header[data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stDecor
 .app-title {{font-size:28px; font-weight:700; color:{INK}; letter-spacing:-0.01em; line-height:1.2}}
 .app-sub {{font-size:14px; color:{GREY}; margin:4px 0 14px}}
 .note {{font-size:13px; color:{GREY}; line-height:1.45}}
+.nb {{white-space:nowrap}}
 .note.row {{padding-bottom:12px}}
 .tbl.kv td {{font-variant-numeric:tabular-nums}}
 .st-key-filings [data-testid="stExpander"] summary p {{font-size:14px; font-weight:500}}
@@ -100,9 +101,27 @@ QUANTITY = {"spread": "Spread", "annualized_spread": "Annualized spread", "p_mkt
 NUM_RE = re.compile(r"^\$?-?\d[\d,.]*%?( (million|billion|days))?( · \$?-?\d[\d,.]*%?( (million|billion|days))?)*$")
 
 
+NB_RE = re.compile(r"(?<![\w#])(?:&#36;)?\d[\d,.]*(?:[-–/]\d[\d,.]*)*%?(?: (?:million|billion))?")
+
+
 def esc(s) -> str:
-    """HTML-escaped, whitespace collapsed, and no dollar pair left for Streamlit to read as LaTeX."""
-    return html.escape(" ".join(("" if s is None else str(s)).split())).replace("$", "&#36;")
+    """HTML-escaped, whitespace collapsed, no dollar pair left for Streamlit to read as LaTeX, and dates and numbers
+    kept on one line (no "2027-" / "04-04" breaks). For text content only; attributes use html.escape."""
+    t = html.escape(" ".join(("" if s is None else str(s)).split())).replace("$", "&#36;")
+    return NB_RE.sub(lambda m: f"<span class='nb'>{m.group(0)}</span>", t)
+
+
+def full_value(field: str | None, shown: str, terms: dict | None) -> str:
+    """The run's full term value when the memo string is a cut-off prefix of it; otherwise the memo string."""
+    v = ((terms or {}).get(field) or {}).get("value") if field else None
+    if v is None:
+        return shown
+    try:
+        fv = memo_mod.fmt_value(field, v)
+    except (TypeError, ValueError):
+        return shown
+    stem = shown.rstrip(" .…")
+    return fv if len(fv) > len(shown) and stem and fv.startswith(stem) else shown
 
 
 def inline(s: str) -> str:
@@ -181,7 +200,7 @@ def parse_memo(md: str) -> dict:
     return out
 
 
-def render_body(lines: list[str]) -> str:
+def render_body(lines: list[str], terms: dict | None = None) -> str:
     """Markdown tables, numbered or bulleted lists and paragraphs, as HTML."""
     parts, i = [], 0
     lines = [ln for ln in lines if ln.strip()]
@@ -195,6 +214,8 @@ def render_body(lines: list[str]) -> str:
                     rows.append(cells)
                 i += 1
             header, body = rows[0], rows[1:]
+            if terms and [h.lower() for h in header[:2]] == ["term", "value"]:
+                body = [[r[0], full_value(TERM_FIELD.get(r[0]), r[1], terms), *r[2:]] for r in body]
             kv = len(header) == 2 and not any(h for h in header)
             if len(header) == 2 and header[0].lower() == "date":
                 parts.append("<table class='tbl'><thead><tr><th>Date</th><th>" + esc(header[1]) + "</th></tr></thead><tbody>"
@@ -222,11 +243,13 @@ def render_body(lines: list[str]) -> str:
 
 def key_terms_table(run: dict, facts: dict) -> str:
     fields = (run.get("extraction") or {}).get("verify", {}).get("fields", {})
+    terms = run.get("terms") or {}
     rows = []
     for t in facts.get("terms", []):
         q = (fields.get(TERM_FIELD.get(t["term"], ""), {}) or {}).get("quote")
         ok = t.get("check") == "verified"
-        rows.append(f"<tr><td>{esc(t['term'])}</td><td>{esc(t['value'])}"
+        value = full_value(TERM_FIELD.get(t["term"]), t["value"], terms)
+        rows.append(f"<tr><td>{esc(t['term'])}</td><td>{esc(value)}"
                     + (f"<span class='q'>“{esc(q)}”</span>" if q else "") + "</td>"
                     f"<td>{esc(t.get('section_label') or t.get('section'))}</td>"
                     f"<td class='c'>{'<span class=ok>✓</span>' if ok else '<span class=ns>' + esc(t.get('check')) + '</span>'}</td></tr>")
@@ -239,13 +262,13 @@ PAIRS = [("Deal snapshot", "Timing"), ("Key terms",), ("Break risk", "Expected r
          ("Monitoring triggers", "Not found")]
 
 
-def render_memo(run: dict, memo: dict, eyebrow: str = "Investment-committee memo") -> None:
+def render_memo(run: dict, memo: dict, eyebrow: str = "Investment-committee memo", terms: dict | None = None) -> None:
     pm, facts = parse_memo(memo["markdown"]), memo.get("facts") or {}
     secs = {h: body for h, body in pm["sections"]}
     find = lambda pre: next((h for h in secs if h.startswith(pre)), None)  # noqa: E731
 
     def sec(h: str) -> str:
-        body = key_terms_table(run, facts) if h.startswith("Key terms") and facts.get("terms") and run else render_body(secs[h])
+        body = key_terms_table(run, facts) if h.startswith("Key terms") and facts.get("terms") and run else render_body(secs[h], terms or run.get("terms"))
         return f"<div class='sec'><h4>{esc(h)}</h4>{body}</div>"
 
     out, used = [(f"<div class='eyebrow'>{esc(eyebrow)}</div>" if eyebrow else "") + f"<div class='memo-title'>{esc(pm['title'])}</div>"
@@ -268,18 +291,27 @@ def hero(run: dict, memo: dict) -> None:
     d, mk, br, tg = f.get("deal", {}), f.get("market", {}), f.get("break_risk", {}), f.get("timing", {})
     if not d:
         return
-    cons = next((t["value"] for t in f.get("terms", []) if t["term"] == "Consideration"), "")
-    how = {"cash": "in cash", "stock": "in stock", "mixed": "in cash and stock"}.get(cons, "")
-    price = (f"for {mk.get('offer_value')} per share{' ' + how if how else ''}" if cons in ("cash", "")
-             else f"{how}, valued at {mk.get('offer_value')} per share")
+    tv = {t["term"]: t["value"] for t in f.get("terms", [])}
+    cons = tv.get("Consideration", "")
+    how = {"cash": " in cash", "stock": " in stock", "mixed": " in cash and stock"}.get(cons, "")
+    headline = tv.get("Offer price per share") or mk.get("offer_value")          # the memo's headline offer
+    price = f"for {headline} per share{how}"
     line = f"{d['acquirer']} acquires {d['target']} {price}" if d.get("acquirer") else f"{d['target']}: offer {price}"
-    sub = " · ".join(x for x in [d.get("ticker"), f"announced {d['announced']}" if d.get("announced") else "",
+    paid = ""
+    if cons in ("mixed", "stock") and tv.get("Exchange ratio"):
+        paid = (f"paid as {tv['Cash per share']} in cash plus {tv['Exchange ratio']}" if cons == "mixed" and tv.get("Cash per share")
+                else f"paid as {tv['Exchange ratio']}")
+        if mk.get("offer_value") and mk["offer_value"] != headline:
+            paid += f", worth {mk['offer_value']} at the acquirer price used here"
+    rt = run.get("returns") or {}
+    p2 = lambda k, shown: memo_mod.pct(rt[k], 2) if rt.get(k) is not None else shown  # noqa: E731
+    sub = " · ".join(x for x in [d.get("ticker"), paid, f"announced {d['announced']}" if d.get("announced") else "",
                                  f"deal value {d['deal_value']}" if d.get("deal_value") else "",
                                  f"target price {mk['price']} ({mk.get('price_source')})" if mk.get("price") else ""] if x)
     html_block(f"<div class='hero-line'>{esc(line)}</div><div class='hero-sub'>{esc(sub)}</div>" + tiles([
-        ("Spread", mk.get("spread", ""), f"annualized {mk['annualized_spread']}" if mk.get("annualized_spread") else ""),
-        ("Break probability (P1)", br.get("p_break", ""), "calibrated on Project 1 deals"),
-        ("Break-even break probability", br.get("break_even", ""), "spread / (spread + loss if it breaks)"),
+        ("Spread", p2("spread", mk.get("spread", "")), f"annualized {p2('annualized_spread', mk.get('annualized_spread', ''))}"),
+        ("Break probability (P1)", p2("p_break", br.get("p_break", "")), "calibrated on Project 1 deals"),
+        ("Break-even break probability", p2("break_even_p_break", br.get("break_even", "")), "spread / (spread + loss if it breaks)"),
         ("Forecast closing date", tg.get("forecast_close", ""), f"80% interval {tg['interval_80']}" if tg.get("interval_80") else ""),
     ]))
 
@@ -530,7 +562,7 @@ def monitor_view() -> None:
             continue
         summ = tri["summary"] if len(tri["summary"]) <= 120 else tri["summary"][:117].rsplit(" ", 1)[0] + "…"
         with box.expander(f"{ev['filing_date']} · {ev['form']} · {URG[ev['urgency']]} · {summ}"):
-            html_block(f"<div class='note'><a href='{esc(ev['url'])}' target='_blank'>{esc(ev['form'])} on EDGAR</a> · triage by "
+            html_block(f"<div class='note'><a href='{html.escape(ev['url'])}' target='_blank'>{esc(ev['form'])} on EDGAR</a> · triage by "
                        f"{esc(tri['by'])}" + (f" · urgency: {esc(', '.join(ev['urgency_reasons']))}" if ev["urgency_reasons"] else "") + "</div>")
             if tri.get("evidence"):
                 html_block(f"<div class='q' style='font-size:13.5px; margin:8px 0'>Evidence{' (verbatim)' if tri.get('evidence_valid') else ''}: "
@@ -545,7 +577,7 @@ def monitor_view() -> None:
                            + (" · replaces the preliminary card" if sc.get("replaced_card") else "")
                            + (f" · kept from the card: {', '.join(sc['kept_from_card'])}" if sc.get("kept_from_card") else "")) + "</div>")
                 if sc.get("memo"):
-                    render_memo({}, {"markdown": sc["memo"]}, eyebrow="Memo at this filing")
+                    render_memo({}, {"markdown": sc["memo"]}, eyebrow="Memo at this filing", terms=e.get("terms"))
             if ev["changes"]:
                 html_block(table(["Field", "Before", "After", "Quote", "Section"],
                                  [[c["name"], _val(c["field"], c["before"]), _val(c["field"], c["after"]), c["quote"] or "", c["section"] or ""]
