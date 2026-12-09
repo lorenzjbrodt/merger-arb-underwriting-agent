@@ -20,6 +20,24 @@ flowchart LR
   G --> H{{memo prose}} --> I[memo check: numbers, break risk]
 ```
 
+## Example: Schneider Electric buys PTC
+
+![Source check page for the PTC deal: each value next to its marked quote in the merger agreement](docs/source_check_PTC.png)
+
+The recorded run on PTC's merger agreement of October 4, 2026 (`python -m mua.run --replay PTC`) shows what the
+agent hands to an analyst:
+
+- **Terms.** 15 values, each with its section and a quote that a program found word for word in the filing (14 in
+  the [merger agreement](https://www.sec.gov/Archives/edgar/data/857005/000119312526413124/d174191dex21.htm), 1 in the press release). The other 11 terms come back as "not stated" and stay with
+  the analyst.
+- **Agent run.** 39 searches, 37 sections read and 23 model calls for 2.61 cents. The check rejected one value on the
+  first submission, and the agent corrected it on the second.
+- **Pricing.** A gain of 4.59% if the deal closes ($205.00 offer against a $196.00 share price), a break
+  probability of 2.62% against a break-even of 12.82%, and a forecast closing on June 2, 2027.
+
+[docs/source_check_PTC.html](docs/source_check_PTC.html) puts every value next to its marked quote in the full
+agreement, with search and a CSV export (download the file and open it in a browser).
+
 ## Setup
 
 ```bash
