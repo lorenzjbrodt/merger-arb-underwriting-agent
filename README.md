@@ -35,6 +35,7 @@ python -m mua.run --ticker PTC --version v3   # live: filings -> memo in data/ru
 python -m mua.run --replay PTC                # recorded run, no key or network
 python -m mua.monitor --deal PTC --replay     # filing timeline (live without --replay)
 streamlit run app/app.py                      # PM view and Monitor tab; opens on PTC
+python scripts/source_check.py                # PTC values next to their quotes in the full agreement: docs/source_check_PTC.html
 python -m pytest -q
 ```
 
